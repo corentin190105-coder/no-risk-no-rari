@@ -1,6 +1,285 @@
 {
   "points": [
     {
+      "date": "2026-11-28",
+      "titre": "Samedi sans cotation : S&P place la France sous perspective négative avant un dimanche chargé",
+      "resume": "Les marchés sont fermés et ce point reprend les cours de clôture de vendredi, après une semaine de rebond (CAC 40 +2,88 % à 8 156,09 points, S&P 500 +1,6 % et Nasdaq +2,3 % vendredi). Vendredi soir, S&P a maintenu la note A+ de la France mais abaissé sa perspective à négative en citant l'entrée du pays en récession, un premier test lundi pour l'OAT et les banques. Dimanche, l'OPEP+ fixe ses quotas 2027 et l'Espagne vote, avant l'inflation de la zone euro mardi.",
+      "humeur": "stable",
+      "indices": [
+        {
+          "nom": "CAC 40 (vendredi)",
+          "valeur": "8 156,09 pts",
+          "variation": 0.58
+        },
+        {
+          "nom": "Euro Stoxx 50 (vendredi)",
+          "valeur": "6 089,20 pts",
+          "variation": 1.24
+        },
+        {
+          "nom": "S&P 500 (clôture de vendredi)",
+          "valeur": "7 297,49 pts",
+          "variation": 1.6
+        },
+        {
+          "nom": "Nasdaq Composite (clôture de vendredi)",
+          "valeur": "24 129,50 pts",
+          "variation": 2.31
+        },
+        {
+          "nom": "Nikkei 225 (vendredi)",
+          "valeur": "58 711,11 pts",
+          "variation": 2.11
+        },
+        {
+          "nom": "Hang Seng (vendredi)",
+          "valeur": "22 694,77 pts",
+          "variation": 2.11
+        },
+        {
+          "nom": "Brent (vendredi soir)",
+          "valeur": "≈ 94,15 $",
+          "variation": -2.3
+        },
+        {
+          "nom": "Or (vendredi soir)",
+          "valeur": "≈ 3 654 $",
+          "variation": 2.43
+        },
+        {
+          "nom": "Euro/dollar (vendredi soir)",
+          "valeur": "≈ 1,0933 $",
+          "variation": -0.36
+        }
+      ],
+      "macro": [
+        {
+          "titre": "S&P : la France garde son A+, mais sous perspective négative",
+          "texte": "Vendredi soir, S&P a confirmé la note A+ de la France mais abaissé sa perspective de stable à négative, ce qui signale un risque de dégradation dans les prochains mois (franceinfo). L'agence cite les difficultés à réduire le déficit, la hausse de la dette et des intérêts à payer, et l'entrée du pays en récession (France 24). Le ministre de l'Économie, Roland Lescure, parle d'un « avertissement » et maintient l'objectif d'un déficit à 5 % du PIB en 2027 ; lundi, les regards iront vers l'OAT à 10 ans, autour de 4,70 %, et les banques."
+        },
+        {
+          "titre": "Pétrole : l'OPEP+ décide dimanche, entre guerre et surplus",
+          "texte": "L'OPEP+ fixe dimanche 29 novembre ses quotas de production pour 2027, après avoir laissé ses objectifs inchangés pour décembre. Le Brent a reculé vers 94 dollars vendredi, car l'Agence internationale de l'énergie envisage un surplus si les exportations du Moyen-Orient continuent de se rétablir, mais CNBC rappelle que les attaques contre la navigation liées à la guerre avec l'Iran peuvent tout remettre en cause. Un baril plus bas allège l'inflation et les compagnies aériennes, mais pèse sur les pétrolières."
+        },
+        {
+          "titre": "Espagne : législatives anticipées dimanche",
+          "texte": "Les Espagnols votent dimanche 29 novembre, avec un Parti populaire et Vox nettement en tête des sondages selon The Star. Un changement de majorité peut faire bouger les taux espagnols et les banques de la zone euro dès lundi. Pour un portefeuille comme le tien, l'effet passera surtout par l'humeur générale des marchés européens."
+        },
+        {
+          "titre": "Banques centrales : l'inflation de la zone euro mardi",
+          "texte": "Eurostat publie mardi 1er décembre à 11h l'estimation rapide de l'inflation de novembre, après 4,0 % en octobre, dernier grand chiffre avant la décision de la BCE du 17 décembre (Admiral Markets, ABC Bourse). Le ralentissement déjà vu en France (2,9 %) laisse espérer un chiffre plus doux. Aux États-Unis, le rapport sur l'emploi de vendredi 4 décembre précédera la décision de la Fed du 9 décembre."
+        }
+      ],
+      "portefeuille": {
+        "valeur": 755.14,
+        "pv": -44.14,
+        "texte": "Marchés fermés : ton portefeuille vaut toujours 755,14 € pour 799,28 € investis, soit -44,14 €, aux cours de clôture de vendredi. Lundi, l'ETF Core CAC 40 sera ta ligne la plus exposée au verdict de S&P, et la vente prévue de STMicroelectronics et Stellantis reste valable."
+      },
+      "valeurs": [
+        {
+          "nom": "Banques françaises (BNP Paribas, Société Générale)",
+          "texte": "Ce qui a changé depuis vendredi : la perspective négative de S&P sur la France concerne directement les banques, qui détiennent beaucoup de dette de l'État. BNP Paribas (91,92 €) et Société Générale (64,37 €) avaient fini vendredi en hausse de 1,41 % et 2,08 % (Yahoo Finance), avant l'annonce : la séance de lundi montrera si la décision était déjà dans les cours."
+        }
+      ],
+      "idees": [
+        {
+          "nom": "Orange",
+          "isin": "FR0000133308",
+          "risque": "Modéré",
+          "prix": "≈ 15,40 € la part",
+          "texte": "Orange est le premier opérateur télécom français, avec des revenus d'abonnements réguliers qui dépendent peu de la conjoncture. Après le passage à perspective négative de la note de la France par S&P et l'entrée du pays en récession (France 24), ce type de revenu stable peut attirer les investisseurs qui cherchent des valeurs défensives. Le titre a fini vendredi à 15,44 € (Zonebourse) : une part abordable, qui permet d'acheter plusieurs actions avec un petit budget. Le principal risque : Orange est très endetté et l'État est son premier actionnaire, donc une hausse du taux de l'OAT ou une dégradation de la France peut aussi peser sur le titre."
+        },
+        {
+          "nom": "Infineon Technologies",
+          "isin": "DE0006231004",
+          "risque": "Élevé",
+          "prix": "≈ 43,50 € la part",
+          "texte": "Infineon, coté à Francfort et éligible au PEA, fabrique des puces de puissance pour l'automobile, l'industrie et l'alimentation électrique des centres de données d'IA. La semaine prochaine est chargée pour le secteur : Jensen Huang, patron de Nvidia, est auditionné au Congrès mardi 1er décembre, et Nvidia doit déposer ses comptes trimestriels retardés au plus tard le 4 décembre (Admiral Markets). Le titre a repris 2,68 % vendredi à 43,49 €, mais reste sous ses moyennes 20 et 50 jours (48,30 € et 53,16 €) et à environ moitié de son plus haut de six mois (88,83 €, Yahoo Finance) : la tendance reste baissière. Le principal risque : une mauvaise surprise sur Nvidia ou sur la demande automobile peut relancer la baisse de tout le secteur."
+        },
+        {
+          "nom": "Viridien",
+          "isin": "FR001400PVN6",
+          "risque": "Très élevé",
+          "prix": "≈ 98 € la part",
+          "texte": "Viridien, l'ancien CGG, vend des données et des équipements sismiques qui servent aux compagnies pétrolières à chercher de nouveaux gisements. L'OPEP+ fixe dimanche 29 novembre ses quotas de production pour 2027, alors que le Brent a reculé vers 94 dollars et que l'Agence internationale de l'énergie évoque un possible surplus (CNBC) : la décision guidera les budgets d'exploration de ses clients. Le titre a gagné 3,2 % vendredi à 98,45 €, au-dessus de ses moyennes 20 et 50 jours (93,14 € et 91,72 €, Yahoo Finance). Le principal risque : peu d'actions s'échangent chaque jour (environ 32 500 en moyenne), le cours bouge d'environ 4 € par séance, et un pétrole qui baisse réduit vite les dépenses d'exploration."
+        }
+      ],
+      "idee": {
+        "nom": "Orange",
+        "isin": "FR0000133308",
+        "risque": "Modéré",
+        "prix": "≈ 15,40 € la part",
+        "texte": "Orange est le premier opérateur télécom français, avec des revenus d'abonnements réguliers qui dépendent peu de la conjoncture. Après le passage à perspective négative de la note de la France par S&P et l'entrée du pays en récession (France 24), ce type de revenu stable peut attirer les investisseurs qui cherchent des valeurs défensives. Le titre a fini vendredi à 15,44 € (Zonebourse) : une part abordable, qui permet d'acheter plusieurs actions avec un petit budget. Le principal risque : Orange est très endetté et l'État est son premier actionnaire, donc une hausse du taux de l'OAT ou une dégradation de la France peut aussi peser sur le titre."
+      },
+      "concept": {
+        "terme": "La récession",
+        "texte": "La récession est une baisse de l'activité économique, mesurée par le recul du produit intérieur brut (PIB), c'est-à-dire de la valeur de tout ce qu'un pays produit. On parle souvent de récession « technique » quand le PIB recule pendant au moins deux trimestres de suite. Elle se traduit en général par moins d'embauches, des entreprises qui investissent moins et des recettes fiscales en baisse, ce qui complique la réduction du déficit public. Vendredi, S&P a justement cité l'entrée de la France en récession, avec un PIB du 3e trimestre révisé à -0,2 %, pour abaisser à négative la perspective de sa note A+ (France 24, franceinfo). En Bourse, une récession pèse d'abord sur les valeurs cycliques (banques, automobile, industrie) et beaucoup moins sur les secteurs aux revenus réguliers. Notion présentée à titre éducatif, sans conseil.",
+        "references": [
+          {
+            "titre": "La finance pour tous : Récession",
+            "url": "https://www.lafinancepourtous.com/outils/dictionnaire/recession/"
+          },
+          {
+            "titre": "Vie publique : Récession et dépression, quelles différences ? ⚠️",
+            "url": "https://www.vie-publique.fr/fiches/270204-recession-et-depression-quelles-differences"
+          }
+        ]
+      },
+      "courtTerme": {
+        "contexte": "Le marché n'est pas encore porteur pour acheter lundi matin : S&P a abaissé vendredi soir à négative la perspective de la note de la France, en citant son entrée en récession (France 24), ce qui peut peser à l'ouverture sur l'OAT et les banques françaises, puis l'OPEP+ et les élections espagnoles de dimanche ajoutent deux inconnues. Le rebond de la semaine (CAC 40 +2,88 %) reste fragile, avec un indice à 8 156 points, à peine au-dessus de sa moyenne 20 jours (8 152 points) et sur des volumes modestes. Aucune idée ne passe les critères Favorable et je n'ajoute pas d'idée Spéculatif : le journal compte 3 idées closes, toutes Spéculatif et perdantes (-9,29 %, -4,55 % et -7,30 %), aucune ouverte ; l'échantillon est trop petit (moins de 10) pour juger la méthode, mais il justifie de rester exigeant. Sur tes lignes, rien n'a bougé depuis vendredi : STMicroelectronics (37,15 €) et Stellantis (3,58 €) restent sous 38,61 € et 3,75 €, la vente prévue reste valable lundi ; Air Liquide (191,96 €) reste loin de 171 €, et l'ETF Core CAC 40 est ta ligne la plus exposée au verdict de S&P.",
+        "retro": "",
+        "opportunites": [
+          {
+            "nom": "TotalEnergies",
+            "isin": "FR0000120271",
+            "compte": "PEA",
+            "avis": "Attendre",
+            "horizon": "2 à 10 jours",
+            "catalyseur": "Réunion de l'OPEP+ du dimanche 29 novembre sur les quotas de production 2027",
+            "cours": "78,56 €",
+            "entree": "80,30 €, seulement après une clôture au-dessus de sa moyenne 20 jours",
+            "invalidation": "78,80 €",
+            "objectif": "83,30 €",
+            "ratio": "2,0",
+            "frais": "Si l'entrée est touchée : 4 actions, environ 321 €, perte maximale d'environ 8 € frais compris, gain visé d'environ 10 € net de 2 € de frais",
+            "these": "TotalEnergies produit et vend du pétrole, du gaz, du gaz naturel liquéfié et de l'électricité dans le monde entier. Le catalyseur est daté : dimanche 29 novembre, l'OPEP+ décide de ses quotas de production pour 2027, et une offre maintenue serrée soutiendrait le prix du baril, donc les profits du groupe. Ce qui a changé depuis le 13 novembre, où le plan précédent a échoué : le Brent a reculé vers 94 dollars vendredi et CNBC rapporte que l'Agence internationale de l'énergie envisage un surplus si les exportations du Moyen-Orient continuent de se rétablir. Le titre a fini vendredi à 78,56 € (+0,26 %), sous ses moyennes 20 et 50 jours (80,24 € et 79,74 €, Yahoo Finance), avec un ATR de 1,38 € : la tendance de court terme reste baissière, d'où une entrée seulement au-dessus de 80,30 €. L'invalidation à 78,80 € est à 1,1 ATR sous l'entrée et l'objectif de 83,30 € reste sous le plus haut de six mois (85,94 €). Ce qui contredit l'idée : une OPEP+ qui ouvre les vannes ou un apaisement au Moyen-Orient ferait encore baisser le baril, et ni le consensus ni les dirigeants ne sont vérifiés ce soir. Avec 4 actions, le gain visé reste modeste par rapport aux 2 € de frais.",
+            "risque": "Le plus probable est que l'entrée ne soit jamais touchée si l'OPEP+ déçoit ; et le premier plan sur ce titre, le 13 novembre, a fini sous son invalidation."
+          },
+          {
+            "nom": "Société Générale",
+            "isin": "FR0000130809",
+            "compte": "PEA",
+            "avis": "Éviter",
+            "horizon": "2 à 10 jours",
+            "catalyseur": "Perspective de la note de la France abaissée à négative par S&P le 27 novembre au soir",
+            "cours": "64,37 €",
+            "entree": "aucune",
+            "invalidation": "non fixée",
+            "objectif": "non fixé",
+            "ratio": "non calculé",
+            "frais": "Pas de plan : à revoir seulement après une clôture au-dessus de 65,30 €, sa moyenne 50 jours, une fois la réaction de l'OAT connue",
+            "these": "Société Générale est une grande banque française, très exposée au marché intérieur et à la dette de l'État. Le fait nouveau est négatif : S&P a maintenu la note A+ de la France mais passé sa perspective à négative, en citant le déficit et l'entrée en récession (franceinfo, France 24). Les banques françaises détiennent beaucoup d'obligations d'État, et une récession augmente le risque de crédits non remboursés : ce sont souvent les premières valeurs vendues après ce type d'annonce. Le titre a fini vendredi à 64,37 € (+2,08 %), juste sur sa moyenne 20 jours (64,31 €) et sous sa moyenne 50 jours (65,24 €, Yahoo Finance), loin de son plus haut de six mois (84,82 €). Ce qui contredit l'avis : la décision était en partie attendue (la rumeur circulait dès vendredi, Investir), la note elle-même n'a pas bougé, et la banque est déjà bon marché. Mais acheter avant de voir la réaction de lundi reviendrait à parier contre un fait négatif tout frais.",
+            "risque": "Une dégradation effective de la note par une autre agence ou une tension sur l'OAT au-delà de 4,70 % pèserait encore sur le secteur."
+          }
+        ]
+      },
+      "lecon": {
+        "titre": "Analyse technique : le MACD, mesurer l'élan d'une tendance",
+        "niveau": "Intermédiaire",
+        "texte": "Le MACD (convergence et divergence des moyennes mobiles) est un indicateur qui mesure l'élan d'un cours, c'est-à-dire si une hausse ou une baisse accélère ou s'essouffle. On le calcule en soustrayant une moyenne mobile exponentielle sur 26 séances à une moyenne sur 12 séances : la moyenne courte réagit plus vite, donc l'écart grandit quand le mouvement accélère. On trace ensuite une « ligne de signal », moyenne sur 9 séances du MACD lui-même, et un histogramme qui montre l'écart entre les deux. Quand le MACD passe au-dessus de sa ligne de signal, l'élan devient haussier ; quand il passe en dessous, il devient baissier. Un MACD sous zéro signale que la moyenne courte est sous la moyenne longue, donc une tendance baissière, même si un croisement vers le haut indique que la baisse ralentit. Comme toutes les moyennes, il est en retard sur le prix et donne beaucoup de faux signaux dans un marché sans direction. Le test historique du site rappelle qu'aucun signal technique seul ne bat des entrées au hasard : le MACD aide à lire une tendance, il ne remplace pas un catalyseur.",
+        "exemple": "Exemple chiffré fictif : une action cote 40 €, sa moyenne exponentielle 12 jours vaut 39,20 € et sa moyenne 26 jours 40,10 €. Le MACD vaut 39,20 - 40,10 = -0,90, et sa ligne de signal -1,10 : l'histogramme est positif (+0,20). Lecture : la tendance reste baissière (MACD sous zéro), mais la baisse perd de son élan. C'est typiquement le cas d'un titre comme STMicroelectronics, qui rebondit depuis deux séances tout en restant sous ses moyennes 20 et 50 jours (39,76 € et 42,81 €) : un rebond qui ralentit la baisse n'est pas encore un retournement.",
+        "references": [
+          {
+            "titre": "XTB : l'indicateur MACD",
+            "url": "https://www.xtb.com/fr/formation/MACD"
+          },
+          {
+            "titre": "IG : convergence et divergence des moyennes mobiles (MACD)",
+            "url": "https://www.ig.com/fr/glossaire-trading/convergence-et-divergence-des-moyennes-mobiles"
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Le MACD d'une action passe au-dessus de sa ligne de signal, mais reste sous zéro. Comment le lire ?",
+          "choix": [
+            "La tendance est devenue haussière de façon certaine",
+            "Il faut vendre immédiatement",
+            "La tendance reste baissière, mais la baisse perd de son élan",
+            "Le MACD ne donne aucune information sur l'élan"
+          ],
+          "bonne": 2,
+          "explication": "Sous zéro, la moyenne courte reste sous la moyenne longue : la tendance est baissière. Le croisement au-dessus de la ligne de signal montre seulement que la baisse ralentit."
+        },
+        {
+          "question": "Qu'appelle-t-on souvent une récession « technique » ?",
+          "choix": [
+            "Un recul du PIB pendant au moins deux trimestres consécutifs",
+            "Une baisse du CAC 40 de plus de 20 %",
+            "Une inflation supérieure à 4 % sur un an",
+            "Une dégradation de la note du pays par une agence"
+          ],
+          "bonne": 0,
+          "explication": "La définition la plus courante est un recul du PIB deux trimestres de suite. Une baisse de la Bourse ou de la note peut l'accompagner, mais ne la définit pas."
+        },
+        {
+          "question": "Révision : une opération vise 3 € de gain pour 1,50 € de risque. Avec un taux de réussite de 30 %, quelle est l'espérance par opération avant frais ?",
+          "choix": [
+            "+0,90 €",
+            "+1,50 €",
+            "+3,00 €",
+            "-0,15 €"
+          ],
+          "bonne": 3,
+          "explication": "0,30 × 3 € - 0,70 × 1,50 € = 0,90 - 1,05 = -0,15 €. Un ratio de 2 ne suffit pas si le taux de réussite est trop faible."
+        }
+      ],
+      "rendezvous": [
+        {
+          "date": "2026-11-29",
+          "titre": "OPEP+ : décision sur les quotas de production 2027 ; Espagne : élections législatives"
+        },
+        {
+          "date": "2026-11-30",
+          "titre": "Allemagne : inflation de novembre (14h) ; BCE : audition de Christine Lagarde au Parlement européen"
+        },
+        {
+          "date": "2026-12-01",
+          "titre": "Zone euro : inflation de novembre (11h) ; États-Unis : ISM manufacturier (16h) ; quotas européens sur les hybrides importés ; audition de Jensen Huang (Nvidia) au Congrès"
+        },
+        {
+          "date": "2026-12-04",
+          "titre": "États-Unis : rapport sur l'emploi de novembre (14h30) ; date limite du dépôt des comptes trimestriels de Nvidia"
+        },
+        {
+          "date": "2026-12-09",
+          "titre": "Fed : décision sur les taux (20h00, heure de Paris)"
+        },
+        {
+          "date": "2026-12-10",
+          "titre": "États-Unis : inflation de novembre (CPI, 14h30)"
+        },
+        {
+          "date": "2026-12-12",
+          "titre": "Engie : date butoir de l'accord sur le nucléaire belge"
+        }
+      ],
+      "sources": [
+        {
+          "titre": "franceinfo : Roland Lescure voit un « avertissement » dans la décision de S&P",
+          "url": "https://www.franceinfo.fr/economie/crise/crise-de-la-dette/roland-lescure-voit-un-avertissement-dans-la-decision-de-s-p-et-maintient-l-objectif-d-un-deficit-public-a-5-en-2027_8304339.html"
+        },
+        {
+          "titre": "France 24 : après l'entrée de la France en récession, S&P menace de dégrader sa note",
+          "url": "https://www.france24.com/fr/%C3%A9co-tech/20261127-apr%C3%A8s-entr%C3%A9e-france-r%C3%A9cession-agence-standard-and-poor-s-menace-d%C3%A9grader-note-souveraine"
+        },
+        {
+          "titre": "CNBC : la guerre avec l'Iran peut contrarier le surplus de pétrole attendu",
+          "url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html"
+        },
+        {
+          "titre": "Admiral Markets : la semaine du 30 novembre au 4 décembre 2026",
+          "url": "https://admiralmarkets.com/fr/analyses/actualite-marches/semaine-a-venir-30-novembre-4-decembre-2026"
+        },
+        {
+          "titre": "ABC Bourse : agenda du 30 novembre au 4 décembre",
+          "url": "https://www.abcbourse.com/marches/agenda-du-30-novembre-au-4-decembre-l-inflation-europeenne-et-l-emploi-us-en-li_706791"
+        },
+        {
+          "titre": "The Star : la droite en tête des sondages en Espagne",
+          "url": "https://www.thestar.com.my/news/world/2026/11/09/spain039s-right-well-ahead-in-polls-for-november-29-election"
+        },
+        {
+          "titre": "Zonebourse : cours d'Orange",
+          "url": "https://www.zonebourse.com/cours/action/ORANGE-4649/"
+        },
+        {
+          "titre": "Yahoo Finance via data/cours.json : cours, moyennes et ATR du 27 novembre",
+          "url": "https://finance.yahoo.com/quote/TTE.PA/"
+        }
+      ]
+    },
+    {
       "date": "2026-11-27",
       "titre": "Wall Street rebondit après Thanksgiving, le CAC 40 boucle une semaine à +2,9 % avant le verdict de S&P sur la France",
       "resume": "Le CAC 40 gagne 0,58 % à 8 156,09 points et reprend 2,88 % sur la semaine, après une chute de 5,3 % la semaine précédente (Investir), porté par le retour de Wall Street et la tech : STMicroelectronics (+3,9 %) et Soitec (+5 %) mènent la hausse. À New York, la séance écourtée finit en nette hausse (S&P 500 +1,6 %, Nasdaq +2,3 %, CNBC). En France, l'inflation ralentit à 2,9 % mais le PIB du 3e trimestre est révisé à -0,2 %, et S&P doit rendre ce soir son verdict sur la note A+ du pays.",
@@ -8215,162 +8494,6 @@
         {
           "titre": "Orange relève son objectif 2026 (BFM Bourse)",
           "url": "https://www.tradingsat.com/orange-FR0000133308/actualites/orange-grace-a-une-acceleration-au-troisieme-trimestre-orange-releve-un-objectif-1172488.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-29",
-      "titre": "Paris gagne 1 % à 7 970 points, la BCE reste immobile et Christine Lagarde annonce son départ",
-      "resume": "Le CAC 40 progresse d'environ 1,05 % à 7 970 points, soutenu par une série de résultats d'entreprises bien accueillis (Renault, Dassault Systèmes, TotalEnergies, STMicroelectronics). La BCE laisse son taux de dépôt à 2,50 % et Christine Lagarde annonce quitter la présidence en février 2027, tandis que Wall Street ouvre en baisse à cause d'Alphabet.",
-      "humeur": "hausse",
-      "indices": [
-        {
-          "nom": "CAC 40",
-          "valeur": "≈ 7 970 pts",
-          "variation": 1.05
-        },
-        {
-          "nom": "Euro Stoxx 50",
-          "valeur": "cours non confirmé ce soir",
-          "variation": 0.0
-        },
-        {
-          "nom": "S&P 500",
-          "valeur": "≈ 7 704 pts (à l'ouverture, séance en cours)",
-          "variation": -0.51
-        },
-        {
-          "nom": "Nasdaq",
-          "valeur": "≈ 26 187 pts (Composite, à l'ouverture)",
-          "variation": -1.37
-        },
-        {
-          "nom": "Brent",
-          "valeur": "≈ 114,23 $ (relevé en séance)",
-          "variation": -0.1
-        },
-        {
-          "nom": "Or",
-          "valeur": "cours non confirmé ce soir",
-          "variation": 0.0
-        },
-        {
-          "nom": "Euro/dollar",
-          "valeur": "cours non confirmé ce soir",
-          "variation": 0.0
-        }
-      ],
-      "macro": [
-        {
-          "titre": "Banques centrales",
-          "texte": "La BCE a laissé ses taux inchangés : dépôt à 2,50 %, refinancement à 2,65 % et prêt marginal à 2,90 %, après deux hausses cette année. Christine Lagarde a annoncé qu'elle quitterait la présidence le 7 février 2027, neuf mois avant la fin de son mandat. La Fed, elle, avait maintenu hier sa fourchette de 3,75 à 4,00 %."
-        },
-        {
-          "titre": "Croissance et inflation américaines",
-          "texte": "Le PIB américain a progressé de 3,4 % en rythme annuel au troisième trimestre, plus que prévu. L'indice PCE, la mesure d'inflation préférée de la Fed, a accéléré à 3,6 % sur un an en septembre, conformément aux attentes."
-        },
-        {
-          "titre": "Pétrole et géopolitique",
-          "texte": "La guerre au Moyen-Orient maintient le Brent autour de 114 $, ce qui nourrit l'inflation et les profits des pétroliers : TotalEnergies annonce un bénéfice net ajusté de 9,1 milliards de dollars sur le trimestre."
-        },
-        {
-          "titre": "Technologie américaine",
-          "texte": "Alphabet chute d'environ 12 % à l'ouverture de Wall Street après des résultats jugés décevants sur ses dépenses liées à l'IA. Le Nasdaq recule d'environ 1,4 % en début de séance."
-        }
-      ],
-      "portefeuille": {
-        "valeur": 375.48,
-        "pv": -23.72,
-        "texte": "Pas de cours de clôture fiable ce soir pour tes trois lignes, donc la valeur reste celle de la dernière séance confirmée. STMicroelectronics a publié de bons résultats, ce qui est plutôt encourageant pour ta ligne la plus volatile."
-      },
-      "valeurs": [
-        {
-          "nom": "STMicroelectronics",
-          "texte": "Résultats du troisième trimestre au-dessus des attentes : 3,76 milliards de dollars de chiffre d'affaires, marge brute de 37,3 % et prévision d'environ 4,15 milliards pour le trimestre prochain. Le titre a ouvert en baisse de 3,7 % avant de revenir proche de l'équilibre, vers 43,6 €."
-        },
-        {
-          "nom": "Air Liquide",
-          "texte": "Publication de son chiffre d'affaires du troisième trimestre, et le titre figure parmi les valeurs qui ont porté le CAC 40 aujourd'hui."
-        }
-      ],
-      "idees": [
-        {
-          "nom": "TotalEnergies",
-          "isin": "FR0000120271",
-          "risque": "Modéré",
-          "prix": "≈ 85 € la part",
-          "texte": "Le groupe a publié aujourd'hui un résultat net ajusté de 9,1 milliards de dollars au troisième trimestre, soit 127 % de plus qu'un an plus tôt, porté par un Brent autour de 114 $. Le titre gagne environ 1 % à 1,7 % à Paris et le consensus d'analystes se situe vers 88 €. Le principal risque est une baisse du pétrole si les tensions au Moyen-Orient s'apaisent, ce qui réduirait vite les bénéfices attendus."
-        },
-        {
-          "nom": "Renault",
-          "isin": "FR0000131906",
-          "risque": "Élevé",
-          "prix": "≈ 28 € la part",
-          "texte": "Le constructeur a bondi d'environ 6,9 % à 28,17 € après un chiffre d'affaires trimestriel supérieur aux attentes, en tête du CAC 40 aujourd'hui. C'est un exemple de saison de résultats où une bonne surprise relance un titre longtemps délaissé. Le secteur automobile reste cyclique et sensible aux taux élevés et au coût de l'énergie, et un rebond rapide peut s'effacer aussi vite."
-        },
-        {
-          "nom": "Valeo",
-          "isin": "FR0013176526",
-          "risque": "Très élevé",
-          "prix": "≈ 11 à 12 € la part",
-          "texte": "L'équipementier a chuté d'environ 17 % après son chiffre d'affaires du troisième trimestre en baisse de 2,3 %, tout en confirmant ses objectifs 2026. Le titre, vers 11,4 € le 26 octobre, offre une part accessible pour un petit budget, mais c'est un pari sur un redressement qui n'est pas acquis. Le risque principal est une nouvelle déception, avec des ventes en recul en Europe et en Chine ; la volatilité est forte."
-        }
-      ],
-      "idee": {
-        "nom": "TotalEnergies",
-        "isin": "FR0000120271",
-        "risque": "Modéré",
-        "prix": "≈ 85 € la part",
-        "texte": "Le groupe a publié aujourd'hui un résultat net ajusté de 9,1 milliards de dollars au troisième trimestre, soit 127 % de plus qu'un an plus tôt, porté par un Brent autour de 114 $. Le titre gagne environ 1 % à 1,7 % à Paris et le consensus d'analystes se situe vers 88 €. Le principal risque est une baisse du pétrole si les tensions au Moyen-Orient s'apaisent, ce qui réduirait vite les bénéfices attendus."
-      },
-      "concept": {
-        "terme": "Le résultat net ajusté",
-        "texte": "Le résultat net ajusté est un bénéfice que l'entreprise recalcule en retirant certains éléments jugés exceptionnels ou sans lien avec son activité courante, comme des frais de restructuration, des dépréciations ou l'effet des variations de stocks de pétrole. Il sert à comparer plus facilement les trimestres entre eux. Aujourd'hui, TotalEnergies a publié un résultat net ajusté de 9,1 milliards de dollars, et STMicroelectronics un résultat d'exploitation hors normes comptables américaines de 429 millions de dollars, au-dessus des attentes. Ces chiffres ne sont pas ceux des comptes officiels : l'entreprise choisit ce qu'elle retire, donc il faut toujours regarder la réconciliation avec le résultat publié. L'AMF impose d'ailleurs que ces indicateurs ne soient pas plus mis en avant que les comptes. Cette notion est présentée à titre éducatif et ne constitue pas un conseil.",
-        "references": [
-          {
-            "titre": "AMF : position-recommandation DOC-2015-12, indicateurs alternatifs de performance ⚠️",
-            "url": "https://www.amf-france.org/fr/reglementation/doctrine/doc-2015-12"
-          },
-          {
-            "titre": "Investopedia : Non-GAAP ⚠️",
-            "url": "https://www.investopedia.com/terms/n/non-gaap.asp"
-          }
-        ]
-      },
-      "rendezvous": [
-        {
-          "date": "2026-11-02",
-          "titre": "Forvia : chiffre d'affaires du 3e trimestre"
-        },
-        {
-          "date": "2026-11-03",
-          "titre": "États-Unis : élections de mi-mandat"
-        },
-        {
-          "date": "2026-11-18",
-          "titre": "Soitec : résultats du 1er semestre (date à confirmer)"
-        },
-        {
-          "date": "2026-12-17",
-          "titre": "BCE : prochaine décision sur les taux"
-        }
-      ],
-      "sources": [
-        {
-          "titre": "Boursorama : La BCE maintient ses taux, focus sur l'après-Lagarde",
-          "url": "https://www.boursorama.com/actualite-economique/actualites/la-bce-maintient-ses-taux-focus-sur-l-apres-lagarde-85fa5968dfdf52496264aebed23b00ce"
-        },
-        {
-          "title": "Boursorama : STMicroelectronics, bénéfice en hausse au 3e trimestre",
-          "url": "https://www.boursorama.com/bourse/actualites/stmicroelectronics-benefice-en-hausse-au-3e-trimestre-ses-previsions-relevees-7f93348aef5536196341409cb81b895d"
-        },
-        {
-          "title": "Boursorama : TotalEnergies publie un bénéfice net record",
-          "url": "https://boursorama.com/bourse/actualites/totalenergies-publie-un-benefice-net-record-porte-par-l-envolee-des-prix-des-hydrocarbures-4ffde4a759a74961fe54b83c4750f32b"
-        },
-        {
-          "title": "Boursorama : Wall Street ouvre dans le rouge, la tech pénalisée par Alphabet",
-          "url": "https://www.boursorama.com/bourse/actualites/wall-street-ouvre-dans-le-rouge-la-tech-penalisee-par-alphabet-0b6cf4e018d698c7834ff1125034b701"
         }
       ]
     }

@@ -1,8 +1,8 @@
 {
-  "maj": "2026-11-27T21:30:00+01:00",
+  "maj": "2026-11-28T21:10:00+01:00",
   "verdict": {
-    "titre": "Deuxième séance de rebond : le meilleur prix de la semaine pour les deux ventes prévues, toujours aucun achat court terme prêt",
-    "texte": "Ton portefeuille remonte à 755,14 €, soit -44,14 € (contre -53,85 € jeudi). STMicroelectronics (37,15 €) et Stellantis (3,58 €) restent sous leurs niveaux de sortie de 38,61 € et 3,75 € : les vendre reste l'action la plus importante du plan, et le rebond de la semaine en offre un meilleur prix, sans déplacer les niveaux. Le verdict de S&P sur la note de la France tombe ce soir et peut peser lundi sur les valeurs françaises. Aucun achat court terme n'est prêt ; le socle ETF Monde reste le seul achat sans condition de marché."
+    "titre": "Week-end : S&P place la France sous perspective négative, les deux ventes prévues restent la priorité de lundi",
+    "texte": "Marchés fermés : ton portefeuille vaut toujours 755,14 €, soit -44,14 €, aux cours de vendredi. S&P a maintenu la note A+ de la France mais abaissé sa perspective à négative, ce qui peut peser lundi sur les banques et sur ton ETF Core CAC 40. STMicroelectronics (37,15 €) et Stellantis (3,58 €) restent sous leurs niveaux de sortie de 38,61 € et 3,75 € : les vendre reste l'action la plus importante du plan, sans déplacer les niveaux. Aucun achat court terme n'est prêt ; le socle ETF Monde reste le seul achat sans condition de marché."
   },
   "lecture": "J'ai testé 5 ans d'historique sur environ 95 actions françaises. Résultat : aucun des trois signaux techniques ne bat des entrées au hasard, et tous perdent environ 0,7 à 0,9 % par opération après 2 € de frais sur 200 €. Un signal technique seul n'est donc pas une raison d'acheter. Il aide à trouver des valeurs à étudier, pas à décider. Les frais pèsent lourd sur de petits montants : mieux vaut peu d'ordres, bien choisis. J'ai aussi testé des méthodes plus longues, revues chaque mois : momentum et actions calmes font moins bien qu'un panier égal de toutes les actions. Ce panier est flatté car il exclut les sociétés disparues, mais aucune règle simple de sélection ne le bat.",
   "positions": [
@@ -29,7 +29,7 @@
       "isin": "FR0013380607",
       "symbole": "CACC.PA",
       "action": "Garder",
-      "pourquoi": "Le CAC 40 gagne 0,58 % à 8 156,09 points et 2,88 % sur la semaine : l'ETF termine à 41,615 €, juste au-dessus de sa moyenne 20 jours (41,57 €) et de la 50 jours (40,79 €).",
+      "pourquoi": "Le CAC 40 a fini la semaine à 8 156,09 points (+2,88 %). Vendredi soir, S&P a abaissé à négative la perspective de la note de la France : c'est ta ligne la plus exposée à ce verdict lundi, car les banques et les valeurs domestiques pèsent lourd dans l'indice. Pour une ligne de long terme, ce n'est pas une raison de vendre.",
       "vendreSi": "pas de niveau de vente, c'est un placement de fond.",
       "renforcerSi": "inutile à court terme : tu détiens déjà le Monde, plus diversifié."
     },
@@ -164,9 +164,50 @@
           "8 décembre"
         ]
       ],
-      "quand": "Seulement sur un repli vers 14,00 € qui tient en clôture et si le Brent repasse sous 90 dollars. Vendredi, le titre a fini à 13,85 € (-2,67 %) et le Brent a reculé vers 94 dollars : le prix approche, mais pas la condition sur le pétrole, avant la réunion de l'OPEP+ de dimanche.",
+      "quand": "Seulement sur un repli vers 14,00 € qui tient en clôture et si le Brent repasse sous 90 dollars. Vendredi, le titre a fini à 13,85 € et le Brent vers 94 dollars : la décision de l'OPEP+ de dimanche dira si la condition sur le pétrole se rapproche.",
       "pourquoi": "Le groupe a battu le consensus au 3e trimestre, et un pétrole moins cher allège sa facture de carburant.",
       "contre": "Le Brent a gagné environ 1,4 % vers 95,95 dollars jeudi après des attaques contre des installations pétrolières au Moyen-Orient, le titre a déjà beaucoup monté en novembre, et l'OPEP+ se réunit le 29 novembre."
+    },
+    {
+      "nom": "TotalEnergies",
+      "statut": "Attendre",
+      "plan": [
+        [
+          "Déclencheur",
+          "Clôture au-dessus de 80,30 € après la réunion de l'OPEP+"
+        ],
+        [
+          "Entrée",
+          "80,30 €"
+        ],
+        [
+          "Sortie",
+          "78,80 €"
+        ],
+        [
+          "Objectif",
+          "83,30 €"
+        ],
+        [
+          "Exemple",
+          "4 actions, environ 321 €"
+        ],
+        [
+          "Perte max",
+          "environ 8 €, frais compris"
+        ],
+        [
+          "Gain visé",
+          "environ 10 €, net de 2 € de frais"
+        ],
+        [
+          "Échéance",
+          "11 décembre"
+        ]
+      ],
+      "quand": "Seulement après une clôture au-dessus de 80,30 €, sa moyenne 20 jours, une fois connue la décision de l'OPEP+ du 29 novembre.",
+      "pourquoi": "Catalyseur daté : l'OPEP+ fixe dimanche ses quotas 2027 ; une offre maintenue serrée soutiendrait le baril et les profits du groupe.",
+      "contre": "Le Brent recule et un surplus est envisagé (CNBC) ; le plan du 13 novembre sur ce titre a fini sous son invalidation ; le gain visé reste modeste face à 2 € de frais."
     }
   ],
   "decouvertes": [
@@ -211,14 +252,14 @@
       "faux": "Un démenti du projet de rachat peut effacer la hausse du jour, et une valorisation déjà élevée laisse peu de marge en cas de ralentissement."
     },
     {
-      "nom": "Eramet",
-      "isin": "FR0000131757",
-      "symbole": "ERA.PA",
-      "theme": "Les métaux des batteries et de l'acier, après une recapitalisation",
-      "risque": "Très élevé",
-      "pourquoi": "Tu n'as aucune valeur minière. Eramet extrait du manganèse, du nickel et du lithium. La souscription de son augmentation de capital d'environ 500 millions d'euros, à 14,49 € par action nouvelle et soutenue par l'État et ses actionnaires de référence, s'est terminée le 27 novembre (Boursier.com, Idéal Investisseur) : l'objectif est de réduire la dette. L'action, vers 17 €, a perdu environ la moitié de sa valeur en un mois.",
-      "aBorder": "À étudier une fois le résultat de l'augmentation de capital publié : dette restante, prix du manganèse et du nickel, calendrier du lithium en Argentine. Pas de signal aujourd'hui, la tendance reste très baissière.",
-      "faux": "Une nouvelle baisse des prix des métaux, une dilution plus forte que prévu ou des difficultés sur ses mines peuvent faire encore chuter le titre."
+      "nom": "Technip Energies",
+      "isin": "NL0014559478",
+      "symbole": "TE.PA",
+      "theme": "L'ingénierie des usines de gaz naturel liquéfié et de décarbonation",
+      "risque": "Modéré",
+      "pourquoi": "Tu n'as aucune valeur liée à l'énergie. Technip Energies conçoit et construit des usines de gaz naturel liquéfié, de chimie et de captage de carbone : il est payé par contrat, donc moins dépendant du prix du baril qu'un producteur. Le titre a fini vendredi à 33,46 €, au-dessus de sa moyenne 50 jours (31,46 €) mais juste sous sa moyenne 20 jours (33,84 €), à environ 11 % de son plus haut de six mois (37,44 €, Yahoo Finance).",
+      "aBorder": "À étudier pour le long terme : carnet de commandes, dépendance à quelques grands projets et trésorerie, avant tout achat. Pas de signal aujourd'hui.",
+      "faux": "Un retard ou une annulation d'un grand projet de gaz liquéfié, ou une baisse durable des investissements énergétiques, peuvent peser lourd sur le titre."
     }
   ]
 }

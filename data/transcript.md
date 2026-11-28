@@ -563,3 +563,15 @@ La note souveraine est l'appréciation, par une agence de notation comme S&P, Mo
 **Références**
 - [Vie publique : Dette publique, le rôle des agences de notation](https://www.vie-publique.fr/questions-reponses/289661-dette-publique-le-role-des-agences-de-notation)
 - [Vie publique : Qu'est-ce qu'une agence de notation ?](https://www.vie-publique.fr/fiches/270095-quest-ce-quune-agence-de-notation)
+
+## Q: Qu'est-ce que la récession ?
+
+_2026-11-28 21:08 CET_
+
+La récession est une baisse de l'activité économique, mesurée par le recul du produit intérieur brut (PIB), c'est-à-dire de la valeur de tout ce qu'un pays produit. On parle souvent de récession « technique » quand le PIB recule pendant au moins deux trimestres de suite. Elle se traduit en général par moins d'embauches, des entreprises qui investissent moins et des recettes fiscales en baisse, ce qui complique la réduction du déficit public. Vendredi, S&P a justement cité l'entrée de la France en récession, avec un PIB du 3e trimestre révisé à -0,2 %, pour abaisser à négative la perspective de sa note A+ (France 24, franceinfo). En Bourse, une récession pèse d'abord sur les valeurs cycliques (banques, automobile, industrie) et beaucoup moins sur les secteurs aux revenus réguliers. Notion présentée à titre éducatif, sans conseil.
+
+**Références**
+- [La finance pour tous : Récession](https://www.lafinancepourtous.com/outils/dictionnaire/recession/)
+- [Vie publique : Récession et dépression, quelles différences ? ⚠️](https://www.vie-publique.fr/fiches/270204-recession-et-depression-quelles-differences)
+
+⚠️ Lien non vérifiable au moment de la rédaction

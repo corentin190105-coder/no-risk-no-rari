@@ -1,7 +1,7 @@
 {
   "meta": {
-    "date": "2026-11-27T21:30:00+01:00",
-    "resume": "Vendredi 27 novembre 2026 : Wall Street rouvre en nette hausse après Thanksgiving et le CAC 40 gagne 0,58 % à 8 156,09 points (+2,88 % sur la semaine), avant le verdict de S&P sur la note de la France attendu ce soir. Ton portefeuille vaut 755,14 € pour 799,28 € investis, soit -44,14 €. STMicroelectronics (37,15 €) et Stellantis (3,58 €) remontent mais restent sous leurs niveaux de sortie de 38,61 € et 3,75 €."
+    "date": "2026-11-28T21:10:00+01:00",
+    "resume": "Samedi 28 novembre 2026, marchés fermés : S&P a maintenu vendredi soir la note A+ de la France mais abaissé sa perspective à négative, un premier test pour les banques et l'OAT lundi, avant la réunion de l'OPEP+ et les élections espagnoles dimanche. Ton portefeuille vaut 755,14 € pour 799,28 € investis, soit -44,14 €, aux cours de clôture de vendredi. STMicroelectronics (37,15 €) et Stellantis (3,58 €) restent sous leurs niveaux de sortie de 38,61 € et 3,75 €."
   },
   "actifs": [
     {
@@ -1501,6 +1501,11 @@
       "rendezvous": [],
       "actus": [
         {
+          "date": "2026-11-27",
+          "titre": "S&P maintient la note A+ de la France mais abaisse sa perspective à négative, un risque pour les banques et l'OAT lundi",
+          "url": "https://www.franceinfo.fr/economie/crise/crise-de-la-dette/roland-lescure-voit-un-avertissement-dans-la-decision-de-s-p-et-maintient-l-objectif-d-un-deficit-public-a-5-en-2027_8304339.html"
+        },
+        {
           "date": "2026-11-26",
           "titre": "Le CAC 40 reprend 1,61 % à 8 108,74 points pendant que Wall Street est fermée pour Thanksgiving",
           "url": "https://investir.lesechos.fr/marches-indices/les-points-bourse/alors-que-wall-street-celebre-thanksgiving-retour-en-grace-du-cac-40-au-dessus-des-8100-points-2264861"
@@ -1524,11 +1529,6 @@
           "date": "2026-11-20",
           "titre": "Le CAC 40 perd 1,89 % à 7 927,75 points et 5,27 % sur la semaine, sa pire semaine depuis mars",
           "url": "https://www.zonebourse.com/actualite-bourse/semaine-eprouvante-pour-le-cac-40-qui-repasse-sous-les-8-000-points-ce785ed3da80f020"
-        },
-        {
-          "date": "2026-11-19",
-          "titre": "Le CAC 40 recule de 0,81 % à 8 080,74 points, -3,44 % sur la semaine",
-          "url": "https://www.zonebourse.com/actualite-bourse/paris-recule-eclipsee-par-les-debuts-d-anthropic-ce785ed2dd80f02d"
         }
       ],
       "prix": 41.615,
@@ -1612,40 +1612,10 @@
   ],
   "agenda": [
     {
-      "id": "vallourec-q3-2026",
-      "date": "2026-11-20",
-      "titre": "Vallourec : résultats du 3e trimestre",
-      "detail": "Annoncés pour vendredi par Le Revenu. Un repère pour les valeurs parapétrolières avec un Brent proche de 96 dollars."
-    },
-    {
-      "id": "ez-pmi-flash-2026-11",
-      "date": "2026-11-20",
-      "titre": "Zone euro, France, Allemagne : indices PMI flash de novembre",
-      "detail": "Dans la matinée (Moneyvox). Premier baromètre de l'activité de novembre, avec une BCE qui hésite à monter ses taux."
-    },
-    {
-      "id": "lagarde-ebc-2026-11-20",
-      "date": "2026-11-20",
-      "titre": "Christine Lagarde ouvre le Congrès bancaire européen à Francfort",
-      "detail": "Vers 9h30 heure de Paris, texte publié (Admiral Markets). Les marchés monétaires donnent environ 91 % de chances à une hausse de 0,25 point le 17 décembre."
-    },
-    {
-      "id": "us-michigan-2026-11",
-      "date": "2026-11-20",
-      "titre": "États-Unis : confiance des consommateurs de l'Université du Michigan (version finale)",
-      "detail": "16h00 heure de Paris (Moneyvox), avec les anticipations d'inflation des ménages."
-    },
-    {
       "id": "airbus-macron-2026-11-23",
       "date": "2026-11-23",
       "titre": "Emmanuel Macron chez Airbus à Toulouse, annonces sur le soutien de l'État à la filière",
       "detail": "Fait : Emmanuel Macron annonce 350 millions d'euros pour la recherche et la décarbonation de la filière aéronautique (Public Sénat, RTL). Une enveloppe pour toute la filière, pas une commande pour Airbus."
-    },
-    {
-      "id": "pmi-flash-2026-11-23",
-      "date": "2026-11-23",
-      "titre": "France, Allemagne, zone euro : indices PMI flash de novembre",
-      "detail": "Publié : le PMI composite de la zone euro reste à 51,7 (51,9 attendu), l'Allemagne compense la France, dont les services tombent à 46,6 contre 47,5 attendu, au plus bas depuis six mois (Boursorama, investingLive). Le risque d'une récession technique en France au 4e trimestre augmente."
     },
     {
       "id": "fed-williams-2026-11-23",
@@ -1660,10 +1630,10 @@
       "detail": "Fait : annonce du conseil lundi, l'action finit en hausse d'environ 32 % (CNBC, Benzinga). L'examen des comptes par la SEC et l'audition au Congrès du 1er décembre restent au calendrier."
     },
     {
-      "id": "ifo-cb-2026-11-24",
-      "date": "2026-11-24",
-      "titre": "Allemagne : climat des affaires Ifo ; États-Unis : confiance des ménages du Conference Board",
-      "detail": "Ifo à 10h00, Conference Board à 16h00 heure de Paris (ABC Bourse). Trigano publie ses résultats annuels après la clôture."
+      "id": "pmi-flash-2026-11-23",
+      "date": "2026-11-23",
+      "titre": "France, Allemagne, zone euro : indices PMI flash de novembre",
+      "detail": "Publié : le PMI composite de la zone euro reste à 51,7 (51,9 attendu), l'Allemagne compense la France, dont les services tombent à 46,6 contre 47,5 attendu, au plus bas depuis six mois (Boursorama, investingLive). Le risque d'une récession technique en France au 4e trimestre augmente."
     },
     {
       "id": "dell-q3-2026-11-24",
@@ -1672,10 +1642,10 @@
       "detail": "Grand assembleur de serveurs pour l'IA, attendu à 6,62 $ de bénéfice par action (Benzinga). Un test pour la demande en puces après le rebond de lundi."
     },
     {
-      "id": "us-pce-2026-10",
-      "date": "2026-11-25",
-      "titre": "États-Unis : inflation PCE et revenus des ménages d'octobre",
-      "detail": "Publié : 3,8 % sur un an comme attendu, mais 3,3 % hors énergie et alimentation, un peu au-dessus des 3,2 % prévus (Bureau of Economic Analysis via Schaeffer's et Investing). Le chiffre conforte une hausse des taux de la Fed le 9 décembre."
+      "id": "ifo-cb-2026-11-24",
+      "date": "2026-11-24",
+      "titre": "Allemagne : climat des affaires Ifo ; États-Unis : confiance des ménages du Conference Board",
+      "detail": "Ifo à 10h00, Conference Board à 16h00 heure de Paris (ABC Bourse). Trigano publie ses résultats annuels après la clôture."
     },
     {
       "id": "rco-s1-2026-11-25",
@@ -1690,22 +1660,22 @@
       "detail": "Après une deuxième baisse de ses prévisions 2026 (AktienCheck, 20 novembre). Repère pour tout le secteur européen de la défense."
     },
     {
-      "id": "us-beige-2026-11-25",
-      "date": "2026-11-25",
-      "titre": "États-Unis : PIB du 3e trimestre (2e estimation) et Livre beige de la Fed",
-      "detail": "PIB à 14h30, en même temps que l'inflation PCE ; Livre beige à 20h00 heure de Paris (ABC Bourse)."
-    },
-    {
       "id": "us-301-2026-11-25",
       "date": "2026-11-25",
       "titre": "États-Unis : projet de nouveaux droits de douane (section 301) contre 14 partenaires, dont l'UE",
       "detail": "Proposition du représentant américain au commerce, avec 20 % supplémentaires sur une partie des produits chinois (Investing, ABC Bourse). Ce n'est pas encore une décision : taux et calendrier pour l'Europe restent à préciser."
     },
     {
-      "id": "us-thanksgiving-2026",
-      "date": "2026-11-26",
-      "titre": "États-Unis : Thanksgiving, Wall Street fermée",
-      "detail": "Quatrième jeudi de novembre : pas de séance à New York, volumes faibles en Europe."
+      "id": "us-beige-2026-11-25",
+      "date": "2026-11-25",
+      "titre": "États-Unis : PIB du 3e trimestre (2e estimation) et Livre beige de la Fed",
+      "detail": "PIB à 14h30, en même temps que l'inflation PCE ; Livre beige à 20h00 heure de Paris (ABC Bourse)."
+    },
+    {
+      "id": "us-pce-2026-10",
+      "date": "2026-11-25",
+      "titre": "États-Unis : inflation PCE et revenus des ménages d'octobre",
+      "detail": "Publié : 3,8 % sur un an comme attendu, mais 3,3 % hors énergie et alimentation, un peu au-dessus des 3,2 % prévus (Bureau of Economic Analysis via Schaeffer's et Investing). Le chiffre conforte une hausse des taux de la Fed le 9 décembre."
     },
     {
       "id": "bce-comptes-2026-11-26",
@@ -1714,16 +1684,40 @@
       "detail": "Publié : les responsables de la BCE jugent probable une nouvelle hausse des taux, sauf amélioration nette des perspectives d'inflation (TMGM). L'euro gagne environ 0,1 % vers 1,0986 dollar."
     },
     {
+      "id": "us-thanksgiving-2026",
+      "date": "2026-11-26",
+      "titre": "États-Unis : Thanksgiving, Wall Street fermée",
+      "detail": "Quatrième jeudi de novembre : pas de séance à New York, volumes faibles en Europe."
+    },
+    {
       "id": "fr-ipc-2026-11-27",
       "date": "2026-11-27",
       "titre": "France : inflation préliminaire de novembre et PIB du 3e trimestre",
       "detail": "8h45 (ABC Bourse). Wall Street ferme à 19h00 heure de Paris, au lendemain de Thanksgiving."
     },
     {
+      "id": "sp-france-2026-11-27",
+      "date": "2026-11-27",
+      "titre": "S&P : note de la France maintenue à A+, perspective abaissée à négative",
+      "detail": "Publié vendredi soir : l'agence menace d'une dégradation en raison du déficit et de l'entrée en récession ; Roland Lescure y voit un « avertissement » et maintient l'objectif d'un déficit à 5 % en 2027 (franceinfo, France 24). Premier test lundi pour l'OAT et les banques françaises."
+    },
+    {
+      "id": "espagne-elections-2026-11-29",
+      "date": "2026-11-29",
+      "titre": "Espagne : élections législatives anticipées",
+      "detail": "Les sondages donnent la droite (Parti populaire et Vox) nettement en tête (The Star, Investir). Un repère pour les taux espagnols et les banques de la zone euro lundi."
+    },
+    {
       "id": "opep-2026-11-29",
       "date": "2026-11-29",
       "titre": "OPEP+ : réunion ministérielle sur la production 2027",
-      "detail": "Dimanche 29 novembre : décision sur les quotas de production, alors que le Brent est remonté vers 96 dollars jeudi après des attaques contre des installations pétrolières au Moyen-Orient (ABC Bourse)."
+      "detail": "Dimanche 29 novembre : décision sur les quotas de production 2027. Le Brent a reculé vers 94 dollars vendredi, et l'Agence internationale de l'énergie envisage un surplus de pétrole si les exportations du Moyen-Orient continuent de se rétablir (CNBC)."
+    },
+    {
+      "id": "de-ipc-2026-11",
+      "date": "2026-11-30",
+      "titre": "Allemagne : inflation de novembre (estimation provisoire)",
+      "detail": "14h00 heure de Paris (Admiral Markets), la veille du chiffre de la zone euro."
     },
     {
       "id": "lagarde-econ-2026-11-30",
@@ -1748,6 +1742,12 @@
       "date": "2026-12-01",
       "titre": "UE : entrée en vigueur des quotas d'importation de voitures hybrides",
       "detail": "Mesure de sauvegarde provisoire de la Commission européenne, avec un quota d'environ 191 780 voitures pour la Chine ; le Maroc est aussi plafonné (MLQ, Ilboursa). Repère pour Stellantis et Renault."
+    },
+    {
+      "id": "us-ism-2026-11",
+      "date": "2026-12-01",
+      "titre": "États-Unis : indice ISM manufacturier de novembre et offres d'emploi JOLTS",
+      "detail": "16h00 heure de Paris (Admiral Markets), le même jour que l'inflation de la zone euro (11h00)."
     },
     {
       "id": "us-jobs-2026-11",
@@ -2028,6 +2028,11 @@
     },
     {
       "d": "2026-11-27",
+      "valeur": 755.14,
+      "investi": 799.28
+    },
+    {
+      "d": "2026-11-28",
       "valeur": 755.14,
       "investi": 799.28
     }
