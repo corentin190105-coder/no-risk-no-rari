@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-22T00:29:00+01:00",
+ "maj": "2026-11-29T00:46:36+01:00",
  "regle": "Entrée à l'ouverture suivante, stop à 2 ATR (8 % maximum), objectif à 2 fois le risque, 10 séances maximum, 2 € de frais sur 200 €.",
  "limite": "Univers actuel seulement, donc sans les sociétés disparues : les résultats sont flattés. Performances passées, sans garantie.",
  "valeurs_exclues": [
@@ -11,92 +11,92 @@
    "total": {
     "n": 4477,
     "gagnants_pct": 41.3,
-    "moyenne_nette_pct": -0.78,
-    "mediane_nette_pct": -1.4,
-    "moyenne_brute_pct": 0.22
+    "moyenne_nette_pct": -0.69,
+    "mediane_nette_pct": -1.23,
+    "moyenne_brute_pct": 0.31
    },
    "periode_ancienne": {
-    "n": 2662,
-    "gagnants_pct": 42.2,
-    "moyenne_nette_pct": -0.75,
-    "mediane_nette_pct": -1.2,
-    "moyenne_brute_pct": 0.25
+    "n": 2666,
+    "gagnants_pct": 42.4,
+    "moyenne_nette_pct": -0.67,
+    "mediane_nette_pct": -1.06,
+    "moyenne_brute_pct": 0.33
    },
    "periode_recente": {
-    "n": 1815,
-    "gagnants_pct": 39.9,
-    "moyenne_nette_pct": -0.83,
-    "mediane_nette_pct": -1.77,
-    "moyenne_brute_pct": 0.17
+    "n": 1811,
+    "gagnants_pct": 39.6,
+    "moyenne_nette_pct": -0.71,
+    "mediane_nette_pct": -1.47,
+    "moyenne_brute_pct": 0.29
    }
   },
   "Repli en tendance": {
    "total": {
-    "n": 5149,
+    "n": 5150,
     "gagnants_pct": 40.1,
-    "moyenne_nette_pct": -0.91,
-    "mediane_nette_pct": -1.32,
-    "moyenne_brute_pct": 0.09
+    "moyenne_nette_pct": -0.92,
+    "mediane_nette_pct": -1.33,
+    "moyenne_brute_pct": 0.08
    },
    "periode_ancienne": {
-    "n": 3040,
+    "n": 3045,
     "gagnants_pct": 40.3,
     "moyenne_nette_pct": -0.95,
     "mediane_nette_pct": -1.18,
     "moyenne_brute_pct": 0.05
    },
    "periode_recente": {
-    "n": 2109,
-    "gagnants_pct": 40.0,
-    "moyenne_nette_pct": -0.85,
+    "n": 2105,
+    "gagnants_pct": 39.8,
+    "moyenne_nette_pct": -0.87,
     "mediane_nette_pct": -1.5,
-    "moyenne_brute_pct": 0.15
+    "moyenne_brute_pct": 0.13
    }
   },
   "Cassure": {
    "total": {
-    "n": 847,
+    "n": 850,
     "gagnants_pct": 39.4,
     "moyenne_nette_pct": -0.85,
-    "mediane_nette_pct": -1.63,
+    "mediane_nette_pct": -1.6,
     "moyenne_brute_pct": 0.15
    },
    "periode_ancienne": {
-    "n": 471,
+    "n": 483,
     "gagnants_pct": 36.9,
-    "moyenne_nette_pct": -1.32,
-    "mediane_nette_pct": -1.75,
-    "moyenne_brute_pct": -0.32
+    "moyenne_nette_pct": -1.36,
+    "mediane_nette_pct": -1.76,
+    "moyenne_brute_pct": -0.36
    },
    "periode_recente": {
-    "n": 376,
-    "gagnants_pct": 42.6,
-    "moyenne_nette_pct": -0.26,
-    "mediane_nette_pct": -1.2,
-    "moyenne_brute_pct": 0.74
+    "n": 367,
+    "gagnants_pct": 42.8,
+    "moyenne_nette_pct": -0.17,
+    "mediane_nette_pct": -1.08,
+    "moyenne_brute_pct": 0.83
    }
   },
   "Survente": {
    "total": {
-    "n": 2533,
-    "gagnants_pct": 41.5,
-    "moyenne_nette_pct": -0.69,
-    "mediane_nette_pct": -1.0,
-    "moyenne_brute_pct": 0.31
+    "n": 2516,
+    "gagnants_pct": 41.3,
+    "moyenne_nette_pct": -0.71,
+    "mediane_nette_pct": -1.09,
+    "moyenne_brute_pct": 0.29
    },
    "periode_ancienne": {
-    "n": 1448,
-    "gagnants_pct": 42.1,
-    "moyenne_nette_pct": -0.64,
-    "mediane_nette_pct": -0.89,
-    "moyenne_brute_pct": 0.36
+    "n": 1440,
+    "gagnants_pct": 42.0,
+    "moyenne_nette_pct": -0.65,
+    "mediane_nette_pct": -0.9,
+    "moyenne_brute_pct": 0.35
    },
    "periode_recente": {
-    "n": 1085,
-    "gagnants_pct": 40.6,
-    "moyenne_nette_pct": -0.76,
-    "mediane_nette_pct": -1.25,
-    "moyenne_brute_pct": 0.24
+    "n": 1076,
+    "gagnants_pct": 40.3,
+    "moyenne_nette_pct": -0.78,
+    "mediane_nette_pct": -1.27,
+    "moyenne_brute_pct": 0.22
    }
   }
  }
