@@ -1,7 +1,7 @@
 {
   "meta": {
-    "date": "2026-11-28T21:10:00+01:00",
-    "resume": "Samedi 28 novembre 2026, marchés fermés : S&P a maintenu vendredi soir la note A+ de la France mais abaissé sa perspective à négative, un premier test pour les banques et l'OAT lundi, avant la réunion de l'OPEP+ et les élections espagnoles dimanche. Ton portefeuille vaut 755,14 € pour 799,28 € investis, soit -44,14 €, aux cours de clôture de vendredi. STMicroelectronics (37,15 €) et Stellantis (3,58 €) restent sous leurs niveaux de sortie de 38,61 € et 3,75 €."
+    "date": "2026-11-29T21:00:00+01:00",
+    "resume": "Dimanche 29 novembre 2026, marchés fermés : l'OPEP+ laisse ses quotas inchangés et repousse à juin la décision sur 2027, tandis qu'en Espagne le Parti populaire arrive en tête des législatives mais aurait besoin de Vox pour gouverner, selon le sondage de sortie des urnes. Ton portefeuille vaut 755,14 € pour 799,28 € investis, soit -44,14 €, aux cours de clôture de vendredi. STMicroelectronics (37,15 €) et Stellantis (3,58 €) restent sous leurs niveaux de sortie de 38,61 € et 3,75 €."
   },
   "actifs": [
     {
@@ -1704,14 +1704,14 @@
     {
       "id": "espagne-elections-2026-11-29",
       "date": "2026-11-29",
-      "titre": "Espagne : élections législatives anticipées",
-      "detail": "Les sondages donnent la droite (Parti populaire et Vox) nettement en tête (The Star, Investir). Un repère pour les taux espagnols et les banques de la zone euro lundi."
+      "titre": "Espagne : le Parti populaire en tête des législatives, mais dépendant de Vox",
+      "detail": "Sondage de sortie des urnes Sigma Dos pour RTVE : 129 à 134 sièges pour le PP, 119 à 124 pour les socialistes et 44 à 48 pour Vox, la majorité étant à 176 sièges ; participation d'environ 68 % (MLQ, France 24). Le dépouillement se poursuivait dimanche soir : repère pour les banques et les taux espagnols lundi."
     },
     {
       "id": "opep-2026-11-29",
       "date": "2026-11-29",
-      "titre": "OPEP+ : réunion ministérielle sur la production 2027",
-      "detail": "Dimanche 29 novembre : décision sur les quotas de production 2027. Le Brent a reculé vers 94 dollars vendredi, et l'Agence internationale de l'énergie envisage un surplus de pétrole si les exportations du Moyen-Orient continuent de se rétablir (CNBC)."
+      "titre": "OPEP+ : quotas inchangés, décision sur 2027 repoussée à juin",
+      "detail": "Décidé dimanche : les objectifs de production restent inchangés et la révision des capacités servant de base aux quotas 2027 est reportée à la réunion de juin 2027, l'Irak contestant l'évaluation de sa capacité (Business Upturn). Le Brent avait fini vendredi vers 94 dollars : pas de choc d'offre, réaction à suivre lundi."
     },
     {
       "id": "de-ipc-2026-11",
@@ -1724,6 +1724,12 @@
       "date": "2026-11-30",
       "titre": "BCE : audition de Christine Lagarde devant la commission ECON du Parlement européen",
       "detail": "Son dernier dialogue monétaire avant la fin de son mandat (Investir) ; un indice possible sur la décision du 17 décembre, la veille de l'inflation de la zone euro."
+    },
+    {
+      "id": "ueda-cn-pmi-2026-11-30",
+      "date": "2026-11-30",
+      "titre": "Japon : discours du gouverneur de la Banque du Japon Kazuo Ueda ; Chine : indices PMI officiels de novembre",
+      "detail": "Avant l'ouverture européenne (Admiral Markets). Un signal de hausse des taux au Japon peut faire monter le yen et peser sur les marchés ; les PMI chinois comptent pour le luxe et les semi-conducteurs européens."
     },
     {
       "id": "ez-flash-hicp-2026-11",
@@ -2033,6 +2039,11 @@
     },
     {
       "d": "2026-11-28",
+      "valeur": 755.14,
+      "investi": 799.28
+    },
+    {
+      "d": "2026-11-29",
       "valeur": 755.14,
       "investi": 799.28
     }

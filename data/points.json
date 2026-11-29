@@ -1,6 +1,289 @@
 {
   "points": [
     {
+      "date": "2026-11-29",
+      "titre": "Dimanche sans cotation : l'OPEP+ ne bouge pas et la droite arrive en tête en Espagne",
+      "resume": "Les marchés sont fermés et ce point reprend les cours de clôture de vendredi (CAC 40 à 8 156,09 points, +2,88 % sur la semaine). Dimanche, l'OPEP+ a laissé ses quotas inchangés et repoussé à juin la décision sur la base des quotas 2027, tandis qu'en Espagne le Parti populaire arrive en tête des législatives mais aurait besoin de Vox pour gouverner, selon le sondage de sortie des urnes. Lundi, l'ouverture dira aussi comment l'OAT digère la perspective négative de S&P, avant l'inflation de la zone euro mardi.",
+      "humeur": "stable",
+      "indices": [
+        {
+          "nom": "CAC 40 (vendredi)",
+          "valeur": "8 156,09 pts",
+          "variation": 0.58
+        },
+        {
+          "nom": "Euro Stoxx 50 (vendredi)",
+          "valeur": "6 089,20 pts",
+          "variation": 1.24
+        },
+        {
+          "nom": "S&P 500 (clôture de vendredi)",
+          "valeur": "7 297,49 pts",
+          "variation": 1.6
+        },
+        {
+          "nom": "Nasdaq Composite (clôture de vendredi)",
+          "valeur": "24 129,50 pts",
+          "variation": 2.31
+        },
+        {
+          "nom": "Nikkei 225 (vendredi)",
+          "valeur": "58 711,11 pts",
+          "variation": 2.11
+        },
+        {
+          "nom": "Hang Seng (vendredi)",
+          "valeur": "22 694,77 pts",
+          "variation": 2.11
+        },
+        {
+          "nom": "Brent (vendredi soir)",
+          "valeur": "≈ 94,15 $",
+          "variation": -2.3
+        },
+        {
+          "nom": "Or (vendredi soir)",
+          "valeur": "≈ 3 654 $",
+          "variation": 2.43
+        },
+        {
+          "nom": "Euro/dollar (vendredi soir)",
+          "valeur": "≈ 1,0933 $",
+          "variation": -0.36
+        }
+      ],
+      "macro": [
+        {
+          "titre": "OPEP+ : statu quo sur les quotas, la décision sur 2027 attendra juin",
+          "texte": "Réunie dimanche, l'OPEP+ a gardé ses objectifs de production inchangés et repoussé à juin 2027 la révision des capacités qui doit servir de base aux quotas suivants, l'Irak contestant l'évaluation de la sienne (Business Upturn). Ce qui change depuis samedi : le scénario d'une hausse de l'offre s'éloigne pour plusieurs mois, mais aucune baisse de production ne vient soutenir le baril. Le Brent, revenu vers 94 dollars vendredi, dépendra surtout de la demande et des tensions au Moyen-Orient."
+        },
+        {
+          "titre": "Espagne : la droite en tête, une majorité qui dépend de Vox",
+          "texte": "Selon le sondage de sortie des urnes Sigma Dos pour la télévision publique RTVE, le Parti populaire obtiendrait 129 à 134 sièges, les socialistes de Pedro Sánchez 119 à 124 et Vox 44 à 48, la majorité absolue étant à 176 (MLQ). La participation, proche de 68 %, est nettement plus forte qu'aux dernières élections (France 24). Les résultats définitifs étaient encore attendus dimanche soir ; lundi, les banques et les taux espagnols diront si le marché, qui avait déjà monté vendredi, est rassuré."
+        },
+        {
+          "titre": "Banques centrales : Lagarde, puis l'inflation de la zone euro",
+          "texte": "Lundi, Christine Lagarde est auditionnée par le Parlement européen et l'Allemagne publie son inflation provisoire à 14h, avant l'estimation de la zone euro mardi à 11h, après 4,0 % en octobre (Admiral Markets). Ce sont les derniers indices avant la décision de la BCE du 17 décembre, qui juge probable une nouvelle hausse des taux. Avant l'ouverture européenne, un discours de Kazuo Ueda, gouverneur de la Banque du Japon, et les indices d'activité chinois sont aussi attendus."
+        },
+        {
+          "titre": "France : premier test pour l'OAT après S&P",
+          "texte": "Rien de nouveau depuis vendredi soir : S&P a maintenu la note A+ de la France mais l'a placée sous perspective négative en citant l'entrée en récession (France 24). L'ouverture de lundi montrera si ce signal était déjà intégré par le marché obligataire et les banques françaises. Ton ETF Core CAC 40 reste ta ligne la plus exposée à ce sujet."
+        }
+      ],
+      "portefeuille": {
+        "valeur": 755.14,
+        "pv": -44.14,
+        "texte": "Marchés fermés : ton portefeuille vaut toujours 755,14 € pour 799,28 € investis, soit -44,14 €, aux cours de clôture de vendredi. Lundi, la vente prévue de STMicroelectronics et Stellantis reste la première action du plan, et la décision de l'OPEP+ ne change rien à tes lignes, qui n'ont pas d'exposition directe au pétrole."
+      },
+      "valeurs": [
+        {
+          "nom": "Banques espagnoles (Banco Santander)",
+          "texte": "Ce qui a changé depuis vendredi : le Parti populaire arrive en tête du sondage de sortie des urnes (MLQ). Banco Santander avait déjà gagné 4,4 % vendredi à 10,90 € (Yahoo Finance), ce qui montre que ce scénario était en partie anticipé."
+        }
+      ],
+      "idees": [
+        {
+          "nom": "Iberdrola",
+          "isin": "ES0144580Y14",
+          "risque": "Modéré",
+          "prix": "≈ 23,20 € la part",
+          "texte": "Iberdrola, coté à Madrid et éligible au PEA, est l'un des premiers groupes mondiaux d'électricité, avec des réseaux régulés et des parcs éolien et solaire. L'Espagne a voté dimanche et le Parti populaire arrive en tête selon le sondage de sortie des urnes de RTVE (MLQ) : un changement de majorité peut modifier la fiscalité de l'énergie et l'avenir des centrales nucléaires, deux sujets clés pour le groupe. Le titre a fini vendredi à 23,21 € (+0,78 %, Yahoo Finance et The Officer), près de son plus haut de la semaine, avec des revenus réguliers qui en font une valeur plutôt défensive. Le principal risque : une coalition difficile à former prolongerait l'incertitude, et les dividendes espagnols subissent une retenue à la source qui n'est pas récupérable dans un PEA."
+        },
+        {
+          "nom": "Vallourec",
+          "isin": "FR0013506730",
+          "risque": "Élevé",
+          "prix": "≈ 15,55 € la part",
+          "texte": "Vallourec fabrique des tubes en acier sans soudure utilisés pour forer les puits de pétrole et de gaz, avec des clients comme Aramco et TotalEnergies. L'OPEP+ a maintenu dimanche ses quotas et repoussé à juin la décision sur 2027 (Business Upturn) : un baril qui reste vers 94 dollars soutient les budgets de forage de ses clients. Le titre a fini vendredi à 15,555 € (+2,88 %, ABC Bourse), une part abordable, mais il a chuté le 20 novembre après des perspectives décevantes et reste sous ses moyennes 20 et 50 jours (17,88 € et 18,26 €, Yahoo Finance). Le principal risque : la tendance reste baissière, et une baisse du pétrole ou de nouveaux reports de commandes peuvent prolonger la chute."
+        },
+        {
+          "nom": "2CRSi",
+          "isin": "FR0013341781",
+          "risque": "Très élevé",
+          "prix": "≈ 18,35 € la part",
+          "texte": "2CRSi, petite société strasbourgeoise, conçoit et assemble des serveurs informatiques, notamment pour l'intelligence artificielle. Elle a annoncé le 26 novembre plus de 460 millions de dollars de commandes en cours, et le titre a encore gagné 5,7 % vendredi à 18,35 € (ABC Bourse), alors que la semaine qui vient est chargée pour le secteur avec l'audition de Jensen Huang (Nvidia) au Congrès le 1er décembre. Le cours reste très loin de son plus haut sur un an (59,95 €) après les accusations du vendeur à découvert Grizzly Research et un problème de certification reconnu par son dirigeant début novembre. Le principal risque : un titre qui peut perdre 20 à 30 % en une séance, à ne regarder qu'avec une toute petite somme, si jamais."
+        }
+      ],
+      "idee": {
+        "nom": "Iberdrola",
+        "isin": "ES0144580Y14",
+        "risque": "Modéré",
+        "prix": "≈ 23,20 € la part",
+        "texte": "Iberdrola, coté à Madrid et éligible au PEA, est l'un des premiers groupes mondiaux d'électricité, avec des réseaux régulés et des parcs éolien et solaire. L'Espagne a voté dimanche et le Parti populaire arrive en tête selon le sondage de sortie des urnes de RTVE (MLQ) : un changement de majorité peut modifier la fiscalité de l'énergie et l'avenir des centrales nucléaires, deux sujets clés pour le groupe. Le titre a fini vendredi à 23,21 € (+0,78 %, Yahoo Finance et The Officer), près de son plus haut de la semaine, avec des revenus réguliers qui en font une valeur plutôt défensive. Le principal risque : une coalition difficile à former prolongerait l'incertitude, et les dividendes espagnols subissent une retenue à la source qui n'est pas récupérable dans un PEA."
+      },
+      "concept": {
+        "terme": "Les quotas de production de l'OPEP+",
+        "texte": "Un quota de production est le volume maximal de pétrole qu'un pays membre de l'OPEP+ s'engage à extraire chaque jour, fixé lors des réunions du groupe. L'OPEP+ réunit 21 pays, dont l'Arabie saoudite et la Russie, qui assurent près de la moitié de la production mondiale (Connaissance des Énergies). En réduisant ou en augmentant ensemble leurs quotas, ces pays influencent le prix du baril, sans le contrôler entièrement, car la demande, les stocks et la géopolitique comptent aussi. Dimanche, l'OPEP+ a laissé ses quotas inchangés et repoussé à juin 2027 la révision des capacités qui servira de base aux quotas suivants, faute d'accord avec l'Irak (Business Upturn). Pour un investisseur, ces décisions touchent d'abord les pétrolières, les parapétrolières et les compagnies aériennes, puis l'inflation. Notion présentée à titre éducatif, sans conseil.",
+        "references": [
+          {
+            "titre": "Connaissance des Énergies : OPEP+, liste des pays membres et rôle de l'organisation",
+            "url": "https://www.connaissancedesenergies.org/questions-et-reponses-energies/opep-plus"
+          },
+          {
+            "titre": "Connaissance des Énergies : fiche pédagogique sur l'OPEP",
+            "url": "https://www.connaissancedesenergies.org/fiche-pedagogique/opep-organisation-des-pays-exportateurs-de-petrole"
+          }
+        ]
+      },
+      "courtTerme": {
+        "contexte": "Le marché n'est pas encore lisible pour agir lundi matin : l'OPEP+ n'a rien changé, donc le pétrole ne reçoit pas de nouvelle impulsion, et la victoire du Parti populaire en Espagne, qui dépend de Vox, devra être confirmée par le dépouillement. Lundi, l'audition de Christine Lagarde et l'inflation allemande, puis l'inflation de la zone euro mardi, donneront le ton avant la BCE du 17 décembre. Aucune idée ne passe les critères Favorable et je n'ajoute pas d'idée Spéculatif : le journal compte 3 idées closes, toutes Spéculatif et perdantes (-9,29 %, -4,55 % et -7,30 %), aucune ouverte ; l'échantillon est trop petit (moins de 10) pour juger la méthode, mais il justifie de rester exigeant. Sur tes lignes, rien n'a bougé depuis vendredi : STMicroelectronics (37,15 €) et Stellantis (3,58 €) restent sous 38,61 € et 3,75 €, la vente prévue reste valable lundi ; Air Liquide (191,96 €) reste loin de 171 €.",
+        "retro": "",
+        "opportunites": [
+          {
+            "nom": "TotalEnergies",
+            "isin": "FR0000120271",
+            "compte": "PEA",
+            "avis": "Attendre",
+            "horizon": "2 à 10 jours",
+            "catalyseur": "Décision de l'OPEP+ du 29 novembre : quotas inchangés, révision 2027 repoussée à juin",
+            "cours": "78,56 €",
+            "entree": "80,30 €, seulement après une clôture au-dessus de sa moyenne 20 jours",
+            "invalidation": "78,80 €",
+            "objectif": "83,30 €",
+            "ratio": "2,0",
+            "frais": "Si l'entrée est touchée : 4 actions, environ 321 €, perte maximale d'environ 8 € frais compris, gain visé d'environ 10 € net de 2 € de frais",
+            "these": "TotalEnergies produit et vend du pétrole, du gaz, du gaz naturel liquéfié et de l'électricité dans le monde entier. Le catalyseur attendu est tombé dimanche, mais sans surprise : l'OPEP+ garde ses quotas et repousse à juin la base des quotas 2027, faute d'accord avec l'Irak sur les capacités (Business Upturn). Ce qui a changé depuis samedi : le risque d'une hausse de l'offre s'éloigne pour quelques mois, ce qui est plutôt neutre à favorable pour le baril, mais il n'y a pas de choc qui ferait monter le prix. Le titre a fini vendredi à 78,56 €, sous ses moyennes 20 et 50 jours (80,24 € et 79,74 €, Yahoo Finance), avec un ATR de 1,38 € : la tendance de court terme reste baissière, d'où une entrée seulement au-dessus de 80,30 €. L'invalidation à 78,80 € est à 1,1 ATR sous l'entrée et l'objectif de 83,30 € reste sous le plus haut de six mois (85,94 €). Ce qui contredit l'idée : l'Agence internationale de l'énergie envisage un surplus de pétrole (CNBC), et ni le consensus ni les dirigeants ne sont vérifiés ce soir. Avec 4 actions, le gain visé reste modeste face aux 2 € de frais.",
+            "risque": "Le plus probable est que l'entrée ne soit pas touchée si le baril ne réagit pas lundi ; le premier plan sur ce titre, le 13 novembre, a fini sous son invalidation."
+          },
+          {
+            "nom": "Banco Santander",
+            "isin": "ES0113900J37",
+            "compte": "PEA",
+            "avis": "Attendre",
+            "horizon": "2 à 10 jours",
+            "catalyseur": "Élections législatives espagnoles du 29 novembre",
+            "cours": "10,90 €",
+            "entree": "aucune ce soir",
+            "invalidation": "non fixée",
+            "objectif": "non fixé",
+            "ratio": "non calculé",
+            "frais": "Pas de plan : la valeur n'est pas dans data/suivi.json, donc sans ATR fiable ; à ajouter au suivi avant toute idée",
+            "these": "Banco Santander est la première banque espagnole, très présente aussi au Royaume-Uni, au Brésil et aux États-Unis. Le catalyseur est daté : selon le sondage de sortie des urnes de RTVE, le Parti populaire arrive en tête avec 129 à 134 sièges mais aurait besoin de Vox pour atteindre la majorité de 176 (MLQ). Les investisseurs avaient anticipé ce scénario : le titre a gagné 4,4 % vendredi à 10,90 € sur un volume élevé (27,4 millions d'actions contre environ 19 millions les jours précédents, Yahoo Finance), et Benzinga notait que le marché abordait le vote avec peu de tension. Des taux de la BCE en hausse soutiennent aussi les marges des banques. Ce qui contredit l'idée : une partie de la bonne nouvelle est déjà dans le cours, une coalition difficile à former peut décevoir, et sans ATR ni vérification du consensus, aucun plan chiffré ne respecte la méthode.",
+            "risque": "Acheter après +4,4 % la veille d'un résultat attendu revient souvent à payer la nouvelle trop cher ; le scénario « vendre la nouvelle » est fréquent."
+          }
+        ]
+      },
+      "lecon": {
+        "titre": "Valorisation : le dividende, le rendement et le piège du rendement trop élevé",
+        "niveau": "Intermédiaire",
+        "texte": "Le dividende est la part du bénéfice qu'une entreprise verse à ses actionnaires, en général une fois par an, après le vote de l'assemblée générale. Le rendement se calcule en divisant le dividende annuel par le cours de l'action : 2 € de dividende pour une action à 40 € donnent 5 %. Le jour du détachement, le cours baisse mécaniquement d'environ le montant du dividende, car cet argent sort de l'entreprise : le dividende n'est pas un gain gratuit, c'est une partie de la valeur qui t'est rendue. L'AMF rappelle que ce détachement ajuste aussi les ordres à cours limité en attente. Un rendement très élevé est souvent un signal d'alerte plutôt qu'une aubaine : il monte quand le cours chute, parfois parce que le marché doute que le dividende soit maintenu. Pour juger s'il est solide, on regarde la part du bénéfice distribuée et le flux de trésorerie disponible, que tu as vu dans une leçon précédente. Dans un PEA, les dividendes des sociétés françaises restent dans l'enveloppe sans impôt immédiat, alors que ceux de sociétés étrangères, espagnoles ou allemandes par exemple, subissent souvent une retenue à la source non récupérable. Des ETF capitalisants, comme ton ETF Monde, réinvestissent automatiquement les dividendes, ce qui évite les frais d'un nouvel ordre.",
+        "exemple": "Exemple chiffré fictif : une action cote 25 € et verse 1,50 € de dividende, soit 6 % de rendement. La veille du détachement, tu en as 10 : 250 €. Le lendemain, le cours ouvre vers 23,50 € et tu reçois 15 € : 235 € + 15 € = 250 €, ta richesse n'a pas bougé. Si l'action est espagnole, une retenue d'environ 19 % ramènerait le dividende reçu vers 12,15 €, et tu serais légèrement perdant ce jour-là. Si la même action tombe ensuite à 15 € parce que ses bénéfices s'effondrent, son rendement affiché passe à 10 %, mais le dividende suivant risque d'être réduit.",
+        "references": [
+          {
+            "titre": "La finance pour tous : Dividendes",
+            "url": "https://www.lafinancepourtous.com/decryptages/entreprise/bourse-et-actionnaires/dividendes/"
+          },
+          {
+            "titre": "AMF (médiateur) : le détachement d'un dividende peut avoir des conséquences sur vos ordres de bourse",
+            "url": "https://www.amf-france.org/sites/institutionnel/files/pdf/60301/fr/Le_detachement_d%27un_dividende_peut_avoir_des_consequences_sur_vos_ordres_de_bourse.pdf?1780784726"
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Une action à 50 € verse un dividende de 2 €. Que se passe-t-il en général le jour du détachement ?",
+          "choix": [
+            "Le cours monte de 2 € car l'entreprise récompense ses actionnaires",
+            "Le cours baisse d'environ 2 €, et l'actionnaire reçoit 2 € : sa richesse ne change presque pas",
+            "Le cours ne bouge pas et l'actionnaire gagne 2 € de plus",
+            "L'action est suspendue de cotation pendant une journée"
+          ],
+          "bonne": 1,
+          "explication": "Le dividende sort de l'entreprise, donc le cours s'ajuste à la baisse d'environ son montant. C'est une partie de la valeur rendue, pas un gain gratuit."
+        },
+        {
+          "question": "Que fixe l'OPEP+ lorsqu'elle décide de ses quotas de production ?",
+          "choix": [
+            "Le prix officiel du baril de Brent pour l'année",
+            "Le taux de change entre le dollar et les monnaies des pays membres",
+            "Les impôts payés par les compagnies pétrolières",
+            "Le volume maximal de pétrole que chaque membre s'engage à produire"
+          ],
+          "bonne": 3,
+          "explication": "Les quotas portent sur les volumes. Ils influencent le prix du baril, mais celui-ci dépend aussi de la demande, des stocks et de la géopolitique."
+        },
+        {
+          "question": "Révision : selon la leçon sur le MACD, que signale un MACD qui reste sous zéro ?",
+          "choix": [
+            "Une tendance baissière, car la moyenne courte est sous la moyenne longue",
+            "Une tendance haussière confirmée",
+            "Un volume d'échanges anormalement élevé",
+            "Une action sous-évaluée par rapport à son secteur"
+          ],
+          "bonne": 0,
+          "explication": "Sous zéro, la moyenne exponentielle courte est sous la longue : la tendance reste baissière, même si un croisement de la ligne de signal peut montrer que la baisse ralentit."
+        }
+      ],
+      "rendezvous": [
+        {
+          "date": "2026-11-30",
+          "titre": "Japon : discours de Kazuo Ueda et Chine : PMI officiels (avant l'ouverture) ; Allemagne : inflation de novembre (14h) ; BCE : audition de Christine Lagarde au Parlement européen"
+        },
+        {
+          "date": "2026-12-01",
+          "titre": "Zone euro : inflation de novembre (11h) ; États-Unis : ISM manufacturier (16h) ; quotas européens sur les hybrides importés ; audition de Jensen Huang (Nvidia) au Congrès"
+        },
+        {
+          "date": "2026-12-04",
+          "titre": "États-Unis : rapport sur l'emploi de novembre (14h30) ; date limite du dépôt des comptes trimestriels de Nvidia"
+        },
+        {
+          "date": "2026-12-09",
+          "titre": "Fed : décision sur les taux (20h00, heure de Paris)"
+        },
+        {
+          "date": "2026-12-10",
+          "titre": "États-Unis : inflation de novembre (CPI, 14h30)"
+        },
+        {
+          "date": "2026-12-12",
+          "titre": "Engie : date butoir de l'accord sur le nucléaire belge"
+        }
+      ],
+      "sources": [
+        {
+          "titre": "Business Upturn : l'OPEP+ maintient ses quotas et repousse la décision sur 2027",
+          "url": "https://businessupturn.com/usa/money/us-markets/opec-keeps-oil-production-targets-unchanged-as-producers-postpone-key-2027-supply-decision/"
+        },
+        {
+          "titre": "MLQ : sondage de sortie des urnes, le PP gagne mais a besoin de Vox",
+          "url": "https://mlq.ai/news/exit-poll-spains-pp-wins-election-but-needs-vox-for-a-majority/"
+        },
+        {
+          "titre": "France 24 : élections en Espagne, participation record",
+          "url": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez"
+        },
+        {
+          "titre": "Admiral Markets : Bourse lundi 30 novembre, l'aperçu du week-end",
+          "url": "https://admiralmarkets.com/fr/analyses/actualite-marches/bourse-lundi-30-novembre-2026-apercu-week-end"
+        },
+        {
+          "titre": "Benzinga España : l'Ibex 35 monte avant les élections, Santander en tête",
+          "url": "https://es.benzinga.com/news/spain/indices/ibex-35-sube-elecciones-espana-santander-bolsa-271126/"
+        },
+        {
+          "titre": "The Officer : Iberdrola gagne 0,78 % à 23,21 €",
+          "url": "https://theofficer.es/acciones-de-iberdrola-hoy-ganan-un-078-hasta-2321-euros/"
+        },
+        {
+          "titre": "ABC Bourse : cours de 2CRSi",
+          "url": "https://www.abcbourse.com/cotation/AL2SIp"
+        },
+        {
+          "titre": "ABC Bourse : cours de Vallourec",
+          "url": "https://www.abcbourse.com/cotation/VKp"
+        },
+        {
+          "titre": "France 24 : S&P menace de dégrader la note de la France",
+          "url": "https://www.france24.com/fr/%C3%A9co-tech/20261127-apr%C3%A8s-entr%C3%A9e-france-r%C3%A9cession-agence-standard-and-poor-s-menace-d%C3%A9grader-note-souveraine"
+        },
+        {
+          "titre": "Yahoo Finance via data/cours.json : cours, moyennes et ATR du 27 novembre",
+          "url": "https://finance.yahoo.com/quote/TTE.PA/"
+        }
+      ]
+    },
+    {
       "date": "2026-11-28",
       "titre": "Samedi sans cotation : S&P place la France sous perspective négative avant un dimanche chargé",
       "resume": "Les marchés sont fermés et ce point reprend les cours de clôture de vendredi, après une semaine de rebond (CAC 40 +2,88 % à 8 156,09 points, S&P 500 +1,6 % et Nasdaq +2,3 % vendredi). Vendredi soir, S&P a maintenu la note A+ de la France mais abaissé sa perspective à négative en citant l'entrée du pays en récession, un premier test lundi pour l'OAT et les banques. Dimanche, l'OPEP+ fixe ses quotas 2027 et l'Espagne vote, avant l'inflation de la zone euro mardi.",
@@ -8342,158 +8625,6 @@
         {
           "titre": "Option Finance : ASML relève ses objectifs annuels",
           "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-10-14-asml-revoit-a-la-hausse-ses-objectifs-annuels.html"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-30",
-      "titre": "Le CAC 40 reste stable, mais les semi-conducteurs et le Nasdaq plongent après Intel et Amazon",
-      "resume": "Le CAC 40 termine quasi inchangé à 7 969 points et gagne 2,4 % sur la semaine, soutenu par Sanofi alors que STMicroelectronics et Soitec décrochent. Aux États-Unis, les résultats décevants d'Intel et d'Amazon relancent les doutes sur la rentabilité de l'IA et le Nasdaq chute de plus de 3 % en séance. Le pétrole remonte, avec un Brent autour de 114 $.",
-      "humeur": "baisse",
-      "indices": [
-        {
-          "nom": "CAC 40",
-          "valeur": "7 969 pts",
-          "variation": -0.01
-        },
-        {
-          "nom": "Euro Stoxx 50",
-          "valeur": "cours non confirmé ce soir",
-          "variation": 0.0
-        },
-        {
-          "nom": "S&P 500",
-          "valeur": "valeur non confirmée (variation en séance)",
-          "variation": -2.08
-        },
-        {
-          "nom": "Nasdaq",
-          "valeur": "valeur non confirmée (variation en séance)",
-          "variation": -3.37
-        },
-        {
-          "nom": "Brent",
-          "valeur": "≈ 113,6 $",
-          "variation": 2.51
-        },
-        {
-          "nom": "Or",
-          "valeur": "≈ 3 900 $ (sources divergentes)",
-          "variation": -3.0
-        },
-        {
-          "nom": "Euro/dollar",
-          "valeur": "≈ 1,115",
-          "variation": 0.0
-        }
-      ],
-      "macro": [
-        {
-          "titre": "Technologie et IA",
-          "texte": "Intel a publié une forte consommation de trésorerie et Amazon a déçu, ce qui a déclenché une vague de ventes sur la tech à Wall Street et en Europe. Les investisseurs se demandent si les dépenses massives dans l'IA seront rentables."
-        },
-        {
-          "titre": "Pétrole et géopolitique",
-          "texte": "Le Brent remonte d'environ 2,5 % vers 113,6 $, porté par les tensions au Moyen-Orient et les discussions entre les États-Unis et l'Iran. Un pétrole cher entretient l'inflation et pèse sur les entreprises consommatrices d'énergie."
-        },
-        {
-          "titre": "Inflation",
-          "texte": "L'inflation de la zone euro est ressortie à 3,8 % en septembre, avec une énergie en forte hausse sur un an. La prochaine estimation rapide, celle d'octobre, est attendue le 4 novembre."
-        },
-        {
-          "titre": "Banques centrales",
-          "texte": "La BCE a laissé hier son taux de dépôt à 2,50 % et Christine Lagarde a annoncé son départ en 2027. La Fed garde sa fourchette de 3,75 à 4,00 %, et le marché surveille de près une éventuelle hausse des taux."
-        }
-      ],
-      "portefeuille": {
-        "valeur": 372.52,
-        "pv": -26.68,
-        "texte": "Ton portefeuille recule surtout à cause de STMicroelectronics (-5,3 % à 41,88 €), entraînée par la chute des semi-conducteurs. Les deux ETF n'ont pas de cours de clôture confirmé ce soir : leur valeur reste celle de la dernière séance confirmée."
-      },
-      "valeurs": [
-        {
-          "nom": "STMicroelectronics",
-          "texte": "Le titre perd environ 5,3 % à 41,88 €, parmi les plus fortes baisses du CAC 40, dans le sillage des résultats décevants d'Intel et d'Amazon."
-        },
-        {
-          "nom": "Soitec",
-          "texte": "Le titre chute lourdement avec les semi-conducteurs, sans annonce de la société (cours de clôture non confirmé)."
-        },
-        {
-          "nom": "Sanofi",
-          "texte": "Valeur suivie : +4,7 % à 79,74 € après des résultats trimestriels bien supérieurs aux attentes, première hausse du CAC 40."
-        }
-      ],
-      "idees": [
-        {
-          "nom": "Orange",
-          "isin": "FR0000133308",
-          "risque": "Modéré",
-          "prix": "≈ 14 € la part",
-          "texte": "L'opérateur a relevé fin octobre son objectif de croissance d'EBITDAaL pour 2026 (plus de 4,5 %), grâce à l'Afrique et au Moyen-Orient. Dans une journée où la tech et l'IA inquiètent, c'est une valeur plus défensive, avec un dividende prévu de 0,79 € par action. Elle est aussi abordable pour un petit budget, une part valant environ 14 €. Le principal risque est une France qui progresse à peine (+0,5 %) et une dette importante."
-        },
-        {
-          "nom": "Sanofi",
-          "isin": "FR0000120578",
-          "risque": "Modéré",
-          "prix": "≈ 80 € la part",
-          "texte": "Le laboratoire a pris la tête du CAC 40 aujourd'hui (+4,7 % à 79,74 €) après des résultats trimestriels nettement supérieurs aux attentes. La santé est un secteur peu lié à la bulle de l'IA, ce qui l'intéresse quand les valeurs technologiques reculent. Attention : en juillet, le titre avait chuté de plus de 7 % malgré de bons chiffres, car le marché attendait mieux. Le risque principal reste donc la dépendance à quelques médicaments et l'écart avec les attentes."
-        },
-        {
-          "nom": "BNP Paribas Easy Bloomberg Europe Defense UCITS ETF",
-          "isin": "LU3047998896",
-          "risque": "Élevé",
-          "prix": "≈ 12 € la part (dernier cours relevé, à vérifier)",
-          "texte": "Cet ETF regroupe des entreprises européennes de défense et reste l'un des rares du secteur éligibles au PEA, avec des frais de 0,18 % par an. Avec un Brent autour de 114 $ et les tensions au Moyen-Orient, la défense reste un thème d'actualité, et une part à environ 12 € convient à un petit budget. Il permet aussi de se diversifier sans choisir une seule action. Le risque principal est la dépendance aux budgets militaires et aux annonces politiques : le secteur peut se retourner vite en cas de paix. Vérifie le cours et l'éligibilité sur ton courtier avant toute décision."
-        }
-      ],
-      "idee": {
-        "nom": "Orange",
-        "isin": "FR0000133308",
-        "risque": "Modéré",
-        "prix": "≈ 14 € la part",
-        "texte": "L'opérateur a relevé fin octobre son objectif de croissance d'EBITDAaL pour 2026 (plus de 4,5 %), grâce à l'Afrique et au Moyen-Orient. Dans une journée où la tech et l'IA inquiètent, c'est une valeur plus défensive, avec un dividende prévu de 0,79 € par action. Elle est aussi abordable pour un petit budget, une part valant environ 14 €. Le principal risque est une France qui progresse à peine (+0,5 %) et une dette importante."
-      },
-      "concept": {
-        "terme": "La consommation de trésorerie (cash burn)",
-        "texte": "La consommation de trésorerie, ou « cash burn », mesure l'argent qu'une entreprise dépense chaque période en plus de ce qu'elle encaisse. Quand elle est élevée, l'entreprise doit puiser dans ses réserves, s'endetter ou lever de l'argent auprès des actionnaires. Aujourd'hui, Intel a annoncé une forte consommation de trésorerie et Amazon a déçu, ce qui a ravivé les doutes sur la rentabilité des énormes investissements dans l'IA et fait reculer toute la tech, y compris les semi-conducteurs européens comme STMicroelectronics. Un cash burn n'est pas toujours mauvais, par exemple pour une jeune entreprise qui investit pour grandir, mais il devient inquiétant s'il dure sans que les revenus suivent. Cette notion est présentée à titre éducatif et ne constitue pas un conseil.",
-        "references": [
-          {
-            "titre": "Investopedia : Burn rate ⚠️",
-            "url": "https://www.investopedia.com/terms/b/burnrate.asp"
-          },
-          {
-            "titre": "Investopedia : Free cash flow ⚠️",
-            "url": "https://www.investopedia.com/terms/f/freecashflow.asp"
-          }
-        ]
-      },
-      "rendezvous": [
-        {
-          "date": "2026-11-03",
-          "titre": "États-Unis : élections de mi-mandat"
-        },
-        {
-          "date": "2026-11-04",
-          "titre": "Zone euro : estimation rapide de l'inflation d'octobre"
-        }
-      ],
-      "sources": [
-        {
-          "titre": "MoneyVox : journal de la Bourse du 30 octobre 2026",
-          "url": "https://www.moneyvox.fr/bourse/actualites/111062/cac-40-a-equilibre-binance-pirate-benefice-ajuste-par-action-le-journal-de-la-bourse-du-vendredi-30-octobre-2026"
-        },
-        {
-          "titre": "Boursorama : les Bourses mondiales achèvent octobre sur une chute de la tech",
-          "url": "https://www.boursorama.com/bourse/actualites/les-bourses-mondiales-achevent-le-mois-d-octobre-sur-une-chute-de-la-tech-fc2e2f2ec4da1e899a68bff187749b4d"
-        },
-        {
-          "titre": "Option Finance : inflation zone euro en septembre",
-          "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-10-16-zone-euro-linflation-confirmee-a-38-en-septembre.html"
-        },
-        {
-          "titre": "Orange relève son objectif 2026 (BFM Bourse)",
-          "url": "https://www.tradingsat.com/orange-FR0000133308/actualites/orange-grace-a-une-acceleration-au-troisieme-trimestre-orange-releve-un-objectif-1172488.html"
         }
       ]
     }

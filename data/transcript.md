@@ -575,3 +575,13 @@ La récession est une baisse de l'activité économique, mesurée par le recul d
 - [Vie publique : Récession et dépression, quelles différences ? ⚠️](https://www.vie-publique.fr/fiches/270204-recession-et-depression-quelles-differences)
 
 ⚠️ Lien non vérifiable au moment de la rédaction
+
+## Q: Qu'est-ce que les quotas de production de l'OPEP+ ?
+
+_2026-11-29 21:00 CET_
+
+Un quota de production est le volume maximal de pétrole qu'un pays membre de l'OPEP+ s'engage à extraire chaque jour, fixé lors des réunions du groupe. L'OPEP+ réunit 21 pays, dont l'Arabie saoudite et la Russie, qui assurent près de la moitié de la production mondiale (Connaissance des Énergies). En réduisant ou en augmentant ensemble leurs quotas, ces pays influencent le prix du baril, sans le contrôler entièrement, car la demande, les stocks et la géopolitique comptent aussi. Dimanche, l'OPEP+ a laissé ses quotas inchangés et repoussé à juin 2027 la révision des capacités qui servira de base aux quotas suivants, faute d'accord avec l'Irak (Business Upturn). Pour un investisseur, ces décisions touchent d'abord les pétrolières, les parapétrolières et les compagnies aériennes, puis l'inflation. Notion présentée à titre éducatif, sans conseil.
+
+**Références**
+- [Connaissance des Énergies : OPEP+, liste des pays membres et rôle de l'organisation](https://www.connaissancedesenergies.org/questions-et-reponses-energies/opep-plus)
+- [Connaissance des Énergies : fiche pédagogique sur l'OPEP](https://www.connaissancedesenergies.org/fiche-pedagogique/opep-organisation-des-pays-exportateurs-de-petrole)

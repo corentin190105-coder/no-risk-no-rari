@@ -1,8 +1,8 @@
 {
-  "maj": "2026-11-28T21:10:00+01:00",
+  "maj": "2026-11-29T21:00:00+01:00",
   "verdict": {
-    "titre": "Week-end : S&P place la France sous perspective négative, les deux ventes prévues restent la priorité de lundi",
-    "texte": "Marchés fermés : ton portefeuille vaut toujours 755,14 €, soit -44,14 €, aux cours de vendredi. S&P a maintenu la note A+ de la France mais abaissé sa perspective à négative, ce qui peut peser lundi sur les banques et sur ton ETF Core CAC 40. STMicroelectronics (37,15 €) et Stellantis (3,58 €) restent sous leurs niveaux de sortie de 38,61 € et 3,75 € : les vendre reste l'action la plus importante du plan, sans déplacer les niveaux. Aucun achat court terme n'est prêt ; le socle ETF Monde reste le seul achat sans condition de marché."
+    "titre": "Week-end : l'OPEP+ et l'Espagne ne changent rien au plan, les deux ventes prévues restent la priorité de lundi",
+    "texte": "Marchés fermés : ton portefeuille vaut toujours 755,14 €, soit -44,14 €, aux cours de vendredi. L'OPEP+ a gardé ses quotas et repoussé à juin la décision sur 2027 ; tu n'as aucune ligne pétrolière, donc l'effet sera indirect. STMicroelectronics (37,15 €) et Stellantis (3,58 €) restent sous leurs niveaux de sortie de 38,61 € et 3,75 € : les vendre reste l'action la plus importante du plan, sans déplacer les niveaux. Aucun achat court terme n'est prêt ; le socle ETF Monde reste le seul achat sans condition de marché."
   },
   "lecture": "J'ai testé 5 ans d'historique sur environ 95 actions françaises. Résultat : aucun des trois signaux techniques ne bat des entrées au hasard, et tous perdent environ 0,7 à 0,9 % par opération après 2 € de frais sur 200 €. Un signal technique seul n'est donc pas une raison d'acheter. Il aide à trouver des valeurs à étudier, pas à décider. Les frais pèsent lourd sur de petits montants : mieux vaut peu d'ordres, bien choisis. J'ai aussi testé des méthodes plus longues, revues chaque mois : momentum et actions calmes font moins bien qu'un panier égal de toutes les actions. Ce panier est flatté car il exclut les sociétés disparues, mais aucune règle simple de sélection ne le bat.",
   "positions": [
@@ -164,7 +164,7 @@
           "8 décembre"
         ]
       ],
-      "quand": "Seulement sur un repli vers 14,00 € qui tient en clôture et si le Brent repasse sous 90 dollars. Vendredi, le titre a fini à 13,85 € et le Brent vers 94 dollars : la décision de l'OPEP+ de dimanche dira si la condition sur le pétrole se rapproche.",
+      "quand": "Seulement sur un repli vers 14,00 € qui tient en clôture et si le Brent repasse sous 90 dollars. Vendredi, le titre a fini à 13,85 € et le Brent vers 94 dollars ; le statu quo de l'OPEP+ ne rapproche pas cette condition.",
       "pourquoi": "Le groupe a battu le consensus au 3e trimestre, et un pétrole moins cher allège sa facture de carburant.",
       "contre": "Le Brent a gagné environ 1,4 % vers 95,95 dollars jeudi après des attaques contre des installations pétrolières au Moyen-Orient, le titre a déjà beaucoup monté en novembre, et l'OPEP+ se réunit le 29 novembre."
     },
@@ -205,21 +205,21 @@
           "11 décembre"
         ]
       ],
-      "quand": "Seulement après une clôture au-dessus de 80,30 €, sa moyenne 20 jours, une fois connue la décision de l'OPEP+ du 29 novembre.",
-      "pourquoi": "Catalyseur daté : l'OPEP+ fixe dimanche ses quotas 2027 ; une offre maintenue serrée soutiendrait le baril et les profits du groupe.",
+      "quand": "Seulement après une clôture au-dessus de 80,30 €, sa moyenne 20 jours. L'OPEP+ a gardé ses quotas dimanche : pas de choc d'offre, le titre doit d'abord montrer qu'il reprend sa tendance.",
+      "pourquoi": "La décision de l'OPEP+ du 29 novembre écarte pour quelques mois une hausse de l'offre, plutôt neutre à favorable pour le baril, mais sans nouvelle impulsion.",
       "contre": "Le Brent recule et un surplus est envisagé (CNBC) ; le plan du 13 novembre sur ce titre a fini sous son invalidation ; le gain visé reste modeste face à 2 € de frais."
     }
   ],
   "decouvertes": [
     {
-      "nom": "Maurel & Prom",
-      "isin": "FR0000051070",
-      "symbole": "MAU.PA",
-      "theme": "Un petit producteur de pétrole, très sensible au prix du baril",
-      "risque": "Très élevé",
-      "pourquoi": "Tu n'as aucune valeur pétrolière. Maurel & Prom produit du pétrole et du gaz au Gabon, en Angola et en Tanzanie ; ses profits suivent de près le Brent, remonté vers 95,95 dollars jeudi après des attaques au Moyen-Orient (ABC Bourse). L'action a gagné 2,2 % à 6,50 € le 26 novembre (Yahoo Finance), une part très abordable, mais elle reste loin sous ses moyennes 50 et 200 jours (7,68 € et 8,65 €).",
-      "aBorder": "À étudier : sa production, sa dette, son dividende et son exposition au Venezuela et à l'Afrique avant tout achat. Pas de signal aujourd'hui, la tendance reste baissière.",
-      "faux": "Une décision de l'OPEP+ d'augmenter l'offre le 29 novembre, un apaisement au Moyen-Orient ou un incident politique dans ses pays de production peuvent faire chuter le titre."
+      "nom": "Banco Santander",
+      "isin": "ES0113900J37",
+      "symbole": "SAN.MC",
+      "theme": "Une grande banque européenne hors de France, avec une part abordable",
+      "risque": "Élevé",
+      "pourquoi": "Tu n'as aucune banque et aucune valeur espagnole. Banco Santander, première banque d'Espagne, réalise aussi une grande partie de ses profits au Royaume-Uni, au Brésil et aux États-Unis, et profite de taux de la BCE élevés. Le titre a gagné 4,4 % vendredi à 10,90 € (Yahoo Finance), avant des législatives où le Parti populaire arrive en tête selon le sondage de sortie des urnes (MLQ, 29 novembre).",
+      "aBorder": "À étudier pour le long terme : solidité du bilan, exposition à l'Amérique latine et dividende, en sachant que la retenue à la source espagnole n'est pas récupérable dans un PEA. Pas de signal aujourd'hui.",
+      "faux": "Une coalition difficile à former en Espagne, une crise au Brésil ou une baisse rapide des taux réduiraient ses profits et son cours."
     },
     {
       "nom": "Groupe ADP",
