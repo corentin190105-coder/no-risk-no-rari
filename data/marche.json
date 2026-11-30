@@ -1,7 +1,7 @@
 {
   "meta": {
-    "date": "2026-11-29T21:00:00+01:00",
-    "resume": "Dimanche 29 novembre 2026, marchés fermés : l'OPEP+ laisse ses quotas inchangés et repousse à juin la décision sur 2027, tandis qu'en Espagne le Parti populaire arrive en tête des législatives mais aurait besoin de Vox pour gouverner, selon le sondage de sortie des urnes. Ton portefeuille vaut 755,14 € pour 799,28 € investis, soit -44,14 €, aux cours de clôture de vendredi. STMicroelectronics (37,15 €) et Stellantis (3,58 €) restent sous leurs niveaux de sortie de 38,61 € et 3,75 €."
+    "date": "2026-11-30T21:30:00+01:00",
+    "resume": "Lundi 30 novembre 2026 : le CAC 40 finit quasi stable à 8 150,11 points (-0,07 %), les semi-conducteurs montent et le luxe et l'automobile reculent. Ton portefeuille vaut 758,99 € pour 799,28 € investis, soit -40,29 €. STMicroelectronics (38,43 €, +3,45 %) a touché 38,77 € en séance mais clôture juste sous son niveau de sortie de 38,61 €, et Stellantis chute à 3,43 € (-4,3 %) après une baisse d'objectif de HSBC."
   },
   "actifs": [
     {
@@ -113,11 +113,15 @@
         {
           "d": "2026-11-27",
           "p": 6.54
+        },
+        {
+          "d": "2026-11-30",
+          "p": 7.02
         }
       ],
-      "prix": 6.54,
-      "prixDate": "2026-11-27",
-      "variationJour": 7.74
+      "prix": 7.02,
+      "prixDate": "2026-11-30",
+      "variationJour": 7.34
     },
     {
       "activite": "Leader mondial des gaz industriels, avec environ 600 sites de production d'hydrogène. L'hydrogène est une activité parmi d'autres.",
@@ -248,11 +252,15 @@
         {
           "d": "2026-11-27",
           "p": 191.96
+        },
+        {
+          "d": "2026-11-30",
+          "p": 192.28
         }
       ],
-      "prix": 191.96,
-      "prixDate": "2026-11-27",
-      "variationJour": 0.86
+      "prix": 192.28,
+      "prixDate": "2026-11-30",
+      "variationJour": 0.17
     },
     {
       "activite": "Groupe français de défense, aéronautique, spatial et cybersécurité. Il développe aussi des capteurs quantiques et de la cryptographie post-quantique.",
@@ -387,11 +395,15 @@
         {
           "d": "2026-11-27",
           "p": 239.2
+        },
+        {
+          "d": "2026-11-30",
+          "p": 237.9
         }
       ],
-      "prix": 239.2,
-      "prixDate": "2026-11-27",
-      "variationJour": 2.31
+      "prix": 237.9,
+      "prixDate": "2026-11-30",
+      "variationJour": -0.54
     },
     {
       "activite": "Premier gestionnaire d'actifs européen (filiale du Crédit Agricole) et leader européen des ETF. Il touche un pourcentage des sommes qu'il gère, dont les frais de tes ETF Amundi.",
@@ -496,11 +508,15 @@
         {
           "d": "2026-11-27",
           "p": 93.9
+        },
+        {
+          "d": "2026-11-30",
+          "p": 95.35
         }
       ],
-      "prix": 93.9,
-      "prixDate": "2026-11-27",
-      "variationJour": 2.18
+      "prix": 95.35,
+      "prixDate": "2026-11-30",
+      "variationJour": 1.54
     },
     {
       "activite": "Version historique (depuis 2012) de l'ETF Nasdaq-100 éligible PEA. Même indice et mêmes frais (0,30 %) que PNAS, mais une part autour de 80 €.",
@@ -631,11 +647,15 @@
         {
           "d": "2026-11-27",
           "p": 97.45
+        },
+        {
+          "d": "2026-11-30",
+          "p": 99.62
         }
       ],
-      "prix": 97.45,
-      "prixDate": "2026-11-27",
-      "variationJour": 1.67
+      "prix": 99.62,
+      "prixDate": "2026-11-30",
+      "variationJour": 2.23
     },
     {
       "activite": "Entreprise iséroise (Bernin, environ 2 300 salariés) qui fabrique les plaques de silicium spéciales sur lesquelles d'autres gravent les puces. Elle ne fabrique pas de puces : elle vend le matériau de départ.",
@@ -802,11 +822,15 @@
         {
           "d": "2026-11-27",
           "p": 95.52
+        },
+        {
+          "d": "2026-11-30",
+          "p": 101.6
         }
       ],
-      "prix": 95.52,
-      "prixDate": "2026-11-27",
-      "variationJour": 5.01
+      "prix": 101.6,
+      "prixDate": "2026-11-30",
+      "variationJour": 6.37
     },
     {
       "activite": "Seul moyen d'approcher le Bitcoin depuis un PEA. Attention, ce n'est pas du Bitcoin : l'ETF détient jusqu'à 30 entreprises liées au Bitcoin (MicroStrategy, mineurs comme Cleanspark ou Marathon, plateformes comme Coinbase).",
@@ -857,15 +881,24 @@
         {
           "d": "2026-11-26",
           "p": 9.11
+        },
+        {
+          "d": "2026-11-30",
+          "p": 9.525
         }
       ],
-      "prix": 9.11,
-      "prixDate": "2026-11-26",
-      "variationJour": 8.66
+      "prix": 9.525,
+      "prixDate": "2026-11-30",
+      "variationJour": 3.31
     },
     {
       "activite": "Un seul produit qui achète environ 1 400 grandes entreprises de 23 pays développés, pondérées selon leur taille. Les États-Unis pèsent environ 70 % et la tech environ 25 %.",
       "actus": [
+        {
+          "date": "2026-11-30",
+          "titre": "Christine Lagarde juge que la croissance de la zone euro en 2026 dépassera les prévisions de septembre de la BCE",
+          "url": "https://www.abcbourse.com/marches/christine-lagarde-annonce-une-croissance-plus-forte-que-prevu-dans-la-zone-euro_706852"
+        },
         {
           "date": "2026-11-26",
           "titre": "Wall Street fermée pour Thanksgiving : l'ETF Monde coté à Paris reprend 2,85 % en suivant le rebond de la veille au soir",
@@ -986,15 +1019,24 @@
         {
           "d": "2026-11-27",
           "p": 6.171
+        },
+        {
+          "d": "2026-11-30",
+          "p": 6.239
         }
       ],
-      "prix": 6.171,
-      "prixDate": "2026-11-27",
+      "prix": 6.239,
+      "prixDate": "2026-11-30",
       "variationJour": 1.1
     },
     {
       "activite": "Les 100 plus grosses entreprises non financières du Nasdaq : Nvidia, Microsoft, Apple, Amazon, Alphabet, Meta, Broadcom. Même indice et mêmes frais que PUST, avec une part autour de 5 € pensée pour investir chaque mois.",
       "actus": [
+        {
+          "date": "2026-11-30",
+          "titre": "Wall Street monte avec le rebond des valeurs de l'IA, Nvidia hésite avant les auditions de Jensen Huang au Congrès",
+          "url": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/"
+        },
         {
           "date": "2026-11-26",
           "titre": "Rebond des valeurs de l'IA en Europe et en Asie après un Nasdaq qui a effacé l'essentiel de sa chute mercredi",
@@ -1019,11 +1061,6 @@
           "date": "2026-11-22",
           "titre": "Week-end : Trump dit avoir parlé de Jensen Huang avec Xi, le Trésor assure que la règle sur les puces H200 vers la Chine ne change pas, alors que la SEC examine les comptes de Nvidia",
           "url": "https://journalarta.com/en/2026/11/22/trump-jensen-huang-xi-nvidia-chip-policy/"
-        },
-        {
-          "date": "2026-11-20",
-          "titre": "Nvidia chute de 14 % sur un examen de ses comptes par la SEC, le Nasdaq finit à -5,28 %, plus bas qu'à la clôture de Paris",
-          "url": "https://stockinvest.us/digest/digest-us-market-close-2026-11-20"
         }
       ],
       "isin": "FR001400ZGR7",
@@ -1125,11 +1162,15 @@
         {
           "d": "2026-11-27",
           "p": 6.389
+        },
+        {
+          "d": "2026-11-30",
+          "p": 6.46
         }
       ],
-      "prix": 6.389,
-      "prixDate": "2026-11-27",
-      "variationJour": 1.64
+      "prix": 6.46,
+      "prixDate": "2026-11-30",
+      "variationJour": 1.11
     },
     {
       "activite": "Même indice que DCAM (MSCI World, environ 1 400 entreprises de 23 pays développés), géré par BlackRock. Exception à retenir : il est irlandais mais bien éligible au PEA grâce à sa réplication par swap.",
@@ -1181,15 +1222,24 @@
         {
           "d": "2026-11-26",
           "p": 6.893
+        },
+        {
+          "d": "2026-11-30",
+          "p": 7.05
         }
       ],
-      "prix": 6.893,
-      "prixDate": "2026-11-26",
-      "variationJour": 2.79
+      "prix": 7.05,
+      "prixDate": "2026-11-30",
+      "variationJour": 1.18
     },
     {
       "activite": "Géant franco-italien (environ 49 000 salariés) qui conçoit et fabrique ses propres puces : microcontrôleurs, capteurs, puces de puissance pour voitures électriques, et photonique sur silicium à Crolles.",
       "actus": [
+        {
+          "date": "2026-11-30",
+          "titre": "STMicroelectronics mène le CAC 40 (+3,45 % à 38,43 €) avec le rebond des semi-conducteurs en Asie et à Wall Street",
+          "url": "https://www.ideal-investisseur.fr/bourse-cryptos/le-cac-40-quasi-stable-a-8150-points-ecartele-entre-lelectronique-qui-progresse-et-le-luxe-qui-decroche-34126.html"
+        },
         {
           "date": "2026-11-27",
           "titre": "STMicroelectronics gagne 3,9 % à 37,15 € ; Oddo BHF réitère son opinion « surperformance » avec un objectif de 72 € après une rencontre avec la direction",
@@ -1214,11 +1264,6 @@
           "date": "2026-11-23",
           "titre": "STMicroelectronics bondit de 8,96 % à 40,01 €, plus forte hausse du CAC 40, porté par le retour de Jensen Huang chez Nvidia",
           "url": "https://www.zonebourse.com/actualite-bourse/cac-40-la-bourse-de-paris-rebondit-nettement-grace-au-come-back-de-jensen-huang-ce7851dadd81f12d"
-        },
-        {
-          "date": "2026-11-20",
-          "titre": "STMicroelectronics chute de 10,8 % à 36,72 €, plus forte baisse du CAC 40, emportée par la vente mondiale sur les puces de l'IA",
-          "url": "https://www.zonebourse.com/actualite-bourse/l-ia-fait-de-nouveau-derailler-les-bourses-mondiales-ce785ed3dd88f32d"
         }
       ],
       "isin": "NL0000226223",
@@ -1352,11 +1397,15 @@
         {
           "d": "2026-11-27",
           "p": 37.15
+        },
+        {
+          "d": "2026-11-30",
+          "p": 38.43
         }
       ],
-      "prix": 37.15,
-      "prixDate": "2026-11-27",
-      "variationJour": 3.86
+      "prix": 38.43,
+      "prixDate": "2026-11-30",
+      "variationJour": 3.45
     },
     {
       "isin": "NL00150001Q9",
@@ -1377,6 +1426,11 @@
         }
       ],
       "actus": [
+        {
+          "date": "2026-11-30",
+          "titre": "HSBC garde son avis « alléger » et abaisse son objectif de 3,50 € à 3 € : Stellantis, plus forte baisse du CAC 40 (-4,3 %)",
+          "url": "https://www.zonebourse.com/actualite-bourse/stellantis-hsbc-reste-a-alleger-avec-un-objectif-de-cours-reduit-de-3-50-a-3-eur-ce7851dedb8dfe20"
+        },
         {
           "date": "2026-11-26",
           "titre": "Stellantis s'envole de 8,9 % à 3,53 €, en tête du CAC 40, porté par les quotas européens sur les hybrides importés",
@@ -1401,16 +1455,11 @@
           "date": "2026-11-18",
           "titre": "Stellantis touche un nouveau plus bas vers 3,18 € en séance, positions vendeuses élevées",
           "url": "https://finanza.economia-italia.com/azioni-stellantis-18-novembre-2026"
-        },
-        {
-          "date": "2026-11-17",
-          "titre": "Deux dégradations : Oddo BHF passe à sous-performance (objectif 3 €) et LBBW à conserver (objectif 3,50 €) ; le titre finit à 3,32 €",
-          "url": "https://www.boursorama.com/bourse/actualites/avis-d-analystes-france-deux-degradations-pour-stellantis-c82785498d2ebc72417dd8fc3500c875"
         }
       ],
-      "prix": 3.58,
-      "prixDate": "2026-11-27",
-      "variationJour": 1.55,
+      "prix": 3.426,
+      "prixDate": "2026-11-30",
+      "variationJour": -4.3,
       "historique": [
         {
           "d": "2026-11-04",
@@ -1483,6 +1532,10 @@
         {
           "d": "2026-11-27",
           "p": 3.58
+        },
+        {
+          "d": "2026-11-30",
+          "p": 3.426
         }
       ]
     },
@@ -1500,6 +1553,11 @@
       "risques": "Il dépend d'un seul pays et de quelques secteurs, avec un poids important du luxe. Il recoupe en partie l'ETF Monde pour ce qui concerne les grandes valeurs françaises.",
       "rendezvous": [],
       "actus": [
+        {
+          "date": "2026-11-30",
+          "titre": "Le CAC 40 finit quasi stable (-0,07 %) pour son premier test après la perspective négative de S&P sur la France",
+          "url": "https://www.abcbourse.com/marches/l-europe-en-panne-pour-la-derniere-seance-de-novembre_706864"
+        },
         {
           "date": "2026-11-27",
           "titre": "S&P maintient la note A+ de la France mais abaisse sa perspective à négative, un risque pour les banques et l'OAT lundi",
@@ -1524,16 +1582,11 @@
           "date": "2026-11-23",
           "titre": "Le CAC 40 reprend 1,48 % à 8 044,84 points et repasse au-dessus de 8 000 points",
           "url": "https://investir.lesechos.fr/actu-des-valeurs/la-vie-des-actions/cac-40-la-bourse-de-paris-rebondit-nettement-grace-au-come-back-de-jensen-huang-2264166"
-        },
-        {
-          "date": "2026-11-20",
-          "titre": "Le CAC 40 perd 1,89 % à 7 927,75 points et 5,27 % sur la semaine, sa pire semaine depuis mars",
-          "url": "https://www.zonebourse.com/actualite-bourse/semaine-eprouvante-pour-le-cac-40-qui-repasse-sous-les-8-000-points-ce785ed3da80f020"
         }
       ],
-      "prix": 41.615,
-      "prixDate": "2026-11-27",
-      "variationJour": 0.57,
+      "prix": 41.595,
+      "prixDate": "2026-11-30",
+      "variationJour": -0.05,
       "historique": [
         {
           "d": "2026-11-04",
@@ -1606,6 +1659,10 @@
         {
           "d": "2026-11-27",
           "p": 41.615
+        },
+        {
+          "d": "2026-11-30",
+          "p": 41.595
         }
       ]
     }
@@ -1705,7 +1762,7 @@
       "id": "espagne-elections-2026-11-29",
       "date": "2026-11-29",
       "titre": "Espagne : le Parti populaire en tête des législatives, mais dépendant de Vox",
-      "detail": "Sondage de sortie des urnes Sigma Dos pour RTVE : 129 à 134 sièges pour le PP, 119 à 124 pour les socialistes et 44 à 48 pour Vox, la majorité étant à 176 sièges ; participation d'environ 68 % (MLQ, France 24). Le dépouillement se poursuivait dimanche soir : repère pour les banques et les taux espagnols lundi."
+      "detail": "Résultat : le Parti populaire remporte le plus de sièges et devrait gouverner avec Vox, une première pour ce parti (Agefi-Dow Jones via ABC Bourse). Lundi, les Bourses européennes sont restées proches de l'équilibre."
     },
     {
       "id": "opep-2026-11-29",
@@ -1717,13 +1774,13 @@
       "id": "de-ipc-2026-11",
       "date": "2026-11-30",
       "titre": "Allemagne : inflation de novembre (estimation provisoire)",
-      "detail": "14h00 heure de Paris (Admiral Markets), la veille du chiffre de la zone euro."
+      "detail": "Publié : 2,7 % sur un an en données harmonisées, contre 2,8 % attendu et 2,8 % le mois précédent (Destatis via Agefi-Dow Jones, ABC Bourse). Un ralentissement inattendu, la veille du chiffre de la zone euro."
     },
     {
       "id": "lagarde-econ-2026-11-30",
       "date": "2026-11-30",
       "titre": "BCE : audition de Christine Lagarde devant la commission ECON du Parlement européen",
-      "detail": "Son dernier dialogue monétaire avant la fin de son mandat (Investir) ; un indice possible sur la décision du 17 décembre, la veille de l'inflation de la zone euro."
+      "detail": "Publié : Christine Lagarde estime que la croissance 2026 dépassera la prévision de septembre (0,9 %), portée par l'investissement dans l'IA, la défense et les infrastructures, tout en citant l'énergie, les taux et les droits de douane comme freins (ABC Bourse, d'après Reuters)."
     },
     {
       "id": "ueda-cn-pmi-2026-11-30",
@@ -1735,13 +1792,13 @@
       "id": "ez-flash-hicp-2026-11",
       "date": "2026-12-01",
       "titre": "Zone euro : estimation rapide de l'inflation de novembre",
-      "detail": "Après 4,0 % en octobre, dernier grand chiffre avant la décision de la BCE du 17 décembre"
+      "detail": "Mardi à 11h00 : les économistes attendent 3,9 % après 4,0 % en octobre, et 2,2 % hors énergie et alimentation (ABC Bourse). Dernier grand chiffre avant la BCE du 17 décembre."
     },
     {
       "id": "nvidia-audition-2026-12-01",
       "date": "2026-12-01",
       "titre": "Nvidia : audition de Jensen Huang devant des commissions de la Chambre des représentants",
-      "detail": "Nvidia est la première ligne du Nasdaq-100 ; son avocat est entendu le 2 décembre et le dépôt de ses comptes trimestriels (10-Q), retardé, est attendu au plus tard le 4 décembre."
+      "detail": "Mardi, entretiens à huis clos avec des élus de la Chambre des représentants, puis audition publique par la commission bancaire du Sénat jeudi 3 décembre (Reuters, CNBC). Nvidia est la première ligne du Nasdaq-100 ; le dépôt de ses comptes trimestriels retardés est attendu au plus tard le 4 décembre."
     },
     {
       "id": "ue-quotas-hybrides-2026-12-01",
@@ -1754,6 +1811,12 @@
       "date": "2026-12-01",
       "titre": "États-Unis : indice ISM manufacturier de novembre et offres d'emploi JOLTS",
       "detail": "16h00 heure de Paris (Admiral Markets), le même jour que l'inflation de la zone euro (11h00)."
+    },
+    {
+      "id": "nvidia-senat-2026-12-03",
+      "date": "2026-12-03",
+      "titre": "Nvidia : audition publique de Jensen Huang par la commission bancaire du Sénat américain",
+      "detail": "Sur le respect des contrôles à l'exportation de puces vers la Chine (Reuters, CNBC). Test pour les semi-conducteurs et pour ton ETF Nasdaq-100."
     },
     {
       "id": "us-jobs-2026-11",
@@ -2045,6 +2108,11 @@
     {
       "d": "2026-11-29",
       "valeur": 755.14,
+      "investi": 799.28
+    },
+    {
+      "d": "2026-11-30",
+      "valeur": 758.99,
       "investi": 799.28
     }
   ]

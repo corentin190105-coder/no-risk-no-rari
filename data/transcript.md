@@ -585,3 +585,16 @@ Un quota de production est le volume maximal de pétrole qu'un pays membre de l'
 **Références**
 - [Connaissance des Énergies : OPEP+, liste des pays membres et rôle de l'organisation](https://www.connaissancedesenergies.org/questions-et-reponses-energies/opep-plus)
 - [Connaissance des Énergies : fiche pédagogique sur l'OPEP](https://www.connaissancedesenergies.org/fiche-pedagogique/opep-organisation-des-pays-exportateurs-de-petrole)
+
+## Q: Qu'est-ce que la recommandation d'analyste et l'objectif de cours ?
+
+_2026-11-30 21:05 CET_
+
+Une recommandation d'analyste est l'avis publié par un analyste financier, souvent salarié d'une banque ou d'un courtier, sur une action : acheter, conserver (neutre) ou alléger et vendre. Elle s'accompagne en général d'un objectif de cours, le prix que l'analyste juge justifié à un horizon d'environ 12 mois, calculé à partir de ses prévisions de bénéfices et d'une méthode de valorisation. Lundi, HSBC a gardé son avis « alléger » sur Stellantis en abaissant son objectif de 3,50 € à 3 €, et le titre a perdu 4,3 % (Idéal Investisseur), tandis que Citi relevait Sanofi à l'achat avec un objectif de 120 € contre 93 € (ABC Bourse). Un objectif de cours n'est ni une promesse ni un ordre : les analystes se trompent souvent, révisent leurs objectifs après coup, et une note isolée pèse moins que la tendance du consensus de plusieurs analystes. Notion présentée à titre éducatif, sans conseil.
+
+**Références**
+- [Zonebourse : Pédagogie, comment lit-on une note d'analyste en Bourse ?](https://www.zonebourse.com/actualite-bourse/pedagogie-comment-lit-on-une-note-d-analyste-en-bourse--ce7e51d9db8bff2c)
+- [BforBank : Comment interpréter les objectifs de cours des analystes ?](https://www.bforbank.com/blog/parlons-argent/comment-interpreter-les-objectifs-de-cours-des-analystes)
+- [Investopedia : Price Target ⚠️](https://www.investopedia.com/terms/p/pricetarget.asp)
+
+⚠️ Lien non vérifiable au moment de la rédaction

@@ -1,6 +1,301 @@
 {
   "points": [
     {
+      "date": "2026-11-30",
+      "titre": "Paris finit à l'équilibre : les puces portent STMicroelectronics, HSBC fait chuter Stellantis",
+      "resume": "Le CAC 40 termine quasi stable à 8 150,11 points (-0,07 %), avec 25 baisses pour 15 hausses : les semi-conducteurs et l'électrification montent, le luxe et l'automobile reculent. Christine Lagarde voit une croissance 2026 meilleure que prévu dans la zone euro et l'inflation allemande ralentit à 2,7 %, tandis que Wall Street prolonge le rebond des valeurs de l'IA avant les auditions de Jensen Huang au Congrès.",
+      "humeur": "stable",
+      "indices": [
+        {
+          "nom": "CAC 40",
+          "valeur": "8 150,11 pts",
+          "variation": -0.07
+        },
+        {
+          "nom": "Euro Stoxx 50",
+          "valeur": "≈ 6 092 pts",
+          "variation": 0.05
+        },
+        {
+          "nom": "S&P 500 (provisoire, Wall Street ouverte)",
+          "valeur": "≈ 7 343 pts",
+          "variation": 0.62
+        },
+        {
+          "nom": "Nasdaq Composite (provisoire, Wall Street ouverte)",
+          "valeur": "≈ 24 421 pts",
+          "variation": 1.21
+        },
+        {
+          "nom": "Nikkei 225",
+          "valeur": "≈ 60 070 pts",
+          "variation": 2.32
+        },
+        {
+          "nom": "Hang Seng",
+          "valeur": "≈ 22 900 pts",
+          "variation": 0.92
+        },
+        {
+          "nom": "Brent (février, matinée)",
+          "valeur": "≈ 92 $",
+          "variation": 1.19
+        },
+        {
+          "nom": "Or",
+          "valeur": "≈ 3 662 $",
+          "variation": -0.86
+        },
+        {
+          "nom": "Euro/dollar",
+          "valeur": "≈ 1,0869 $",
+          "variation": -0.6
+        }
+      ],
+      "macro": [
+        {
+          "titre": "BCE : Lagarde voit une croissance meilleure que prévu, l'inflation allemande ralentit",
+          "texte": "Pour sa dernière audition devant le Parlement européen avant son départ en février, Christine Lagarde a estimé que la croissance 2026 de la zone euro dépassera la prévision de septembre (0,9 %), portée par l'investissement dans l'IA, la défense et les infrastructures (ABC Bourse, d'après Reuters). En Allemagne, l'inflation harmonisée ralentit à 2,7 % contre 2,8 % attendu (Destatis via Agefi-Dow Jones). Mardi, l'inflation de la zone euro est attendue à 3,9 % après 4,0 % : un chiffre plus bas soulagerait la pression avant la BCE du 17 décembre."
+        },
+        {
+          "titre": "France : un premier test calme après S&P",
+          "texte": "Lundi était la première séance depuis que S&P a placé la note de la France sous perspective négative : le CAC 40 n'a presque pas bougé et le taux à 10 ans évolue autour de 4,7 % (Idéal Investisseur). Les quatre grandes agences ont désormais une perspective négative sur la France, et Danske Bank juge important le risque d'une dégradation sans accord sur le budget (Agefi-Dow Jones). Le sujet reste en arrière-plan pour ton ETF CAC 40."
+        },
+        {
+          "titre": "Nvidia et l'IA : semaine d'auditions à Washington",
+          "texte": "Wall Street monte avec le rebond des valeurs de l'IA, mais Nvidia hésite : Jensen Huang rencontre des élus à huis clos mardi puis sera entendu publiquement jeudi par la commission bancaire du Sénat sur les ventes de puces à la Chine (Reuters, CNBC). Ce rendez-vous compte pour ton ETF Nasdaq-100, dont Nvidia est la première ligne, et pour STMicroelectronics. Vendredi, le rapport sur l'emploi américain précédera la décision de la Fed du 9 décembre."
+        },
+        {
+          "titre": "Pétrole : le Brent se reprend après l'OPEP+, l'euro recule",
+          "texte": "Le Brent pour livraison en février remontait vers 92 dollars lundi matin (+1,2 %) après le statu quo de l'OPEP+, tout en restant en baisse d'environ 22 % sur un mois (Prix du baril). Le contrat de janvier expirait lundi soir, ce qui brouille les comparaisons de cours ; aucune clôture fiable n'est recoupée ce soir. L'euro recule de 0,6 % à 1,0869 dollar (Agefi-Dow Jones), ce qui gonfle un peu la valeur en euros de tes ETF exposés aux actions américaines."
+        }
+      ],
+      "portefeuille": {
+        "valeur": 758.99,
+        "pv": -40.29,
+        "texte": "Ton portefeuille vaut 758,99 € pour 799,28 € investis, soit -40,29 €, en hausse de 3,85 € sur la journée grâce à STMicroelectronics (+3,45 %) et à tes ETF Monde et Nasdaq-100 (+1,1 %), qui compensent la chute de Stellantis (-4,3 %). STMicroelectronics a dépassé ton niveau de sortie de 38,61 € en séance (38,77 €) sans tenir en clôture : la vente des deux lignes prévues reste la priorité, avec un ordre à cours limité."
+      },
+      "valeurs": [
+        {
+          "nom": "STMicroelectronics",
+          "texte": "Meilleure hausse du CAC 40 (+3,45 % à 38,43 €) avec le rebond des semi-conducteurs en Asie et à Wall Street (Idéal Investisseur) ; le plus haut du jour à 38,77 € a dépassé ton niveau de sortie de 38,61 €, mais la clôture reste juste en dessous."
+        },
+        {
+          "nom": "Stellantis",
+          "texte": "Plus forte baisse du CAC 40 (-4,3 % à 3,43 €) : HSBC garde son avis « alléger » et abaisse son objectif de 3,50 € à 3 € (Zonebourse). Le titre s'éloigne encore de ton niveau de sortie de 3,75 €."
+        }
+      ],
+      "idees": [
+        {
+          "nom": "Euronext",
+          "isin": "NL0006294274",
+          "risque": "Modéré",
+          "prix": "≈ 175 € la part",
+          "texte": "Euronext gère les Bourses de Paris, Amsterdam, Milan et d'autres places européennes : il gagne de l'argent quand les volumes d'échanges, les introductions en Bourse et les services de données progressent. Lundi, Citi a réitéré son conseil d'achat et relevé son objectif à 210 €, et le titre a gagné 1,69 % à 174,80 € (Idéal Investisseur), dans un mois de novembre très agité qui a fait grimper les volumes. C'est une façon indirecte de profiter de l'activité des marchés sans parier sur un secteur. Le principal risque : des marchés plus calmes feraient baisser les volumes, et la part, proche de 175 €, laisse peu de souplesse avec un petit budget."
+        },
+        {
+          "nom": "Schneider Electric",
+          "isin": "FR0000121972",
+          "risque": "Élevé",
+          "prix": "≈ 225 € la part",
+          "texte": "Schneider Electric fournit les équipements électriques et les logiciels qui alimentent et refroidissent les bâtiments, les usines et les centres de données. Lundi, l'électrification a porté la cote : le titre a gagné 2,34 % à 225,35 € et Legrand, son concurrent, 2,81 % après un relèvement d'objectif de RBC (Idéal Investisseur), le jour où Christine Lagarde citait l'investissement dans l'IA comme moteur de la croissance européenne (ABC Bourse). C'est un acteur central de la construction de centres de données, que tu ne détiens qu'indirectement via tes ETF. Le principal risque : une valorisation élevée, très liée au cycle de l'IA, et une part au-dessus de 200 € qui dépasse ton budget habituel pour une ligne."
+        },
+        {
+          "nom": "Valneva",
+          "isin": "FR0004056851",
+          "risque": "Très élevé",
+          "prix": "≈ 2,50 € la part",
+          "texte": "Valneva, biotech franco-autrichienne, développe et vend des vaccins, notamment contre l'encéphalite japonaise (Ixiaro). Lundi, elle a annoncé un contrat d'au moins 53 millions de dollars, et jusqu'à 75 millions sur 18 mois, avec le département américain de la Défense, avec des livraisons importantes dès décembre (communiqué de Valneva, Investir) ; le titre a gagné 4,65 % à 2,50 € sur un volume près de trois fois supérieur à sa moyenne (Yahoo Finance). La part est très abordable, mais le cours reste proche de ses moyennes 20 et 50 jours (2,50 € et 2,53 €), donc sans tendance claire. Le principal risque : une biotech qui consomme de la trésorerie et dépend d'autorisations réglementaires, capable de perdre 20 % en une séance ; à ne regarder qu'avec une toute petite somme."
+        }
+      ],
+      "idee": {
+        "nom": "Euronext",
+        "isin": "NL0006294274",
+        "risque": "Modéré",
+        "prix": "≈ 175 € la part",
+        "texte": "Euronext gère les Bourses de Paris, Amsterdam, Milan et d'autres places européennes : il gagne de l'argent quand les volumes d'échanges, les introductions en Bourse et les services de données progressent. Lundi, Citi a réitéré son conseil d'achat et relevé son objectif à 210 €, et le titre a gagné 1,69 % à 174,80 € (Idéal Investisseur), dans un mois de novembre très agité qui a fait grimper les volumes. C'est une façon indirecte de profiter de l'activité des marchés sans parier sur un secteur. Le principal risque : des marchés plus calmes feraient baisser les volumes, et la part, proche de 175 €, laisse peu de souplesse avec un petit budget."
+      },
+      "concept": {
+        "terme": "La recommandation d'analyste et l'objectif de cours",
+        "texte": "Une recommandation d'analyste est l'avis publié par un analyste financier, souvent salarié d'une banque ou d'un courtier, sur une action : acheter, conserver (neutre) ou alléger et vendre. Elle s'accompagne en général d'un objectif de cours, le prix que l'analyste juge justifié à un horizon d'environ 12 mois, calculé à partir de ses prévisions de bénéfices et d'une méthode de valorisation. Lundi, HSBC a gardé son avis « alléger » sur Stellantis en abaissant son objectif de 3,50 € à 3 €, et le titre a perdu 4,3 % (Idéal Investisseur), tandis que Citi relevait Sanofi à l'achat avec un objectif de 120 € contre 93 € (ABC Bourse). Un objectif de cours n'est ni une promesse ni un ordre : les analystes se trompent souvent, révisent leurs objectifs après coup, et une note isolée pèse moins que la tendance du consensus de plusieurs analystes. Notion présentée à titre éducatif, sans conseil.",
+        "references": [
+          {
+            "titre": "Zonebourse : Pédagogie, comment lit-on une note d'analyste en Bourse ?",
+            "url": "https://www.zonebourse.com/actualite-bourse/pedagogie-comment-lit-on-une-note-d-analyste-en-bourse--ce7e51d9db8bff2c"
+          },
+          {
+            "titre": "BforBank : Comment interpréter les objectifs de cours des analystes ?",
+            "url": "https://www.bforbank.com/blog/parlons-argent/comment-interpreter-les-objectifs-de-cours-des-analystes"
+          },
+          {
+            "titre": "Investopedia : Price Target ⚠️",
+            "url": "https://www.investopedia.com/terms/p/pricetarget.asp"
+          }
+        ]
+      },
+      "courtTerme": {
+        "contexte": "Le marché n'est pas porteur pour une position de quelques jours : Paris finit à l'équilibre (CAC 40 -0,07 %) avec une forte rotation, les puces et l'électrification montent pendant que le luxe et l'automobile reculent, et la semaine concentre des catalyseurs capables de tout retourner (inflation de la zone euro mardi, auditions de Jensen Huang mardi et jeudi, emploi américain vendredi). Aucune idée ne passe les critères Favorable ni Spéculatif ce soir. Le journal compte 3 idées closes, toutes Spéculatif et perdantes (-9,29 %, -4,55 % et -7,30 %) et aucune ouverte : l'échantillon est trop petit (moins de 10) pour juger la méthode, mais il justifie de rester exigeant. Le fichier de cours automatique n'a pas été mis à jour aujourd'hui : cours, moyennes et ATR viennent de Yahoo Finance via Firecrawl, une seule source, recoupée par la presse pour les clôtures. Sur tes lignes, STMicroelectronics a touché 38,77 € en séance mais clôture à 38,43 €, juste sous ton niveau de sortie de 38,61 €, et Stellantis chute à 3,43 € après HSBC : la vente prévue des deux reste valable ; Air Liquide (192,28 €) reste loin de 171 €.",
+        "retro": "Bilan à 5 jours (avis du 23 novembre), au cours de vendredi faute de mise à jour du fichier aujourd'hui : Renault (Attendre, 27,19 €) a clôturé au-dessus de 27,80 € dès le lendemain et finit vendredi à 29,30 €, soit environ +5 % net de frais sans toucher l'objectif de 30 € : l'avis prudent a laissé passer un gain. Rémy Cointreau (Attendre, 50,35 €) a bondi de 13 % sur ses résultats du 25 novembre, au-dessus de l'entrée prévue à 52,50 €, donc sans exécution possible au prix prévu : gain manqué. Airbus (Attendre, 195,72 €) n'a pas confirmé au-dessus de 199,50 € et Vallourec (Éviter, 14,81 €) finit vers 15,56 € (+5 %), un petit gain manqué. Bilan définitif à 10 jours (avis du 16 novembre) : TotalEnergies (Attendre) aurait coûté environ -3,6 % net après le passage sous l'invalidation, Vusion (Spéculatif) a été invalidée à -4,55 %, et l'avis Attendre sur Vallourec avant ses résultats a évité une chute d'environ 18 % (18,87 € à 15,56 €). Leçon : mes entrées sur confirmation sont souvent trop exigeantes et ratent les hausses sur catalyseur, mais elles ont aussi évité la plus grosse perte.",
+        "opportunites": [
+          {
+            "nom": "Sanofi",
+            "isin": "FR0000120578",
+            "compte": "PEA",
+            "avis": "Attendre",
+            "horizon": "2 à 10 jours",
+            "catalyseur": "Citi relève Sanofi à l'achat avec un objectif de 120 € (30 novembre), après l'annonce du rachat d'Insmed",
+            "cours": "97,95 €",
+            "entree": "94,00 €, seulement sur repli qui tient en clôture",
+            "invalidation": "91,00 €",
+            "objectif": "100,50 €",
+            "ratio": "2,2",
+            "frais": "Si l'entrée est touchée : 4 actions, environ 376 €, perte maximale d'environ 14 € frais compris, gain visé d'environ 24 € net de 2 € de frais",
+            "these": "Sanofi est un laboratoire pharmaceutique mondial, connu pour ses vaccins et son médicament phare Dupixent. Lundi, Citi l'a relevé de neutre à achat avec un objectif de 120 € contre 93 € (ABC Bourse), quelques jours après l'annonce du rachat de la biotech américaine Insmed pour 41 milliards de dollars. Le titre a gagné 0,31 % à 97,95 €, sur un volume environ 1,9 fois supérieur à sa moyenne de 20 séances (Yahoo Finance). La tendance est nettement haussière : le cours est très au-dessus de ses moyennes 20 et 50 jours (88,43 € et 79,24 €, calculées sur Yahoo Finance), mais il a déjà pris environ 15 % depuis le 20 novembre, soit plus de 4 ATR (2,99 €). Acheter maintenant reviendrait à courir après le mouvement, sous une résistance vers 99,90 €, le plus haut de la semaine passée. Le plan attend donc un repli vers 94 €, près du plus bas du 27 novembre (92,20 €), avec une invalidation à 91 € (1 ATR) et un objectif juste au-dessus de la résistance. Ce qui contredit l'idée : un rachat de cette taille pèse sur la dette et le marché peut douter du prix payé ; Sanofi n'est pas dans le fichier de suivi, donc l'ATR ne repose que sur une source, et ni les dirigeants ni les positions courtes ne sont vérifiés ce soir.",
+            "risque": "Le scénario le plus probable est que le repli vers 94 € n'arrive pas et que l'idée ne se déclenche pas ; à ajouter au fichier de suivi avant tout passage en Favorable."
+          },
+          {
+            "nom": "Legrand",
+            "isin": "FR0010307819",
+            "compte": "PEA",
+            "avis": "Attendre",
+            "horizon": "2 à 10 jours",
+            "catalyseur": "RBC relève son objectif à 175 € avec un avis positif (30 novembre)",
+            "cours": "128,00 €",
+            "entree": "131,20 €, seulement après une clôture au-dessus de la moyenne 20 jours",
+            "invalidation": "126,00 €",
+            "objectif": "142,00 €",
+            "ratio": "2,1",
+            "frais": "Si l'entrée est touchée : 3 actions, environ 394 €, perte maximale d'environ 17,60 € frais compris, gain visé d'environ 30,40 € net de 2 € de frais",
+            "these": "Legrand fabrique des équipements électriques et numériques pour les bâtiments et les centres de données. Lundi, RBC a relevé son objectif à 175 € en gardant un avis positif, et le titre a gagné 2,81 % à 128 € (Idéal Investisseur), sur un volume environ 1,4 fois supérieur à sa moyenne (Yahoo Finance). C'est un fait nouveau depuis le 23 novembre, quand Legrand figurait parmi les idées du soir. La tendance reste baissière : le cours est sous ses moyennes 20 et 50 jours (131,07 € et 133,73 €) après une chute à 121,25 € le 25 novembre, et l'ATR est élevé (4,73 €). Le plan attend donc une clôture au-dessus de 131,20 € pour entrer, avec une invalidation à 126 € (1,1 ATR, 4 % sous l'entrée) et un objectif à 142 €, encore loin du plus haut de trois mois (148,40 €). Ce qui contredit l'idée : un seul analyste ne fait pas une tendance, l'électrification dépend du moral sur l'IA, et Legrand n'est pas dans le fichier de suivi, donc ses indicateurs reposent sur une seule source.",
+            "risque": "Une nouvelle vague de doute sur l'IA, par exemple autour des auditions de Jensen Huang, peut renvoyer le titre vers 121 € avant toute entrée."
+          }
+        ]
+      },
+      "lecon": {
+        "titre": "ETF et allocation : investir régulièrement pour lisser son prix d'entrée",
+        "niveau": "Intermédiaire",
+        "texte": "L'investissement régulier, aussi appelé investissement programmé ou DCA (de l'anglais dollar cost averaging), consiste à investir la même somme à intervalles fixes, par exemple chaque mois, quel que soit le niveau du marché. Comme la somme est fixe, tu achètes plus de parts quand le cours est bas et moins quand il est haut : ton prix de revient moyen se lisse dans le temps. Cette méthode ne garantit pas un gain et ne protège pas d'une baisse durable, mais elle évite de tout investir au pire moment et retire la tentation de deviner le bon point d'entrée, ce que personne ne réussit de façon fiable. Elle convient surtout aux ETF larges, comme un ETF Monde, pensés pour le long terme, pas aux actions choisies pour un mouvement de quelques jours. Sur de petits montants, les frais comptent : un ordre à 1 € représente 1 % d'un achat de 100 €, mais 4 % d'un achat de 25 €. Il vaut donc mieux regrouper ses achats en un ordre mensuel d'au moins 100 € que multiplier les petits ordres, ou utiliser un plan d'investissement programmé quand le courtier en propose un pour l'ETF visé. La finance pour tous rappelle enfin que la régularité permet de profiter de l'effet « boule de neige » des gains réinvestis, à condition de rester investi longtemps.",
+        "exemple": "Le 5 octobre, tu as acheté 24 parts de ton ETF Monde à 6,339 €, soit 152,14 €. Lundi, la part cote 6,239 € : 100 € achèteraient 16 parts (99,82 €), plus 1 € de frais. Tu aurais alors 40 parts pour 251,96 € investis hors frais, soit un prix de revient moyen d'environ 6,30 € au lieu de 6,339 €, ou 6,34 € en comptant les 1,76 € de frais des deux ordres. Si le mois suivant la part montait à 6,60 €, les mêmes 100 € n'achèteraient plus que 15 parts : la méthode achète davantage quand c'est moins cher, sans que tu aies à le prévoir.",
+        "references": [
+          {
+            "titre": "La finance pour tous : Versements réguliers, un effet « boule de neige »",
+            "url": "https://www.lafinancepourtous.com/pratique/placements/les-questions-clefs-avant-d-investir/versements-reguliers-un-effet-boule-de-neige/"
+          },
+          {
+            "titre": "Investopedia : Dollar-Cost Averaging (DCA) ⚠️",
+            "url": "https://www.investopedia.com/terms/d/dollarcostaveraging.asp"
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Tu investis 100 € par mois dans un ETF. Le premier mois la part vaut 5 €, le second 4 €. Combien de parts as-tu et quel est ton prix moyen, hors frais ?",
+          "choix": [
+            "40 parts, prix moyen de 5 €",
+            "45 parts, prix moyen de 4,50 €",
+            "45 parts, prix moyen d'environ 4,44 €",
+            "50 parts, prix moyen de 4 €"
+          ],
+          "bonne": 2,
+          "explication": "Tu achètes 20 parts puis 25 parts, soit 45 parts pour 200 € : 200 / 45 ≈ 4,44 €. Le prix moyen est sous la moyenne des deux cours (4,50 €), car tu as acheté plus de parts quand c'était moins cher."
+        },
+        {
+          "question": "HSBC fixe un objectif de cours de 3 € sur Stellantis. Que signifie cet objectif ?",
+          "choix": [
+            "Le cours auquel l'action sera obligatoirement rachetée",
+            "Le prix que l'analyste juge justifié, en général à un horizon d'environ 12 mois",
+            "Le prix minimum garanti par la banque",
+            "Le cours moyen de l'action sur l'année écoulée"
+          ],
+          "bonne": 1,
+          "explication": "C'est une estimation de l'analyste à partir de ses prévisions et d'une méthode de valorisation. Elle peut se révéler fausse et est souvent révisée."
+        },
+        {
+          "question": "Révision : selon la leçon sur le bêta, que signifie un bêta de 1,5 pour une action ?",
+          "choix": [
+            "L'action verse un dividende de 1,5 %",
+            "L'action est 1,5 fois moins risquée que le marché",
+            "L'action vaut 1,5 fois ses bénéfices",
+            "L'action a tendance à amplifier les mouvements du marché, environ 1,5 fois"
+          ],
+          "bonne": 3,
+          "explication": "Un bêta supérieur à 1 signale une action plus sensible que son indice : quand le marché perd 2 %, elle a tendance à perdre environ 3 %, et inversement à la hausse."
+        }
+      ],
+      "rendezvous": [
+        {
+          "date": "2026-12-01",
+          "titre": "Zone euro : inflation de novembre (11h, 3,9 % attendu) ; États-Unis : ISM manufacturier (16h) ; quotas européens sur les hybrides importés ; Nvidia : entretiens de Jensen Huang à la Chambre des représentants"
+        },
+        {
+          "date": "2026-12-03",
+          "titre": "Nvidia : audition publique de Jensen Huang par la commission bancaire du Sénat"
+        },
+        {
+          "date": "2026-12-04",
+          "titre": "États-Unis : rapport sur l'emploi de novembre (14h30) ; date limite du dépôt des comptes trimestriels de Nvidia"
+        },
+        {
+          "date": "2026-12-09",
+          "titre": "Fed : décision sur les taux (20h00, heure de Paris)"
+        },
+        {
+          "date": "2026-12-10",
+          "titre": "États-Unis : inflation de novembre (CPI, 14h30)"
+        },
+        {
+          "date": "2026-12-12",
+          "titre": "Engie : date butoir de l'accord sur le nucléaire belge"
+        }
+      ],
+      "sources": [
+        {
+          "titre": "Idéal Investisseur : le CAC 40 quasi stable à 8 150 points",
+          "url": "https://www.ideal-investisseur.fr/bourse-cryptos/le-cac-40-quasi-stable-a-8150-points-ecartele-entre-lelectronique-qui-progresse-et-le-luxe-qui-decroche-34126.html"
+        },
+        {
+          "titre": "ABC Bourse (Agefi-Dow Jones) : l'Europe en panne pour la dernière séance de novembre",
+          "url": "https://www.abcbourse.com/marches/l-europe-en-panne-pour-la-derniere-seance-de-novembre_706864"
+        },
+        {
+          "titre": "ABC Bourse : Christine Lagarde annonce une croissance plus forte que prévu",
+          "url": "https://www.abcbourse.com/marches/christine-lagarde-annonce-une-croissance-plus-forte-que-prevu-dans-la-zone-euro_706852"
+        },
+        {
+          "titre": "Zonebourse : HSBC abaisse son objectif sur Stellantis à 3 €",
+          "url": "https://www.zonebourse.com/actualite-bourse/stellantis-hsbc-reste-a-alleger-avec-un-objectif-de-cours-reduit-de-3-50-a-3-eur-ce7851dedb8dfe20"
+        },
+        {
+          "titre": "Reuters : Wall Street monte, les valeurs de l'IA rebondissent",
+          "url": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/"
+        },
+        {
+          "titre": "CNBC : Jensen Huang face au Congrès cette semaine",
+          "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html"
+        },
+        {
+          "titre": "Prix du baril : l'OPEP+ temporise, le Brent remonte vers 92 dollars",
+          "url": "https://prixdubaril.com/news-petrole/75262-l-opep-temporise-le-brent-remonte-vers-92-dollars.html"
+        },
+        {
+          "titre": "USA Today : cours de l'or du 30 novembre",
+          "url": "https://www.usatoday.com/story/money/investing/2026/11/30/gold-price-on-november-30-2026/93014817007/"
+        },
+        {
+          "titre": "Valneva : nouveau contrat Ixiaro avec le gouvernement américain",
+          "url": "https://valneva.com/press-release/valneva-announces-new-ixiaro-supply-contract-with-the-u-s-government-worth-a-minimum-of-53-million/?lang=fr"
+        },
+        {
+          "titre": "Investir : Valneva signe un contrat d'au moins 53 millions de dollars avec la défense américaine",
+          "url": "https://investir.lesechos.fr/actu-des-valeurs/la-vie-des-actions/valneva-signe-un-nouveau-contrat-dau-moins-53-millions-de-dollars-avec-la-defense-americaine-2265210"
+        },
+        {
+          "titre": "Yahoo Finance via Firecrawl : historiques de cours du 30 novembre (positions, Sanofi, Legrand, Valneva)",
+          "url": "https://finance.yahoo.com/quote/SAN.PA/history/"
+        }
+      ]
+    },
+    {
       "date": "2026-11-29",
       "titre": "Dimanche sans cotation : l'OPEP+ ne bouge pas et la droite arrive en tête en Espagne",
       "resume": "Les marchés sont fermés et ce point reprend les cours de clôture de vendredi (CAC 40 à 8 156,09 points, +2,88 % sur la semaine). Dimanche, l'OPEP+ a laissé ses quotas inchangés et repoussé à juin la décision sur la base des quotas 2027, tandis qu'en Espagne le Parti populaire arrive en tête des législatives mais aurait besoin de Vox pour gouverner, selon le sondage de sortie des urnes. Lundi, l'ouverture dira aussi comment l'OAT digère la perspective négative de S&P, avant l'inflation de la zone euro mardi.",
@@ -8473,158 +8768,6 @@
         {
           "titre": "Admiral Markets : Aixtron",
           "url": "https://admiralmarkets.com/education/articles/shares/aixtron-stock-q3-2026-orders"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-31",
-      "titre": "Marchés fermés : la tech termine octobre sur une forte baisse, tous les regards vers l'inflation du 4 novembre",
-      "resume": "Ce samedi, les marchés sont fermés et le point reprend la clôture de vendredi : le CAC 40 finit stable à 7 969 points, mais les semi-conducteurs et le Nasdaq ont chuté après les résultats d'Intel et d'Amazon. Le bilan hebdomadaire reste positif pour le CAC 40 (+2,4 %). La semaine prochaine sera chargée avec l'inflation de la zone euro et les élections américaines.",
-      "humeur": "stable",
-      "indices": [
-        {
-          "nom": "CAC 40",
-          "valeur": "7 969 pts (clôture de vendredi)",
-          "variation": -0.01
-        },
-        {
-          "nom": "Euro Stoxx 50",
-          "valeur": "cours non confirmé",
-          "variation": 0.0
-        },
-        {
-          "nom": "S&P 500",
-          "valeur": "valeur non confirmée (variation de vendredi en séance)",
-          "variation": -2.08
-        },
-        {
-          "nom": "Nasdaq",
-          "valeur": "valeur non confirmée (variation de vendredi en séance)",
-          "variation": -3.37
-        },
-        {
-          "nom": "Brent",
-          "valeur": "≈ 113,6 $ (vendredi)",
-          "variation": 2.51
-        },
-        {
-          "nom": "Or",
-          "valeur": "≈ 3 900 $ (sources divergentes)",
-          "variation": -3.0
-        },
-        {
-          "nom": "Euro/dollar",
-          "valeur": "≈ 1,115",
-          "variation": 0.0
-        }
-      ],
-      "macro": [
-        {
-          "titre": "Technologie et IA",
-          "texte": "Les résultats d'Intel et d'Amazon ont relancé les doutes sur la rentabilité des dépenses dans l'IA. Les semi-conducteurs européens, dont STMicroelectronics, en ont fait les frais vendredi."
-        },
-        {
-          "titre": "Pétrole et géopolitique",
-          "texte": "Le Brent reste très élevé, autour de 113 $, avec les tensions entre les États-Unis et l'Iran. Les élections américaines de mi-mandat du 3 novembre peuvent ajouter de la volatilité."
-        },
-        {
-          "titre": "Inflation",
-          "texte": "L'inflation de la zone euro était de 3,8 % en septembre, tirée par l'énergie. L'estimation rapide d'octobre, attendue le 4 novembre, sera le prochain repère."
-        },
-        {
-          "titre": "Banques centrales",
-          "texte": "La BCE a laissé son taux de dépôt à 2,50 % jeudi et la Fed garde sa fourchette de 3,75 à 4,00 %. Le marché surveille toujours le risque d'une nouvelle hausse des taux."
-        }
-      ],
-      "portefeuille": {
-        "valeur": 372.52,
-        "pv": -26.68,
-        "texte": "Aucune cotation ce week-end : ton portefeuille reste à la valeur de vendredi, soit une moins-value de 26,68 € sur 399,20 € investis. Elle vient surtout de STMicroelectronics (41,88 € contre 50,31 € à ton achat)."
-      },
-      "valeurs": [
-        {
-          "nom": "STMicroelectronics",
-          "texte": "Le titre a fini la semaine à 41,88 € après une baisse de 5,3 % vendredi, entraîné par la chute des semi-conducteurs."
-        },
-        {
-          "nom": "Exosens",
-          "texte": "Suivie pour le thème défense : ventes du 3e trimestre en hausse de 23,5 % mais action en recul d'environ 6,5 % le 27 octobre."
-        }
-      ],
-      "idees": [
-        {
-          "nom": "Infineon Technologies",
-          "isin": "DE0006231004",
-          "risque": "Élevé",
-          "prix": "≈ 60 € la part (dernier cours trouvé, début août, à vérifier)",
-          "texte": "Infineon fabrique des puces de puissance pour l'automobile, l'industrie et les serveurs d'IA, et vise 1,5 milliard d'euros de revenus liés à l'IA dès 2026. Après la chute des semi-conducteurs de vendredi, le titre est dans le viseur avant ses résultats annuels, attendus le 10 novembre. Le principal risque est un nouveau repli du secteur si l'IA déçoit, le titre ayant déjà beaucoup varié cette année."
-        },
-        {
-          "nom": "Exosens",
-          "isin": "FR001400Q9V2",
-          "risque": "Élevé",
-          "prix": "≈ 55 à 60 € la part (cours exact non confirmé)",
-          "texte": "Exosens fabrique des capteurs et détecteurs optroniques (vision nocturne, imagerie) utilisés dans la défense et le nucléaire. Son chiffre d'affaires du 3e trimestre a progressé de 23,5 % à 133,8 M€ avec des objectifs maintenus, mais l'action a reculé d'environ 6,5 % le 27 octobre, ce qui peut intéresser ceux qui suivent le thème de la défense. Le risque principal est une valorisation exigeante et une marge brute en recul."
-        },
-        {
-          "nom": "BE Semiconductor Industries (Besi)",
-          "isin": "NL0012866412",
-          "risque": "Très élevé",
-          "prix": "≈ 190 € la part (dernier cours trouvé, fin septembre, à vérifier)",
-          "texte": "Besi conçoit des machines d'assemblage de puces avancées, très liées à la demande en IA, et ING reste à l'achat avec un objectif de 310 €. Le secteur vient de subir une forte baisse, ce qui met le titre en observation. Le risque principal est une très forte volatilité : l'action a oscillé entre environ 120 et 328 € sur un an, et une part coûte cher pour un petit budget."
-        }
-      ],
-      "idee": {
-        "nom": "Infineon Technologies",
-        "isin": "DE0006231004",
-        "risque": "Élevé",
-        "prix": "≈ 60 € la part (dernier cours trouvé, début août, à vérifier)",
-        "texte": "Infineon fabrique des puces de puissance pour l'automobile, l'industrie et les serveurs d'IA, et vise 1,5 milliard d'euros de revenus liés à l'IA dès 2026. Après la chute des semi-conducteurs de vendredi, le titre est dans le viseur avant ses résultats annuels, attendus le 10 novembre. Le principal risque est un nouveau repli du secteur si l'IA déçoit, le titre ayant déjà beaucoup varié cette année."
-      },
-      "concept": {
-        "terme": "La correction boursière",
-        "texte": "Une correction boursière est une baisse d'un marché ou d'une valeur d'au moins 10 % depuis son dernier sommet. On la distingue du krach, plus brutal et plus profond, et du marché baissier, qui dépasse en général 20 % de baisse. Les corrections sont fréquentes et font partie du fonctionnement normal des marchés, mais elles peuvent surprendre quand elles arrivent après une longue hausse, comme celle des valeurs de l'IA. Pour un investisseur long terme, une baisse du prix ne devient une perte qu'en cas de vente. Cette notion est présentée à titre éducatif et ne constitue pas un conseil.",
-        "references": [
-          {
-            "titre": "Investopedia : Market correction ⚠️",
-            "url": "https://www.investopedia.com/terms/c/correction.asp"
-          }
-        ]
-      },
-      "rendezvous": [
-        {
-          "date": "2026-11-03",
-          "titre": "États-Unis : élections de mi-mandat"
-        },
-        {
-          "date": "2026-11-04",
-          "titre": "Zone euro : estimation rapide de l'inflation d'octobre"
-        },
-        {
-          "date": "2026-11-06",
-          "titre": "États-Unis : rapport sur l'emploi d'octobre (date habituelle, à confirmer)"
-        },
-        {
-          "date": "2026-11-10",
-          "titre": "Infineon : résultats du 4e trimestre (à confirmer)"
-        }
-      ],
-      "sources": [
-        {
-          "titre": "MoneyVox : journal de la Bourse du 30 octobre 2026",
-          "url": "https://www.moneyvox.fr/bourse/actualites/111062/cac-40-a-equilibre-binance-pirate-benefice-ajuste-par-action-le-journal-de-la-bourse-du-vendredi-30-octobre-2026"
-        },
-        {
-          "titre": "Boursorama : les Bourses mondiales achèvent octobre sur une chute de la tech",
-          "url": "https://www.boursorama.com/bourse/actualites/les-bourses-mondiales-achevent-le-mois-d-octobre-sur-une-chute-de-la-tech-fc2e2f2ec4da1e899a68bff187749b4d"
-        },
-        {
-          "titre": "AbcBourse : Exosens perd 6,5 % malgré des ventes en hausse",
-          "url": "https://www.abcbourse.com/marches/exosens-perd-6-5-en-bourse-malgre-des-ventes-en-hausse-de-23-5-_704958"
-        },
-        {
-          "titre": "Option Finance : ASML relève ses objectifs annuels",
-          "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-10-14-asml-revoit-a-la-hausse-ses-objectifs-annuels.html"
         }
       ]
     }
