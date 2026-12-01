@@ -1,8 +1,8 @@
 {
-  "maj": "2026-11-30T21:30:00+01:00",
+  "maj": "2026-12-01T21:09:00+01:00",
   "verdict": {
-    "titre": "STMicroelectronics a frôlé ton niveau de sortie, Stellantis rechute : les deux ventes restent la priorité de mardi",
-    "texte": "Ton portefeuille vaut 758,99 €, soit -40,29 €, en hausse de 3,85 € sur la journée. STMicroelectronics a touché 38,77 € en séance, au-dessus de ton niveau de sortie de 38,61 €, mais clôture à 38,43 € ; Stellantis chute à 3,43 € après la baisse d'objectif de HSBC à 3 €. Le plan ne change pas : vendre ces deux lignes avec un ordre à cours limité, sans déplacer les niveaux. Aucun achat court terme n'est prêt ; Sanofi et Legrand sont à surveiller sur des niveaux précis, et le socle ETF Monde reste le seul achat sans condition de marché."
+    "titre": "STMicroelectronics repasse au-dessus de ton niveau de sortie, Stellantis reste dessous : vendre Stellantis reste la priorité",
+    "texte": "Ton portefeuille vaut 768,01 €, soit -31,27 €, en hausse de 9,02 € sur la journée. STMicroelectronics clôture à 39,65 € (+3,17 %), au-dessus de ton niveau de sortie de 38,61 € : le rebond te donne un meilleur prix de vente, mais le plan ne change pas, car le titre reste sous sa moyenne 50 jours (environ 42,6 €). Stellantis reste à 3,44 €, sous 3,75 € : la vente reste à faire. Aucun achat court terme n'est prêt ; Sanofi, TotalEnergies et GTT sont à surveiller sur des niveaux précis, et le socle ETF Monde reste le seul achat sans condition de marché."
   },
   "lecture": "J'ai testé 5 ans d'historique sur environ 95 actions françaises. Résultat : aucun des trois signaux techniques ne bat des entrées au hasard, et tous perdent environ 0,7 à 0,9 % par opération après 2 € de frais sur 200 €. Un signal technique seul n'est donc pas une raison d'acheter. Il aide à trouver des valeurs à étudier, pas à décider. Les frais pèsent lourd sur de petits montants : mieux vaut peu d'ordres, bien choisis. J'ai aussi testé des méthodes plus longues, revues chaque mois : momentum et actions calmes font moins bien qu'un panier égal de toutes les actions. Ce panier est flatté car il exclut les sociétés disparues, mais aucune règle simple de sélection ne le bat.",
   "positions": [
@@ -11,16 +11,16 @@
       "isin": "FR001400U5Q4",
       "symbole": "DCAM.PA",
       "action": "Garder",
-      "pourquoi": "C'est ton socle. Il gagne 1,10 % à 6,239 €, porté par Wall Street et par le recul de l'euro, et revient au-dessus de sa moyenne 20 jours de vendredi (6,21 €), juste sous sa moyenne 50 jours (6,27 €). Pour un placement de long terme, ces variations ne changent pas le plan.",
+      "pourquoi": "C'est ton socle. Il gagne 1,07 % à 6,306 €, porté par Wall Street, et repasse au-dessus de sa moyenne 50 jours (environ 6,27 €). Pour un placement de long terme, ces variations ne changent pas le plan.",
       "vendreSi": "pas de niveau de vente. Tu vends seulement si ton projet change ou si tu as besoin de cet argent.",
-      "renforcerSi": "tu as de l'épargne disponible : achats réguliers, sans chercher le meilleur moment. Avec 100 €, cela fait 16 parts à 6,239 €."
+      "renforcerSi": "tu as de l'épargne disponible : achats réguliers, sans chercher le meilleur moment. Avec 100 €, cela fait 15 parts à 6,306 €."
     },
     {
       "nom": "Amundi PEA Nasdaq-100",
       "isin": "FR001400ZGR7",
       "symbole": "PNAS.PA",
       "action": "Garder",
-      "pourquoi": "L'ETF gagne 1,11 % à 6,46 € avec le rebond des valeurs de l'IA, mais reste sous ses moyennes 20 et 50 jours de vendredi (6,51 € et 6,84 €). Les auditions de Jensen Huang mardi et jeudi touchent directement Nvidia, sa première ligne : attends-toi à de la volatilité cette semaine.",
+      "pourquoi": "L'ETF gagne 2,86 % à 6,645 € avec le rebond des valeurs de l'IA, au-dessus de sa moyenne 20 jours (environ 6,48 €) mais encore sous sa moyenne 50 jours (environ 6,82 €). Les auditions de Jensen Huang continuent mercredi et jeudi, et un taux américain à 10 ans au-dessus de 5 % pèse sur les valeurs de croissance : attends-toi à de la volatilité.",
       "vendreSi": "pas de vente de panique. Revois la taille de la ligne si tu ne supportes pas ses variations.",
       "renforcerSi": "seulement après le Monde : cette ligne pèse déjà lourd dans ton portefeuille."
     },
@@ -29,7 +29,7 @@
       "isin": "FR0013380607",
       "symbole": "CACC.PA",
       "action": "Garder",
-      "pourquoi": "Le CAC 40 a fini quasi stable (-0,07 %) pour sa première séance après la perspective négative de S&P sur la France : le marché semble avoir déjà intégré ce signal. L'ETF finit à 41,595 €, au-dessus de ses moyennes 20 et 50 jours. Pour une ligne de long terme, ce n'est pas une raison de vendre.",
+      "pourquoi": "Le CAC 40 gagne 0,83 % à 8 217,69 points et l'ETF finit à 41,94 €, au-dessus de ses moyennes 20 et 50 jours. La hausse des taux français (OAT à 10 ans vers 4,72 %) reste un risque de fond, pas une raison de vendre une ligne de long terme.",
       "vendreSi": "pas de niveau de vente, c'est un placement de fond.",
       "renforcerSi": "inutile à court terme : tu détiens déjà le Monde, plus diversifié."
     },
@@ -39,7 +39,7 @@
       "symbole": "AI.PA",
       "action": "Garder",
       "sortie": 171.03,
-      "pourquoi": "Le titre gagne 0,17 % à 192,28 €, au-dessus de ses moyennes 20 et 50 jours et loin de ton niveau de sortie. C'est ta ligne la plus stable : tu es en gain d'environ 9 €, frais d'achat et de vente compris.",
+      "pourquoi": "Le titre recule à peine (-0,12 % à 192,04 €) après la finalisation du rachat du brésilien Lumiar Healthcare. Il reste au-dessus de ses moyennes 20 et 50 jours et loin de ton niveau de sortie : c'est ta ligne la plus stable, en gain d'environ 9 €, frais d'achat et de vente compris.",
       "vendreSi": "clôture sous 171 €, sa moyenne 50 jours, ce qui casserait la tendance.",
       "renforcerSi": "pas maintenant : une part vaut environ 192 € et le mouvement est déjà fait."
     },
@@ -49,8 +49,8 @@
       "symbole": "STLAP.PA",
       "action": "Vendre",
       "sortie": 3.75,
-      "pourquoi": "Le titre chute de 4,30 % à 3,43 €, plus forte baisse du CAC 40, après que HSBC a gardé son avis « alléger » et abaissé son objectif de 3,50 € à 3 € (Zonebourse). Il reste sous sa moyenne 50 jours et sous le niveau de sortie de 3,75 €, cassé depuis le 11 novembre : le rebond de la semaine dernière est effacé en partie.",
-      "vendreSi": "c'est le cas : vends les 13 actions avec un ordre à cours limité proche du cours, puis saisis la vente dans ton journal. Vers 3,43 €, la perte totale serait d'environ 10 €, frais d'achat et de vente compris.",
+      "pourquoi": "Le titre se stabilise à 3,44 € (+0,29 %) après sa chute de lundi. Il reste sous sa moyenne 50 jours (environ 3,80 €) et sous le niveau de sortie de 3,75 €, cassé depuis le 11 novembre, et Renault a publié mardi des immatriculations en baisse en France : le secteur reste sous pression.",
+      "vendreSi": "c'est le cas : vends les 13 actions avec un ordre à cours limité proche du cours, puis saisis la vente dans ton journal. Vers 3,44 €, la perte totale serait d'environ 9,80 €, frais d'achat et de vente compris.",
       "renforcerSi": "non. Un rachat ne serait à étudier qu'après un fait nouveau et une clôture au-dessus de sa moyenne 50 jours (4,03 €)."
     },
     {
@@ -59,8 +59,8 @@
       "symbole": "STMPA.PA",
       "action": "Vendre",
       "sortie": 38.61,
-      "pourquoi": "Le titre gagne 3,45 % à 38,43 €, meilleure hausse du CAC 40, avec le rebond des semi-conducteurs. Il a touché 38,77 € en séance, au-dessus de ton niveau de sortie de 38,61 €, sans tenir en clôture, et reste sous ses moyennes 20 et 50 jours (environ 39,8 € et 42,8 €). La règle reste la même : une clôture sous le niveau, pas un passage en séance, et le rebond offre un meilleur prix de vente.",
-      "vendreSi": "c'est le cas : vends les 2 actions avec un ordre à cours limité vers 38,40 € à 38,60 €, puis saisis la vente dans ton journal. Vers 38,43 €, la perte totale serait d'environ 25,30 €, frais d'achat et de vente compris, contre 27,80 € vendredi.",
+      "pourquoi": "Le titre gagne 3,17 % à 39,65 €, meilleure hausse du CAC 40, et BNP Paribas Exane relève son objectif à 55 € (Idéal Investisseur). Il clôture au-dessus de ton niveau de sortie de 38,61 € et de sa moyenne 20 jours, mais reste sous sa moyenne 50 jours (environ 42,6 €) : la tendance de fond n'a pas changé. Le signal de vente a été donné par les clôtures sous 38,61 € ; un rebond d'une séance ne l'annule pas, il offre surtout un meilleur prix.",
+      "vendreSi": "toujours d'actualité : vends les 2 actions avec un ordre à cours limité vers 39,50 € à 39,70 €, puis saisis la vente dans ton journal. Vers 39,65 €, la perte totale serait d'environ 22,80 €, frais d'achat et de vente compris. Si tu préfères garder la ligne, une seule raison objective le justifierait : une clôture au-dessus de sa moyenne 50 jours, vers 42,6 €, pas l'objectif d'un analyste.",
       "renforcerSi": "non. Un rachat ne serait à étudier qu'après une clôture au-dessus de sa moyenne 50 jours, vers 43 €."
     }
   ],
@@ -123,8 +123,8 @@
           "14 décembre"
         ]
       ],
-      "quand": "Seulement sur un repli vers 94 € qui tient en clôture. Lundi, le titre a fini à 97,95 €, déjà environ 15 % au-dessus du 20 novembre : acheter maintenant serait courir après le mouvement.",
-      "pourquoi": "Citi l'a relevé à l'achat lundi avec un objectif de 120 € (ABC Bourse), après l'annonce du rachat d'Insmed. La tendance est nettement haussière, au-dessus des moyennes 20 et 50 jours.",
+      "quand": "Seulement sur un repli vers 94 € qui tient en clôture. Mardi, le titre a fini à 100,44 € (+2,54 %), encore plus loin de l'entrée : ce repli peut ne jamais venir, et c'est acceptable.",
+      "pourquoi": "Citi l'a relevé à l'achat avec un objectif de 120 € (ABC Bourse), et Sanofi prépare selon Bloomberg une émission obligataire d'environ 35 milliards de dollars pour financer le rachat d'Insmed (Investing.com). La tendance est nettement haussière, au-dessus des moyennes 20 et 50 jours.",
       "contre": "Plus de 4 ATR de hausse en sept séances, résistance vers 99,90 €, rachat coûteux ; valeur absente du fichier de suivi, indicateurs sur une seule source."
     },
     {
@@ -205,7 +205,7 @@
           "10 décembre"
         ]
       ],
-      "quand": "Seulement sur un repli vers 28,20 € qui tient en clôture. Vendredi, le titre a fini à 29,30 € (+1,24 %), trop haut pour un ratio gain/risque d'au moins 2 sous la résistance de 30,44 €.",
+      "quand": "Seulement sur un repli vers 28,20 € qui tient en clôture. Mardi, le titre a perdu 3,04 % à 28,39 € après des immatriculations en baisse de 5,9 % en novembre en France (Idéal Investisseur) : le repli se rapproche, mais une mauvaise nouvelle sur les ventes affaiblit aussi l'idée.",
       "pourquoi": "Catalyseur daté : les quotas européens sur les voitures hybrides importées entrent en vigueur le 1er décembre, avec un quota d'environ 191 780 véhicules pour la Chine. Le titre est au-dessus de ses moyennes 20 et 50 jours.",
       "contre": "Le titre a déjà fait environ 1,6 ATR en une séance sur une mesure connue ; l'objectif bute sur le plus haut de six mois (30,44 €) ; le Maroc, où Renault produit des Dacia, est aussi plafonné ; consensus, dirigeants et positions courtes non vérifiés."
     },
@@ -294,6 +294,16 @@
   ],
   "decouvertes": [
     {
+      "nom": "Gaztransport & Technigaz (GTT)",
+      "isin": "FR0011726835",
+      "symbole": "GTT.PA",
+      "theme": "Le fournisseur discret des méthaniers : une redevance sur chaque navire de gaz liquéfié",
+      "risque": "Élevé",
+      "pourquoi": "Tu n'as aucune valeur liée au transport du gaz. GTT ne construit pas de navires : il conçoit les cuves à membrane qui équipent la grande majorité des méthaniers et touche une redevance sur chaque commande passée aux chantiers coréens et chinois. Mardi 1er décembre, le titre a gagné 3,65 % à 196 € avec les tensions dans le détroit d'Ormuz (Yahoo Finance).",
+      "aBorder": "À étudier pour le long terme : rythme des commandes de méthaniers, part des revenus récurrents et dividende. Une part coûte près de 200 €, une seule action serait une petite ligne.",
+      "faux": "Un ralentissement des commandes de méthaniers, la concurrence d'une technologie chinoise de cuves ou une détente géopolitique feraient baisser le titre. Le lien avec Ormuz est indirect."
+    },
+    {
       "nom": "Banco Santander",
       "isin": "ES0113900J37",
       "symbole": "SAN.MC",
@@ -322,16 +332,6 @@
       "pourquoi": "Tu es exposé aux États-Unis, à l'Europe et à la France, mais presque pas à l'Inde, à la Chine ou à Taïwan. Cet ETF ajoute une vraie diversification géographique.",
       "aBorder": "Pour le long terme, par achats réguliers et en petite part du portefeuille. La baisse récente d'environ 9 % en 20 séances n'est pas en soi une raison d'acheter.",
       "faux": "La tech asiatique pèse lourd dedans : ce n'est pas une protection totale si les puces continuent de baisser. Le risque de change existe aussi."
-    },
-    {
-      "nom": "Technip Energies",
-      "isin": "NL0014559478",
-      "symbole": "TE.PA",
-      "theme": "L'ingénierie des usines de gaz naturel liquéfié et de décarbonation",
-      "risque": "Modéré",
-      "pourquoi": "Tu n'as aucune valeur liée à l'énergie. Technip Energies conçoit et construit des usines de gaz naturel liquéfié, de chimie et de captage de carbone : il est payé par contrat, donc moins dépendant du prix du baril qu'un producteur. Le titre a fini vendredi à 33,46 €, au-dessus de sa moyenne 50 jours (31,46 €) mais juste sous sa moyenne 20 jours (33,84 €), à environ 11 % de son plus haut de six mois (37,44 €, Yahoo Finance).",
-      "aBorder": "À étudier pour le long terme : carnet de commandes, dépendance à quelques grands projets et trésorerie, avant tout achat. Pas de signal aujourd'hui.",
-      "faux": "Un retard ou une annulation d'un grand projet de gaz liquéfié, ou une baisse durable des investissements énergétiques, peuvent peser lourd sur le titre."
     },
     {
       "nom": "Euronext",

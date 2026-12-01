@@ -1,6 +1,297 @@
 {
   "points": [
     {
+      "date": "2026-12-01",
+      "titre": "Paris ouvre décembre en hausse grâce à l'IA, le pétrole flambe sur le détroit d'Ormuz",
+      "resume": "Le CAC 40 gagne 0,83 % à 8 217,69 points, avec 34 hausses pour 6 baisses : les semi-conducteurs, les banques et l'énergie mènent, Renault et Airbus reculent. L'inflation de la zone euro ralentit plus que prévu à 3,7 %, mais le Brent bondit d'environ 4,8 % et le taux américain à 10 ans dépasse 5 %, ce qui entretient l'attente de hausses de taux de la Fed et de la BCE.",
+      "humeur": "hausse",
+      "indices": [
+        {
+          "nom": "CAC 40",
+          "valeur": "8 217,69 pts",
+          "variation": 0.83
+        },
+        {
+          "nom": "Euro Stoxx 50",
+          "valeur": "6 137,36 pts",
+          "variation": 0.74
+        },
+        {
+          "nom": "S&P 500 (provisoire, Wall Street ouverte)",
+          "valeur": "≈ 7 407 pts",
+          "variation": 0.85
+        },
+        {
+          "nom": "Nasdaq Composite (provisoire, Wall Street ouverte)",
+          "valeur": "≈ 24 805 pts",
+          "variation": 1.33
+        },
+        {
+          "nom": "Nikkei 225",
+          "valeur": "≈ 60 360 pts",
+          "variation": 0.48
+        },
+        {
+          "nom": "Hang Seng",
+          "valeur": "≈ 22 750 pts",
+          "variation": -0.67
+        },
+        {
+          "nom": "Brent (février)",
+          "valeur": "≈ 94,8 $",
+          "variation": 4.79
+        },
+        {
+          "nom": "Or (contrat février)",
+          "valeur": "≈ 3 637 $",
+          "variation": -0.79
+        },
+        {
+          "nom": "Euro/dollar",
+          "valeur": "≈ 1,0863 $",
+          "variation": -0.17
+        }
+      ],
+      "macro": [
+        {
+          "titre": "Zone euro : l'inflation ralentit à 3,7 %, plus que prévu",
+          "texte": "Selon la première estimation d'Eurostat, la hausse des prix sur un an revient à 3,7 % en novembre contre 4 % en octobre, mieux que les 3,9 % attendus, avec un premier recul de l'énergie. Le chiffre reste près de deux fois au-dessus de l'objectif de 2 % : les marchés attendent toujours une troisième hausse de taux de la BCE cette année, et sa décision tombe le 17 décembre (Boursorama, d'après Reuters)."
+        },
+        {
+          "titre": "Taux : le 10 ans américain au-dessus de 5 %, une hausse de la Fed attendue",
+          "texte": "Le rendement du Trésor américain à 10 ans prend environ 12 points de base à 5,05 % et l'OAT française à 10 ans monte à 4,72 % (Boursorama). L'activité manufacturière américaine reste proche de son plus haut de quatre ans et les offres d'emploi d'octobre surprennent en hausse à 7,74 millions : les marchés misent sur une hausse de 0,25 point de la Fed le 9 décembre. Des taux plus hauts pèsent d'abord sur les valeurs de croissance, donc sur ton ETF Nasdaq-100."
+        },
+        {
+          "titre": "Pétrole : le Brent bondit sur le détroit d'Ormuz",
+          "texte": "Le Brent gagne environ 4,8 % vers 94,8 dollars après des attaques dans le détroit d'Ormuz, où trois pétroliers ont heurté des mines selon la marine iranienne, et une frappe des Houthis côté saoudien (Boursorama, BFM Bourse). Ce choc profite aux pétrolières et au transport de gaz, mais il relance le risque d'inflation importée en Europe."
+        },
+        {
+          "titre": "IA : Jensen Huang devant le Congrès, les puces rebondissent",
+          "texte": "Le patron de Nvidia est auditionné cette semaine sur des ventes présumées de puces Blackwell à la Chine via une société de Singapour ; il nie toute vente interdite (BFM Bourse). Nvidia gagnait environ 3 % à la clôture européenne et les semi-conducteurs ont porté Paris. Les auditions continuent mercredi et jeudi, puis le rapport sur l'emploi américain arrive vendredi."
+        }
+      ],
+      "portefeuille": {
+        "valeur": 768.01,
+        "pv": -31.27,
+        "texte": "Ton portefeuille vaut 768,01 € pour 799,28 € investis, soit -31,27 €, en hausse de 9,02 € sur la journée grâce à STMicroelectronics (+3,17 %), à ton ETF Nasdaq-100 (+2,86 %) et à ton ETF Monde (+1,07 %). STMicroelectronics clôture à 39,65 €, au-dessus de ton niveau de sortie de 38,61 € pour la première fois depuis plusieurs séances, tandis que Stellantis reste vers 3,44 €, sous son niveau de sortie de 3,75 €."
+      },
+      "valeurs": [
+        {
+          "nom": "STMicroelectronics",
+          "texte": "Meilleure hausse du CAC 40 (+3,17 % à 39,65 €) : BNP Paribas Exane confirme son avis « surperformance » et relève son objectif à 55 € (Idéal Investisseur). Le titre repasse au-dessus de sa moyenne 20 jours, mais reste sous sa moyenne 50 jours (environ 42,6 €)."
+        },
+        {
+          "nom": "Air Liquide",
+          "texte": "Le groupe a finalisé le rachat du brésilien Lumiar Healthcare, une acquisition de son plan BEYOND dans la santé à domicile ; le titre recule à peine (-0,12 % à 192,04 €)."
+        },
+        {
+          "nom": "Stellantis",
+          "texte": "Le titre se stabilise à 3,44 € (+0,29 %) après sa chute de lundi ; Renault, autre constructeur, perd 3 % après des immatriculations en baisse de 5,9 % en novembre en France (Idéal Investisseur)."
+        }
+      ],
+      "idees": [
+        {
+          "nom": "Gaztransport & Technigaz (GTT)",
+          "isin": "FR0011726835",
+          "risque": "Élevé",
+          "prix": "≈ 196 € la part",
+          "texte": "GTT conçoit les cuves des méthaniers qui transportent le gaz naturel liquéfié, et touche une redevance sur chaque navire commandé. Les attaques dans le détroit d'Ormuz rappellent la fragilité des routes du pétrole et du gaz, et le titre a gagné 3,65 % à 196 €, son plus haut du mois (Yahoo Finance). Le principal risque : le mouvement est déjà fait, le titre bute sur sa moyenne 50 jours vers 199 €, et une détente géopolitique le ferait vite retomber."
+        },
+        {
+          "nom": "Forvia",
+          "isin": "FR0000121147",
+          "risque": "Très élevé",
+          "prix": "≈ 9 € la part",
+          "texte": "L'équipementier automobile a finalisé la cession de ses activités d'intérieurs au fonds Apollo pour 1,82 milliard d'euros de valeur d'entreprise, ce qui doit réduire sa dette nette d'environ 1,1 milliard (BFM Bourse). Le titre a gagné 3,24 % à 9,05 €, une part abordable pour un petit budget. Le principal risque : l'automobile européenne reste en crise, comme le montrent les immatriculations de Renault, et la dette reste lourde après l'opération."
+        },
+        {
+          "nom": "Sanofi",
+          "isin": "FR0000120578",
+          "risque": "Modéré",
+          "prix": "≈ 100 € la part",
+          "texte": "Le laboratoire repasse au-dessus de 100 € (+2,54 % à 100,44 €) et prépare, selon Bloomberg, une émission d'obligations d'environ 35 milliards de dollars pour refinancer le rachat de l'américain Insmed, évalué à environ 41 milliards (Investing.com). La santé offre une diversification face aux valeurs de l'IA et à l'automobile. Le principal risque : le titre a déjà gagné environ 15 % en huit séances et ce rachat très coûteux doit encore prouver sa rentabilité."
+        }
+      ],
+      "concept": {
+        "terme": "La désinflation",
+        "texte": "La désinflation désigne un ralentissement de l'inflation : les prix continuent de monter, mais moins vite qu'avant. C'est ce qui s'est passé en novembre dans la zone euro, où la hausse des prix sur un an est revenue à 3,7 % contre 4 % en octobre selon la première estimation d'Eurostat. Il ne faut pas la confondre avec la déflation, qui est une baisse générale et durable des prix, souvent associée à une économie en difficulté. Une désinflation reste une inflation positive : à 3,7 %, les prix montent encore près de deux fois plus vite que l'objectif de 2 % de la BCE. Pour les marchés, une désinflation plus rapide que prévu réduit la pression sur les banques centrales, mais elle ne suffit pas à elle seule à arrêter des hausses de taux si l'inflation reste loin de la cible.",
+        "references": [
+          {
+            "titre": "Banque de France : inflation et déflation (ABC de l'économie)",
+            "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/inflation-et-deflation"
+          },
+          {
+            "titre": "Vie publique : qu'entend-on par désinflation ? ⚠️",
+            "url": "https://www.vie-publique.fr/fiches/270063-quentend-par-desinflation"
+          }
+        ]
+      },
+      "courtTerme": {
+        "contexte": "Le marché est plus porteur que lundi (CAC 40 +0,83 %, 34 hausses sur 40), mais le cadre reste instable pour quelques jours de position : le Brent a bondi de près de 5 % sur un risque géopolitique qui peut se retourner, le taux américain à 10 ans dépasse 5 % et la semaine concentre les auditions de Jensen Huang puis l'emploi américain vendredi, avant la Fed du 9 décembre. Aucune idée ne passe les critères Favorable ni Spéculatif ce soir : les catalyseurs du jour ont déjà fait monter les titres, et entrer maintenant reviendrait à courir après le mouvement. Le journal compte 3 idées closes, toutes Spéculatif et perdantes, et aucune ouverte : l'échantillon est trop petit (moins de 10) pour juger la méthode, mais il justifie de rester exigeant. Le fichier de cours automatique est resté figé à lundi soir : cours de clôture tirés de Yahoo Finance via Firecrawl et recoupés par la presse pour les principaux, ATR et moyennes de la veille. Sur tes lignes, STMicroelectronics clôture au-dessus de ton niveau de sortie (39,65 € contre 38,61 €) et Stellantis reste dessous (3,44 € contre 3,75 €) : voir le plan d'action.",
+        "retro": "Bilan à 5 jours (avis du 24 novembre) : Rémy Cointreau (Attendre, 51,40 €) a bondi sur ses résultats du 25 novembre au-dessus de l'entrée prévue de 52,50 € et finit à 58,30 €, un gain d'environ 11 % manqué par prudence. Air France-KLM (Attendre, entrée 14,00 € sur repli) a touché l'entrée le 27 novembre sans toucher l'invalidation (13,30 €) ni l'objectif (15,60 €) : à 14,10 €, le résultat serait d'environ -0,3 % net de frais. Sanofi (Éviter, 93,58 €) finit à 100,44 €, soit +7,3 % : l'avis Éviter s'est trompé. Bilan à 10 jours (avis du 17 novembre) : TotalEnergies (Attendre, entrée 80,90 € sur repli) a touché l'entrée le 18 novembre puis l'invalidation de 78,80 € le 25 novembre, soit environ -3,6 % net : l'attente n'a pas protégé. Alstom (Attendre au-dessus de 10,80 €) n'a jamais déclenché l'entrée et valait 8,86 € au radar du 27 novembre : l'avis a évité une perte d'environ 11 %. Au total, la prudence a autant fait rater de gains qu'elle a évité de pertes.",
+        "opportunites": [
+          {
+            "nom": "Sanofi",
+            "isin": "FR0000120578",
+            "compte": "PEA",
+            "avis": "Attendre",
+            "horizon": "2 à 10 jours",
+            "catalyseur": "Financement du rachat d'Insmed (émission obligataire d'environ 35 milliards de dollars évoquée le 1er décembre) et objectif de 120 € de Citi du 30 novembre",
+            "cours": "100,44 €",
+            "entree": "96,00 €, seulement sur un repli qui tient en clôture",
+            "invalidation": "93,00 €",
+            "objectif": "103,00 €",
+            "ratio": "2,3",
+            "frais": "4 actions pour environ 384 € ; perte maximale environ 14 € et gain visé environ 26 €, nets de 2 € de frais",
+            "these": "Sanofi est un grand laboratoire pharmaceutique français, connu pour son anticorps Dupixent. Le rachat d'Insmed, évalué à environ 41 milliards de dollars, et son financement par une grosse émission obligataire évoquée par Bloomberg le 1er décembre (Investing.com) attirent les acheteurs, après le relèvement de Citi à l'achat avec un objectif de 120 € le 30 novembre. Le titre repasse au-dessus de 100 € (+2,54 %), nettement au-dessus de ses moyennes 20 et 50 jours (environ 87,6 € et 78,8 € au radar du 27 novembre). Mais il a gagné environ 15 % en huit séances, soit plus de 4 ATR (environ 2,86 €) : la règle interdit d'acheter un titre monté de plus de 2 ATR depuis le catalyseur. Le plan attend donc un repli vers 96 €, qui risque de ne pas venir. Ce qui contredit l'idée : un rachat très cher, une dette qui gonfle, et des indicateurs vérifiés sur une seule source ; Sanofi vient d'être ajoutée au fichier de suivi.",
+            "risque": "L'entrée sur repli peut ne jamais être atteinte, et un repli plus profond signalerait que le marché doute du rachat d'Insmed."
+          },
+          {
+            "nom": "TotalEnergies",
+            "isin": "FR0000120271",
+            "compte": "PEA",
+            "avis": "Attendre",
+            "horizon": "2 à 8 jours",
+            "catalyseur": "Bond du Brent d'environ 4,8 % le 1er décembre après des attaques dans le détroit d'Ormuz",
+            "cours": "80,47 €",
+            "entree": "81,90 €, seulement après une clôture au-dessus de 81,80 €",
+            "invalidation": "80,40 €",
+            "objectif": "85,00 €",
+            "ratio": "2,1",
+            "frais": "4 actions pour environ 328 € ; perte maximale environ 8 € et gain visé environ 10,40 €, nets de 2 € de frais",
+            "these": "TotalEnergies produit et raffine du pétrole et du gaz, et vend de l'électricité. Le Brent a bondi d'environ 4,8 % vers 94,8 dollars le 1er décembre après des attaques contre des pétroliers dans le détroit d'Ormuz (Boursorama) : un baril plus cher augmente directement ses profits. Le titre gagne 1,68 % à 80,47 € et repasse au-dessus de ses moyennes 20 et 50 jours (environ 79,7 €), avec un ATR d'environ 1,27 €. Le volume reste faible, environ 0,77 fois la moyenne de 20 jours : la hausse n'est pas encore confirmée par les acheteurs. L'entrée attend donc une clôture au-dessus de 81,80 €, zone qui a bloqué le titre mi-novembre. Ce qui contredit l'idée : un risque géopolitique peut retomber aussi vite qu'il monte, et la même configuration le 17 novembre a fini par toucher l'invalidation.",
+            "risque": "Une détente dans le Golfe ferait retomber le Brent et le titre en une séance."
+          },
+          {
+            "nom": "Gaztransport & Technigaz (GTT)",
+            "isin": "FR0011726835",
+            "compte": "PEA",
+            "avis": "Attendre",
+            "horizon": "2 à 8 jours",
+            "catalyseur": "Tensions sur le détroit d'Ormuz le 1er décembre, qui renforcent l'intérêt pour le transport de gaz naturel liquéfié",
+            "cours": "196,00 €",
+            "entree": "191,00 €, seulement sur un repli qui tient en clôture",
+            "invalidation": "186,50 €",
+            "objectif": "201,00 €",
+            "ratio": "2,2",
+            "frais": "2 actions pour environ 382 € ; perte maximale environ 11 € et gain visé environ 18 €, nets de 2 € de frais",
+            "these": "GTT conçoit les cuves des méthaniers et touche une redevance sur chaque navire commandé dans le monde. Les attaques dans le détroit d'Ormuz rappellent la valeur des routes maritimes du gaz, et le titre a gagné 3,65 % à 196 €, son plus haut du mois, avec un volume proche de sa moyenne (Yahoo Finance). Ce mouvement d'environ 7 € représente déjà environ 2 ATR (environ 3,3 € au radar) : acheter maintenant serait courir après la hausse. Le titre bute en plus sur sa moyenne 50 jours, vers 199 €, qui sert de résistance : un repli vers 191 € offrirait un meilleur ratio. Ce qui contredit l'idée : le lien avec Ormuz est indirect, aucune commande nouvelle n'a été annoncée aujourd'hui, et le titre vient d'être ajouté au fichier de suivi, donc ses indicateurs ne sont recoupés que par une source.",
+            "risque": "Une détente géopolitique ou une absence de commandes ramènerait vite le titre vers 185 €."
+          }
+        ]
+      },
+      "lecon": {
+        "titre": "Gestion du risque : l'ATR, mesurer l'amplitude normale d'un cours",
+        "niveau": "Intermédiaire",
+        "texte": "L'ATR (Average True Range, ou étendue moyenne réelle) mesure de combien un cours bouge en moyenne en une séance, en euros. On le calcule le plus souvent sur 14 séances : chaque jour, on retient le plus grand écart entre le plus haut, le plus bas et la clôture de la veille, puis on en fait la moyenne. L'ATR ne dit rien de la direction, il mesure seulement l'agitation du titre. Il sert d'abord à placer son niveau de sortie : un stop placé à moins de 1 ATR de l'entrée risque d'être touché par le simple bruit d'une séance ordinaire, sans que l'idée soit fausse. Il sert ensuite à comparer des valeurs entre elles : rapporté au cours, il indique quel pourcentage de variation est normal pour chaque titre. Enfin, il aide à choisir la taille de la position : plus l'ATR est grand, plus le stop doit être loin, et moins tu peux acheter de parts pour une même perte maximale. C'est pour cela que la méthode du site exige une invalidation à au moins 1 ATR de l'entrée.",
+        "exemple": "Lundi soir, l'ATR de STMicroelectronics était d'environ 2,34 € pour un cours de 38,43 €, soit environ 6 % : une séance à +3 % comme mardi est donc banale pour ce titre. Celui d'Air Liquide était d'environ 2,37 € pour 192 €, soit à peine 1,2 %. Avec une perte maximale de 23 € hors frais et un stop à 1,5 ATR, tu pourrais acheter 23 / (1,5 × 2,34) ≈ 6 actions STMicroelectronics, mais 23 / (1,5 × 2,37) ≈ 6 actions Air Liquide coûteraient plus de 1 100 € : la règle des 400 € maximum te limiterait alors à 2 actions.",
+        "references": [
+          {
+            "titre": "ABC Bourse : l'Average True Range, une mesure de la volatilité",
+            "url": "https://www.abcbourse.com/apprendre/11_average_true_range.html"
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Une action vaut 50 € et son ATR sur 14 séances est de 2 €. Que peux-tu en déduire ?",
+          "choix": [
+            "Le titre va probablement monter de 2 € demain",
+            "Le titre bouge en moyenne d'environ 2 €, soit 4 %, par séance",
+            "Le titre a perdu 2 € sur les 14 dernières séances",
+            "Un stop placé 1 € sous l'entrée est bien protégé"
+          ],
+          "bonne": 1,
+          "explication": "L'ATR mesure l'amplitude moyenne d'une séance, pas sa direction. Un stop à 1 €, soit la moitié de l'ATR, serait facilement touché par le bruit normal du cours."
+        },
+        {
+          "question": "L'inflation passe de 4 % à 3,7 % sur un an. Comment appelle-t-on ce mouvement ?",
+          "choix": [
+            "Une déflation : les prix baissent",
+            "Une stagflation : les prix montent sans croissance",
+            "Une désinflation : les prix montent encore, mais moins vite",
+            "Une récession : l'activité recule"
+          ],
+          "bonne": 2,
+          "explication": "Les prix continuent de monter de 3,7 % par an. La déflation supposerait une baisse générale des prix, ce qui n'est pas le cas."
+        },
+        {
+          "question": "Révision : tu as acheté une action 50 € et elle vaut 40 €. Selon la leçon sur le biais d'ancrage, quelle question faut-il se poser ?",
+          "choix": [
+            "Quand retrouvera-t-elle mes 50 € ?",
+            "Achèterais-je ce titre aujourd'hui à 40 €, au vu des informations actuelles ?",
+            "Faut-il racheter pour baisser mon prix moyen ?",
+            "Combien ai-je perdu en pourcentage ?"
+          ],
+          "bonne": 1,
+          "explication": "Le prix d'achat n'intéresse pas le marché. La bonne décision se prend sur les perspectives actuelles du titre, pas sur le souvenir de ce qu'on l'a payé."
+        }
+      ],
+      "rendezvous": [
+        {
+          "date": "2026-12-02",
+          "titre": "Nvidia : suite des auditions de Jensen Huang au Congrès américain"
+        },
+        {
+          "date": "2026-12-03",
+          "titre": "Nvidia : audition publique de Jensen Huang par la commission bancaire du Sénat"
+        },
+        {
+          "date": "2026-12-04",
+          "titre": "États-Unis : rapport sur l'emploi de novembre (14h30)"
+        },
+        {
+          "date": "2026-12-09",
+          "titre": "Fed : décision sur les taux (20h00, heure de Paris), une hausse de 0,25 point est attendue"
+        },
+        {
+          "date": "2026-12-10",
+          "titre": "États-Unis : inflation de novembre (CPI, 14h30)"
+        },
+        {
+          "date": "2026-12-12",
+          "titre": "Engie : date butoir de l'accord sur le nucléaire belge"
+        }
+      ],
+      "sources": [
+        {
+          "titre": "Boursorama : l'Europe clôt dans le vert, les rendements obligataires se tendent (1er décembre 2026)",
+          "url": "https://www.boursorama.com/bourse/actualites/l-europe-clot-dans-le-vert-les-rendements-obligataires-se-tendent-1ece9e86782f44886d873af1f07a33a0"
+        },
+        {
+          "titre": "BFM Bourse : le CAC 40 termine en hausse pendant l'audition de Jensen Huang (1er décembre 2026)",
+          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-alors-que-jensen-huang-passe-sous-les-fourches-caudines-du-congres-americain-le-cac-40-termine-en-hausse-1174757.html"
+        },
+        {
+          "titre": "Idéal Investisseur : le CAC 40 commence décembre à 8 217 points (1er décembre 2026)",
+          "url": "https://www.ideal-investisseur.fr/bourse-cryptos/le-cac-40-commence-decembre-en-force-a-8-217-points-porte-par-la-vague-ia-et-les-puces-34135.html"
+        },
+        {
+          "titre": "Eurostat : inflation de la zone euro en novembre 2026, estimation rapide",
+          "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+        },
+        {
+          "titre": "Investing.com : Sanofi envisage une émission obligataire pour refinancer le rachat d'Insmed (1er décembre 2026)",
+          "url": "https://www.investing.com/news/stock-market-news/sanofi-weighs-35-billion-bond-sale-to-refinance-insmed-buyout-loan--bloomberg-5059311"
+        },
+        {
+          "titre": "NordFX : point des marchés asiatiques du 1er décembre 2026",
+          "url": "https://nordfx.com/market-news/market-pulse-december-01-2026"
+        },
+        {
+          "titre": "Yahoo Finance : historique des cours (clôtures du 1er décembre 2026)",
+          "url": "https://finance.yahoo.com/quote/STMPA.PA/history/"
+        }
+      ],
+      "idee": {
+        "nom": "Gaztransport & Technigaz (GTT)",
+        "isin": "FR0011726835",
+        "risque": "Élevé",
+        "prix": "≈ 196 € la part",
+        "texte": "GTT conçoit les cuves des méthaniers qui transportent le gaz naturel liquéfié, et touche une redevance sur chaque navire commandé. Les attaques dans le détroit d'Ormuz rappellent la fragilité des routes du pétrole et du gaz, et le titre a gagné 3,65 % à 196 €, son plus haut du mois (Yahoo Finance). Le principal risque : le mouvement est déjà fait, le titre bute sur sa moyenne 50 jours vers 199 €, et une détente géopolitique le ferait vite retomber."
+      }
+    },
+    {
       "date": "2026-11-30",
       "titre": "Paris finit à l'équilibre : les puces portent STMicroelectronics, HSBC fait chuter Stellantis",
       "resume": "Le CAC 40 termine quasi stable à 8 150,11 points (-0,07 %), avec 25 baisses pour 15 hausses : les semi-conducteurs et l'électrification montent, le luxe et l'automobile reculent. Christine Lagarde voit une croissance 2026 meilleure que prévu dans la zone euro et l'inflation allemande ralentit à 2,7 %, tandis que Wall Street prolonge le rebond des valeurs de l'IA avant les auditions de Jensen Huang au Congrès.",
@@ -8620,154 +8911,6 @@
         {
           "titre": "TheStreet : Stock Market Today 2 novembre 2026",
           "url": "https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-nov-02-2026"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-01",
-      "titre": "Dimanche sans cotation : les marchés abordent une semaine décisive entre élections américaines et inflation européenne",
-      "resume": "Ce dimanche, les marchés sont fermés et le point reprend la clôture de vendredi, marquée par la chute des semi-conducteurs. Les repères de la semaine sont les élections américaines de mi-mandat le 3 novembre, l'inflation de la zone euro le 4 et l'emploi américain le 6.",
-      "humeur": "stable",
-      "indices": [
-        {
-          "nom": "CAC 40",
-          "valeur": "7 969 pts (clôture de vendredi)",
-          "variation": -0.01
-        },
-        {
-          "nom": "Euro Stoxx 50",
-          "valeur": "cours non confirmé",
-          "variation": 0.0
-        },
-        {
-          "nom": "S&P 500",
-          "valeur": "valeur non confirmée (variation de vendredi en séance)",
-          "variation": -2.08
-        },
-        {
-          "nom": "Nasdaq",
-          "valeur": "valeur non confirmée (variation de vendredi en séance)",
-          "variation": -3.37
-        },
-        {
-          "nom": "Brent",
-          "valeur": "≈ 113,6 $ (vendredi)",
-          "variation": 2.51
-        },
-        {
-          "nom": "Or",
-          "valeur": "≈ 3 900 $ (sources divergentes)",
-          "variation": -3.0
-        },
-        {
-          "nom": "Euro/dollar",
-          "valeur": "≈ 1,115",
-          "variation": 0.0
-        }
-      ],
-      "macro": [
-        {
-          "titre": "Technologie et IA",
-          "texte": "Les résultats d'Intel et d'Amazon ont relancé les doutes sur la rentabilité des dépenses dans l'IA. Les semi-conducteurs européens, dont STMicroelectronics, en ont fait les frais vendredi."
-        },
-        {
-          "titre": "Pétrole et géopolitique",
-          "texte": "Le Brent reste très élevé, autour de 113 $, avec les tensions entre les États-Unis et l'Iran. Les élections américaines de mi-mandat du 3 novembre peuvent ajouter de la volatilité."
-        },
-        {
-          "titre": "Inflation",
-          "texte": "L'inflation de la zone euro était de 3,8 % en septembre, tirée par l'énergie. L'estimation rapide d'octobre, attendue le 4 novembre, sera le prochain repère."
-        },
-        {
-          "titre": "Banques centrales",
-          "texte": "La BCE a laissé son taux de dépôt à 2,50 % jeudi et la Fed garde sa fourchette de 3,75 à 4,00 %. Le marché surveille toujours le risque d'une nouvelle hausse des taux."
-        }
-      ],
-      "portefeuille": {
-        "valeur": 372.52,
-        "pv": -26.68,
-        "texte": "Aucune cotation ce week-end : ton portefeuille reste à la valeur de vendredi, soit une moins-value de 26,68 € sur 399,20 € investis. Elle vient surtout de STMicroelectronics (41,88 € contre 50,31 € à ton achat)."
-      },
-      "valeurs": [
-        {
-          "nom": "STMicroelectronics",
-          "texte": "Le titre a fini la semaine à 41,88 € après une baisse de 5,3 % vendredi, entraîné par la chute des semi-conducteurs."
-        },
-        {
-          "nom": "Exosens",
-          "texte": "Suivie pour le thème défense : ventes du 3e trimestre en hausse de 23,5 % mais action en recul d'environ 6,5 % le 27 octobre."
-        }
-      ],
-      "idees": [
-        {
-          "nom": "Lumibird",
-          "isin": "FR0000038242",
-          "risque": "Élevé",
-          "prix": "≈ 25 à 26 € la part (cours de septembre, à vérifier)",
-          "texte": "Lumibird fabrique des lasers et des capteurs photoniques pour la défense, l'industrie et les lidars. Son chiffre d'affaires atteint 168,8 M€ sur neuf mois (+8,8 %), et la vente de sa division médicale à IPG Photonics doit permettre de redistribuer une partie importante du produit aux actionnaires. Le principal risque est que l'opération n'aboutisse pas comme prévu, et le titre est une petite valeur peu liquide, donc très volatile."
-        },
-        {
-          "nom": "Dassault Aviation",
-          "isin": "FR0014004L86",
-          "risque": "Élevé",
-          "prix": "≈ 300 € la part (ordre de grandeur, cours exact à vérifier)",
-          "texte": "Dassault Aviation construit le Rafale et les Falcon, avec un objectif de 8,5 Md€ de chiffre d'affaires en 2026 et un carnet de commandes très rempli. Le thème de la défense reste porteur avec les tensions géopolitiques. Le risque principal est la dépendance aux commandes d'État et aux contrats à l'export, ainsi qu'une part chère pour un petit budget."
-        },
-        {
-          "nom": "Aixtron",
-          "isin": "DE000A0WMPJ6",
-          "risque": "Très élevé",
-          "prix": "≈ 32 € la part (cours du 16 octobre, à vérifier)",
-          "texte": "Aixtron fabrique des équipements pour produire des puces de puissance et des composants optiques utiles à l'IA et aux centres de données. L'action a perdu plus de la moitié de son sommet de juin (62,68 €), ce qui la met sur le radar après la chute du secteur. Le principal risque est un nouveau repli si les investissements dans l'IA ralentissent : le titre est extrêmement volatil."
-        }
-      ],
-      "idee": {
-        "nom": "Lumibird",
-        "isin": "FR0000038242",
-        "risque": "Élevé",
-        "prix": "≈ 25 à 26 € la part (cours de septembre, à vérifier)",
-        "texte": "Lumibird fabrique des lasers et des capteurs photoniques pour la défense, l'industrie et les lidars. Son chiffre d'affaires atteint 168,8 M€ sur neuf mois (+8,8 %), et la vente de sa division médicale à IPG Photonics doit permettre de redistribuer une partie importante du produit aux actionnaires. Le principal risque est que l'opération n'aboutisse pas comme prévu, et le titre est une petite valeur peu liquide, donc très volatile."
-      },
-      "concept": {
-        "terme": "La volatilité",
-        "texte": "La volatilité mesure l'ampleur des variations du prix d'un actif sur une période donnée. Plus elle est élevée, plus le cours monte et descend fortement et rapidement, comme les semi-conducteurs cette semaine. Elle n'est ni bonne ni mauvaise en soi : c'est une mesure du risque, car un actif très volatil peut fortement baisser à court terme. Pour un investisseur long terme, la diversification et un horizon de plusieurs années aident à mieux la supporter. Cette notion est présentée à titre éducatif et ne constitue pas un conseil.",
-        "references": [
-          {
-            "titre": "Investopedia : Volatility ⚠️",
-            "url": "https://www.investopedia.com/terms/v/volatility.asp"
-          }
-        ]
-      },
-      "rendezvous": [
-        {
-          "date": "2026-11-03",
-          "titre": "États-Unis : élections de mi-mandat"
-        },
-        {
-          "date": "2026-11-04",
-          "titre": "Zone euro : estimation rapide de l'inflation d'octobre"
-        },
-        {
-          "date": "2026-11-06",
-          "titre": "États-Unis : rapport sur l'emploi d'octobre (date habituelle, à confirmer)"
-        },
-        {
-          "date": "2026-11-10",
-          "titre": "Infineon : résultats du 4e trimestre (à confirmer)"
-        }
-      ],
-      "sources": [
-        {
-          "titre": "Idéal Investisseur : Lumibird",
-          "url": "https://www.ideal-investisseur.fr/actions-b/lumibird-chiffre-daffaires-de-la-photonique-en-hausse-de-135-sur-neuf-mois/27924.html"
-        },
-        {
-          "titre": "Tradingsat : Dassault Aviation",
-          "url": "https://www.tradingsat.com/dassault-aviation-FR0014004L86/actualites/dassault-aviation-dassault-aviation-surpasse-les-attentes-et-prend-de-l-altitude-1167273.html"
-        },
-        {
-          "titre": "Admiral Markets : Aixtron",
-          "url": "https://admiralmarkets.com/education/articles/shares/aixtron-stock-q3-2026-orders"
         }
       ]
     }

@@ -598,3 +598,15 @@ Une recommandation d'analyste est l'avis publié par un analyste financier, souv
 - [Investopedia : Price Target ⚠️](https://www.investopedia.com/terms/p/pricetarget.asp)
 
 ⚠️ Lien non vérifiable au moment de la rédaction
+
+## Q: Qu'est-ce que la désinflation ?
+
+_2026-12-01 21:08 CET_
+
+La désinflation désigne un ralentissement de l'inflation : les prix continuent de monter, mais moins vite qu'avant. C'est ce qui s'est passé en novembre dans la zone euro, où la hausse des prix sur un an est revenue à 3,7 % contre 4 % en octobre selon la première estimation d'Eurostat. Il ne faut pas la confondre avec la déflation, qui est une baisse générale et durable des prix, souvent associée à une économie en difficulté. Une désinflation reste une inflation positive : à 3,7 %, les prix montent encore près de deux fois plus vite que l'objectif de 2 % de la BCE. Pour les marchés, une désinflation plus rapide que prévu réduit la pression sur les banques centrales, mais elle ne suffit pas à elle seule à arrêter des hausses de taux si l'inflation reste loin de la cible.
+
+**Références**
+- [Banque de France : inflation et déflation (ABC de l'économie)](https://www.banque-france.fr/fr/publications-et-statistiques/publications/inflation-et-deflation)
+- [Vie publique : qu'entend-on par désinflation ? ⚠️](https://www.vie-publique.fr/fiches/270063-quentend-par-desinflation)
+
+⚠️ Lien non vérifiable au moment de la rédaction

@@ -31,7 +31,9 @@
     "RCO.PA",
     "AF.PA",
     "BVI.PA",
-    "MT.AS"
+    "MT.AS",
+    "SAN.PA",
+    "GTT.PA"
   ],
   "indices": [
     "^FCHI",
