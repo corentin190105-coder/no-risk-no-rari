@@ -47,6 +47,22 @@
       "statut": "invalidée",
       "dateCloture": "2026-11-20",
       "perfPct": -7.3
+    },
+    {
+      "id": "gle-2026-12-02",
+      "date": "2026-12-02",
+      "nom": "Société Générale",
+      "isin": "FR0000130809",
+      "compte": "PEA",
+      "avis": "Spéculatif",
+      "horizon": "2 à 9 jours",
+      "entree": 67.7,
+      "invalidation": 65.9,
+      "objectif": 71.5,
+      "echeance": "2026-12-15",
+      "statut": "ouverte",
+      "dateCloture": null,
+      "perfPct": null
     }
   ]
 }

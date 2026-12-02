@@ -1,6 +1,337 @@
 {
   "points": [
     {
+      "date": "2026-12-02",
+      "titre": "Paris s'envole de 1,7 % avec Airbus, Société Générale annonce un rachat d'actions de 1,25 milliard",
+      "resume": "Le CAC 40 gagne 1,72 % à 8 359,09 points, sa meilleure séance depuis le 4 novembre, porté par Airbus (+6,4 %) après des livraisons de novembre meilleures que prévu, par les banques et par la défense. Wall Street est plus hésitante : le Dow Jones monte mais le Nasdaq recule avec Nvidia, alors que le taux américain à 10 ans reste au-dessus de 5 % avant l'emploi de vendredi et la Fed du 9 décembre.",
+      "humeur": "hausse",
+      "indices": [
+        {
+          "nom": "CAC 40",
+          "valeur": "8 359,09 pts",
+          "variation": 1.72
+        },
+        {
+          "nom": "Euro Stoxx 50",
+          "valeur": "6 210,59 pts",
+          "variation": 1.19
+        },
+        {
+          "nom": "S&P 500 (provisoire, Wall Street ouverte)",
+          "valeur": "≈ 7 419 pts",
+          "variation": 0.2
+        },
+        {
+          "nom": "Nasdaq Composite (provisoire, Wall Street ouverte)",
+          "valeur": "≈ 24 774 pts",
+          "variation": -0.11
+        },
+        {
+          "nom": "Nikkei 225",
+          "valeur": "60 632,73 pts",
+          "variation": 0.46
+        },
+        {
+          "nom": "Hang Seng",
+          "valeur": "22 663,35 pts",
+          "variation": -0.6
+        },
+        {
+          "nom": "Brent (clôture européenne)",
+          "valeur": "≈ 95,5 $",
+          "variation": 0.96
+        },
+        {
+          "nom": "Or (provisoire)",
+          "valeur": "≈ 3 673 $",
+          "variation": 1.26
+        },
+        {
+          "nom": "Euro/dollar",
+          "valeur": "≈ 1,0845 $",
+          "variation": -0.13
+        }
+      ],
+      "macro": [
+        {
+          "titre": "Fed : l'emploi privé ne change pas la donne",
+          "texte": "L'enquête ADP montre 76 000 créations d'emplois privés en novembre, à peine sous les 80 000 attendus, avec un mois d'octobre révisé en baisse. Le taux américain à 10 ans reste vers 5,06 % et une hausse de 0,25 point de la Fed le 9 décembre reste le scénario central, certains investisseurs évoquant même 0,5 point. Le rapport officiel sur l'emploi de vendredi sera décisif."
+        },
+        {
+          "titre": "Pétrole : le détroit d'Ormuz entretient la tension",
+          "texte": "Les Gardiens de la révolution iraniens ont signalé deux nouveaux pétroliers touchés par des mines près d'Ormuz, et le Brent gagne environ 1 % vers 95,5 dollars à la clôture européenne. Ce pétrole cher soutient les pétrolières mais pèse sur l'inflation et sur les compagnies aériennes."
+        },
+        {
+          "titre": "Europe : taux en reflux, BCE le 17 décembre",
+          "texte": "Au lendemain d'une inflation de la zone euro retombée à 3,7 %, le rendement de l'OAT française à 10 ans recule, ce qui soutient les banques et la Bourse de Paris. L'euro glisse vers 1,0845 dollar, son plus bas depuis fin mars 2025. La BCE décidera de ses taux le 17 décembre, après avoir laissé entendre qu'une nouvelle hausse restait probable."
+        },
+        {
+          "titre": "Disparition de Warren Buffett",
+          "texte": "L'investisseur américain, fondateur de Berkshire Hathaway, est mort à 96 ans selon l'annonce de Berkshire relayée par CBS News. Entre 1964 et 2025, son groupe a fait en moyenne environ 19,7 % par an, contre 10,5 % pour le S&P 500 (MoneyVox). Greg Abel dirige Berkshire depuis le 1er janvier 2026, ce qui limite l'incertitude sur la succession."
+        }
+      ],
+      "portefeuille": {
+        "valeur": 771.89,
+        "pv": -27.39,
+        "texte": "Ton portefeuille vaut 771,89 € pour 799,28 € investis, soit -27,39 €, en hausse de 3,88 € sur la journée grâce à ton ETF CAC 40 (+1,79 %) et à Air Liquide (+0,67 %), malgré le recul de STMicroelectronics (-1,44 %). STMicroelectronics clôture à 39,08 €, à seulement 0,47 € de ton niveau de sortie de 38,61 €, et Stellantis reste sous le sien à 3,41 €."
+      },
+      "valeurs": [
+        {
+          "nom": "STMicroelectronics",
+          "texte": "Le titre recule de 1,44 % à 39,08 €, après un plus bas de 38,77 € en séance, alors que Nvidia perd environ 3 % à Wall Street sur les exportations de puces vers la Chine (Zonebourse, Motley Fool)."
+        },
+        {
+          "nom": "Stellantis",
+          "texte": "Le titre limite sa baisse à 0,87 % à 3,41 € après avoir perdu jusqu'à 3,7 % en séance (Zonebourse) ; il reste sous sa moyenne 50 jours, vers 3,77 €."
+        },
+        {
+          "nom": "Core CAC 40",
+          "texte": "Ton ETF gagne 1,79 % à 42,69 €, dans le sillage d'un CAC 40 en hausse de 1,72 %, sa plus forte progression depuis le 4 novembre (ABC Bourse)."
+        },
+        {
+          "nom": "Thales",
+          "texte": "Le titre gagne 3,33 % à 246,60 €, le secteur de la défense étant animé par les négociations de Safran pour racheter Theon International (Zonebourse, MoneyVox)."
+        }
+      ],
+      "idees": [
+        {
+          "nom": "Société Générale",
+          "isin": "FR0000130809",
+          "risque": "Élevé",
+          "prix": "≈ 68 € la part",
+          "texte": "La banque a annoncé ce soir, après la clôture, un rachat exceptionnel de 1,25 milliard d'euros de ses actions, destinées à être annulées, qui peut commencer dès le 4 décembre (communiqué de la banque). Le titre avait déjà gagné 3,36 % à 68,07 € en franchissant une résistance vers 67,61 €, et les analystes visent en médiane 82,75 € (Idéal Investisseur). Le principal risque : la moyenne 200 jours vers 70,67 € peut freiner la hausse, et une Fed plus dure le 9 décembre pèserait sur tout le marché."
+        },
+        {
+          "nom": "Exosens",
+          "isin": "FR001400Q9V2",
+          "risque": "Très élevé",
+          "prix": "≈ 65 € la part",
+          "texte": "Ce spécialiste français de la vision nocturne et de la photonique a bondi de 16 % à 64,60 €, après des négociations de Safran pour racheter Theon International, son client et actionnaire à environ 9,8 % (Investing.com). Bernstein voit Exosens comme une cible logique ensuite, ce qui illustre la consolidation de la défense européenne. Le principal risque : aucune offre n'existe sur Exosens, et le cours retomberait si Safran s'arrête à Theon."
+        },
+        {
+          "nom": "Air France-KLM",
+          "isin": "FR001400J770",
+          "risque": "Élevé",
+          "prix": "≈ 14,60 € la part",
+          "texte": "La compagnie gagne 3,9 % à 14,65 €, au-dessus de ses moyennes 20 et 50 jours, dans une séance où l'aéronautique mène la hausse avec des livraisons d'Airbus meilleures que prévu (Yahoo Finance, ABC Bourse). C'est une part abordable pour un petit budget, et le transport aérien profite d'une demande de voyages premium solide. Le principal risque : un Brent vers 95 dollars renchérit le carburant, son premier coût, et une nouvelle flambée liée à Ormuz pèserait vite sur le titre."
+        }
+      ],
+      "concept": {
+        "terme": "Le ratio CET1",
+        "texte": "Le ratio CET1 (Common Equity Tier 1, ou fonds propres de base de catégorie 1) mesure la solidité d'une banque : il rapporte ses fonds propres les plus durs, surtout le capital des actionnaires et les bénéfices mis en réserve, à ses actifs pondérés selon leur risque. Ce capital n'a pas à être remboursé, il sert donc à absorber les pertes en cas de coup dur. Les règles de Bâle III imposent un minimum, et les superviseurs comme la BCE exigent en pratique davantage, si bien que les banques gardent une marge au-dessus. Quand une banque a plus de capital que nécessaire, elle peut en rendre une partie aux actionnaires, par dividende ou rachat d'actions, ce qui fait baisser son ratio. C'est ce qu'a annoncé Société Générale ce soir : un rachat de 1,25 milliard d'euros qui doit réduire son ratio CET1 d'environ 0,30 point.",
+        "references": [
+          {
+            "titre": "Banque de France : l'accord de Bâle III",
+            "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/laccord-de-bale-iii"
+          },
+          {
+            "titre": "BSIF (Canada) : les fonds propres de catégorie 1 sous forme d'actions ordinaires (CET1)",
+            "url": "https://www.osfi-bsif.gc.ca/index%2ephp/fr/propos-du-bsif/centre-connaissances-du-bsif/fonds-propres-categorie-1-sous-forme-dactions-ordinaires"
+          }
+        ]
+      },
+      "courtTerme": {
+        "contexte": "Le marché est porteur ce soir : le CAC 40 signe sa plus forte hausse depuis le 4 novembre (+1,72 %), avec les banques, l'aéronautique et la défense, et une OAT en reflux. Mais le cadre reste piégeux pour quelques jours de position : le taux américain à 10 ans reste au-dessus de 5 %, le Nasdaq recule avec Nvidia, et l'emploi américain de vendredi précède une Fed du 9 décembre où une hausse des taux est attendue. Aucune idée ne passe les critères Favorable ; Société Générale reçoit un avis Spéculatif, seulement sur repli, grâce à un vrai catalyseur daté annoncé après la clôture. Le journal compte 3 idées closes, toutes Spéculatif et perdantes : l'échantillon est trop petit (moins de 10) pour juger la méthode, mais il impose de ne jamais courir après un cours. Le fichier de cours automatique était resté figé à 5h19 : il a été relancé ce soir et donne les clôtures du jour. Sur tes lignes : STMicroelectronics clôture à 39,08 €, à seulement 0,47 € de ton niveau de sortie de 38,61 € après un plus bas de 38,77 € en séance, et Stellantis reste sous 3,75 € à 3,41 € : voir le plan d'action.",
+        "retro": "Bilan à 5 jours (avis du 25 novembre) : Renault (Attendre, entrée après une clôture au-dessus de 28,00 €) a déclenché l'entrée fin novembre, sans toucher l'objectif de 30,00 € ni l'invalidation de 27,00 € d'après les clôtures relevées ; à 27,81 € ce soir, le résultat serait d'environ -1,7 % net de frais. Air France-KLM (Attendre, condition d'un Brent sous 90 dollars) n'a jamais déclenché et finit à 14,65 € contre 14,27 €, soit un gain d'environ 2,6 % manqué. Rémy Cointreau (Éviter, 58,15 €) finit à 58,85 € : l'avis n'a rien coûté. Bilan définitif à 10 jours (avis du 18 novembre) : Soitec a déclenché l'entrée de 106 € après sa clôture du 19 novembre, puis a touché l'invalidation de 97,50 € dès le 20, soit environ -9 % net. TotalEnergies a déclenché l'entrée de 81,90 € puis touché l'invalidation de 79,20 € le 25 novembre, environ -4,3 % net. Airbus n'a, d'après les clôtures relevées, rempli sa condition (clôture au-dessus de 199,50 €) que ce soir : l'idée n'a pas été déclenchée dans le délai. Les entrées sur cassure ont encore mal fonctionné : deux déclenchements, deux pertes.",
+        "opportunites": [
+          {
+            "nom": "Société Générale",
+            "isin": "FR0000130809",
+            "compte": "PEA",
+            "avis": "Spéculatif",
+            "horizon": "2 à 9 jours",
+            "catalyseur": "Rachat d'actions exceptionnel de 1,25 milliard d'euros annoncé le 2 décembre après la clôture, qui peut démarrer dès le 4 décembre",
+            "cours": "68,07 €",
+            "entree": "67,70 €, seulement sur un repli en séance (68,46 € après la clôture)",
+            "invalidation": "65,90 €",
+            "objectif": "71,50 €",
+            "ratio": "2,1",
+            "frais": "5 actions pour environ 338,50 € ; perte maximale environ 11 € et gain visé environ 17 €, nets de 2 € de frais",
+            "these": "Société Générale est la troisième grande banque française, présente dans la banque de détail, la banque d'investissement et la location de véhicules. Ce soir à 18h18, après la clôture, elle a annoncé un rachat exceptionnel de 1,25 milliard d'euros de ses propres actions, destinées à être annulées, qui peut démarrer dès le 4 décembre (communiqué de la banque) : un acheteur régulier arrive sur le marché, et chaque action restante représente une part plus grande des bénéfices. Selon mon calcul, ce montant pèse environ 2 % de la valeur boursière, ce qui est important pour un rachat. La banque affichait un RoTE de 12,3 % sur neuf mois, se paie environ 8,2 fois ses bénéfices de l'année, et l'objectif médian des analystes est de 82,75 € (Idéal Investisseur), soit nettement au-dessus du cours. Le titre a gagné 3,36 % à 68,07 € avec environ 1,6 fois son volume moyen, il a franchi sa résistance de 67,61 € et se tient au-dessus de ses moyennes 20 jours (65,06 €) et 50 jours (64,67 €), selon data/cours.json. L'entrée est placée sur un repli vers l'ancienne résistance, l'invalidation à environ 1 ATR plus bas, et l'objectif juste au-dessus de la moyenne 200 jours (70,67 €). Ce qui contredit l'idée : la hausse du jour a eu lieu avant l'annonce et le titre a déjà repris environ 11 % en un mois, la moyenne 200 jours peut freiner la hausse, l'agence Moody's a une perspective négative sur la banque, et la Fed du 9 décembre peut secouer tout le marché. Critère manquant pour un avis Favorable : je n'ai pu vérifier ni les achats des dirigeants ni les positions courtes publiées par l'AMF, faute d'accès aux sources ce soir. J'estime la probabilité d'échec à environ 55 %, et l'entrée peut ne jamais être atteinte si le titre ouvre en hausse demain.",
+            "risque": "Si le titre ouvre en forte hausse demain, ne cours pas après : l'idée n'existe qu'à 67,70 €. Une clôture sous 65,90 € l'annule."
+          },
+          {
+            "nom": "TotalEnergies",
+            "isin": "FR0000120271",
+            "compte": "PEA",
+            "avis": "Attendre",
+            "horizon": "2 à 8 jours",
+            "catalyseur": "Nouvelles mines contre des pétroliers dans le détroit d'Ormuz signalées le 1er décembre, Brent vers 95,5 dollars",
+            "cours": "82,25 €",
+            "entree": "81,20 €, seulement sur un repli qui tient en clôture",
+            "invalidation": "79,80 €",
+            "objectif": "84,40 €",
+            "ratio": "2,3",
+            "frais": "4 actions pour environ 325 € ; perte maximale environ 7,60 € et gain visé environ 10,80 €, nets de 2 € de frais",
+            "these": "TotalEnergies produit et raffine du pétrole et du gaz et vend de l'électricité. Le titre a enfin clôturé au-dessus de 81,80 €, à 82,25 € (+2,21 %), le seuil fixé depuis le 18 novembre, porté par un Brent vers 95,5 dollars après de nouvelles mines contre des pétroliers près d'Ormuz (Zonebourse, FinScans). Il repasse au-dessus de ses moyennes 20 jours (79,59 €) et 50 jours (79,84 €), mais avec un volume un peu inférieur à la moyenne (environ 0,8 fois). Le problème est le chemin déjà parcouru : environ 3,10 € depuis la clôture du 30 novembre, soit plus de 2 ATR, et la méthode interdit d'acheter après un tel mouvement. Un repli vers 81,20 € offrirait un point d'entrée avec une invalidation à un peu plus de 1 ATR. Ce qui contredit l'idée : un geste de détente à Ormuz ferait vite retomber le pétrole, et le dernier plan sur ce titre a fini sous son invalidation le 25 novembre.",
+            "risque": "Le pétrole réagit à des nouvelles géopolitiques imprévisibles, dans les deux sens. L'entrée sur repli peut ne jamais être atteinte."
+          },
+          {
+            "nom": "Exosens",
+            "isin": "FR001400Q9V2",
+            "compte": "PEA",
+            "avis": "Éviter",
+            "horizon": "2 à 10 jours",
+            "catalyseur": "Négociations de Safran pour racheter Theon International, client et actionnaire d'Exosens, le 2 décembre",
+            "cours": "64,60 €",
+            "entree": "aucune",
+            "invalidation": "sans objet",
+            "objectif": "sans objet",
+            "ratio": "sans objet",
+            "frais": "aucun achat",
+            "these": "Exosens fabrique des tubes intensificateurs d'image pour la vision nocturne et des détecteurs. Le titre a bondi de 16,08 % à 64,60 € avec environ 5 fois son volume habituel (radar du soir), après des informations sur des négociations avancées de Safran pour racheter Theon International à 47 € par action (MoneyVox). Theon détient environ 9,8 % d'Exosens et pesait 38 % de son chiffre d'affaires en 2025, et Bernstein juge Exosens « cible logique pour la suite » (Investing.com). Mais aucune offre sur Exosens n'existe : le cours intègre déjà une partie de ce scénario, la valeur n'est pas suivie dans data/cours.json (pas d'ATR fiable), et le mouvement dépasse largement 2 ATR. C'est une spéculation sur une rumeur, pas un catalyseur daté.",
+            "risque": "Si Safran se contente de Theon, l'espoir d'une offre peut retomber aussi vite qu'il est monté."
+          },
+          {
+            "nom": "Airbus",
+            "isin": "NL0000235190",
+            "compte": "PEA",
+            "avis": "Éviter",
+            "horizon": "2 à 10 jours",
+            "catalyseur": "Environ 90 avions livrés en novembre et objectif de Bank of America relevé à 290 € le 2 décembre",
+            "cours": "202,60 €",
+            "entree": "aucune",
+            "invalidation": "sans objet",
+            "objectif": "sans objet",
+            "ratio": "sans objet",
+            "frais": "aucun achat",
+            "these": "Airbus a bondi de 6,4 % à 202,60 €, en tête du CAC 40, avec des livraisons de novembre meilleures que prévu et un objectif de Bank of America relevé de 263 à 290 € (ABC Bourse, MoneyVox). La nouvelle est réelle, mais deux critères échouent : une part coûte plus de 200 €, et le titre a déjà monté de plus de 2 ATR en une séance. Pour atteindre environ 870 livraisons sur l'année, il faudrait un record de 159 avions en décembre, et Citi reste prudent.",
+            "risque": "Un mois de décembre en dessous du record nécessaire ferait douter de l'objectif annuel."
+          }
+        ]
+      },
+      "lecon": {
+        "titre": "Lire un compte de résultat : la rentabilité des capitaux propres (ROE)",
+        "niveau": "Intermédiaire",
+        "texte": "La rentabilité des capitaux propres, ou ROE (Return on Equity), rapporte le bénéfice net d'une entreprise à ses capitaux propres, c'est-à-dire l'argent apporté et laissé par les actionnaires. Elle répond à une question simple : combien l'entreprise gagne-t-elle chaque année avec 100 € de capital des actionnaires ? Un ROE de 12 % signifie environ 12 € de bénéfice pour 100 € de capitaux propres. Ce ratio se compare d'abord au sein d'un même secteur : une banque, une industrie lourde et un éditeur de logiciels n'ont pas du tout les mêmes besoins en capital. Il faut aussi regarder d'où vient le chiffre : un ROE élevé peut venir d'une forte dette, qui réduit les capitaux propres et augmente le risque, ou d'un bénéfice exceptionnel qui ne se répétera pas. Pour les banques, on utilise souvent la variante RoTE, calculée sur les capitaux propres tangibles, sans les écarts d'acquisition. Enfin, un ROE élevé ne fait pas une bonne affaire à lui seul : il faut le mettre en regard du prix payé, par exemple avec le PER ou le ratio cours sur actif net.",
+        "exemple": "Sur ses neuf premiers mois 2026, Société Générale affichait un RoTE de 12,3 % (Idéal Investisseur, 2 décembre). Concrètement, pour 100 € de capitaux propres tangibles, la banque a dégagé l'équivalent d'environ 12,30 € de bénéfice sur un an. Si la banque rachète 1,25 milliard d'euros de ses actions et les annule, ses capitaux propres baissent alors que le bénéfice reste le même : à bénéfice égal, son RoTE monte un peu, ce qui fait partie de l'intérêt d'un rachat pour les actionnaires.",
+        "references": [
+          {
+            "titre": "Insee : rentabilité financière nette (équivalent du ROE)",
+            "url": "https://www.insee.fr/fr/metadonnees/definition/c2058"
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Une entreprise réalise 6 millions d'euros de bénéfice net avec 50 millions d'euros de capitaux propres. Quel est son ROE ?",
+          "choix": [
+            "6 %",
+            "8,3 %",
+            "12 %",
+            "50 %"
+          ],
+          "bonne": 2,
+          "explication": "ROE = bénéfice net / capitaux propres = 6 / 50 = 12 %. Il faut ensuite le comparer aux entreprises du même secteur et vérifier qu'il ne vient pas d'une dette excessive."
+        },
+        {
+          "question": "Pourquoi un rachat d'actions fait-il baisser le ratio CET1 d'une banque ?",
+          "choix": [
+            "Parce que la banque utilise une partie de ses fonds propres pour racheter ses titres",
+            "Parce que ses actifs pondérés par le risque augmentent",
+            "Parce que la BCE relève automatiquement le minimum exigé",
+            "Parce que le cours de l'action baisse après l'annonce"
+          ],
+          "bonne": 0,
+          "explication": "Le rachat rend du capital aux actionnaires : les fonds propres CET1 diminuent alors que les actifs risqués ne changent pas, donc le ratio baisse, d'environ 0,30 point pour Société Générale."
+        },
+        {
+          "question": "Révision (biais d'ancrage) : tu as acheté une action 50 € et elle vaut 40 €. Quel raisonnement évite le biais d'ancrage ?",
+          "choix": [
+            "Attendre qu'elle revienne à 50 € avant de décider",
+            "Racheter pour faire baisser ton prix de revient moyen",
+            "Vendre uniquement si elle passe sous 30 €",
+            "Te demander si tu l'achèterais aujourd'hui à 40 € avec les informations actuelles"
+          ],
+          "bonne": 3,
+          "explication": "Ton prix d'achat n'a aucune influence sur l'avenir du cours. La seule question utile est de savoir si le titre mérite ta place aujourd'hui, à son prix actuel."
+        }
+      ],
+      "rendezvous": [
+        {
+          "date": "2026-12-03",
+          "titre": "Nvidia : audition publique de Jensen Huang par la commission bancaire du Sénat américain"
+        },
+        {
+          "date": "2026-12-03",
+          "titre": "États-Unis : inscriptions au chômage (14h30) et ISM des services (16h00) ; Salesforce publie après la clôture"
+        },
+        {
+          "date": "2026-12-04",
+          "titre": "États-Unis : rapport sur l'emploi de novembre (14h30) ; début possible du rachat d'actions de Société Générale"
+        },
+        {
+          "date": "2026-12-09",
+          "titre": "Fed : décision sur les taux (20h00 heure de Paris), une hausse de 0,25 point est attendue"
+        },
+        {
+          "date": "2026-12-10",
+          "titre": "États-Unis : inflation de novembre (CPI, 14h30)"
+        },
+        {
+          "date": "2026-12-12",
+          "titre": "Engie : date butoir de l'accord sur le nucléaire belge"
+        },
+        {
+          "date": "2026-12-17",
+          "titre": "BCE : décision sur les taux"
+        }
+      ],
+      "sources": [
+        {
+          "titre": "ABC Bourse : la Bourse de Paris finit en nette hausse, Airbus se distingue",
+          "url": "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-finit-en-nette-hausse-l-avionneur-airbus-s-est-disti_707022"
+        },
+        {
+          "titre": "Zonebourse : l'Europe prolonge son rebond, le CAC 40 en tête",
+          "url": "https://www.zonebourse.com/actualite-bourse/l-europe-prolonge-son-rebond-le-cac-40-en-tete-ce7851dcde8aff25"
+        },
+        {
+          "titre": "MoneyVox : le Journal de la bourse du 2 décembre 2026",
+          "url": "https://www.moneyvox.fr/bourse/actualites/111537/le-cac-40-rebondit-deces-de-warren-buffett-le-journal-de-la-bourse-du-mercredi-2-decembre-2026"
+        },
+        {
+          "titre": "Motley Fool : Dow Jones en hausse, Nasdaq en baisse (2 décembre)",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/"
+        },
+        {
+          "titre": "FinScans : le Brent vers 96 dollars après de nouvelles mines à Ormuz",
+          "url": "https://finscans.com/news/2026/12/02/brent-crude-hits-96-as-iran-reports-new-tanker-mine-strikes"
+        },
+        {
+          "titre": "Société Générale : rachat d'actions exceptionnel de 1,25 milliard d'euros (communiqué)",
+          "url": "https://www.globenewswire.com/news-release/2026/12/02/3414241/0/fr/soci%C3%A9t%C3%A9-g%C3%A9n%C3%A9rale-rachat-d-actions-exceptionnel-de-1-25-milliard-d-euros.html"
+        },
+        {
+          "titre": "Idéal Investisseur : Société Générale franchit sa résistance des 67,61 €",
+          "url": "https://www.ideal-investisseur.fr/actions-b/laction-societe-generale-franchit-sa-resistance-des-6761-et-grimpe-de-25/30755.html"
+        },
+        {
+          "titre": "Investing.com : Exosens bondit après les discussions entre Safran et Theon",
+          "url": "https://fr.investing.com/news/stock-market-news/les-actions-dexosens-bondissent-de-11-suite-aux-discussions-entre-safran-et-theon-93CH-3719707"
+        },
+        {
+          "titre": "Exosens : l'action (ISIN, éligibilité PEA)",
+          "url": "https://www.exosens.com/investors/exosens-share"
+        },
+        {
+          "titre": "CBS News : Warren Buffett est mort à 96 ans",
+          "url": "https://www.cbsnews.com/news/warren-buffett-berkshire-hathaway-dies-age-96/"
+        },
+        {
+          "titre": "Cours de clôture : data/cours.json (Yahoo Finance, source non officielle)",
+          "url": "https://corentin190105-coder.github.io/no-risk-no-rari/data/cours.json"
+        }
+      ],
+      "idee": {
+        "nom": "Société Générale",
+        "isin": "FR0000130809",
+        "risque": "Élevé",
+        "prix": "≈ 68 € la part",
+        "texte": "La banque a annoncé ce soir, après la clôture, un rachat exceptionnel de 1,25 milliard d'euros de ses actions, destinées à être annulées, qui peut commencer dès le 4 décembre (communiqué de la banque). Le titre avait déjà gagné 3,36 % à 68,07 € en franchissant une résistance vers 67,61 €, et les analystes visent en médiane 82,75 € (Idéal Investisseur). Le principal risque : la moyenne 200 jours vers 70,67 € peut freiner la hausse, et une Fed plus dure le 9 décembre pèserait sur tout le marché."
+      }
+    },
+    {
       "date": "2026-12-01",
       "titre": "Paris ouvre décembre en hausse grâce à l'IA, le pétrole flambe sur le détroit d'Ormuz",
       "resume": "Le CAC 40 gagne 0,83 % à 8 217,69 points, avec 34 hausses pour 6 baisses : les semi-conducteurs, les banques et l'énergie mènent, Renault et Airbus reculent. L'inflation de la zone euro ralentit plus que prévu à 3,7 %, mais le Brent bondit d'environ 4,8 % et le taux américain à 10 ans dépasse 5 %, ce qui entretient l'attente de hausses de taux de la Fed et de la BCE.",
@@ -8761,156 +9092,6 @@
         {
           "titre": "Boursorama : Paris limite la casse avant les midterms",
           "url": "https://www.boursorama.com/bourse/actualites/paris-limite-la-casse-l-europe-sous-tension-avant-les-midterms-7b851e682f7fe44183d587d9b14bdb7b"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "titre": "Le CAC 40 repasse 8 000 points grâce au recul du pétrole, malgré l'effondrement d'Alstom",
-      "resume": "Les bourses européennes rebondissent nettement lundi, portées par la baisse du pétrole et les espoirs de négociations entre Washington et Téhéran. Le CAC 40 gagne 0,98 % à 8 047,69 points, avec Safran en tête, tandis qu'Alstom plonge d'environ 26 % après un avertissement sur ses résultats. À New York, les indices progressent en séance avant les élections de mi-mandat et les résultats d'Apple.",
-      "humeur": "hausse",
-      "indices": [
-        {
-          "nom": "CAC 40",
-          "valeur": "8 047,69 pts",
-          "variation": 0.98
-        },
-        {
-          "nom": "Euro Stoxx 50",
-          "valeur": "6 176,55 pts",
-          "variation": 0.74
-        },
-        {
-          "nom": "S&P 500 (en séance)",
-          "valeur": "≈ 7 617 pts",
-          "variation": 0.48
-        },
-        {
-          "nom": "Nasdaq (en séance)",
-          "valeur": "≈ 25 590 pts",
-          "variation": 0.6
-        },
-        {
-          "nom": "Brent (en séance)",
-          "valeur": "≈ 108 $",
-          "variation": -4.49
-        }
-      ],
-      "macro": [
-        {
-          "titre": "Pétrole en forte baisse",
-          "texte": "Le Brent recule d'environ 4,5 % mais reste au-dessus de 100 dollars le baril, soit environ 75 % de plus qu'en début d'année. Des discussions à Doha entre négociateurs iraniens et médiateurs qataris alimentent l'espoir d'un accord."
-        },
-        {
-          "titre": "Géopolitique et élections américaines",
-          "texte": "Le conflit entre Washington et Téhéran reste le principal facteur de volatilité. Les élections de mi-mandat du 3 novembre ajoutent de l'incertitude, après trois semaines de baisse consécutives du S&P 500."
-        },
-        {
-          "titre": "Inflation et BCE",
-          "texte": "L'inflation de la zone euro était de 3,8 % en septembre, tirée par l'énergie. L'estimation rapide d'octobre, attendue le 4 novembre, dira si la baisse récente du pétrole commence à se voir."
-        },
-        {
-          "titre": "Fed et emploi américain",
-          "texte": "Le rapport sur l'emploi d'octobre, attendu vendredi 6 novembre, pèsera sur les anticipations de taux de la Fed. La tech américaine sort d'un mois d'octobre difficile, avec environ -5 % pour le Nasdaq."
-        }
-      ],
-      "portefeuille": {
-        "valeur": 372.52,
-        "pv": -26.68,
-        "texte": "Faute de cours de clôture fiable ce soir, les prix de tes trois lignes restent ceux des dernières clôtures connues. La valeur de 372,52 € est donc indicative ; le rebond des marchés européens devrait plutôt aider STMicroelectronics et tes ETF."
-      },
-      "valeurs": [
-        {
-          "nom": "Alstom",
-          "texte": "Chute d'environ 26 % à 11,68 € après la révision à la baisse des objectifs de rentabilité 2026-2027 et un plan de désendettement de 2 milliards d'euros."
-        },
-        {
-          "nom": "Safran",
-          "texte": "Meilleure hausse du CAC 40 avec environ +4,5 % dans un marché porté par la baisse du pétrole."
-        },
-        {
-          "nom": "Euronext",
-          "texte": "Recul d'environ 3,5 % après l'annonce d'une nouvelle direction générale."
-        }
-      ],
-      "idees": [
-        {
-          "nom": "Alstom",
-          "isin": "FR0010220475",
-          "risque": "Très élevé",
-          "prix": "≈ 11,7 € la part",
-          "texte": "Le constructeur ferroviaire a chuté d'environ 26 % après avoir abaissé ses objectifs de rentabilité 2026-2027 à cause de problèmes de production en Allemagne et annoncé un plan de désendettement de 2 milliards d'euros. Le titre cote à son plus bas niveau depuis mars 2024 et la part reste abordable pour un petit budget. Le carnet de commandes ferroviaire reste solide, mais le principal risque est un nouveau dérapage : une trésorerie négative d'environ 1,5 milliard d'euros est attendue et la confiance du marché peut mettre du temps à revenir. À étudier comme un pari de rebond très risqué, pas comme une valeur sûre."
-        },
-        {
-          "nom": "Safran",
-          "isin": "FR0000073272",
-          "risque": "Modéré",
-          "prix": "≈ 350 € la part (cours à vérifier)",
-          "texte": "L'équipementier aéronautique et de défense a mené le CAC 40 lundi avec environ +4,5 %, dans un marché soutenu par la baisse du pétrole, bon signe pour le trafic aérien et les compagnies clientes. Son activité de moteurs d'avions et de pièces de rechange offre des revenus récurrents sur de longues années. Le principal risque est une valorisation déjà élevée et une forte dépendance au cycle du transport aérien. Avec une part autour de 350 €, elle est peu adaptée à un très petit budget sans fraction d'action."
-        },
-        {
-          "nom": "Eutelsat",
-          "isin": "FR0010221234",
-          "risque": "Très élevé",
-          "prix": "≈ 2 € la part (dernier cours connu en août)",
-          "texte": "L'opérateur de satellites, soutenu par l'État français, profite du thème de la souveraineté spatiale et des contrats de défense européens, comme celui de 350 millions d'euros avec la France. La part est très abordable, ce qui permet de tester l'idée avec une petite somme. Le risque principal est financier : l'entreprise est endettée, ses perspectives 2026-2027 ont déçu en août et le titre est très volatil. Le prix indiqué est ancien, à revérifier avant toute décision."
-        }
-      ],
-      "idee": {
-        "nom": "Alstom",
-        "isin": "FR0010220475",
-        "risque": "Très élevé",
-        "prix": "≈ 11,7 € la part",
-        "texte": "Le constructeur ferroviaire a chuté d'environ 26 % après avoir abaissé ses objectifs de rentabilité 2026-2027 à cause de problèmes de production en Allemagne et annoncé un plan de désendettement de 2 milliards d'euros. Le titre cote à son plus bas niveau depuis mars 2024 et la part reste abordable pour un petit budget. Le carnet de commandes ferroviaire reste solide, mais le principal risque est un nouveau dérapage : une trésorerie négative d'environ 1,5 milliard d'euros est attendue et la confiance du marché peut mettre du temps à revenir. À étudier comme un pari de rebond très risqué, pas comme une valeur sûre."
-      },
-      "concept": {
-        "terme": "L'avertissement sur résultats (profit warning)",
-        "texte": "Un avertissement sur résultats est une annonce par laquelle une entreprise cotée prévient que ses résultats seront inférieurs à ce qu'elle avait promis ou que le marché attendait. Comme les cours reflètent les attentes futures, la réaction peut être brutale : Alstom a perdu environ 26 % en une séance après avoir revu ses objectifs de rentabilité. La réglementation oblige les sociétés cotées à informer le public dès que possible de toute information précise susceptible d'influencer le cours. Pour un investisseur, c'est un rappel que le risque propre à une action individuelle peut être important, ce que la diversification (par exemple via un ETF large) permet de réduire. Cette notion est présentée à titre éducatif et ne constitue pas un conseil.",
-        "references": [
-          {
-            "titre": "AMF : bonnes pratiques en matière d'information privilégiée",
-            "url": "https://www.amf-france.org/fr/actualites-publications/actualites/bonnes-pratiques-en-matiere-dinformation-privilegiee"
-          },
-          {
-            "titre": "Investopedia : Profit Warning ⚠️",
-            "url": "https://www.investopedia.com/terms/p/profitwarning.asp"
-          }
-        ]
-      },
-      "rendezvous": [
-        {
-          "date": "2026-11-03",
-          "titre": "États-Unis : élections de mi-mandat"
-        },
-        {
-          "date": "2026-11-04",
-          "titre": "Zone euro : estimation rapide de l'inflation d'octobre"
-        },
-        {
-          "date": "2026-11-06",
-          "titre": "États-Unis : rapport sur l'emploi d'octobre (date habituelle)"
-        },
-        {
-          "date": "2026-11-10",
-          "titre": "Infineon : résultats du 4e trimestre (à confirmer)"
-        },
-        {
-          "date": "2026-11-18",
-          "titre": "Soitec : résultats du 1er semestre (à confirmer)"
-        }
-      ],
-      "sources": [
-        {
-          "titre": "Boursorama : L'Europe termine sur un net rebond",
-          "url": "https://boursorama.com/bourse/actualites/l-europe-termine-sur-un-net-rebond-les-espoirs-au-moyen-orient-et-la-chute-du-petrole-se-renforcent-38aa46c21faa0ef3ce46ce2fb9000618"
-        },
-        {
-          "titre": "Moneyvox : les infos Bourse du 2 novembre 2026",
-          "url": "https://www.moneyvox.fr/bourse/actualites/111085/alstom-s-effondre-resultats-spectaculaires-pour-anthropic-les-infos-bourse-du-lundi-2-novembre-2026"
-        },
-        {
-          "titre": "TheStreet : Stock Market Today 2 novembre 2026",
-          "url": "https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-nov-02-2026"
         }
       ]
     }

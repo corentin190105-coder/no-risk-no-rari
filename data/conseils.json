@@ -1,8 +1,8 @@
 {
-  "maj": "2026-12-01T21:09:00+01:00",
+  "maj": "2026-12-02T21:15:00+01:00",
   "verdict": {
-    "titre": "STMicroelectronics repasse au-dessus de ton niveau de sortie, Stellantis reste dessous : vendre Stellantis reste la priorité",
-    "texte": "Ton portefeuille vaut 768,01 €, soit -31,27 €, en hausse de 9,02 € sur la journée. STMicroelectronics clôture à 39,65 € (+3,17 %), au-dessus de ton niveau de sortie de 38,61 € : le rebond te donne un meilleur prix de vente, mais le plan ne change pas, car le titre reste sous sa moyenne 50 jours (environ 42,6 €). Stellantis reste à 3,44 €, sous 3,75 € : la vente reste à faire. Aucun achat court terme n'est prêt ; Sanofi, TotalEnergies et GTT sont à surveiller sur des niveaux précis, et le socle ETF Monde reste le seul achat sans condition de marché."
+    "titre": "STMicroelectronics revient à 0,47 € de ton niveau de sortie, Stellantis reste dessous : vendre ces deux lignes reste la priorité",
+    "texte": "Ton portefeuille vaut 771,89 €, soit -27,39 €, en hausse de 3,88 € sur la journée grâce à ton ETF CAC 40 et à Air Liquide. STMicroelectronics finit à 39,08 € (-1,44 %), après un plus bas de 38,77 € : le rebond de mardi s'efface déjà et le titre reste sous sa moyenne 50 jours. Stellantis reste à 3,41 €, sous 3,75 €. Côté achats, Société Générale devient une idée Spéculatif, seulement sur repli vers 67,70 €, après l'annonce d'un rachat d'actions ; TotalEnergies a franchi son seuil mais a trop monté pour être acheté maintenant. Le socle ETF Monde reste le seul achat sans condition de marché."
   },
   "lecture": "J'ai testé 5 ans d'historique sur environ 95 actions françaises. Résultat : aucun des trois signaux techniques ne bat des entrées au hasard, et tous perdent environ 0,7 à 0,9 % par opération après 2 € de frais sur 200 €. Un signal technique seul n'est donc pas une raison d'acheter. Il aide à trouver des valeurs à étudier, pas à décider. Les frais pèsent lourd sur de petits montants : mieux vaut peu d'ordres, bien choisis. J'ai aussi testé des méthodes plus longues, revues chaque mois : momentum et actions calmes font moins bien qu'un panier égal de toutes les actions. Ce panier est flatté car il exclut les sociétés disparues, mais aucune règle simple de sélection ne le bat.",
   "positions": [
@@ -11,16 +11,16 @@
       "isin": "FR001400U5Q4",
       "symbole": "DCAM.PA",
       "action": "Garder",
-      "pourquoi": "C'est ton socle. Il gagne 1,07 % à 6,306 €, porté par Wall Street, et repasse au-dessus de sa moyenne 50 jours (environ 6,27 €). Pour un placement de long terme, ces variations ne changent pas le plan.",
+      "pourquoi": "C'est ton socle. Il gagne 0,41 % à 6,332 €, au-dessus de ses moyennes 20 jours (environ 6,20 €) et 50 jours (environ 6,28 €). Pour un placement de long terme, ces variations ne changent pas le plan.",
       "vendreSi": "pas de niveau de vente. Tu vends seulement si ton projet change ou si tu as besoin de cet argent.",
-      "renforcerSi": "tu as de l'épargne disponible : achats réguliers, sans chercher le meilleur moment. Avec 100 €, cela fait 15 parts à 6,306 €."
+      "renforcerSi": "tu as de l'épargne disponible : achats réguliers, sans chercher le meilleur moment. Avec 100 €, cela fait 15 parts à 6,332 €."
     },
     {
       "nom": "Amundi PEA Nasdaq-100",
       "isin": "FR001400ZGR7",
       "symbole": "PNAS.PA",
       "action": "Garder",
-      "pourquoi": "L'ETF gagne 2,86 % à 6,645 € avec le rebond des valeurs de l'IA, au-dessus de sa moyenne 20 jours (environ 6,48 €) mais encore sous sa moyenne 50 jours (environ 6,82 €). Les auditions de Jensen Huang continuent mercredi et jeudi, et un taux américain à 10 ans au-dessus de 5 % pèse sur les valeurs de croissance : attends-toi à de la volatilité.",
+      "pourquoi": "L'ETF gagne 0,38 % à 6,67 €, au-dessus de sa moyenne 20 jours (environ 6,47 €) mais sous sa moyenne 50 jours (environ 6,81 €). Nvidia recule d'environ 3 % à Wall Street sur les exportations de puces vers la Chine, et un taux américain à 10 ans au-dessus de 5 % pèse sur les valeurs de croissance : attends-toi à de la volatilité jusqu'à la Fed du 9 décembre.",
       "vendreSi": "pas de vente de panique. Revois la taille de la ligne si tu ne supportes pas ses variations.",
       "renforcerSi": "seulement après le Monde : cette ligne pèse déjà lourd dans ton portefeuille."
     },
@@ -29,7 +29,7 @@
       "isin": "FR0013380607",
       "symbole": "CACC.PA",
       "action": "Garder",
-      "pourquoi": "Le CAC 40 gagne 0,83 % à 8 217,69 points et l'ETF finit à 41,94 €, au-dessus de ses moyennes 20 et 50 jours. La hausse des taux français (OAT à 10 ans vers 4,72 %) reste un risque de fond, pas une raison de vendre une ligne de long terme.",
+      "pourquoi": "Le CAC 40 gagne 1,72 % à 8 359,09 points, sa plus forte hausse depuis le 4 novembre, et l'ETF finit à 42,69 € (+1,79 %), au-dessus de ses moyennes 20 et 50 jours. Le reflux du taux français à 10 ans aide les banques et l'indice.",
       "vendreSi": "pas de niveau de vente, c'est un placement de fond.",
       "renforcerSi": "inutile à court terme : tu détiens déjà le Monde, plus diversifié."
     },
@@ -39,9 +39,9 @@
       "symbole": "AI.PA",
       "action": "Garder",
       "sortie": 171.03,
-      "pourquoi": "Le titre recule à peine (-0,12 % à 192,04 €) après la finalisation du rachat du brésilien Lumiar Healthcare. Il reste au-dessus de ses moyennes 20 et 50 jours et loin de ton niveau de sortie : c'est ta ligne la plus stable, en gain d'environ 9 €, frais d'achat et de vente compris.",
+      "pourquoi": "Le titre gagne 0,67 % à 193,32 €, au-dessus de ses moyennes 20 et 50 jours et loin de ton niveau de sortie : c'est ta ligne la plus stable, en gain d'environ 10 €, frais d'achat et de vente compris.",
       "vendreSi": "clôture sous 171 €, sa moyenne 50 jours, ce qui casserait la tendance.",
-      "renforcerSi": "pas maintenant : une part vaut environ 192 € et le mouvement est déjà fait."
+      "renforcerSi": "pas maintenant : une part vaut environ 193 € et le mouvement est déjà fait."
     },
     {
       "nom": "Stellantis",
@@ -49,8 +49,8 @@
       "symbole": "STLAP.PA",
       "action": "Vendre",
       "sortie": 3.75,
-      "pourquoi": "Le titre se stabilise à 3,44 € (+0,29 %) après sa chute de lundi. Il reste sous sa moyenne 50 jours (environ 3,80 €) et sous le niveau de sortie de 3,75 €, cassé depuis le 11 novembre, et Renault a publié mardi des immatriculations en baisse en France : le secteur reste sous pression.",
-      "vendreSi": "c'est le cas : vends les 13 actions avec un ordre à cours limité proche du cours, puis saisis la vente dans ton journal. Vers 3,44 €, la perte totale serait d'environ 9,80 €, frais d'achat et de vente compris.",
+      "pourquoi": "Le titre limite sa baisse à 3,41 € (-0,87 %) après avoir perdu jusqu'à 3,7 % en séance. Il reste sous sa moyenne 50 jours (environ 3,77 €) et sous le niveau de sortie de 3,75 €, cassé depuis le 11 novembre : la tendance ne s'est pas retournée.",
+      "vendreSi": "c'est le cas : vends les 13 actions avec un ordre à cours limité proche du cours, puis saisis la vente dans ton journal. Vers 3,41 €, la perte totale serait d'environ 10,20 €, frais d'achat et de vente compris.",
       "renforcerSi": "non. Un rachat ne serait à étudier qu'après un fait nouveau et une clôture au-dessus de sa moyenne 50 jours (4,03 €)."
     },
     {
@@ -59,8 +59,8 @@
       "symbole": "STMPA.PA",
       "action": "Vendre",
       "sortie": 38.61,
-      "pourquoi": "Le titre gagne 3,17 % à 39,65 €, meilleure hausse du CAC 40, et BNP Paribas Exane relève son objectif à 55 € (Idéal Investisseur). Il clôture au-dessus de ton niveau de sortie de 38,61 € et de sa moyenne 20 jours, mais reste sous sa moyenne 50 jours (environ 42,6 €) : la tendance de fond n'a pas changé. Le signal de vente a été donné par les clôtures sous 38,61 € ; un rebond d'une séance ne l'annule pas, il offre surtout un meilleur prix.",
-      "vendreSi": "toujours d'actualité : vends les 2 actions avec un ordre à cours limité vers 39,50 € à 39,70 €, puis saisis la vente dans ton journal. Vers 39,65 €, la perte totale serait d'environ 22,80 €, frais d'achat et de vente compris. Si tu préfères garder la ligne, une seule raison objective le justifierait : une clôture au-dessus de sa moyenne 50 jours, vers 42,6 €, pas l'objectif d'un analyste.",
+      "pourquoi": "Le titre recule de 1,44 % à 39,08 €, avec un plus bas de 38,77 € en séance, alors que Nvidia perd environ 3 % à Wall Street. Il reste au-dessus de ton niveau de sortie de 38,61 € de seulement 0,47 €, et sous sa moyenne 50 jours (environ 42,3 €) : la tendance de fond n'a pas changé, et le rebond de mardi n'a pas tenu.",
+      "vendreSi": "toujours d'actualité : vends les 2 actions avec un ordre à cours limité vers 39,00 € à 39,20 €, puis saisis la vente dans ton journal. Vers 39,08 €, la perte totale serait d'environ 24 €, frais d'achat et de vente compris. Si tu préfères garder la ligne, une seule raison objective le justifierait : une clôture au-dessus de sa moyenne 50 jours, vers 42,3 €.",
       "renforcerSi": "non. Un rachat ne serait à étudier qu'après une clôture au-dessus de sa moyenne 50 jours, vers 43 €."
     }
   ],
@@ -75,7 +75,7 @@
         ],
         [
           "Exemple",
-          "16 parts, environ 99,82 €"
+          "15 parts, environ 94,98 €"
         ],
         [
           "Frais",
@@ -251,45 +251,86 @@
       "contre": "Le Brent a gagné environ 1,4 % vers 95,95 dollars jeudi après des attaques contre des installations pétrolières au Moyen-Orient, le titre a déjà beaucoup monté en novembre, et l'OPEP+ se réunit le 29 novembre."
     },
     {
+      "nom": "Société Générale",
+      "statut": "Attendre",
+      "plan": [
+        [
+          "Déclencheur",
+          "Repli en séance vers 67,70 € (idée Spéculatif)"
+        ],
+        [
+          "Entrée",
+          "67,70 €"
+        ],
+        [
+          "Sortie",
+          "65,90 €"
+        ],
+        [
+          "Objectif",
+          "71,50 €"
+        ],
+        [
+          "Exemple",
+          "5 actions, environ 338,50 €"
+        ],
+        [
+          "Perte max",
+          "environ 11 €, frais compris"
+        ],
+        [
+          "Gain visé",
+          "environ 17 €, net de 2 € de frais"
+        ],
+        [
+          "Échéance",
+          "15 décembre"
+        ]
+      ],
+      "quand": "Seulement si le cours revient vers 67,70 €, l'ancienne résistance franchie ce mercredi. Si le titre ouvre en forte hausse jeudi, ne cours pas après.",
+      "pourquoi": "Rachat exceptionnel de 1,25 milliard d'euros d'actions annoncé le 2 décembre après la clôture, qui peut démarrer dès le 4 décembre ; objectif médian des analystes de 82,75 €.",
+      "contre": "Avis Spéculatif : achats des dirigeants et positions courtes non vérifiés ce soir, moyenne 200 jours vers 70,67 € qui peut freiner, Fed du 9 décembre. Les 3 idées Spéculatif précédentes ont toutes perdu."
+    },
+    {
       "nom": "TotalEnergies",
       "statut": "Attendre",
       "plan": [
         [
           "Déclencheur",
-          "Clôture au-dessus de 80,30 € après la réunion de l'OPEP+"
+          "Repli vers 81,20 € qui tient en clôture"
         ],
         [
           "Entrée",
-          "80,30 €"
+          "81,20 €"
         ],
         [
           "Sortie",
-          "78,80 €"
+          "79,80 €"
         ],
         [
           "Objectif",
-          "83,30 €"
+          "84,40 €"
         ],
         [
           "Exemple",
-          "4 actions, environ 321 €"
+          "4 actions, environ 325 €"
         ],
         [
           "Perte max",
-          "environ 8 €, frais compris"
+          "environ 7,60 €, frais compris"
         ],
         [
           "Gain visé",
-          "environ 10 €, net de 2 € de frais"
+          "environ 10,80 €, net de 2 € de frais"
         ],
         [
           "Échéance",
           "11 décembre"
         ]
       ],
-      "quand": "Seulement après une clôture au-dessus de 80,30 €, sa moyenne 20 jours. L'OPEP+ a gardé ses quotas dimanche : pas de choc d'offre, le titre doit d'abord montrer qu'il reprend sa tendance.",
-      "pourquoi": "La décision de l'OPEP+ du 29 novembre écarte pour quelques mois une hausse de l'offre, plutôt neutre à favorable pour le baril, mais sans nouvelle impulsion.",
-      "contre": "Le Brent recule et un surplus est envisagé (CNBC) ; le plan du 13 novembre sur ce titre a fini sous son invalidation ; le gain visé reste modeste face à 2 € de frais."
+      "quand": "Seulement sur un repli vers 81,20 €. Le titre a clôturé à 82,25 €, au-dessus du seuil de 81,80 €, mais il a monté de plus de 2 ATR en deux séances.",
+      "pourquoi": "Le Brent reste vers 95,5 dollars avec les mines signalées près d'Ormuz, et le titre repasse au-dessus de ses moyennes 20 et 50 jours.",
+      "contre": "Volume un peu sous la moyenne, risque de détente géopolitique, et le dernier plan sur ce titre a fini sous son invalidation le 25 novembre."
     }
   ],
   "decouvertes": [
@@ -302,16 +343,6 @@
       "pourquoi": "Tu n'as aucune valeur liée au transport du gaz. GTT ne construit pas de navires : il conçoit les cuves à membrane qui équipent la grande majorité des méthaniers et touche une redevance sur chaque commande passée aux chantiers coréens et chinois. Mardi 1er décembre, le titre a gagné 3,65 % à 196 € avec les tensions dans le détroit d'Ormuz (Yahoo Finance).",
       "aBorder": "À étudier pour le long terme : rythme des commandes de méthaniers, part des revenus récurrents et dividende. Une part coûte près de 200 €, une seule action serait une petite ligne.",
       "faux": "Un ralentissement des commandes de méthaniers, la concurrence d'une technologie chinoise de cuves ou une détente géopolitique feraient baisser le titre. Le lien avec Ormuz est indirect."
-    },
-    {
-      "nom": "Banco Santander",
-      "isin": "ES0113900J37",
-      "symbole": "SAN.MC",
-      "theme": "Une grande banque européenne hors de France, avec une part abordable",
-      "risque": "Élevé",
-      "pourquoi": "Tu n'as aucune banque et aucune valeur espagnole. Banco Santander, première banque d'Espagne, réalise aussi une grande partie de ses profits au Royaume-Uni, au Brésil et aux États-Unis, et profite de taux de la BCE élevés. Le titre a gagné 4,4 % vendredi à 10,90 € (Yahoo Finance), avant des législatives où le Parti populaire arrive en tête selon le sondage de sortie des urnes (MLQ, 29 novembre).",
-      "aBorder": "À étudier pour le long terme : solidité du bilan, exposition à l'Amérique latine et dividende, en sachant que la retenue à la source espagnole n'est pas récupérable dans un PEA. Pas de signal aujourd'hui.",
-      "faux": "Une coalition difficile à former en Espagne, une crise au Brésil ou une baisse rapide des taux réduiraient ses profits et son cours."
     },
     {
       "nom": "Groupe ADP",
@@ -342,6 +373,16 @@
       "pourquoi": "Tu n'as aucune valeur financière. Euronext exploite les Bourses de Paris, Amsterdam, Milan et d'autres places : ses revenus viennent des échanges, des introductions en Bourse, de la compensation et des données. Lundi 30 novembre, Citi a réitéré son conseil d'achat avec un objectif relevé à 210 €, et le titre a gagné 1,69 % à 174,80 € (Idéal Investisseur).",
       "aBorder": "À étudier pour le long terme : part des revenus récurrents (données, technologie) par rapport aux volumes, et valorisation par rapport aux autres opérateurs boursiers. Une part vaut environ 175 €.",
       "faux": "Des marchés calmes réduisent les volumes, donc les revenus ; la concurrence des plateformes alternatives et la régulation européenne pèsent aussi. La recommandation de Citi n'est recoupée que par une source."
+    },
+    {
+      "nom": "Exosens",
+      "isin": "FR001400Q9V2",
+      "symbole": "EXENS.PA",
+      "theme": "Vision nocturne et photonique pour la défense, une valeur moyenne française éligible au PEA",
+      "risque": "Très élevé",
+      "pourquoi": "Tu n'as aucune valeur de défense. Exosens fabrique des tubes intensificateurs d'image et des détecteurs ; Theon International, que Safran négocie de racheter, détient environ 9,8 % de son capital et pesait 38 % de son chiffre d'affaires en 2025 (Investing.com, 2 décembre). Le titre a bondi de 16 % à 64,60 € ce jour-là.",
+      "aBorder": "À étudier pour comprendre la consolidation de la défense européenne, pas à acheter après un bond de 16 % sur une rumeur. Attends que le scénario Safran se précise ou que l'excitation retombe.",
+      "faux": "Si Safran s'arrête à Theon, ou si Theon réduit ses commandes après le rachat, la dépendance à ce client deviendrait un risque majeur."
     }
   ]
 }

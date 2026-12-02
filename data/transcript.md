@@ -610,3 +610,13 @@ La désinflation désigne un ralentissement de l'inflation : les prix continuent
 - [Vie publique : qu'entend-on par désinflation ? ⚠️](https://www.vie-publique.fr/fiches/270063-quentend-par-desinflation)
 
 ⚠️ Lien non vérifiable au moment de la rédaction
+
+## Q: Qu'est-ce que le ratio CET1 ?
+
+_2026-12-02 21:15 CET_
+
+Le ratio CET1 (Common Equity Tier 1, ou fonds propres de base de catégorie 1) mesure la solidité d'une banque : il rapporte ses fonds propres les plus durs, surtout le capital des actionnaires et les bénéfices mis en réserve, à ses actifs pondérés selon leur risque. Ce capital n'a pas à être remboursé, il sert donc à absorber les pertes en cas de coup dur. Les règles de Bâle III imposent un minimum, et les superviseurs comme la BCE exigent en pratique davantage, si bien que les banques gardent une marge au-dessus. Quand une banque a plus de capital que nécessaire, elle peut en rendre une partie aux actionnaires, par dividende ou rachat d'actions, ce qui fait baisser son ratio. C'est ce qu'a annoncé Société Générale ce soir : un rachat de 1,25 milliard d'euros qui doit réduire son ratio CET1 d'environ 0,30 point.
+
+**Références**
+- [Banque de France : l'accord de Bâle III](https://www.banque-france.fr/fr/publications-et-statistiques/publications/laccord-de-bale-iii)
+- [BSIF (Canada) : les fonds propres de catégorie 1 sous forme d'actions ordinaires (CET1)](https://www.osfi-bsif.gc.ca/index%2ephp/fr/propos-du-bsif/centre-connaissances-du-bsif/fonds-propres-categorie-1-sous-forme-dactions-ordinaires)
