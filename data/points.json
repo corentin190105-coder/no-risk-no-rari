@@ -1,6 +1,317 @@
 {
   "points": [
     {
+      "date": "2026-12-03",
+      "titre": "Paris à l'équilibre pendant le krach du bitcoin : STMicroelectronics bondit de 5,5 %, Stellantis chute de 6 % après UBS",
+      "resume": "Le CAC 40 finit quasi stable (+0,08 % à 8 365,59 points) après deux séances de hausse, partagé entre les puces et la défense d'un côté, l'automobile et les financières de l'autre. Le bitcoin s'effondre d'environ 12 % après une alerte américaine sur le chiffrement face à l'IA, l'or monte de 2,5 %, et Wall Street hésite pendant l'audition de Jensen Huang (Nvidia) au Sénat, à la veille du rapport sur l'emploi.",
+      "humeur": "stable",
+      "indices": [
+        {
+          "nom": "CAC 40",
+          "valeur": "8 365,59 pts",
+          "variation": 0.08
+        },
+        {
+          "nom": "Euro Stoxx 50",
+          "valeur": "6 221,01 pts",
+          "variation": 0.17
+        },
+        {
+          "nom": "S&P 500 (provisoire, Wall Street ouverte)",
+          "valeur": "≈ 7 392 pts",
+          "variation": -0.14
+        },
+        {
+          "nom": "Nasdaq Composite (provisoire, Wall Street ouverte)",
+          "valeur": "≈ 24 710 pts",
+          "variation": 0.09
+        },
+        {
+          "nom": "Nikkei 225",
+          "valeur": "≈ 61 571 pts",
+          "variation": 1.6
+        },
+        {
+          "nom": "Hang Seng",
+          "valeur": "≈ 22 433 pts",
+          "variation": -1.0
+        },
+        {
+          "nom": "Brent (fin de matinée européenne)",
+          "valeur": "≈ 93,9 $",
+          "variation": -1.5
+        },
+        {
+          "nom": "Or (provisoire)",
+          "valeur": "≈ 3 770 $",
+          "variation": 2.5
+        },
+        {
+          "nom": "Euro/dollar",
+          "valeur": "≈ 1,0816 $",
+          "variation": -0.2
+        }
+      ],
+      "macro": [
+        {
+          "titre": "États-Unis : un marché du travail encore solide avant la Fed",
+          "texte": "Les inscriptions hebdomadaires au chômage tombent à 181 000, leur plus bas niveau depuis 1969, et l'activité des services accélère (MoneyVox, Boursorama). Ces chiffres renforcent l'idée d'une Fed qui relèvera ses taux le 9 décembre. Le rapport officiel sur l'emploi, vendredi à 14h30, est attendu vers 90 000 créations de postes avec un chômage à 4,1 %."
+        },
+        {
+          "titre": "Krach du bitcoin, ruée vers l'or et la cybersécurité",
+          "texte": "Après une alerte de l'agence américaine NSA appelant à renforcer d'urgence le chiffrement face aux attaques dopées à l'IA, le bitcoin chute d'environ 12 % vers 52 000 dollars, son plus bas depuis plus de deux ans, et les valeurs liées aux cryptomonnaies plongent (Yahoo Finance). L'or gagne environ 2,5 % et les valeurs de cybersécurité s'envolent, de Zscaler et CrowdStrike aux États-Unis à Thales à Paris."
+        },
+        {
+          "titre": "Europe : la France reste en contraction, la dette respire",
+          "texte": "L'indice PMI composite français remonte à 47,1 en novembre mais reste sous 50, donc en contraction, quand l'Allemagne accélère (Zonebourse). Le chômage de la zone euro remonte à 6,6 % en octobre (Eurostat). Le taux d'emprunt français se détend, ce qui a soulagé la Bourse de Paris en début de séance (Boursorama)."
+        },
+        {
+          "titre": "Pétrole : les stocks américains l'emportent sur Ormuz",
+          "texte": "Le Brent recule d'environ 1,5 % vers 94 dollars en matinée européenne, puis le pétrole américain perd plus de 3 % pendant la séance de Wall Street, malgré de nouvelles attaques de pétroliers près du détroit d'Ormuz. La hausse des stocks américains et un pétrole qui continue de sortir du Golfe rassurent sur l'offre (Trading and Investment News)."
+        }
+      ],
+      "portefeuille": {
+        "valeur": 776.62,
+        "pv": -22.66,
+        "texte": "Ton portefeuille vaut 776,62 € pour 799,28 € investis, soit -22,66 €, en hausse de 4,73 € sur la journée grâce à STMicroelectronics (+5,5 %) et à ton ETF Nasdaq-100 (+0,85 %). Stellantis (-6,03 % à 3,20 €) a coûté environ 2,67 € et reste très loin sous ton niveau de sortie de 3,75 €, tandis que STMicroelectronics s'éloigne du sien (38,61 €)."
+      },
+      "valeurs": [
+        {
+          "nom": "STMicroelectronics",
+          "texte": "Meilleure hausse du CAC 40 (+5,5 % à 41,23 €) après l'annonce du rachat du portugais PICadvanced, spécialiste de composants optiques, pour renforcer sa photonique destinée aux centres de données (Zonebourse, Idéal Investisseur)."
+        },
+        {
+          "nom": "Stellantis",
+          "texte": "Plus forte baisse du CAC 40 et du SBF 120 (-6,03 % à 3,20 €) : UBS passe de « neutre » à « vendre » et ramène son objectif de 4,50 € à 2,80 €, après HSBC (3 €) et Citi (4,20 €) cette semaine (MoneyVox). Le titre a perdu plus de 65 % depuis janvier."
+        },
+        {
+          "nom": "Thales",
+          "texte": "Le titre gagne 4,91 % à 258,70 € avec deux fois son volume habituel, porté par la livraison d'un centre de lutte contre les mines par drones et par l'envolée de la cybersécurité (Idéal Investisseur, Boursorama)."
+        },
+        {
+          "nom": "Soitec",
+          "texte": "Le spécialiste des plaques de silicium gagne 5,32 % à 110,90 € dans le sillage des fabricants de puces européens, ASML, Infineon et STMicroelectronics en tête (boerse.de)."
+        }
+      ],
+      "idees": [
+        {
+          "nom": "Alstom",
+          "isin": "FR0010220475",
+          "risque": "Élevé",
+          "prix": "≈ 9,50 € la part",
+          "texte": "Le constructeur de trains gagne 3,37 % à 9,50 € après des contrats d'environ 1,9 milliard d'euros au Royaume-Uni : 149 rames pour l'opérateur Southeastern et leur maintenance pendant huit ans (MoneyVox). Une commande de cette taille renforce un carnet déjà rempli, et la part, sous 10 €, reste accessible à un petit budget. Le principal risque : le titre a perdu environ 62 % depuis janvier et reste très loin sous sa moyenne 50 jours (environ 12,86 €), une seule commande ne suffit pas à effacer les doutes sur ses marges et sa trésorerie."
+        },
+        {
+          "nom": "Thales",
+          "isin": "FR0000121329",
+          "risque": "Modéré",
+          "prix": "≈ 259 € la part",
+          "texte": "Le groupe de défense et de cybersécurité mène le CAC 40 (+4,91 % à 258,70 €) avec environ deux fois son volume habituel, après la livraison à la Marine nationale d'un centre de lutte contre les mines par drones (Idéal Investisseur). Il profite aussi de l'alerte des autorités américaines appelant à renforcer d'urgence le chiffrement face aux attaques dopées à l'IA, un métier où Thales est un acteur majeur (Boursorama). Le principal risque : le titre a déjà pris environ 11 % en cinq séances et paraît suracheté à court terme, et une part coûte plus de 250 €, une ligne lourde pour un petit portefeuille."
+        },
+        {
+          "nom": "Riber",
+          "isin": "FR0000075954",
+          "risque": "Très élevé",
+          "prix": "≈ 7,15 € la part",
+          "texte": "Cette petite société française fabrique des machines d'épitaxie qui servent à produire des puces pour la photonique, les lasers et la recherche quantique. Le rachat de PICadvanced par STMicroelectronics, annoncé ce jeudi pour renforcer sa connectivité optique, rappelle l'appétit des fabricants pour la photonique des centres de données, et Riber gagne 4,53 % à 7,16 € (+18 % en cinq séances, données Yahoo). Le principal risque : aucune nouvelle propre à Riber ce jour, une valeur peu liquide qui peut perdre 10 % en une séance, et une idée Spéculatif du 19 novembre sur ce titre avait été invalidée avant de rebondir."
+        }
+      ],
+      "idee": {
+        "nom": "Alstom",
+        "isin": "FR0010220475",
+        "risque": "Élevé",
+        "prix": "≈ 9,50 € la part",
+        "texte": "Le constructeur de trains gagne 3,37 % à 9,50 € après des contrats d'environ 1,9 milliard d'euros au Royaume-Uni : 149 rames pour l'opérateur Southeastern et leur maintenance pendant huit ans (MoneyVox). Une commande de cette taille renforce un carnet déjà rempli, et la part, sous 10 €, reste accessible à un petit budget. Le principal risque : le titre a perdu environ 62 % depuis janvier et reste très loin sous sa moyenne 50 jours (environ 12,86 €), une seule commande ne suffit pas à effacer les doutes sur ses marges et sa trésorerie."
+      },
+      "concept": {
+        "terme": "La valeur refuge",
+        "texte": "Une valeur refuge est un actif vers lequel les investisseurs se tournent quand l'inquiétude monte, parce qu'ils pensent qu'il conservera mieux sa valeur que le reste du marché. L'or en est l'exemple classique : la Banque de France rappelle qu'il joue ce rôle en période d'instabilité financière ou de tensions géopolitiques, et les emprunts d'État jugés très sûrs remplissent souvent la même fonction. Ce jeudi en a donné une illustration : l'or a gagné environ 2,5 % vers 3 770 dollars l'once, tandis que le bitcoin, parfois présenté comme un « or numérique », chutait d'environ 12 % à son plus bas depuis plus de deux ans (Yahoo Finance). Le statut de valeur refuge n'est donc jamais garanti : il dépend de la confiance des investisseurs, et un actif peut le perdre au moment même où l'on compte sur lui. Une valeur refuge reste aussi un placement risqué et volatil, dont le prix dépend du dollar, des taux d'intérêt et de l'actualité.",
+        "references": [
+          {
+            "titre": "La finance pour tous : pourquoi dit-on que l'or est une « valeur refuge » ?",
+            "url": "https://www.lafinancepourtous.com/outils/questions-reponses/pourquoi-dit-que-lor-est-une-valeur-refuge"
+          },
+          {
+            "titre": "Banque de France : l'or (ABC de l'économie)",
+            "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/lor"
+          }
+        ]
+      },
+      "courtTerme": {
+        "contexte": "Le marché n'est pas porteur pour agir à court terme ce soir : le CAC 40 finit quasi stable (+0,08 %) après +2,5 % en deux séances, le bitcoin s'effondre d'environ 12 % et la veille du rapport américain sur l'emploi précède une Fed qui devrait relever ses taux le 9 décembre. Aucune idée ne passe les critères Favorable, et aucune nouvelle idée Spéculatif n'est ajoutée ; Société Générale reste ouverte, son entrée ayant été touchée en séance. Le journal compte 3 idées closes, toutes Spéculatif et perdantes, et 1 ouverte : l'échantillon est trop petit (moins de 10) pour juger la méthode, mais il impose de ne jamais courir après un cours. Le fichier de cours automatique est resté figé à 9h56 ; les clôtures viennent du radar de 19h32 (Yahoo, une seule source) et de la presse. Sur tes lignes : Stellantis chute à 3,20 €, très loin sous ton niveau de sortie de 3,75 €, tandis que STMicroelectronics remonte à 41,23 €, à 2,62 € au-dessus du sien (38,61 €) : voir le plan d'action.",
+        "retro": "Bilan à 5 jours (avis du 26 novembre) : Renault (Attendre, entrée sur repli à 28,20 €) a bien touché l'entrée, puis a glissé à 27,25 € ce soir, juste au-dessus de l'invalidation de 27,20 €, soit environ -4,4 % net de frais sur 200 € : l'achat sur repli n'a pas fonctionné dans une tendance baissière. ArcelorMittal (Attendre, sans entrée chiffrée) n'a pas de cours fiable ce soir. Bilan définitif à 10 jours (avis du 19 novembre) : l'idée Spéculatif sur Riber a été invalidée dès le 20 novembre (-7,3 %), alors que le titre finit à 7,16 €, environ 11 % au-dessus du cours publié de 6,43 € : l'invalidation trop proche a coûté le rebond, ce qui rappelle qu'une petite valeur volatile demande une taille réduite et un stop plus large. Soitec (Attendre) gagne environ 1,5 % depuis 109,25 € et Airbus (Attendre) environ 2,2 % depuis 198,46 € : ces deux avis ont fait rater de petits gains, sans gravité.",
+        "opportunites": [
+          {
+            "nom": "Société Générale",
+            "isin": "FR0000130809",
+            "compte": "PEA",
+            "avis": "Spéculatif",
+            "horizon": "2 à 9 jours (idée ouverte le 2 décembre, échéance 15 décembre)",
+            "catalyseur": "Rachat exceptionnel de 1,25 milliard d'euros d'actions, qui peut démarrer dès le vendredi 4 décembre",
+            "cours": "68,45 €",
+            "entree": "67,70 €, touchée en séance ce jeudi ; seulement sur un nouveau repli",
+            "invalidation": "65,90 €",
+            "objectif": "71,50 €",
+            "ratio": "2,1",
+            "frais": "5 actions pour environ 338,50 € ; perte maximale environ 11 € et gain visé environ 17 €, nets de 2 € de frais",
+            "these": "Société Générale est la troisième grande banque française, présente dans la banque de détail, la banque d'investissement et la location de véhicules. Son rachat de 1,25 milliard d'euros d'actions, annoncé mercredi soir, peut commencer vendredi : un acheteur régulier arrive sur le marché et chaque action restante représente une part plus grande des bénéfices. Ce jeudi, le titre est repassé par l'entrée de 67,70 € puis a fini à 68,45 € (+0,56 %) avec environ 1,5 fois son volume moyen, au-dessus de ses moyennes 20 jours (65,26 €) et 50 jours (64,65 €), selon data/radar.json. L'invalidation de 65,90 € n'a pas été approchée. Ce qui change depuis hier : les banques ont rendu leurs gains en séance (BNP Paribas -0,96 %, AXA -2 % chez les financières), signe que le secteur reste nerveux. Ce qui contredit l'idée : la moyenne 200 jours vers 70,63 € peut freiner la hausse avant l'objectif, l'emploi américain de vendredi et la Fed du 9 décembre peuvent secouer tout le marché, et les achats des dirigeants comme les positions courtes AMF n'ont pas pu être vérifiés. J'estime toujours la probabilité d'échec à environ 55 %. L'idée est déjà dans le journal : elle n'est pas dupliquée.",
+            "risque": "Ne pas acheter au-dessus de 68,50 € : le gain visé deviendrait trop faible face au risque. Une clôture sous 65,90 € annule l'idée."
+          },
+          {
+            "nom": "STMicroelectronics",
+            "isin": "NL0000226223",
+            "compte": "PEA",
+            "avis": "Attendre",
+            "horizon": "2 à 10 jours",
+            "catalyseur": "Rachat de la société portugaise PICadvanced, annoncé le 3 décembre, pour renforcer la connectivité optique des centres de données",
+            "cours": "41,23 €",
+            "entree": "42,40 €, seulement après une clôture au-dessus de la moyenne 50 jours (42,21 €)",
+            "invalidation": "40,00 €",
+            "objectif": "47,30 €",
+            "ratio": "2,0",
+            "frais": "Plan théorique : 9 actions pour environ 381,60 € ; perte maximale environ 23,60 € et gain visé environ 42 €, nets de 2 € de frais. Tu détiens déjà 2 actions : renforcer concentrerait ton risque sur une seule valeur",
+            "these": "STMicroelectronics fabrique des puces pour l'automobile, l'industrie et les centres de données. Ce jeudi, elle a annoncé le rachat de PICadvanced, une société portugaise de composants optiques, pour accélérer dans la photonique, la technologie qui fait circuler les données par la lumière entre les serveurs d'IA (Zonebourse) ; le titre a bondi de 5,5 % à 41,23 €, meilleure hausse du CAC 40, avec les autres fabricants européens ASML et Infineon (boerse.de). Mardi, BNP Paribas Exane avait confirmé son avis « surperformance » avec un objectif de 55 € (Idéal Investisseur). Le titre repasse au-dessus de sa moyenne 20 jours (39,23 €) mais reste sous sa moyenne 50 jours (42,21 €) et très loin sous sa moyenne 200 jours (45,53 €), avec un volume seulement égal à la moyenne, ce qui ne confirme pas encore un retournement. Ce qui contredit l'idée : le montant du rachat n'est pas connu, l'enquête américaine sur Nvidia et le durcissement des exportations de puces pèsent sur tout le secteur, et le titre a déjà repris environ 15 % en cinq séances. Il manque donc une confirmation de tendance pour un avis Favorable.",
+            "risque": "Un nouveau repli des puces américaines, ou une Fed plus dure le 9 décembre, renverrait le titre vers 39 €."
+          },
+          {
+            "nom": "Alstom",
+            "isin": "FR0010220475",
+            "compte": "PEA",
+            "avis": "Éviter",
+            "horizon": "2 à 10 jours",
+            "catalyseur": "Contrats d'environ 1,9 milliard d'euros au Royaume-Uni (149 rames pour Southeastern et huit ans de maintenance), annoncés le 3 décembre",
+            "cours": "9,50 €",
+            "entree": "aucune ce soir",
+            "invalidation": "aucune",
+            "objectif": "aucun",
+            "ratio": "non calculé",
+            "frais": "Pas de plan ce soir",
+            "these": "Alstom construit des trains, des métros et des systèmes de signalisation. La commande britannique est importante (MoneyVox) et le titre gagne 3,37 % à 9,50 €, avec un volume normal. Mais il a perdu environ 62 % depuis janvier, reste très loin sous sa moyenne 50 jours (12,86 €) et juste au niveau de sa moyenne 20 jours (9,45 €) : une seule commande ne retourne pas une tendance aussi lourde. Il faudrait au minimum une clôture au-dessus de 10,40 €, environ deux ATR plus haut, pour passer à Attendre.",
+            "risque": "Acheter un titre en forte baisse sur une seule bonne nouvelle expose à un rebond sans lendemain."
+          }
+        ]
+      },
+      "lecon": {
+        "titre": "Gestion du risque : la diversification et le risque propre à une seule action",
+        "niveau": "Intermédiaire",
+        "texte": "Le risque d'une action se compose de deux parts : le risque de marché, qui touche toutes les actions en même temps (une hausse des taux, une récession), et le risque spécifique, propre à une entreprise (une mauvaise note d'analyste, des résultats décevants, un scandale). Le risque de marché ne disparaît jamais, mais le risque spécifique se réduit fortement en répartissant son argent sur plusieurs entreprises de secteurs et de pays différents. L'AMF rappelle qu'on peut y parvenir en choisissant soi-même une dizaine d'actions de secteurs variés, ce qui demande du temps et du capital, ou plus simplement en achetant un fonds déjà diversifié comme un ETF. C'est pourquoi un ETF Monde détient plus d'un millier de sociétés : la chute de l'une d'elles pèse très peu sur l'ensemble. Le revers est simple : une ligne isolée peut aussi beaucoup monter, et la diversification limite ces gains autant que les pertes. Une règle utile consiste à limiter le poids de chaque action individuelle dans le portefeuille, par exemple autour de 5 à 10 %, pour qu'aucune mauvaise nouvelle ne puisse le faire dérailler.",
+        "exemple": "Ce jeudi, Stellantis a chuté de 6,03 % à 3,20 € après la note d'UBS, un risque purement spécifique. Avec 13 actions, ta ligne a perdu environ 2,67 € (13 × 0,205 €). Comme elle ne pèse qu'environ 5,4 % de ton portefeuille (41,61 € sur 776,62 €), cette chute n'a coûté qu'environ 0,34 % du total, et ton ETF CAC 40 a même gagné 0,09 % le même jour. Si tes 776 € avaient été placés uniquement en Stellantis, la perte du jour aurait été d'environ 47 €.",
+        "references": [
+          {
+            "titre": "AMF : comment bien diversifier un investissement ?",
+            "url": "https://www.amf-france.org/fr/espace-epargnants/savoir-bien-investir/conseils-pratiques/diversifier-ses-placements"
+          },
+          {
+            "titre": "AMF : rendement et risque des placements en actions",
+            "url": "https://www.amf-france.org/fr/espace-epargnants/savoir-bien-investir/cadrer-son-projet/rendement-et-risque-des-placements-en-actions-0"
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Pourquoi un ETF Monde réduit-il le risque spécifique par rapport à une seule action ?",
+          "choix": [
+            "Parce qu'il est garanti par l'État",
+            "Parce que la chute d'une entreprise pèse très peu parmi plus d'un millier de sociétés",
+            "Parce qu'il ne baisse jamais en cas de récession",
+            "Parce qu'il n'a pas de frais"
+          ],
+          "bonne": 1,
+          "explication": "La diversification dilue le poids de chaque entreprise. Elle ne protège pas du risque de marché, qui touche toutes les actions en même temps."
+        },
+        {
+          "question": "Ce jeudi, l'or a gagné environ 2,5 % tandis que le bitcoin perdait environ 12 %. Que montre cette séance ?",
+          "choix": [
+            "Que le bitcoin est la meilleure valeur refuge",
+            "Que l'or est un placement sans risque",
+            "Que les deux ont toujours baissé ensemble",
+            "Que le statut de valeur refuge dépend de la confiance des investisseurs et n'est jamais garanti"
+          ],
+          "bonne": 3,
+          "explication": "Les investisseurs inquiets se sont tournés vers l'or, pas vers le bitcoin. Une valeur refuge peut perdre ce rôle, et l'or lui-même reste volatil."
+        },
+        {
+          "question": "Révision : à quoi sert l'ATR (Average True Range) quand on fixe un niveau de sortie ?",
+          "choix": [
+            "À placer la sortie au-delà de l'amplitude normale des mouvements du titre",
+            "À connaître le dividende de l'action",
+            "À mesurer la dette de l'entreprise",
+            "À prévoir la date des résultats"
+          ],
+          "bonne": 0,
+          "explication": "L'ATR mesure l'amplitude habituelle d'une séance. Une sortie trop proche, à moins de 1 ATR, risque d'être touchée par un simple mouvement normal."
+        }
+      ],
+      "rendezvous": [
+        {
+          "date": "2026-12-04",
+          "titre": "États-Unis : rapport sur l'emploi de novembre (14h30) ; début possible du rachat d'actions de Société Générale"
+        },
+        {
+          "date": "2026-12-09",
+          "titre": "Fed : décision sur les taux (20h00 heure de Paris), une hausse de 0,25 point est attendue"
+        },
+        {
+          "date": "2026-12-10",
+          "titre": "États-Unis : inflation de novembre (CPI, 14h30)"
+        },
+        {
+          "date": "2026-12-12",
+          "titre": "Engie : date butoir de l'accord sur le nucléaire belge"
+        },
+        {
+          "date": "2026-12-15",
+          "titre": "Échéance de l'idée Spéculatif sur Société Générale"
+        },
+        {
+          "date": "2026-12-17",
+          "titre": "BCE : décision sur les taux"
+        }
+      ],
+      "sources": [
+        {
+          "titre": "Idéal Investisseur : STMicroelectronics s'envole en clôture, le CAC 40 finit à l'équilibre",
+          "url": "https://www.ideal-investisseur.fr/bourse-cryptos/stmicroelectronics-s-envole-en-cloture-le-cac-40-finit-a-l-equilibre-sous-la-nervosite-technologique-34161.html"
+        },
+        {
+          "titre": "MoneyVox : crypto krach, le CAC 40 en équilibre (3 décembre 2026)",
+          "url": "https://www.moneyvox.fr/bourse/actualites/111556/crypto-krach-le-cac-40-en-equilibre-journal-de-la-bourse-du-jeudi-3-decembre-2026"
+        },
+        {
+          "titre": "Boursorama : la Bourse de Paris termine prudemment",
+          "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-prudemment-610e614279ee51eef1952a584f1c15b0"
+        },
+        {
+          "titre": "Zonebourse : la Bourse de Paris clôture en légère progression",
+          "url": "https://www.zonebourse.com/actualite-bourse/cac-40-la-bourse-de-paris-cloture-en-legere-progression-air-france-klm-change-de-nom-ce7851dddf81f525"
+        },
+        {
+          "titre": "boerse.de : clôture européenne, l'EuroStoxx 50 un peu plus haut",
+          "url": "https://boerse.de/nachrichten/ROUNDUP-Aktien-Europa-Schluss-EuroStoxx-etwas-hoeher-in-nervoesem-KI-Umfeld/38752660"
+        },
+        {
+          "titre": "Yahoo Finance : Wall Street, krach des cryptomonnaies et audition de Jensen Huang",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+        },
+        {
+          "titre": "Business Standard : le Nikkei gagne 1,6 %, Hong Kong recule",
+          "url": "https://www.business-standard.com/amp/markets/news/asian-stocks-mixed-as-nvidia-inquiry-widens-japan-s-nikkei-gains-1-6-126120300314_1.html"
+        },
+        {
+          "titre": "Trading and Investment News : le Brent repasse sous 94 dollars",
+          "url": "https://www.tradingandinvestmentnews.co.uk/brent-oil-price-below-94-inventories/"
+        },
+        {
+          "titre": "FXNX : notes de marché du 3 décembre (euro/dollar, or, pétrole)",
+          "url": "https://fxnx.com/en/analysis/archive/2026-12-03"
+        },
+        {
+          "titre": "data/radar.json : clôtures, moyennes mobiles et ATR (Yahoo Finance, non officiel, 19h32)",
+          "url": "https://corentin190105-coder.github.io/no-risk-no-rari/data/radar.json"
+        }
+      ]
+    },
+    {
       "date": "2026-12-02",
       "titre": "Paris s'envole de 1,7 % avec Airbus, Société Générale annonce un rachat d'actions de 1,25 milliard",
       "resume": "Le CAC 40 gagne 1,72 % à 8 359,09 points, sa meilleure séance depuis le 4 novembre, porté par Airbus (+6,4 %) après des livraisons de novembre meilleures que prévu, par les banques et par la défense. Wall Street est plus hésitante : le Dow Jones monte mais le Nasdaq recule avec Nvidia, alors que le taux américain à 10 ans reste au-dessus de 5 % avant l'emploi de vendredi et la Fed du 9 décembre.",
@@ -8969,129 +9280,6 @@
         {
           "titre": "Tradoshi : calendrier économique 2026-2027",
           "url": "https://tradoshi.com/blog/calendrier-economique"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-03",
-      "titre": "Paris reprend son souffle avant les élections de mi-mandat américaines",
-      "resume": "Les bourses européennes marquent une pause mardi, dans l'attente du scrutin américain de mi-mandat. Le CAC 40 passe brièvement sous 8 000 points à l'ouverture puis termine autour de 8 020 points, en légère baisse d'environ 0,3 %. Les doutes sur la rentabilité des investissements dans l'IA et un Apple en recul d'environ 2 % après des prévisions décevantes pèsent sur la tech.",
-      "humeur": "baisse",
-      "indices": [
-        {
-          "nom": "CAC 40",
-          "valeur": "≈ 8 020 pts",
-          "variation": -0.34
-        },
-        {
-          "nom": "Brent (en séance)",
-          "valeur": "≈ 103 $",
-          "variation": -0.92
-        }
-      ],
-      "macro": [
-        {
-          "titre": "Élections de mi-mandat aux États-Unis",
-          "texte": "Les investisseurs réduisent leur exposition au risque avant le vote. Les sondages et les marchés de prédiction laissent plutôt entrevoir un avantage pour les démocrates, ce qui change les perspectives politiques et budgétaires à Washington."
-        },
-        {
-          "titre": "Inflation et BCE",
-          "texte": "L'estimation rapide de l'inflation de la zone euro pour octobre est attendue demain 4 novembre. L'inflation était de 3,8 % en septembre, portée par l'énergie, et le taux de dépôt de la BCE est à 2,50 %."
-        },
-        {
-          "titre": "Fed et emploi américain",
-          "texte": "Le rapport sur l'emploi d'octobre est attendu vendredi 6 novembre et pèsera sur les anticipations de taux de la Fed, dont le taux est de 3,75 à 4,00 %."
-        },
-        {
-          "titre": "Pétrole et géopolitique",
-          "texte": "Le Brent oscille autour de 103 dollars, toujours très élevé. Les discussions entre Washington et Téhéran restent le principal moteur du prix, avec des informations contradictoires sur la direction du mouvement ce soir."
-        }
-      ],
-      "portefeuille": {
-        "valeur": 372.52,
-        "pv": -26.68,
-        "texte": "Faute de cours de clôture fiable ce soir, les prix de tes trois lignes restent ceux des dernières clôtures connues, la valeur de 372,52 € est donc indicative. Une séance prudente en Europe et un recul de la tech laissent plutôt attendre un léger effet négatif sur STMicroelectronics et tes ETF Nasdaq."
-      },
-      "valeurs": [
-        {
-          "nom": "Apple",
-          "texte": "Recul d'environ 2 % à la clôture européenne après des prévisions jugées décevantes, ce qui alimente la prudence sur la tech."
-        }
-      ],
-      "idees": [
-        {
-          "nom": "Vallourec",
-          "isin": "FR0013506730",
-          "risque": "Élevé",
-          "prix": "≈ 22 € la part (dernier cours trouvé, à revérifier)",
-          "texte": "Le fabricant de tubes pour l'énergie profite d'un pétrole au-dessus de 100 dollars et vise un résultat d'exploitation (RBE) de 170 à 210 millions de dollars au troisième trimestre, avec un retour aux actionnaires prévu de 650 millions d'euros en 2026. Ses résultats trimestriels sont attendus mi-novembre. Le principal risque est le retournement du pétrole : si un accord au Moyen-Orient fait chuter le baril, le titre peut baisser vite."
-        },
-        {
-          "nom": "Rexel",
-          "isin": "FR0010451203",
-          "risque": "Modéré",
-          "prix": "≈ 32 € la part (cours du 21 octobre)",
-          "texte": "Le distributeur de matériel électrique est lié à l'électrification, aux bâtiments économes en énergie et aux centres de données qui nourrissent la tendance IA. L'action a reculé d'environ 10 % en un mois, ce qui peut intéresser ceux qui cherchent un point d'entrée plus bas, et la société avait relevé ses objectifs annuels en juillet. Le risque principal est un ralentissement de la construction et de l'industrie en Europe."
-        },
-        {
-          "nom": "Technip Energies",
-          "isin": "FR0014003TT8",
-          "risque": "Élevé",
-          "prix": "cours non vérifié ce soir, à contrôler avant tout achat",
-          "texte": "Cette société d'ingénierie conçoit des usines de gaz naturel liquéfié, d'hydrogène et de captage du carbone, trois thèmes d'actualité avec la tension sur l'énergie. Ses contrats s'étalent sur plusieurs années, ce qui donne de la visibilité. Le risque principal est l'exécution de grands chantiers : un retard ou un dépassement de coûts pèse vite sur les résultats."
-        }
-      ],
-      "idee": {
-        "nom": "Vallourec",
-        "isin": "FR0013506730",
-        "risque": "Élevé",
-        "prix": "≈ 22 € la part (dernier cours trouvé, à revérifier)",
-        "texte": "Le fabricant de tubes pour l'énergie profite d'un pétrole au-dessus de 100 dollars et vise un résultat d'exploitation (RBE) de 170 à 210 millions de dollars au troisième trimestre, avec un retour aux actionnaires prévu de 650 millions d'euros en 2026. Ses résultats trimestriels sont attendus mi-novembre. Le principal risque est le retournement du pétrole : si un accord au Moyen-Orient fait chuter le baril, le titre peut baisser vite."
-      },
-      "concept": {
-        "terme": "Le risque politique",
-        "texte": "Le risque politique désigne l'incertitude créée par des événements comme des élections, un changement de gouvernement ou une décision budgétaire. Les marchés raisonnent sur des prévisions de résultats, de taux et de croissance : quand l'issue d'un vote est floue, ils intègrent une prime de risque et les cours peuvent devenir plus nerveux, souvent avant le scrutin plus qu'après. Quand l'incertitude concerne un État, elle peut aussi élargir l'écart de rendement de sa dette, comme l'a observé la Banque de France pour la France. Pour un investisseur long terme, ces secousses sont en général temporaires, et la diversification aide à les absorber. Cette notion est présentée à titre éducatif et ne constitue pas un conseil.",
-        "references": [
-          {
-            "titre": "Banque de France : Rapport sur la stabilité financière, décembre 2024 ⚠️",
-            "url": "https://www.banque-france.fr/fr/actualites/rapport-sur-la-stabilite-financiere-decembre-2024"
-          },
-          {
-            "titre": "La Banque Postale : Comment l'incertitude politique pèse sur les marchés financiers ? ⚠️",
-            "url": "https://www.labanquepostale.fr/collectivites/actualite/incertitude-politique-marches-financiers.html"
-          }
-        ]
-      },
-      "rendezvous": [
-        {
-          "date": "2026-11-04",
-          "titre": "Zone euro : estimation rapide de l'inflation d'octobre"
-        },
-        {
-          "date": "2026-11-06",
-          "titre": "États-Unis : rapport sur l'emploi d'octobre"
-        },
-        {
-          "date": "2026-11-10",
-          "titre": "Infineon : résultats du 4e trimestre (date à confirmer)"
-        },
-        {
-          "date": "2026-11-18",
-          "titre": "Soitec : résultats du 1er semestre (date à confirmer)"
-        }
-      ],
-      "sources": [
-        {
-          "titre": "BFM Bourse : le CAC 40 reprend son souffle avant les élections de mi-mandat",
-          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-dans-l-attente-des-elections-de-mi-mandat-aux-etats-unis-le-cac-40-reprend-son-souffle-1173080.html"
-        },
-        {
-          "titre": "ABC Bourse : la Bourse de Paris plie avant les élections de mi-mandat",
-          "url": "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-plie-avant-les-elections-de-mi-mandat-aux-etats-unis_705469"
-        },
-        {
-          "titre": "Boursorama : Paris limite la casse avant les midterms",
-          "url": "https://www.boursorama.com/bourse/actualites/paris-limite-la-casse-l-europe-sous-tension-avant-les-midterms-7b851e682f7fe44183d587d9b14bdb7b"
         }
       ]
     }

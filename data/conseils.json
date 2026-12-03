@@ -1,8 +1,8 @@
 {
-  "maj": "2026-12-02T21:15:00+01:00",
+  "maj": "2026-12-03T21:10:00+01:00",
   "verdict": {
-    "titre": "STMicroelectronics revient à 0,47 € de ton niveau de sortie, Stellantis reste dessous : vendre ces deux lignes reste la priorité",
-    "texte": "Ton portefeuille vaut 771,89 €, soit -27,39 €, en hausse de 3,88 € sur la journée grâce à ton ETF CAC 40 et à Air Liquide. STMicroelectronics finit à 39,08 € (-1,44 %), après un plus bas de 38,77 € : le rebond de mardi s'efface déjà et le titre reste sous sa moyenne 50 jours. Stellantis reste à 3,41 €, sous 3,75 €. Côté achats, Société Générale devient une idée Spéculatif, seulement sur repli vers 67,70 €, après l'annonce d'un rachat d'actions ; TotalEnergies a franchi son seuil mais a trop monté pour être acheté maintenant. Le socle ETF Monde reste le seul achat sans condition de marché."
+    "titre": "Stellantis chute à 3,20 € après UBS, STMicroelectronics remonte à 41,23 € : vendre Stellantis reste l'action prioritaire",
+    "texte": "Ton portefeuille vaut 776,62 €, soit -22,66 €, en hausse de 4,73 € sur la journée grâce au bond de STMicroelectronics (+5,5 %) après le rachat de PICadvanced. Stellantis perd 6,03 % à 3,20 € après une recommandation « vendre » d'UBS avec un objectif de 2,80 € : le titre est 0,55 € sous ton niveau de sortie de 3,75 €, cassé depuis le 11 novembre. STMicroelectronics s'éloigne de son niveau de sortie (38,61 €) mais reste sous sa moyenne 50 jours (42,21 €), la condition fixée pour garder la ligne. Côté achats, Société Générale est repassée par l'entrée de 67,70 € puis a fini à 68,45 € : n'achète que sur un nouveau repli. Le socle ETF Monde reste le seul achat sans condition de marché."
   },
   "lecture": "J'ai testé 5 ans d'historique sur environ 95 actions françaises. Résultat : aucun des trois signaux techniques ne bat des entrées au hasard, et tous perdent environ 0,7 à 0,9 % par opération après 2 € de frais sur 200 €. Un signal technique seul n'est donc pas une raison d'acheter. Il aide à trouver des valeurs à étudier, pas à décider. Les frais pèsent lourd sur de petits montants : mieux vaut peu d'ordres, bien choisis. J'ai aussi testé des méthodes plus longues, revues chaque mois : momentum et actions calmes font moins bien qu'un panier égal de toutes les actions. Ce panier est flatté car il exclut les sociétés disparues, mais aucune règle simple de sélection ne le bat.",
   "positions": [
@@ -11,7 +11,7 @@
       "isin": "FR001400U5Q4",
       "symbole": "DCAM.PA",
       "action": "Garder",
-      "pourquoi": "C'est ton socle. Il gagne 0,41 % à 6,332 €, au-dessus de ses moyennes 20 jours (environ 6,20 €) et 50 jours (environ 6,28 €). Pour un placement de long terme, ces variations ne changent pas le plan.",
+      "pourquoi": "C'est ton socle. Il gagne 0,3 % à 6,351 €, au-dessus de ses moyennes 20 jours (6,21 €) et 50 jours (6,28 €). Pour un placement de long terme, ces variations ne changent pas le plan.",
       "vendreSi": "pas de niveau de vente. Tu vends seulement si ton projet change ou si tu as besoin de cet argent.",
       "renforcerSi": "tu as de l'épargne disponible : achats réguliers, sans chercher le meilleur moment. Avec 100 €, cela fait 15 parts à 6,332 €."
     },
@@ -20,7 +20,7 @@
       "isin": "FR001400ZGR7",
       "symbole": "PNAS.PA",
       "action": "Garder",
-      "pourquoi": "L'ETF gagne 0,38 % à 6,67 €, au-dessus de sa moyenne 20 jours (environ 6,47 €) mais sous sa moyenne 50 jours (environ 6,81 €). Nvidia recule d'environ 3 % à Wall Street sur les exportations de puces vers la Chine, et un taux américain à 10 ans au-dessus de 5 % pèse sur les valeurs de croissance : attends-toi à de la volatilité jusqu'à la Fed du 9 décembre.",
+      "pourquoi": "L'ETF gagne 0,85 % à 6,727 €, au-dessus de sa moyenne 20 jours (6,49 €) mais encore sous sa moyenne 50 jours (6,80 €). Nvidia recule pendant l'audition de son patron au Sénat, mais le Nasdaq tient à peu près l'équilibre. Pour un placement de long terme, le plan ne change pas.",
       "vendreSi": "pas de vente de panique. Revois la taille de la ligne si tu ne supportes pas ses variations.",
       "renforcerSi": "seulement après le Monde : cette ligne pèse déjà lourd dans ton portefeuille."
     },
@@ -29,7 +29,7 @@
       "isin": "FR0013380607",
       "symbole": "CACC.PA",
       "action": "Garder",
-      "pourquoi": "Le CAC 40 gagne 1,72 % à 8 359,09 points, sa plus forte hausse depuis le 4 novembre, et l'ETF finit à 42,69 € (+1,79 %), au-dessus de ses moyennes 20 et 50 jours. Le reflux du taux français à 10 ans aide les banques et l'indice.",
+      "pourquoi": "Le CAC 40 finit quasi stable (+0,08 % à 8 365,59 points) après deux séances de hausse, et l'ETF termine à 42,73 € (+0,09 %), au-dessus de ses moyennes 20 jours (41,76 €) et 50 jours (40,87 €). Pour une ligne de fond, ces variations ne changent pas le plan.",
       "vendreSi": "pas de niveau de vente, c'est un placement de fond.",
       "renforcerSi": "inutile à court terme : tu détiens déjà le Monde, plus diversifié."
     },
@@ -39,7 +39,7 @@
       "symbole": "AI.PA",
       "action": "Garder",
       "sortie": 171.03,
-      "pourquoi": "Le titre gagne 0,67 % à 193,32 €, au-dessus de ses moyennes 20 et 50 jours et loin de ton niveau de sortie : c'est ta ligne la plus stable, en gain d'environ 10 €, frais d'achat et de vente compris.",
+      "pourquoi": "Le titre gagne 0,69 % à 194,66 €, au-dessus de ses moyennes 20 jours (190,77 €) et 50 jours (180,39 €) et loin de ton niveau de sortie : c'est ta ligne la plus stable, en gain d'environ 11,60 €, frais d'achat et de vente compris.",
       "vendreSi": "clôture sous 171 €, sa moyenne 50 jours, ce qui casserait la tendance.",
       "renforcerSi": "pas maintenant : une part vaut environ 193 € et le mouvement est déjà fait."
     },
@@ -49,9 +49,9 @@
       "symbole": "STLAP.PA",
       "action": "Vendre",
       "sortie": 3.75,
-      "pourquoi": "Le titre limite sa baisse à 3,41 € (-0,87 %) après avoir perdu jusqu'à 3,7 % en séance. Il reste sous sa moyenne 50 jours (environ 3,77 €) et sous le niveau de sortie de 3,75 €, cassé depuis le 11 novembre : la tendance ne s'est pas retournée.",
-      "vendreSi": "c'est le cas : vends les 13 actions avec un ordre à cours limité proche du cours, puis saisis la vente dans ton journal. Vers 3,41 €, la perte totale serait d'environ 10,20 €, frais d'achat et de vente compris.",
-      "renforcerSi": "non. Un rachat ne serait à étudier qu'après un fait nouveau et une clôture au-dessus de sa moyenne 50 jours (4,03 €)."
+      "pourquoi": "Le titre chute de 6,03 % à 3,20 €, plus forte baisse du CAC 40, après le passage d'UBS à « vendre » avec un objectif de 2,80 €, la troisième baisse d'objectif de la semaine après HSBC et Citi (MoneyVox). Il reste sous sa moyenne 20 jours (3,46 €), sous sa moyenne 50 jours (3,76 €) et sous le niveau de sortie de 3,75 €, cassé depuis le 11 novembre : la tendance ne s'est pas retournée.",
+      "vendreSi": "c'est le cas : vends les 13 actions avec un ordre à cours limité proche du cours, puis saisis la vente dans ton journal. Vers 3,20 €, la perte totale serait d'environ 12,90 €, frais d'achat et de vente compris. Le prix d'achat ne doit pas guider la décision : seule compte la tendance.",
+      "renforcerSi": "non. Un rachat ne serait à étudier qu'après un fait nouveau et une clôture au-dessus de sa moyenne 50 jours (environ 3,76 €)."
     },
     {
       "nom": "STMicroelectronics",
@@ -59,9 +59,9 @@
       "symbole": "STMPA.PA",
       "action": "Vendre",
       "sortie": 38.61,
-      "pourquoi": "Le titre recule de 1,44 % à 39,08 €, avec un plus bas de 38,77 € en séance, alors que Nvidia perd environ 3 % à Wall Street. Il reste au-dessus de ton niveau de sortie de 38,61 € de seulement 0,47 €, et sous sa moyenne 50 jours (environ 42,3 €) : la tendance de fond n'a pas changé, et le rebond de mardi n'a pas tenu.",
-      "vendreSi": "toujours d'actualité : vends les 2 actions avec un ordre à cours limité vers 39,00 € à 39,20 €, puis saisis la vente dans ton journal. Vers 39,08 €, la perte totale serait d'environ 24 €, frais d'achat et de vente compris. Si tu préfères garder la ligne, une seule raison objective le justifierait : une clôture au-dessus de sa moyenne 50 jours, vers 42,3 €.",
-      "renforcerSi": "non. Un rachat ne serait à étudier qu'après une clôture au-dessus de sa moyenne 50 jours, vers 43 €."
+      "pourquoi": "Le titre bondit de 5,5 % à 41,23 €, meilleure hausse du CAC 40, après l'annonce du rachat de PICadvanced pour renforcer sa photonique (Zonebourse). Il repasse au-dessus de sa moyenne 20 jours (39,23 €) et s'éloigne de ton niveau de sortie de 38,61 €, mais reste sous sa moyenne 50 jours (42,21 €), avec un volume seulement normal : le rebond n'est pas encore confirmé.",
+      "vendreSi": "le plan reste de vendre les 2 actions, mais le fait nouveau du jour justifie d'attendre une séance : si le titre clôture au-dessus de 42,21 €, tu peux garder la ligne avec la même sortie à 38,61 € ; s'il retombe sous 40 €, vends avec un ordre à cours limité proche du cours. Vers 41,23 €, la perte totale serait d'environ 19,70 €, frais d'achat et de vente compris. Une clôture sous 38,61 € impose la vente.",
+      "renforcerSi": "non : la ligne pèse déjà environ 11 % du portefeuille. Un renforcement ne serait à étudier qu'après une clôture au-dessus de 42,21 €, et sans dépasser environ 15 % du total."
     }
   ],
   "achats": [
@@ -287,9 +287,9 @@
           "15 décembre"
         ]
       ],
-      "quand": "Seulement si le cours revient vers 67,70 €, l'ancienne résistance franchie ce mercredi. Si le titre ouvre en forte hausse jeudi, ne cours pas après.",
+      "quand": "Le titre est repassé par 67,70 € ce jeudi avant de finir à 68,45 € : l'entrée n'est valable que sur un nouveau repli vers 67,70 €, jamais au-dessus de 68,50 €. Le rachat d'actions peut démarrer vendredi 4 décembre.",
       "pourquoi": "Rachat exceptionnel de 1,25 milliard d'euros d'actions annoncé le 2 décembre après la clôture, qui peut démarrer dès le 4 décembre ; objectif médian des analystes de 82,75 €.",
-      "contre": "Avis Spéculatif : achats des dirigeants et positions courtes non vérifiés ce soir, moyenne 200 jours vers 70,67 € qui peut freiner, Fed du 9 décembre. Les 3 idées Spéculatif précédentes ont toutes perdu."
+      "contre": "Avis Spéculatif : achats des dirigeants et positions courtes non vérifiés, moyenne 200 jours vers 70,63 € qui peut freiner, emploi américain vendredi et Fed du 9 décembre. Les 3 idées Spéculatif précédentes ont toutes perdu."
     },
     {
       "nom": "TotalEnergies",
@@ -375,14 +375,14 @@
       "faux": "Des marchés calmes réduisent les volumes, donc les revenus ; la concurrence des plateformes alternatives et la régulation européenne pèsent aussi. La recommandation de Citi n'est recoupée que par une source."
     },
     {
-      "nom": "Exosens",
-      "isin": "FR001400Q9V2",
-      "symbole": "EXENS.PA",
-      "theme": "Vision nocturne et photonique pour la défense, une valeur moyenne française éligible au PEA",
-      "risque": "Très élevé",
-      "pourquoi": "Tu n'as aucune valeur de défense. Exosens fabrique des tubes intensificateurs d'image et des détecteurs ; Theon International, que Safran négocie de racheter, détient environ 9,8 % de son capital et pesait 38 % de son chiffre d'affaires en 2025 (Investing.com, 2 décembre). Le titre a bondi de 16 % à 64,60 € ce jour-là.",
-      "aBorder": "À étudier pour comprendre la consolidation de la défense européenne, pas à acheter après un bond de 16 % sur une rumeur. Attends que le scénario Safran se précise ou que l'excitation retombe.",
-      "faux": "Si Safran s'arrête à Theon, ou si Theon réduit ses commandes après le rachat, la dépendance à ce client deviendrait un risque majeur."
+      "nom": "Nexans",
+      "isin": "FR0000044448",
+      "symbole": "NEX.PA",
+      "theme": "Les câbles de l'électrification : réseaux, éolien en mer et raccordement des centres de données",
+      "risque": "Élevé",
+      "pourquoi": "Tu n'as aucune valeur liée aux réseaux électriques, alors que l'IA et la transition énergétique demandent des milliers de kilomètres de câbles à haute tension. Nexans, spécialiste français des câbles, gagne 3,75 % à 127,30 € ce jeudi 3 décembre (données Yahoo du radar), dans une séance où les industriels liés à l'IA comme Schneider Electric et Legrand montent aussi (boerse.de).",
+      "aBorder": "À étudier pour le long terme : carnet de commandes des câbles sous-marins, marge et dette. Une part coûte environ 127 €, une seule action serait déjà une ligne d'environ 16 % de ton portefeuille.",
+      "faux": "Un retard des grands projets d'éolien en mer, une hausse du prix du cuivre mal répercutée ou un ralentissement des investissements dans l'IA pèseraient sur le titre, qui reste sous sa moyenne 50 jours."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "date": "2026-12-02T21:15:00+01:00",
-    "resume": "Mercredi 2 décembre 2026 : le CAC 40 bondit de 1,72 % à 8 359,09 points, sa plus forte hausse depuis le 4 novembre, porté par Airbus (+6,4 %) et les banques, tandis que Wall Street hésite avec un taux à 10 ans au-dessus de 5 %. Ton portefeuille vaut 771,89 € pour 799,28 € investis, soit -27,39 €. STMicroelectronics (39,08 €, -1,44 %) reste juste au-dessus de son niveau de sortie de 38,61 €, Stellantis (3,41 €) reste dessous."
+    "date": "2026-12-03T21:10:00+01:00",
+    "resume": "Jeudi 3 décembre 2026 : le CAC 40 finit quasi stable (+0,08 % à 8 365,59 points) pendant que le bitcoin s'effondre d'environ 12 % et que l'or gagne 2,5 %. STMicroelectronics bondit de 5,5 % à 41,23 € avec le rachat de PICadvanced, Stellantis chute de 6 % à 3,20 € après une recommandation « vendre » d'UBS. Ton portefeuille vaut 776,62 € pour 799,28 € investis, soit -22,66 €."
   },
   "actifs": [
     {
@@ -125,11 +125,15 @@
         {
           "d": "2026-12-02",
           "p": 6.85
+        },
+        {
+          "d": "2026-12-03",
+          "p": 7.16
         }
       ],
-      "prix": 6.85,
-      "prixDate": "2026-12-02",
-      "variationJour": -1.86
+      "prix": 7.16,
+      "prixDate": "2026-12-03",
+      "variationJour": 4.53
     },
     {
       "activite": "Leader mondial des gaz industriels, avec environ 600 sites de production d'hydrogène. L'hydrogène est une activité parmi d'autres.",
@@ -272,15 +276,24 @@
         {
           "d": "2026-12-02",
           "p": 193.32
+        },
+        {
+          "d": "2026-12-03",
+          "p": 194.66
         }
       ],
-      "prix": 193.32,
-      "prixDate": "2026-12-02",
-      "variationJour": 0.67
+      "prix": 194.66,
+      "prixDate": "2026-12-03",
+      "variationJour": 0.69
     },
     {
       "activite": "Groupe français de défense, aéronautique, spatial et cybersécurité. Il développe aussi des capteurs quantiques et de la cryptographie post-quantique.",
       "actus": [
+        {
+          "date": "2026-12-03",
+          "titre": "Thales gagne 4,9 % à 258,70 € après la livraison à la Marine nationale d'un centre de lutte contre les mines par drones",
+          "url": "https://www.ideal-investisseur.fr/bourse-cryptos/stmicroelectronics-s-envole-en-cloture-le-cac-40-finit-a-l-equilibre-sous-la-nervosite-technologique-34161.html"
+        },
         {
           "date": "2026-12-02",
           "titre": "Thales gagne 3,3 % à 246,60 € dans un secteur de la défense animé par les négociations de Safran pour racheter Theon International",
@@ -305,11 +318,6 @@
           "date": "2026-11-12",
           "titre": "Thales cède 1,3 % à 227,40 €, parmi les plus fortes baisses du CAC 40, le secteur de la défense restant sous pression après CSG",
           "url": "https://www.zonebourse.com/actualite-bourse/cac-40-la-bourse-de-paris-a-progresse-les-resultats-d-entreprises-et-nvidia-ont-anime-la-seance-ce785ed8d18cf22d"
-        },
-        {
-          "date": "2026-11-11",
-          "titre": "Thales va accélérer la livraison de deux radars militaires à la Roumanie, financés par le programme européen SAFE ; le secteur de la défense recule après les résultats de CSG",
-          "url": "https://www.zonebourse.com/actualite-bourse/11-novembre-l-ia-rallume-la-flamme-dans-un-marche-deserte-ce785edbdd8bf52c"
         }
       ],
       "isin": "FR0000121329",
@@ -423,11 +431,15 @@
         {
           "d": "2026-12-02",
           "p": 246.6
+        },
+        {
+          "d": "2026-12-03",
+          "p": 258.7
         }
       ],
-      "prix": 246.6,
-      "prixDate": "2026-12-02",
-      "variationJour": 2.88
+      "prix": 258.7,
+      "prixDate": "2026-12-03",
+      "variationJour": 4.91
     },
     {
       "activite": "Premier gestionnaire d'actifs européen (filiale du Crédit Agricole) et leader européen des ETF. Il touche un pourcentage des sommes qu'il gère, dont les frais de tes ETF Amundi.",
@@ -544,11 +556,15 @@
         {
           "d": "2026-12-02",
           "p": 98.45
+        },
+        {
+          "d": "2026-12-03",
+          "p": 99.1
         }
       ],
-      "prix": 98.45,
-      "prixDate": "2026-12-02",
-      "variationJour": 2.18
+      "prix": 99.1,
+      "prixDate": "2026-12-03",
+      "variationJour": 0.66
     },
     {
       "activite": "Version historique (depuis 2012) de l'ETF Nasdaq-100 éligible PEA. Même indice et mêmes frais (0,30 %) que PNAS, mais une part autour de 80 €.",
@@ -691,15 +707,24 @@
         {
           "d": "2026-12-02",
           "p": 101.12
+        },
+        {
+          "d": "2026-12-03",
+          "p": 102.54
         }
       ],
-      "prix": 101.12,
-      "prixDate": "2026-12-02",
-      "variationJour": -0.22
+      "prix": 102.54,
+      "prixDate": "2026-12-03",
+      "variationJour": 1.4
     },
     {
       "activite": "Entreprise iséroise (Bernin, environ 2 300 salariés) qui fabrique les plaques de silicium spéciales sur lesquelles d'autres gravent les puces. Elle ne fabrique pas de puces : elle vend le matériau de départ.",
       "actus": [
+        {
+          "date": "2026-12-03",
+          "titre": "Soitec gagne 5,3 % avec les fabricants de puces européens (ASML, Infineon, STMicroelectronics), en tête de l'Euro Stoxx 50",
+          "url": "https://boerse.de/nachrichten/ROUNDUP-Aktien-Europa-Schluss-EuroStoxx-etwas-hoeher-in-nervoesem-KI-Umfeld/38752660"
+        },
         {
           "date": "2026-12-01",
           "titre": "Soitec gagne 3,54 % avec le retour des acheteurs sur les semi-conducteurs",
@@ -724,11 +749,6 @@
           "date": "2026-11-24",
           "titre": "Soitec abandonne 9,97 % à 91,38 € avec la rechute des semi-conducteurs",
           "url": "https://www.moneyvox.fr/bourse/actualites/111392/le-cac-40-en-equilibre-carton-pour-sanofi-le-journal-de-la-bourse-du-mardi-24-novembre-2026"
-        },
-        {
-          "date": "2026-11-23",
-          "titre": "Soitec rebondit de 5,4 % à 101,50 € avec le retour des achats sur les semi-conducteurs",
-          "url": "https://www.lerevenu.com/reussir-bourse/points-marches/cac40-cloture-rebond-nvidia-jensen-huang-stmicro-soitec/"
         }
       ],
       "isin": "FR0013227113",
@@ -874,11 +894,15 @@
         {
           "d": "2026-12-02",
           "p": 105.3
+        },
+        {
+          "d": "2026-12-03",
+          "p": 110.9
         }
       ],
-      "prix": 105.3,
-      "prixDate": "2026-12-02",
-      "variationJour": 0.1
+      "prix": 110.9,
+      "prixDate": "2026-12-03",
+      "variationJour": 5.32
     },
     {
       "activite": "Seul moyen d'approcher le Bitcoin depuis un PEA. Attention, ce n'est pas du Bitcoin : l'ETF détient jusqu'à 30 entreprises liées au Bitcoin (MicroStrategy, mineurs comme Cleanspark ou Marathon, plateformes comme Coinbase).",
@@ -1083,11 +1107,15 @@
         {
           "d": "2026-12-02",
           "p": 6.332
+        },
+        {
+          "d": "2026-12-03",
+          "p": 6.351
         }
       ],
-      "prix": 6.332,
-      "prixDate": "2026-12-02",
-      "variationJour": 0.41
+      "prix": 6.351,
+      "prixDate": "2026-12-03",
+      "variationJour": 0.3
     },
     {
       "activite": "Les 100 plus grosses entreprises non financières du Nasdaq : Nvidia, Microsoft, Apple, Amazon, Alphabet, Meta, Broadcom. Même indice et mêmes frais que PUST, avec une part autour de 5 € pensée pour investir chaque mois.",
@@ -1234,11 +1262,15 @@
         {
           "d": "2026-12-02",
           "p": 6.67
+        },
+        {
+          "d": "2026-12-03",
+          "p": 6.727
         }
       ],
-      "prix": 6.67,
-      "prixDate": "2026-12-02",
-      "variationJour": 0.38
+      "prix": 6.727,
+      "prixDate": "2026-12-03",
+      "variationJour": 0.85
     },
     {
       "activite": "Même indice que DCAM (MSCI World, environ 1 400 entreprises de 23 pays développés), géré par BlackRock. Exception à retenir : il est irlandais mais bien éligible au PEA grâce à sa réplication par swap.",
@@ -1298,15 +1330,24 @@
         {
           "d": "2026-12-01",
           "p": 7.121
+        },
+        {
+          "d": "2026-12-03",
+          "p": 7.173
         }
       ],
-      "prix": 7.121,
-      "prixDate": "2026-12-01",
-      "variationJour": 1.01
+      "prix": 7.173,
+      "prixDate": "2026-12-03",
+      "variationJour": 0.29
     },
     {
       "activite": "Géant franco-italien (environ 49 000 salariés) qui conçoit et fabrique ses propres puces : microcontrôleurs, capteurs, puces de puissance pour voitures électriques, et photonique sur silicium à Crolles.",
       "actus": [
+        {
+          "date": "2026-12-03",
+          "titre": "STMicroelectronics rachète le portugais PICadvanced pour renforcer sa connectivité optique et bondit de 5,5 % à 41,23 €",
+          "url": "https://www.ideal-investisseur.fr/bourse-cryptos/stmicroelectronics-s-envole-en-cloture-le-cac-40-finit-a-l-equilibre-sous-la-nervosite-technologique-34161.html"
+        },
         {
           "date": "2026-12-02",
           "titre": "STMicroelectronics recule de 1,44 % à 39,08 €, les puces restant freinées par l'enquête américaine sur les exportations de Nvidia vers la Chine",
@@ -1331,11 +1372,6 @@
           "date": "2026-11-26",
           "titre": "STMicroelectronics reprend 4,5 % à 35,77 € avec le rebond des puces européennes, sur un volume deux fois plus faible que la moyenne",
           "url": "https://www.ideal-investisseur.fr/bourse-cryptos/le-cac-40-progresse-de-pres-de-2-a-lapproche-de-la-cloture-porte-par-lautomobile-et-les-semi-conducteurs-34096.html"
-        },
-        {
-          "date": "2026-11-25",
-          "titre": "Les semi-conducteurs européens rechutent avec le Nasdaq : STMicroelectronics perd 4,7 % à 34,24 €, Infineon 6,5 %",
-          "url": "https://www.zonebourse.com/actualite-bourse/cac-40-la-bourse-de-paris-retombe-sous-les-8-000-points-les-technologiques-sous-pression-ce7851d8db80f522"
         }
       ],
       "isin": "NL0000226223",
@@ -1481,11 +1517,15 @@
         {
           "d": "2026-12-02",
           "p": 39.08
+        },
+        {
+          "d": "2026-12-03",
+          "p": 41.23
         }
       ],
-      "prix": 39.08,
-      "prixDate": "2026-12-02",
-      "variationJour": -1.44
+      "prix": 41.23,
+      "prixDate": "2026-12-03",
+      "variationJour": 5.5
     },
     {
       "isin": "NL00150001Q9",
@@ -1501,6 +1541,11 @@
       "risques": "Le titre reste en tendance baissière et très loin de sa moyenne 200 jours. Un nouveau recul des ventes, des dépréciations ou des droits de douane pèseraient encore. Un cours bas ne suffit jamais à faire une bonne affaire.",
       "rendezvous": [],
       "actus": [
+        {
+          "date": "2026-12-03",
+          "titre": "UBS passe de « neutre » à « vendre » sur Stellantis et ramène son objectif de 4,50 € à 2,80 € : le titre chute de 6 % à 3,20 €",
+          "url": "https://www.moneyvox.fr/bourse/actualites/111556/crypto-krach-le-cac-40-en-equilibre-journal-de-la-bourse-du-jeudi-3-decembre-2026"
+        },
         {
           "date": "2026-12-02",
           "titre": "Stellantis limite sa baisse à 0,9 % à 3,41 € après avoir cédé jusqu'à 3,7 % en séance",
@@ -1525,16 +1570,11 @@
           "date": "2026-11-23",
           "titre": "Stellantis arrête ses programmes officiels en endurance et en Formule E pour économiser ses ressources",
           "url": "https://www.lequipe.fr/Sport-auto/Actualites/Le-groupe-stellantis-annonce-l-arret-immediat-de-peugeot-en-endurance-et-de-citroen-et-opel-en-formule-e-en-2027/1745606"
-        },
-        {
-          "date": "2026-11-20",
-          "titre": "Stellantis cède encore 3,5 % à 3,13 €, nouveau plus bas de l'année",
-          "url": "https://www.zonebourse.com/actualite-bourse/semaine-eprouvante-pour-le-cac-40-qui-repasse-sous-les-8-000-points-ce785ed3da80f020"
         }
       ],
-      "prix": 3.406,
-      "prixDate": "2026-12-02",
-      "variationJour": -0.87,
+      "prix": 3.201,
+      "prixDate": "2026-12-03",
+      "variationJour": -6.03,
       "historique": [
         {
           "d": "2026-11-04",
@@ -1619,6 +1659,10 @@
         {
           "d": "2026-12-02",
           "p": 3.406
+        },
+        {
+          "d": "2026-12-03",
+          "p": 3.201
         }
       ]
     },
@@ -1667,9 +1711,9 @@
           "url": "https://www.zonebourse.com/actualite-bourse/cac-40-la-bourse-de-paris-retombe-sous-les-8-000-points-les-technologiques-sous-pression-ce7851d8db80f522"
         }
       ],
-      "prix": 42.69,
-      "prixDate": "2026-12-02",
-      "variationJour": 1.79,
+      "prix": 42.73,
+      "prixDate": "2026-12-03",
+      "variationJour": 0.09,
       "historique": [
         {
           "d": "2026-11-04",
@@ -1754,41 +1798,15 @@
         {
           "d": "2026-12-02",
           "p": 42.69
+        },
+        {
+          "d": "2026-12-03",
+          "p": 42.73
         }
       ]
     }
   ],
   "agenda": [
-    {
-      "id": "rco-s1-2026-11-25",
-      "date": "2026-11-25",
-      "titre": "Rémy Cointreau : résultats semestriels et objectifs 2031-32",
-      "detail": "Publié : objectifs annuels relevés et ambitions présentées jusqu'en 2032. Le titre bondit de 13,1 % à 58,15 € (Les Echos Investir, MLQ)."
-    },
-    {
-      "id": "rhm-cmd-2026-11-25",
-      "date": "2026-11-25",
-      "titre": "Rheinmetall : journée investisseurs à Hambourg (25 au 27 novembre)",
-      "detail": "Après une deuxième baisse de ses prévisions 2026 (AktienCheck, 20 novembre). Repère pour tout le secteur européen de la défense."
-    },
-    {
-      "id": "us-301-2026-11-25",
-      "date": "2026-11-25",
-      "titre": "États-Unis : projet de nouveaux droits de douane (section 301) contre 14 partenaires, dont l'UE",
-      "detail": "Proposition du représentant américain au commerce, avec 20 % supplémentaires sur une partie des produits chinois (Investing, ABC Bourse). Ce n'est pas encore une décision : taux et calendrier pour l'Europe restent à préciser."
-    },
-    {
-      "id": "us-beige-2026-11-25",
-      "date": "2026-11-25",
-      "titre": "États-Unis : PIB du 3e trimestre (2e estimation) et Livre beige de la Fed",
-      "detail": "PIB à 14h30, en même temps que l'inflation PCE ; Livre beige à 20h00 heure de Paris (ABC Bourse)."
-    },
-    {
-      "id": "us-pce-2026-10",
-      "date": "2026-11-25",
-      "titre": "États-Unis : inflation PCE et revenus des ménages d'octobre",
-      "detail": "Publié : 3,8 % sur un an comme attendu, mais 3,3 % hors énergie et alimentation, un peu au-dessus des 3,2 % prévus (Bureau of Economic Analysis via Schaeffer's et Investing). Le chiffre conforte une hausse des taux de la Fed le 9 décembre."
-    },
     {
       "id": "bce-comptes-2026-11-26",
       "date": "2026-11-26",
@@ -2196,6 +2214,11 @@
     {
       "d": "2026-12-02",
       "valeur": 771.89,
+      "investi": 799.28
+    },
+    {
+      "d": "2026-12-03",
+      "valeur": 776.62,
       "investi": 799.28
     }
   ]

@@ -620,3 +620,13 @@ Le ratio CET1 (Common Equity Tier 1, ou fonds propres de base de catégorie 1) m
 **Références**
 - [Banque de France : l'accord de Bâle III](https://www.banque-france.fr/fr/publications-et-statistiques/publications/laccord-de-bale-iii)
 - [BSIF (Canada) : les fonds propres de catégorie 1 sous forme d'actions ordinaires (CET1)](https://www.osfi-bsif.gc.ca/index%2ephp/fr/propos-du-bsif/centre-connaissances-du-bsif/fonds-propres-categorie-1-sous-forme-dactions-ordinaires)
+
+## Q: Qu'est-ce que la valeur refuge ?
+
+_2026-12-03 21:04 CET_
+
+Une valeur refuge est un actif vers lequel les investisseurs se tournent quand l'inquiétude monte, parce qu'ils pensent qu'il conservera mieux sa valeur que le reste du marché. L'or en est l'exemple classique : la Banque de France rappelle qu'il joue ce rôle en période d'instabilité financière ou de tensions géopolitiques, et les emprunts d'État jugés très sûrs remplissent souvent la même fonction. Ce jeudi en a donné une illustration : l'or a gagné environ 2,5 % vers 3 770 dollars l'once, tandis que le bitcoin, parfois présenté comme un « or numérique », chutait d'environ 12 % à son plus bas depuis plus de deux ans (Yahoo Finance). Le statut de valeur refuge n'est donc jamais garanti : il dépend de la confiance des investisseurs, et un actif peut le perdre au moment même où l'on compte sur lui. Une valeur refuge reste aussi un placement risqué et volatil, dont le prix dépend du dollar, des taux d'intérêt et de l'actualité.
+
+**Références**
+- [La finance pour tous : pourquoi dit-on que l'or est une « valeur refuge » ?](https://www.lafinancepourtous.com/outils/questions-reponses/pourquoi-dit-que-lor-est-une-valeur-refuge)
+- [Banque de France : l'or (ABC de l'économie)](https://www.banque-france.fr/fr/publications-et-statistiques/publications/lor)
