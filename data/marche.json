@@ -1,7 +1,7 @@
 {
   "meta": {
-    "date": "2026-12-03T21:10:00+01:00",
-    "resume": "Jeudi 3 décembre 2026 : le CAC 40 finit quasi stable (+0,08 % à 8 365,59 points) pendant que le bitcoin s'effondre d'environ 12 % et que l'or gagne 2,5 %. STMicroelectronics bondit de 5,5 % à 41,23 € avec le rachat de PICadvanced, Stellantis chute de 6 % à 3,20 € après une recommandation « vendre » d'UBS. Ton portefeuille vaut 776,62 € pour 799,28 € investis, soit -22,66 €."
+    "date": "2026-12-04T21:20:00+01:00",
+    "resume": "Vendredi 4 décembre 2026 : le CAC 40 cède 0,22 % à 8 347,40 points mais gagne 2,35 % sur la semaine. L'emploi américain recule de 6 000 postes en novembre et Wall Street chute avec Nvidia et les doutes sur OpenAI. STMicroelectronics perd 3,5 % à 39,80 €, sous le seuil de 40 € fixé hier pour vendre. Ton portefeuille vaut 768,03 € pour 799,28 € investis, soit -31,25 €. Cours de clôture des lignes détenues : Yahoo Finance via Firecrawl ; les actifs suivis non détenus gardent leur cours de jeudi faute de clôture vérifiée."
   },
   "actifs": [
     {
@@ -280,11 +280,15 @@
         {
           "d": "2026-12-03",
           "p": 194.66
+        },
+        {
+          "d": "2026-12-04",
+          "p": 194.26
         }
       ],
-      "prix": 194.66,
-      "prixDate": "2026-12-03",
-      "variationJour": 0.69
+      "prix": 194.26,
+      "prixDate": "2026-12-04",
+      "variationJour": -0.21
     },
     {
       "activite": "Groupe français de défense, aéronautique, spatial et cybersécurité. Il développe aussi des capteurs quantiques et de la cryptographie post-quantique.",
@@ -570,6 +574,11 @@
       "activite": "Version historique (depuis 2012) de l'ETF Nasdaq-100 éligible PEA. Même indice et mêmes frais (0,30 %) que PNAS, mais une part autour de 80 €.",
       "actus": [
         {
+          "date": "2026-12-04",
+          "titre": "Le Nasdaq chute d'environ 2,3 % : Nvidia perd 7,5 % sur un possible report de son rapport trimestriel, Oracle près de 10 %",
+          "url": "https://www.boursorama.com/bourse/actualites/wall-street-s-effondre-alors-que-nvidia-attise-de-nouvelles-inquietudes-liees-a-l-ia-c629cce347f289829371f3913d0c936f"
+        },
+        {
           "date": "2026-12-02",
           "titre": "Nvidia recule d'environ 3 % à Wall Street sur les exportations de puces vers la Chine, le Nasdaq est freiné",
           "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/"
@@ -593,11 +602,6 @@
           "date": "2026-11-24",
           "titre": "Prises de bénéfices sur l'IA : Nvidia rend environ 8 % au lendemain de son envolée et le Nasdaq recule (provisoire)",
           "url": "https://www.moneyvox.fr/bourse/actualites/111392/le-cac-40-en-equilibre-carton-pour-sanofi-le-journal-de-la-bourse-du-mardi-24-novembre-2026"
-        },
-        {
-          "date": "2026-11-23",
-          "titre": "Nvidia réintègre Jensen Huang comme PDG : l'action gagne environ 32 % et le Nasdaq-100 environ 7 %",
-          "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html"
         }
       ],
       "isin": "FR0011871110",
@@ -971,6 +975,11 @@
       "activite": "Un seul produit qui achète environ 1 400 grandes entreprises de 23 pays développés, pondérées selon leur taille. Les États-Unis pèsent environ 70 % et la tech environ 25 %.",
       "actus": [
         {
+          "date": "2026-12-04",
+          "titre": "Emploi américain : 6 000 postes perdus en novembre, la Fed reste attendue en hausse le 9 décembre",
+          "url": "https://www.boursorama.com/bourse/actualites/wall-street-s-effondre-alors-que-nvidia-attise-de-nouvelles-inquietudes-liees-a-l-ia-c629cce347f289829371f3913d0c936f"
+        },
+        {
           "date": "2026-11-30",
           "titre": "Christine Lagarde juge que la croissance de la zone euro en 2026 dépassera les prévisions de septembre de la BCE",
           "url": "https://www.abcbourse.com/marches/christine-lagarde-annonce-une-croissance-plus-forte-que-prevu-dans-la-zone-euro_706852"
@@ -1111,15 +1120,24 @@
         {
           "d": "2026-12-03",
           "p": 6.351
+        },
+        {
+          "d": "2026-12-04",
+          "p": 6.29
         }
       ],
-      "prix": 6.351,
-      "prixDate": "2026-12-03",
-      "variationJour": 0.3
+      "prix": 6.29,
+      "prixDate": "2026-12-04",
+      "variationJour": -0.96
     },
     {
       "activite": "Les 100 plus grosses entreprises non financières du Nasdaq : Nvidia, Microsoft, Apple, Amazon, Alphabet, Meta, Broadcom. Même indice et mêmes frais que PUST, avec une part autour de 5 € pensée pour investir chaque mois.",
       "actus": [
+        {
+          "date": "2026-12-04",
+          "titre": "Le Nasdaq chute d'environ 2,3 % : Nvidia perd 7,5 % sur un possible report de son rapport trimestriel, Oracle près de 10 %",
+          "url": "https://www.boursorama.com/bourse/actualites/wall-street-s-effondre-alors-que-nvidia-attise-de-nouvelles-inquietudes-liees-a-l-ia-c629cce347f289829371f3913d0c936f"
+        },
         {
           "date": "2026-12-02",
           "titre": "Nvidia recule d'environ 3 % à Wall Street sur les exportations de puces vers la Chine, le Nasdaq est freiné",
@@ -1144,11 +1162,6 @@
           "date": "2026-11-25",
           "titre": "Inflation PCE plus forte que prévu et nouveaux droits de douane : le Nasdaq a chuté jusqu'à 4,6 % avant de réduire ses pertes",
           "url": "https://mlq.ai/news/dow-turns-positive-and-nasdaq-pares-a-46-drop-to-06-by-afternoon/"
-        },
-        {
-          "date": "2026-11-24",
-          "titre": "Prises de bénéfices sur l'IA : Nvidia rend environ 8 % au lendemain de son envolée et le Nasdaq recule (provisoire)",
-          "url": "https://www.moneyvox.fr/bourse/actualites/111392/le-cac-40-en-equilibre-carton-pour-sanofi-le-journal-de-la-bourse-du-mardi-24-novembre-2026"
         }
       ],
       "isin": "FR001400ZGR7",
@@ -1266,11 +1279,15 @@
         {
           "d": "2026-12-03",
           "p": 6.727
+        },
+        {
+          "d": "2026-12-04",
+          "p": 6.569
         }
       ],
-      "prix": 6.727,
-      "prixDate": "2026-12-03",
-      "variationJour": 0.85
+      "prix": 6.569,
+      "prixDate": "2026-12-04",
+      "variationJour": -2.35
     },
     {
       "activite": "Même indice que DCAM (MSCI World, environ 1 400 entreprises de 23 pays développés), géré par BlackRock. Exception à retenir : il est irlandais mais bien éligible au PEA grâce à sa réplication par swap.",
@@ -1344,6 +1361,11 @@
       "activite": "Géant franco-italien (environ 49 000 salariés) qui conçoit et fabrique ses propres puces : microcontrôleurs, capteurs, puces de puissance pour voitures électriques, et photonique sur silicium à Crolles.",
       "actus": [
         {
+          "date": "2026-12-04",
+          "titre": "STMicroelectronics recule de 3,6 % : les doutes sur les revenus d'OpenAI pèsent de nouveau sur les fabricants de puces",
+          "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-legere-baisse-e08bd1ce9089881da28592e24aa9ee31"
+        },
+        {
           "date": "2026-12-03",
           "titre": "STMicroelectronics rachète le portugais PICadvanced pour renforcer sa connectivité optique et bondit de 5,5 % à 41,23 €",
           "url": "https://www.ideal-investisseur.fr/bourse-cryptos/stmicroelectronics-s-envole-en-cloture-le-cac-40-finit-a-l-equilibre-sous-la-nervosite-technologique-34161.html"
@@ -1367,11 +1389,6 @@
           "date": "2026-11-27",
           "titre": "STMicroelectronics gagne 3,9 % à 37,15 € ; Oddo BHF réitère son opinion « surperformance » avec un objectif de 72 € après une rencontre avec la direction",
           "url": "https://www.boursier.com/indices/actualites/news/cloture-paris-le-cac-40-prolonge-son-rebond-mais-attention-a-la-mise-a-jour-de-la-note-de-la-france-par-sp-global-ratings-999110.html"
-        },
-        {
-          "date": "2026-11-26",
-          "titre": "STMicroelectronics reprend 4,5 % à 35,77 € avec le rebond des puces européennes, sur un volume deux fois plus faible que la moyenne",
-          "url": "https://www.ideal-investisseur.fr/bourse-cryptos/le-cac-40-progresse-de-pres-de-2-a-lapproche-de-la-cloture-porte-par-lautomobile-et-les-semi-conducteurs-34096.html"
         }
       ],
       "isin": "NL0000226223",
@@ -1521,11 +1538,15 @@
         {
           "d": "2026-12-03",
           "p": 41.23
+        },
+        {
+          "d": "2026-12-04",
+          "p": 39.8
         }
       ],
-      "prix": 41.23,
-      "prixDate": "2026-12-03",
-      "variationJour": 5.5
+      "prix": 39.8,
+      "prixDate": "2026-12-04",
+      "variationJour": -3.47
     },
     {
       "isin": "NL00150001Q9",
@@ -1572,9 +1593,9 @@
           "url": "https://www.lequipe.fr/Sport-auto/Actualites/Le-groupe-stellantis-annonce-l-arret-immediat-de-peugeot-en-endurance-et-de-citroen-et-opel-en-formule-e-en-2027/1745606"
         }
       ],
-      "prix": 3.201,
-      "prixDate": "2026-12-03",
-      "variationJour": -6.03,
+      "prix": 3.178,
+      "prixDate": "2026-12-04",
+      "variationJour": -0.7,
       "historique": [
         {
           "d": "2026-11-04",
@@ -1663,6 +1684,10 @@
         {
           "d": "2026-12-03",
           "p": 3.201
+        },
+        {
+          "d": "2026-12-04",
+          "p": 3.178
         }
       ]
     },
@@ -1680,6 +1705,11 @@
       "risques": "Il dépend d'un seul pays et de quelques secteurs, avec un poids important du luxe. Il recoupe en partie l'ETF Monde pour ce qui concerne les grandes valeurs françaises.",
       "rendezvous": [],
       "actus": [
+        {
+          "date": "2026-12-04",
+          "titre": "Le CAC 40 cède 0,22 % à 8 347,40 points mais gagne 2,35 % sur la semaine, Capgemini en tête",
+          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-vendredi-sans-relief-pour-le-cac-40-qui-s-adjuge-neanmoins-235-sur-l-ensemble-de-la-semaine-1175021.html"
+        },
         {
           "date": "2026-12-02",
           "titre": "Le CAC 40 gagne 1,72 % à 8 359 points, sa plus forte hausse depuis le 4 novembre, porté par Airbus",
@@ -1704,16 +1734,11 @@
           "date": "2026-11-26",
           "titre": "Le CAC 40 reprend 1,61 % à 8 108,74 points pendant que Wall Street est fermée pour Thanksgiving",
           "url": "https://investir.lesechos.fr/marches-indices/les-points-bourse/alors-que-wall-street-celebre-thanksgiving-retour-en-grace-du-cac-40-au-dessus-des-8100-points-2264861"
-        },
-        {
-          "date": "2026-11-25",
-          "titre": "Le CAC 40 repasse sous 8 000 points (-0,75 %), plombé par les valeurs liées à l'IA",
-          "url": "https://www.zonebourse.com/actualite-bourse/cac-40-la-bourse-de-paris-retombe-sous-les-8-000-points-les-technologiques-sous-pression-ce7851d8db80f522"
         }
       ],
-      "prix": 42.73,
-      "prixDate": "2026-12-03",
-      "variationJour": 0.09,
+      "prix": 42.63,
+      "prixDate": "2026-12-04",
+      "variationJour": -0.23,
       "historique": [
         {
           "d": "2026-11-04",
@@ -1802,23 +1827,15 @@
         {
           "d": "2026-12-03",
           "p": 42.73
+        },
+        {
+          "d": "2026-12-04",
+          "p": 42.63
         }
       ]
     }
   ],
   "agenda": [
-    {
-      "id": "bce-comptes-2026-11-26",
-      "date": "2026-11-26",
-      "titre": "BCE : compte rendu de la réunion d'octobre",
-      "detail": "Publié : les responsables de la BCE jugent probable une nouvelle hausse des taux, sauf amélioration nette des perspectives d'inflation (TMGM). L'euro gagne environ 0,1 % vers 1,0986 dollar."
-    },
-    {
-      "id": "us-thanksgiving-2026",
-      "date": "2026-11-26",
-      "titre": "États-Unis : Thanksgiving, Wall Street fermée",
-      "detail": "Quatrième jeudi de novembre : pas de séance à New York, volumes faibles en Europe."
-    },
     {
       "id": "fr-ipc-2026-11-27",
       "date": "2026-11-27",
@@ -1906,8 +1923,8 @@
     {
       "id": "us-jobs-2026-11",
       "date": "2026-12-04",
-      "titre": "États-Unis : rapport sur l'emploi de novembre",
-      "detail": "Dernier rapport sur l'emploi avant la réunion de la Fed des 8 et 9 décembre"
+      "titre": "États-Unis : rapport sur l'emploi de novembre (publié)",
+      "detail": "6 000 postes perdus contre 80 000 à 86 000 créations attendues, chômage revenu à 4 % (Boursorama, BFM Bourse). Les taux longs reculent : 4,53 % pour l'OAT française à 10 ans contre 4,61 %."
     },
     {
       "id": "gle-rachat-2026-12-04",
@@ -1916,10 +1933,16 @@
       "detail": "Annoncé le 2 décembre après la clôture, pour annulation des titres, avec un impact d'environ -30 points de base sur le ratio CET1 (communiqué de Société Générale)."
     },
     {
+      "id": "nvidia-10q-2026-12",
+      "date": "2026-12-04",
+      "titre": "Nvidia : date limite du dépôt du rapport trimestriel (10-Q)",
+      "detail": "Selon Semafor, le groupe devrait reporter ce dépôt ; l'action perd environ 7,5 % et l'indice des semi-conducteurs plus de 5 % (Reuters via Boursorama). À suivre lundi pour STMicroelectronics et ton ETF Nasdaq-100."
+    },
+    {
       "id": "fomc-2026-12",
       "date": "2026-12-09",
       "titre": "Fed : décision sur les taux (hausse de 0,25 point attendue par les marchés)",
-      "detail": "Fin de la réunion des 8 et 9 décembre, annonce à 20h00 heure de Paris. Après un emploi d'octobre très fort, le marché envisage une hausse des taux : l'inflation de mardi pèsera lourd."
+      "detail": "Annonce à 20h00 heure de Paris. Après l'emploi décevant, une hausse de 0,25 point reste attendue mais n'est plus certaine (environ 77 % de probabilité selon Forex Québec, contre plus de 97 % avant le chiffre), et les paris sur d'autres hausses en 2027 reculent (Reuters via Boursorama)."
     },
     {
       "id": "us-cpi-2026-11",
@@ -1938,6 +1961,12 @@
       "date": "2026-12-17",
       "titre": "BCE : décision sur les taux",
       "detail": "Dernière réunion de l'année, avec une inflation de la zone euro à 4,0 % en octobre."
+    },
+    {
+      "id": "dbg-idee-2026-12-18",
+      "date": "2026-12-18",
+      "titre": "Échéance de l'idée Spéculatif sur Derichebourg",
+      "detail": "Idée ouverte le 4 décembre après des résultats annuels supérieurs aux attentes."
     }
   ],
   "historique": [
@@ -2219,6 +2248,11 @@
     {
       "d": "2026-12-03",
       "valeur": 776.62,
+      "investi": 799.28
+    },
+    {
+      "d": "2026-12-04",
+      "valeur": 768.03,
       "investi": 799.28
     }
   ]

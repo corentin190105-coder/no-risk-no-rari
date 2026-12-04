@@ -33,7 +33,8 @@
     "BVI.PA",
     "MT.AS",
     "SAN.PA",
-    "GTT.PA"
+    "GTT.PA",
+    "DBG.PA"
   ],
   "indices": [
     "^FCHI",

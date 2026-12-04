@@ -630,3 +630,13 @@ Une valeur refuge est un actif vers lequel les investisseurs se tournent quand l
 **Références**
 - [La finance pour tous : pourquoi dit-on que l'or est une « valeur refuge » ?](https://www.lafinancepourtous.com/outils/questions-reponses/pourquoi-dit-que-lor-est-une-valeur-refuge)
 - [Banque de France : l'or (ABC de l'économie)](https://www.banque-france.fr/fr/publications-et-statistiques/publications/lor)
+
+## Q: Qu'est-ce que le rendement obligataire (taux à 10 ans) ?
+
+_2026-12-04 21:09 CET_
+
+Le rendement obligataire, souvent appelé « taux à 10 ans », est l'intérêt annuel que touche un investisseur qui achète aujourd'hui une obligation d'État et la garde jusqu'à son échéance. Il évolue à l'inverse du prix de l'obligation : comme l'explique l'AMF, quand les taux du marché montent, les anciennes obligations qui rapportent moins perdent de la valeur, et quand ils baissent, elles en gagnent. Ce vendredi, après un rapport sur l'emploi américain décevant, les investisseurs ont misé sur une Fed moins agressive et le taux à 10 ans français est revenu de 4,61 % à 4,53 %, l'allemand de 3,29 % à 3,22 % (Boursorama). Ce taux sert de référence pour les crédits immobiliers et pour valoriser les actions : quand il baisse, les bénéfices futurs des entreprises valent un peu plus aujourd'hui, ce qui aide en particulier les foncières et les valeurs de croissance. Un taux qui baisse n'est pas toujours une bonne nouvelle pour autant, car il peut aussi signaler que les investisseurs craignent un ralentissement de l'économie.
+
+**Références**
+- [AMF : pourquoi le prix des obligations baisse lorsque les taux montent](https://www.amf-france.org/fr/espace-epargnants/comprendre-les-produits-financiers/actions-obligations/obligations/pourquoi-le-prix-des-obligations-baisse-lorsque-les-taux-montent)
+- [AMF : comprendre les obligations avant d'investir](https://www.amf-france.org/fr/espace-epargnants/comprendre-les-produits-financiers/actions-obligations/obligations/comprendre-les-obligations-avant-dinvestir)

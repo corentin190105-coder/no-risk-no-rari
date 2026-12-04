@@ -63,6 +63,22 @@
       "statut": "ouverte",
       "dateCloture": null,
       "perfPct": null
+    },
+    {
+      "id": "dbg-2026-12-04",
+      "date": "2026-12-04",
+      "nom": "Derichebourg",
+      "isin": "FR0000053381",
+      "compte": "PEA",
+      "avis": "Spéculatif",
+      "horizon": "2 à 10 jours",
+      "entree": 8.2,
+      "invalidation": 7.78,
+      "objectif": 9.05,
+      "echeance": "2026-12-18",
+      "statut": "ouverte",
+      "dateCloture": null,
+      "perfPct": null
     }
   ]
 }
