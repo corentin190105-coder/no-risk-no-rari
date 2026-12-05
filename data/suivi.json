@@ -34,7 +34,8 @@
     "MT.AS",
     "SAN.PA",
     "GTT.PA",
-    "DBG.PA"
+    "DBG.PA",
+    "ENGI.PA"
   ],
   "indices": [
     "^FCHI",

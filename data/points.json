@@ -1,6 +1,357 @@
 {
   "points": [
     {
+      "date": "2026-12-05",
+      "titre": "Samedi sans cotation : Nvidia confirme le report de ses comptes avant une semaine décisive avec la Fed",
+      "resume": "Les marchés sont fermés et ce point reprend les clôtures de vendredi. Wall Street a fini en nette baisse (S&P 500 -1,47 %, Nasdaq -2,37 %) après la confirmation par Nvidia du report de son rapport trimestriel, et l'indice américain des semi-conducteurs a chuté de 6,4 % après la clôture de Paris, ce qui annonce une ouverture difficile lundi pour les puces européennes. La semaine prochaine concentre les rendez-vous : décision de la Fed et fin du délai de Nvidia mercredi, inflation américaine jeudi.",
+      "humeur": "baisse",
+      "indices": [
+        {
+          "nom": "CAC 40 (vendredi)",
+          "valeur": "8 347,40 pts",
+          "variation": -0.22
+        },
+        {
+          "nom": "Euro Stoxx 50 (vendredi)",
+          "valeur": "6 201,54 pts",
+          "variation": -0.31
+        },
+        {
+          "nom": "S&P 500 (clôture de vendredi)",
+          "valeur": "7 297,07 pts",
+          "variation": -1.47
+        },
+        {
+          "nom": "Nasdaq Composite (clôture de vendredi)",
+          "valeur": "24 186,78 pts",
+          "variation": -2.37
+        },
+        {
+          "nom": "Nikkei 225 (vendredi)",
+          "valeur": "59 944,73 pts",
+          "variation": -2.7
+        },
+        {
+          "nom": "Hang Seng (vendredi)",
+          "valeur": "22 272,52 pts",
+          "variation": -1.17
+        },
+        {
+          "nom": "Brent (clôture de vendredi)",
+          "valeur": "91,63 $",
+          "variation": -1.41
+        },
+        {
+          "nom": "Or (vendredi soir)",
+          "valeur": "≈ 3 764 $",
+          "variation": 0.55
+        },
+        {
+          "nom": "Euro/dollar (vendredi soir)",
+          "valeur": "1,0834 $",
+          "variation": 0.16
+        }
+      ],
+      "macro": [
+        {
+          "titre": "Nvidia : le report des comptes est confirmé",
+          "texte": "Vendredi, Nvidia a officiellement prévenu le gendarme boursier américain qu'elle ne déposerait pas son rapport trimestriel à temps, une première depuis 2006, et a reconnu des faiblesses importantes dans son contrôle interne, sur fond d'enquête du conseil d'administration et de livraisons de puces à Taïwan réexaminées (CASRAI, Bloomberg). Le groupe compte publier dans le délai supplémentaire de cinq jours, soit d'ici mercredi 9 décembre. L'action a perdu 7,8 % et l'indice des semi-conducteurs 6,4 %, ce qui concerne directement STMicroelectronics et ton ETF Nasdaq-100."
+        },
+        {
+          "titre": "Fed : une hausse des taux toujours attendue mercredi",
+          "texte": "Le rapport sur l'emploi de novembre a montré 6 000 postes perdus et des révisions de -78 000 sur les deux mois précédents, mais il a à peine changé les attentes d'une hausse des taux de la Fed mercredi 9 décembre (Boursorama, Rio Times). Le taux américain à 10 ans a reculé d'environ 0,07 point vers 5 %. L'inflation de novembre, publiée jeudi 10 décembre, est attendue à 3,7 % sur un an, un niveau qui laisse peu de marge à la Fed."
+        },
+        {
+          "titre": "Pétrole : première hausse hebdomadaire en cinq semaines",
+          "texte": "Le Brent a reculé de 1,4 % vendredi à 91,63 dollars, avec des stocks américains en hausse et une production record, mais il gagne 1,6 % sur la semaine et met fin à quatre semaines de baisse (DTN, repris par The Library). Le blocus américain des ports iraniens reste en place depuis que Donald Trump a déclaré mardi ne plus chercher d'accord avec l'Iran (Yahoo Finance). Un baril qui remonte soutient les pétrolières mais pèse sur l'inflation, donc sur les décisions des banques centrales."
+        },
+        {
+          "titre": "États-Unis : risque de fermeture de l'administration le 11 décembre",
+          "texte": "Le budget provisoire américain expire après le vendredi 11 décembre, et les négociations au Congrès portent notamment sur les dépenses militaires liées à l'Iran (Rio Times). Une fermeture partielle de l'administration retarde en général la publication de statistiques et ajoute de l'incertitude. Le sommet du G20, les 14 et 15 décembre près de Miami, sera ensuite dominé par les droits de douane américains."
+        }
+      ],
+      "portefeuille": {
+        "valeur": 768.03,
+        "pv": -31.25,
+        "texte": "Marchés fermés : ton portefeuille vaut toujours 768,03 € pour 799,28 € investis, soit -31,25 €, aux cours de clôture de vendredi. Lundi, STMicroelectronics et l'ETF Nasdaq-100 risquent de subir la chute des semi-conducteurs américains survenue après la clôture de Paris, et la vente prévue de STMicroelectronics et de Stellantis reste valable."
+      },
+      "valeurs": [
+        {
+          "nom": "STMicroelectronics",
+          "texte": "Ce qui a changé depuis vendredi soir : la chute de l'indice américain des semi-conducteurs s'est confirmée en clôture (-6,4 %) avec le report des comptes de Nvidia (Boursorama). Le titre a fini à 39,80 € à Paris avant ce mouvement, il risque donc d'ouvrir en baisse lundi, sous le seuil de 40 € qui déclenche ta vente."
+        },
+        {
+          "nom": "Amundi PEA Nasdaq-100",
+          "texte": "L'ETF a clôturé à 6,569 € (-2,35 %) pendant la séance européenne ; le Nasdaq a fini à -2,37 % le soir, sans rebond en fin de séance, donc pas de rattrapage à la hausse à attendre lundi."
+        },
+        {
+          "nom": "Société Générale (idée ouverte)",
+          "texte": "Plus bas de vendredi à 67,50 €, au-dessus de l'invalidation de 65,90 € ; clôture à 67,85 € (Yahoo Finance). L'idée reste ouverte jusqu'au 15 décembre."
+        }
+      ],
+      "idees": [
+        {
+          "nom": "Engie",
+          "isin": "FR0010208488",
+          "risque": "Modéré",
+          "prix": "≈ 26,30 € la part",
+          "texte": "Engie produit et distribue de l'électricité et du gaz en Europe, avec une part croissante de renouvelables et de nucléaire en Belgique. Le groupe et l'État belge se sont donné jusqu'au 12 décembre pour s'accorder sur la reprise de ses centrales nucléaires belges, après un mois de prolongation dû à un désaccord sur le prix (AFP via Connaissance des énergies) : une date précise qui peut faire bouger le titre la semaine prochaine. Le titre a fini vendredi à 26,32 €, en hausse d'environ 4 % sur la semaine et au-dessus de ses moyennes 20 et 50 jours (Yahoo Finance) : une part abordable pour un petit budget. Le principal risque : le gouvernement belge est démissionnaire depuis le 2 novembre, ce qui peut retarder encore l'accord ou le rendre moins favorable à Engie."
+        },
+        {
+          "nom": "OVHcloud",
+          "isin": "FR0014005HJ9",
+          "risque": "Très élevé",
+          "prix": "≈ 15,30 € la part",
+          "texte": "OVHcloud loue des serveurs et des services de cloud depuis ses propres centres de données en Europe, et se présente comme une alternative souveraine aux géants américains. Vendredi, pendant que Nvidia perdait 7,8 % et l'indice des semi-conducteurs 6,4 % à Wall Street (Boursorama), le titre a gagné 0,8 % à 15,30 €, après plus de 16 % de hausse en cinq séances (Yahoo Finance) : le marché semble distinguer ceux qui utilisent l'IA de ceux qui vendent les puces. Le sommet Adopt AI de Paris a aussi remis en avant la souveraineté numérique comme priorité des entreprises (revue de presse du 5 décembre). Le principal risque : le titre est très volatil (environ 0,72 € d'amplitude moyenne par séance, près de 5 %), et une nouvelle vague de ventes sur tout ce qui touche à l'IA peut effacer la hausse en quelques jours."
+        },
+        {
+          "nom": "Ipsen",
+          "isin": "FR0010259150",
+          "risque": "Élevé",
+          "prix": "≈ 182,60 € la part",
+          "texte": "Ipsen est un laboratoire pharmaceutique français spécialisé en oncologie, maladies rares et neurosciences. La santé a fait partie des rares secteurs en hausse vendredi à Wall Street pendant la chute des valeurs technologiques (Boursorama), et Ipsen profite de ce mouvement défensif : 182,60 € vendredi, environ +14 % en vingt séances (Yahoo Finance, radar). Le titre dépasse déjà l'objectif de 175 € de RBC, qui l'a dégradé le 25 novembre en citant le retour de génériques sur la Somatuline et des dépenses en hausse (ABC Bourse). Le principal risque : après une telle hausse et avec un indicateur RSI proche de 77, une simple rotation vers la technologie peut provoquer une baisse rapide ; c'est une valeur à surveiller, pas à poursuivre."
+        }
+      ],
+      "idee": {
+        "nom": "Engie",
+        "isin": "FR0010208488",
+        "risque": "Modéré",
+        "prix": "≈ 26,30 € la part",
+        "texte": "Engie produit et distribue de l'électricité et du gaz en Europe, avec une part croissante de renouvelables et de nucléaire en Belgique. Le groupe et l'État belge se sont donné jusqu'au 12 décembre pour s'accorder sur la reprise de ses centrales nucléaires belges, après un mois de prolongation dû à un désaccord sur le prix (AFP via Connaissance des énergies) : une date précise qui peut faire bouger le titre la semaine prochaine. Le titre a fini vendredi à 26,32 €, en hausse d'environ 4 % sur la semaine et au-dessus de ses moyennes 20 et 50 jours (Yahoo Finance) : une part abordable pour un petit budget. Le principal risque : le gouvernement belge est démissionnaire depuis le 2 novembre, ce qui peut retarder encore l'accord ou le rendre moins favorable à Engie."
+      },
+      "concept": {
+        "terme": "Le contrôle interne",
+        "texte": "Le contrôle interne regroupe les règles et vérifications qu'une entreprise met en place pour que ses comptes soient fiables, que ses opérations respectent la loi et que ses actifs soient protégés : séparation des tâches, validations, rapprochements, audits. L'AMF publie un cadre de référence sur ce sujet pour les sociétés cotées en France, car les investisseurs ne peuvent juger une entreprise que si ses chiffres sont sûrs. On parle de « faiblesse significative » quand un contrôle défaillant pourrait laisser passer une erreur importante dans les états financiers, même si aucune erreur n'a encore été trouvée. C'est ce que Nvidia a reconnu vendredi en reportant son rapport trimestriel, tout en précisant que ses comptes passés n'étaient pas faux (CASRAI, Bloomberg) ; l'action a perdu 7,8 %. Pour un investisseur, ce signal compte parce qu'il touche à la confiance : un marché peut pardonner un mauvais trimestre, beaucoup moins des chiffres dont il doute.",
+        "references": [
+          {
+            "titre": "AMF : cadre de référence des dispositifs de gestion des risques et de contrôle interne (PDF)",
+            "url": "https://www.amf-france.org/sites/institutionnel/files/pdf/62757/fr/Cadre_de_reference_des_dispositifs_de_gestion_des_risques_et_de_controle_interne.pdf?1781690593"
+          },
+          {
+            "titre": "AccountingTools : Material weakness (faiblesse significative)",
+            "url": "https://www.accountingtools.com/articles/material-weakness"
+          }
+        ]
+      },
+      "courtTerme": {
+        "contexte": "Samedi sans séance, et le marché n'est pas porteur pour acheter lundi matin : la chute de 6,4 % des semi-conducteurs américains après la clôture de Paris devrait peser à l'ouverture, et la semaine concentre trois risques datés (Fed et fin du délai de Nvidia mercredi, inflation américaine jeudi). Le CAC 40 reste au-dessus de ses moyennes 20 et 50 jours (8 193 et 8 028 points), ce qui limite l'inquiétude pour les valeurs françaises hors technologie. Aucune nouvelle idée Favorable ou Spéculatif ce soir. Le journal compte 3 idées closes, toutes Spéculatif et perdantes (-7,05 % net en moyenne), aucune Favorable, et 2 idées ouvertes (Société Générale, Derichebourg) : l'échantillon reste trop petit (moins de 10) pour juger la méthode, mais il justifie de rester sélectif. Sur tes lignes : STMicroelectronics (39,80 €) et Stellantis (3,18 €) restent dans leur plan de vente, et la séance de lundi pourrait éloigner encore STMicroelectronics de son prix de vente espéré.",
+        "retro": "",
+        "opportunites": [
+          {
+            "nom": "Société Générale",
+            "isin": "FR0000130809",
+            "compte": "PEA",
+            "avis": "Spéculatif",
+            "horizon": "idée ouverte le 2 décembre, échéance 15 décembre",
+            "catalyseur": "Rachat exceptionnel de 1,25 milliard d'euros d'actions, qui peut démarrer depuis le 4 décembre",
+            "cours": "67,85 €",
+            "entree": "67,70 €, déjà touchée jeudi",
+            "invalidation": "65,90 €",
+            "objectif": "71,50 €",
+            "ratio": "2,1",
+            "frais": "5 actions pour environ 338,50 € ; perte maximale environ 11 € et gain visé environ 17 €, nets de 2 € de frais",
+            "these": "Société Générale est la troisième banque française, présente dans la banque de détail, le financement des entreprises et les marchés. L'idée repose sur son rachat d'actions exceptionnel de 1,25 milliard d'euros annoncé le 2 décembre, qui soutient la demande de titres pendant plusieurs semaines. Vendredi, le titre a fini à 67,85 € avec un plus bas de 67,50 €, au-dessus de l'invalidation de 65,90 € et de ses moyennes 20 et 50 jours (65,26 € et 64,65 €, Yahoo Finance). Le volume de vendredi (environ 1,74 million de titres) est proche de sa moyenne de 20 séances (environ 1,69 million) : pas d'accélération des acheteurs. Ce qui contredit l'idée : la perspective négative de S&P sur la France, la Fed mercredi et la BCE le 17 décembre peuvent peser sur les banques. Rien de nouveau ce week-end : le plan ne change pas.",
+            "risque": "Une ouverture en baisse des marchés européens lundi peut rapprocher le titre de l'invalidation ; elle reste fixée à 65,90 € et ne doit pas être déplacée."
+          },
+          {
+            "nom": "Derichebourg",
+            "isin": "FR0000053381",
+            "compte": "PEA",
+            "avis": "Spéculatif",
+            "horizon": "idée ouverte le 4 décembre, échéance 18 décembre",
+            "catalyseur": "Résultats annuels du 4 décembre supérieurs aux objectifs, dividende doublé et prévisions relevées",
+            "cours": "8,335 €",
+            "entree": "8,20 €, ordre à cours limité valable lundi et mardi",
+            "invalidation": "7,78 €",
+            "objectif": "9,05 €",
+            "ratio": "2,0",
+            "frais": "48 actions pour environ 393,60 € ; perte maximale environ 22,20 € et gain visé environ 38,80 €, nets de 2 € de frais",
+            "these": "Derichebourg recycle des métaux et fournit des services aux entreprises. Ses résultats annuels du 4 décembre ont dépassé les objectifs (excédent brut d'exploitation courant +27,1 % à 406,1 millions d'euros, dividende doublé à 0,26 €), et le titre a fini à 8,335 € (+5,1 %) avec près de cinq fois son volume habituel (Idéal Investisseur, Yahoo Finance). L'entrée de 8,20 € n'a pas été touchée vendredi (plus bas à 8,265 €). La valeur est désormais dans le fichier de suivi automatique, avec un ATR de 0,23 €. Ce qui contredit l'idée : le titre a rendu environ 60 % de sa hausse après avoir touché 9 €, et sa dette nette a bondi. Rien de nouveau ce week-end.",
+            "risque": "Si l'ordre à 8,20 € n'est pas exécuté lundi ou mardi, l'idée est abandonnée sans poursuivre le titre plus haut."
+          },
+          {
+            "nom": "Engie",
+            "isin": "FR0010208488",
+            "compte": "PEA",
+            "avis": "Attendre",
+            "horizon": "2 à 8 jours (échéance 16 décembre)",
+            "catalyseur": "Date butoir du 12 décembre pour l'accord de principe avec l'État belge sur la reprise de ses centrales nucléaires",
+            "cours": "26,32 €",
+            "entree": "26,60 €, seulement après une clôture au-dessus du plus haut de la semaine (26,56 €)",
+            "invalidation": "25,75 €",
+            "objectif": "28,30 €",
+            "ratio": "2,0",
+            "frais": "Si l'entrée est touchée : 15 actions pour environ 399 € (plafond de 400 €) ; perte maximale environ 14,75 € et gain visé environ 23,50 €, nets de 2 € de frais",
+            "these": "Engie produit et distribue de l'électricité et du gaz en Europe. Le catalyseur est daté : le groupe et l'État belge ont repoussé au 12 décembre leur accord de principe sur la reprise des centrales nucléaires belges, faute d'entente sur le prix (AFP via Connaissance des énergies) ; un accord à bon prix allégerait le groupe d'activités lourdes et coûteuses à démanteler. Le titre a fini vendredi à 26,32 €, environ +4 % sur la semaine, au-dessus de ses moyennes 20 et 50 jours (24,92 € et 23,86 €) avec un ATR d'environ 0,42 € (Yahoo Finance, radar). L'invalidation à 25,75 € est à 2 ATR sous l'entrée, soit 3,2 %. Ce qui contredit l'idée : l'issue est binaire, le gouvernement belge est démissionnaire depuis le 2 novembre, le volume de la semaine est faible (volume relatif d'environ 0,7) et le RSI de 63 montre une hausse déjà avancée. Pourquoi pas Favorable : la valeur n'était pas dans le fichier de suivi (ajoutée ce soir), son ATR vient d'une seule source, et ni le consensus, ni les dirigeants, ni les positions courtes ne sont vérifiés.",
+            "risque": "Un nouveau report ou un prix décevant le 12 décembre ferait vite reculer le titre ; sans clôture au-dessus de 26,56 €, aucune entrée."
+          },
+          {
+            "nom": "Ipsen",
+            "isin": "FR0010259150",
+            "compte": "PEA",
+            "avis": "Éviter",
+            "horizon": "2 à 10 jours",
+            "catalyseur": "Aucun catalyseur daté : seulement un mouvement défensif vers la santé",
+            "cours": "182,60 €",
+            "entree": "aucune",
+            "invalidation": "non applicable",
+            "objectif": "non applicable",
+            "ratio": "non calculé",
+            "frais": "Pas de plan : une seule part coûte déjà 182,60 €",
+            "these": "Ipsen est un laboratoire pharmaceutique français (oncologie, maladies rares, neurosciences). Le titre a pris environ 14 % en vingt séances jusqu'à 182,60 € vendredi (Yahoo Finance) et la santé a résisté à la chute de la technologie à Wall Street (Boursorama). Mais il dépasse déjà l'objectif de 175 € de RBC, qui l'a dégradé le 25 novembre en citant les génériques de la Somatuline et des dépenses en hausse (ABC Bourse), et son RSI proche de 77 signale un mouvement tendu, à plus de 4 ATR au-dessus de sa moyenne 20 jours (167,52 €). Sans fait nouveau daté, un simple mouvement de prix ne suffit pas. Il deviendrait étudiable sur un repli vers sa moyenne 20 jours suivi d'un catalyseur identifié.",
+            "risque": "Acheter après une telle hausse expose à un retour rapide de 5 à 8 % si les investisseurs reviennent vers la technologie."
+          }
+        ]
+      },
+      "lecon": {
+        "titre": "Gestion du risque : l'ordre stop, automatiser sa sortie sans maîtriser son prix",
+        "niveau": "Intermédiaire",
+        "texte": "Un ordre stop sert à sortir automatiquement d'une position quand le cours franchit un niveau choisi à l'avance, sans avoir à surveiller l'écran. L'AMF distingue deux versions. L'ordre à seuil de déclenchement devient un ordre au marché dès que le seuil est touché : il est exécuté en priorité, mais au prix disponible à ce moment-là, qui peut être nettement plus bas que le seuil. L'ordre à plage de déclenchement ajoute une limite : une fois le seuil atteint, il devient un ordre à cours limité, ce qui protège le prix mais peut laisser l'ordre non exécuté si le cours chute trop vite. Le piège principal est le gap d'ouverture : si une mauvaise nouvelle tombe la nuit, le titre peut ouvrir directement sous ton seuil, et l'ordre se déclenche au premier cours venu. Le médiateur de l'AMF cite ainsi un épargnant dont les seuils à 12,03 € et 11,98 € ont été exécutés à 11,42 €, sans faute de son intermédiaire. Un ordre stop n'est donc pas une garantie de prix, mais un outil de discipline : il applique la décision de sortie que tu as prise à froid. Vérifie dans ton application quels types d'ordres sont proposés sur ton compte et combien de temps ils restent valables.",
+        "exemple": "Tes 2 actions STMicroelectronics ont clôturé vendredi à 39,80 €, avec un niveau de sortie à 38,61 €. Imagine un ordre à seuil de déclenchement à 38,61 € et une ouverture lundi à 37,50 € après la chute de 6,4 % des semi-conducteurs américains : l'ordre partirait vers 37,50 €, soit 2 × (38,61 - 37,50) = 2,22 € de perte en plus de ce que tu avais prévu. Avec un ordre à plage de déclenchement (seuil 38,61 €, limite 38,00 €), tu ne vendrais pas sous 38 €, mais l'ordre resterait en attente tant que le cours ne remonte pas à ce niveau. Ces chiffres sont une illustration : le cours d'ouverture de lundi n'est pas connu.",
+        "references": [
+          {
+            "titre": "AMF : choisir et passer un ordre de bourse, ce qu'il faut savoir",
+            "url": "https://www.amf-france.org/fr/espace-epargnants/comprendre-les-marches-financiers/les-ordres-de-bourse/choisir-et-passer-un-ordre-de-bourse-ce-quil-faut-savoir"
+          },
+          {
+            "titre": "Médiateur de l'AMF : un ordre à seuil de déclenchement ne permet pas de maîtriser le prix d'exécution",
+            "url": "https://www.amf-france.org/fr/le-mediateur/journal-de-bord-du-mediateur/dossiers-du-mois/un-ordre-seuil-de-declenchement-ne-permet-pas-de-maitriser-le-prix-dexecution"
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Ton ordre à seuil de déclenchement est fixé à 20 €. Le titre clôture à 21 € puis ouvre le lendemain à 18,50 € après une mauvaise nouvelle. Que se passe-t-il ?",
+          "choix": [
+            "L'ordre est annulé car le seuil a été sauté",
+            "L'ordre devient un ordre au marché et peut être exécuté vers 18,50 €",
+            "L'ordre est exécuté exactement à 20 €",
+            "L'ordre attend que le cours remonte à 20 €"
+          ],
+          "bonne": 1,
+          "explication": "Une fois le seuil franchi, l'ordre à seuil devient un ordre au marché : il est exécuté au premier prix disponible, ici bien sous 20 €. Seul un ordre à plage de déclenchement fixe un prix minimum."
+        },
+        {
+          "question": "Une entreprise annonce une « faiblesse significative » de son contrôle interne. Qu'est-ce que cela signifie ?",
+          "choix": [
+            "Ses comptes passés sont forcément faux",
+            "Elle va faire faillite",
+            "Son auditeur a démissionné",
+            "Un contrôle défaillant pourrait laisser passer une erreur importante dans ses comptes"
+          ],
+          "bonne": 3,
+          "explication": "Une faiblesse significative signale un risque d'erreur importante, pas une erreur constatée. Nvidia a ainsi précisé que ses comptes passés n'étaient pas faux, mais la confiance des investisseurs en a souffert."
+        },
+        {
+          "question": "Révision : un titre a un ATR(14) de 0,40 €. Où placer une invalidation qui respecte au moins 1 ATR pour une entrée à 10 € ?",
+          "choix": [
+            "9,60 € ou plus bas",
+            "9,90 €",
+            "9,80 €",
+            "10,20 €"
+          ],
+          "bonne": 0,
+          "explication": "L'ATR mesure l'amplitude moyenne d'une séance. Une invalidation à moins d'un ATR de l'entrée risque d'être touchée par une simple variation normale du cours."
+        }
+      ],
+      "rendezvous": [
+        {
+          "date": "2026-12-09",
+          "titre": "Fed : décision sur les taux (20h00 heure de Paris) ; fin du délai de Nvidia pour son rapport trimestriel"
+        },
+        {
+          "date": "2026-12-10",
+          "titre": "États-Unis : inflation de novembre (CPI, 14h30), attendue à 3,7 %"
+        },
+        {
+          "date": "2026-12-11",
+          "titre": "États-Unis : fin du budget provisoire, risque de fermeture de l'administration"
+        },
+        {
+          "date": "2026-12-12",
+          "titre": "Engie : date butoir de l'accord sur le nucléaire belge"
+        },
+        {
+          "date": "2026-12-14",
+          "titre": "Sommet du G20 près de Miami (14 et 15 décembre)"
+        },
+        {
+          "date": "2026-12-15",
+          "titre": "Échéance de l'idée Spéculatif sur Société Générale"
+        },
+        {
+          "date": "2026-12-17",
+          "titre": "BCE : décision sur les taux"
+        },
+        {
+          "date": "2026-12-18",
+          "titre": "Échéance de l'idée Spéculatif sur Derichebourg"
+        }
+      ],
+      "sources": [
+        {
+          "titre": "Boursorama : Wall Street recule et clôture une semaine mouvementée là où elle avait commencé (4 décembre)",
+          "url": "https://www.boursorama.com/bourse/actualites/wall-street-recule-et-cloture-une-semaine-mouvementee-la-ou-elle-avait-commence-d6f295fc75efbb4b30627e4b98588bb7"
+        },
+        {
+          "titre": "Bloomberg : Nvidia retarde son rapport à la SEC",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal"
+        },
+        {
+          "titre": "CASRAI : Nvidia dépose un avis de retard et signale des faiblesses de contrôle",
+          "url": "https://casrai.org/news/nvidia-12b-25-late-10-q-material-weaknesses-huang-probe-taiwan-shipments-2026"
+        },
+        {
+          "titre": "The Library : clôtures des matières premières du 4 décembre (Brent, WTI)",
+          "url": "https://thelibraryestate.com/global-commodities-market-opening-weekend-pause-after-oil-snaps-a-four-week-slide-with-the-fed-decision-ahead-dec-5-2026/"
+        },
+        {
+          "titre": "The Library : clôture des changes du 4 décembre (euro/dollar)",
+          "url": "https://thelibraryestate.com/forex-day-close-report-dollars-sixth-weekly-gain-survives-a-payrolls-shock-as-yen-closes-past-160-dec-4-2026/"
+        },
+        {
+          "titre": "PMI : la semaine des métaux précieux au 4 décembre (or)",
+          "url": "https://blog.pmi.ky/2026/12/05/the-precious-metals-week-in-review-december-4th-2026/"
+        },
+        {
+          "titre": "Rio Times : point États-Unis et Canada du 5 décembre (Fed, budget, G20)",
+          "url": "https://www.riotimesonline.com/usa-canada-intelligence-brief-saturday-december-5-2026"
+        },
+        {
+          "titre": "Yahoo Finance : Donald Trump écarte un accord avec l'Iran, le pétrole bondit (1er décembre)",
+          "url": "https://finance.yahoo.com/energy/articles/oil-price-surges-5-trump-191702155.html"
+        },
+        {
+          "titre": "Connaissance des énergies (AFP) : Engie et la Belgique prolongent les négociations jusqu'au 12 décembre",
+          "url": "https://www.connaissancedesenergies.org/afp/le-groupe-francais-engie-et-la-belgique-prolongent-dun-mois-les-negociations-sur-les-centrales-nucleaires-261104"
+        },
+        {
+          "titre": "ABC Bourse : RBC dégrade Ipsen (25 novembre)",
+          "url": "https://www.abcbourse.com/marches/ipsen-degrade-de-de-surperformance-a-performance-en-ligne-avec-le-secteur-pa_706648"
+        },
+        {
+          "titre": "Presse Évasion : revue de presse du 5 décembre",
+          "url": "https://www.presse-evasion.fr/article/revue-presse-05-12-2026"
+        },
+        {
+          "titre": "Yahoo Finance : historique Engie",
+          "url": "https://finance.yahoo.com/quote/ENGI.PA/history/"
+        },
+        {
+          "titre": "Yahoo Finance : historique OVHcloud",
+          "url": "https://finance.yahoo.com/quote/OVH.PA/history/"
+        },
+        {
+          "titre": "Yahoo Finance : historique Ipsen",
+          "url": "https://finance.yahoo.com/quote/IPN.PA/history/"
+        },
+        {
+          "titre": "Yahoo Finance : historique Société Générale",
+          "url": "https://finance.yahoo.com/quote/GLE.PA/history/"
+        }
+      ]
+    },
+    {
       "date": "2026-12-04",
       "titre": "L'emploi américain recule et Nvidia fait plonger Wall Street : le CAC 40 cède 0,22 % mais gagne 2,35 % sur la semaine",
       "resume": "Le CAC 40 finit en légère baisse (-0,22 % à 8 347,40 points) mais signe une semaine à +2,35 %, les valeurs défensives compensant la chute des puces. L'économie américaine a perdu 6 000 emplois en novembre contre plus de 80 000 créations attendues, les taux longs reculent, et Wall Street chute avec Nvidia et les doutes sur les revenus d'OpenAI. Derichebourg et Capgemini se distinguent à Paris, STMicroelectronics et Soitec reculent.",
@@ -9014,305 +9365,6 @@
         {
           "titre": "Boursorama : Euronext limite son recul après ses résultats",
           "url": "https://www.boursorama.com/bourse/actualites/euronext-limite-son-recul-apres-ses-resultats-et-l-annonce-de-rachats-d-actions-437f3dae428d2c66717ead7868eaedd5"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-05",
-      "titre": "Le Nasdaq plonge en correction, Paris résiste et STMicroelectronics casse son niveau de sortie",
-      "resume": "Le CAC 40 gagne 0,34 % à 8 205,37 points, grâce à Air France-KLM et à la faible part de la tech dans l'indice, alors que le Nasdaq cède environ 5 % en séance. Les puces s'effondrent sur la crainte d'un encadrement des centres de données après la victoire démocrate et sur les ventes décevantes de Qualcomm. STMicroelectronics perd 9,33 % et Soitec 16,73 %.",
-      "humeur": "baisse",
-      "indices": [
-        {
-          "nom": "CAC 40",
-          "valeur": "8 205,37 pts",
-          "variation": 0.34
-        },
-        {
-          "nom": "Euro Stoxx 50 (chiffre non recoupé)",
-          "valeur": "≈ 6 220 pts",
-          "variation": -0.73
-        },
-        {
-          "nom": "S&P 500 (provisoire)",
-          "valeur": "≈ 7 390 pts",
-          "variation": -3.9
-        },
-        {
-          "nom": "Nasdaq (provisoire)",
-          "valeur": "≈ 24 450 pts",
-          "variation": -5.0
-        },
-        {
-          "nom": "Nikkei 225",
-          "valeur": "61 077,90 pts",
-          "variation": -1.79
-        },
-        {
-          "nom": "Hang Seng",
-          "valeur": "24 796,98 pts",
-          "variation": 3.67
-        },
-        {
-          "nom": "Brent",
-          "valeur": "≈ 96,90 $",
-          "variation": 2.45
-        },
-        {
-          "nom": "Or (provisoire)",
-          "valeur": "≈ 4 110 $",
-          "variation": 1.1
-        },
-        {
-          "nom": "Euro/dollar",
-          "valeur": "1,123 $",
-          "variation": 0.1
-        }
-      ],
-      "macro": [
-        {
-          "titre": "IA et centres de données",
-          "texte": "Le Congrès passé aux démocrates fait craindre un encadrement plus strict des centres de données, sans qu'aucun texte soit adopté. UBS estime qu'environ 30 % de la hausse de capacité américaine prévue d'ici 2028 pourrait être compromise, selon France Épargne. Qualcomm ajoute au malaise avec des ventes pour smartphones sous les attentes. Wall Street n'est pas clôturée à l'heure de ce point : ses variations sont provisoires."
-        },
-        {
-          "titre": "Fed et emploi",
-          "texte": "Des membres de la Fed évoquent encore de nouvelles hausses de taux, et les opérateurs attendent un relèvement en décembre, selon Reuters. L'emploi américain d'octobre tombe demain à 14h30, avec un consensus de +62 000 postes après +29 000. Un chiffre fort renforcerait les paris sur une hausse et pèserait sur la tech."
-        },
-        {
-          "titre": "Pétrole et Iran",
-          "texte": "Le Brent rebondit d'environ 2,45 % vers 97 dollars, après sa chute de près de 9 % d'hier. Eurasia Group ramène à 10 % la probabilité d'un accord avec l'Iran, ce qui tempère l'espoir de mercredi. Des incidents visant des pétroliers près d'Ormuz sont signalés, sans vérification indépendante à ce stade."
-        },
-        {
-          "titre": "Banques centrales en Europe",
-          "texte": "La Banque d'Angleterre relève son taux de 3,75 % à 4 %, sa première hausse depuis 2023, ce qui rappelle que l'inflation liée à l'énergie reste un sujet. L'OAT française se détend vers 4,79 % et le Bund vers 3,25 %. La BCE décidera le 17 décembre, avec une inflation de 4,0 % en octobre."
-        }
-      ],
-      "portefeuille": {
-        "valeur": 764.55,
-        "pv": -34.73,
-        "texte": "Tes trois achats du 3 novembre (Stellantis, Core CAC 40 et Air Liquide) sont maintenant comptés, ce qui explique le saut par rapport à hier : à lignes égales, la journée coûte environ 12,25 €, surtout à cause de STMicroelectronics et de l'ETF Nasdaq-100. Cette valeur est provisoire : tes ETF et Air Liquide sont au cours de 15h44, faute de clôture disponible, et l'ETF Nasdaq-100 a sans doute fini plus bas."
-      },
-      "valeurs": [
-        {
-          "nom": "STMicroelectronics",
-          "texte": "Perd 9,33 % à 37,09 € sans nouvelle propre à la société trouvée, et clôture sous le niveau de sortie de 38,61 €."
-        },
-        {
-          "nom": "Soitec",
-          "texte": "Chute de 16,73 % à 91,64 € : le titre a perdu plus de 26 % en deux séances avec le recul de 11,78 % d'hier."
-        },
-        {
-          "nom": "Stellantis",
-          "texte": "Recule de 4,68 % et repasse sous ton prix d'achat de 4,04 €, à environ 5 % de ton niveau de sortie de 3,75 €."
-        },
-        {
-          "nom": "Thales",
-          "texte": "La défense est vendue en Europe après Rheinmetall, qui perd environ 16 % sur une nouvelle baisse de son objectif de ventes 2026. Thales évoluait vers 225 € à 15h44, cours de clôture non trouvé."
-        },
-        {
-          "nom": "Air Liquide",
-          "texte": "Reste ferme vers 190 € en séance, près de ses plus hauts sur six mois, cours de clôture non trouvé."
-        }
-      ],
-      "idees": [
-        {
-          "nom": "Bouygues",
-          "isin": "FR0000120503",
-          "risque": "Modéré",
-          "prix": "≈ 43,09 € la part",
-          "texte": "Le groupe gagne 2,64 % à 43,09 € après des neuf mois légèrement supérieurs aux attentes et un objectif de rentabilité annuel relevé, selon Boursorama et BFM Bourse. Il illustre le report des investisseurs vers les secteurs traditionnels quand la tech décroche. Le titre restait toutefois sous ses moyennes 50 et 200 jours hier. Le principal risque est que le bénéfice net sur neuf mois recule de 55 %, un chiffre qu'il faut comprendre avant d'aller plus loin."
-        },
-        {
-          "nom": "SES",
-          "isin": "LU0088087324",
-          "risque": "Élevé",
-          "prix": "≈ 4,50 € la part",
-          "texte": "Cet opérateur de satellites gagne 8,43 % selon la cote de BFM Bourse, ce qui place la part vers 4,50 € d'après le cours d'hier. Le thème de la connectivité spatiale reste actif et la part est très abordable. Je n'ai pas trouvé la cause de la hausse du jour : il faut l'identifier avant toute décision. Le principal risque est une tendance baissière de fond, avec un cours très loin de sa moyenne 200 jours, vers 6,25 €."
-        },
-        {
-          "nom": "OVHcloud",
-          "isin": "FR0014005HJ9",
-          "risque": "Très élevé",
-          "prix": "≈ 14 € la part (clôture du 4 novembre, cours du jour non vérifié)",
-          "texte": "Hébergeur français, OVHcloud offre une exposition européenne au cloud et à l'IA sans dépendre directement des projets texans ou américains visés par les craintes réglementaires. La société a dépassé les attentes en octobre et vise plus de 10 % de croissance en 2027, selon BFM Bourse et France Épargne. La vente massive du jour sur les centres de données peut l'avoir touchée, d'où un cours à revérifier. Le principal risque est une forte volatilité, avec un ATR proche de 1,20 €, et des dépenses lourdes en serveurs."
-        }
-      ],
-      "idee": {
-        "nom": "Bouygues",
-        "isin": "FR0000120503",
-        "risque": "Modéré",
-        "prix": "≈ 43,09 € la part",
-        "texte": "Le groupe gagne 2,64 % à 43,09 € après des neuf mois légèrement supérieurs aux attentes et un objectif de rentabilité annuel relevé, selon Boursorama et BFM Bourse. Il illustre le report des investisseurs vers les secteurs traditionnels quand la tech décroche. Le titre restait toutefois sous ses moyennes 50 et 200 jours hier. Le principal risque est que le bénéfice net sur neuf mois recule de 55 %, un chiffre qu'il faut comprendre avant d'aller plus loin."
-      },
-      "concept": {
-        "terme": "L'indice VIX",
-        "texte": "Le VIX est un indice calculé par le Cboe qui mesure la volatilité que les investisseurs anticipent sur le S&P 500 pour les 30 prochains jours, à partir du prix des options. On le surnomme l'indice de la peur, car il monte quand les investisseurs paient plus cher pour se protéger d'une baisse. Il ne prédit pas le sens du marché : il indique l'ampleur des mouvements attendus. Comme repère courant, un niveau de 10 à 15 traduit un climat calme, 20 à 30 un marché nerveux, et au-delà de 30 une forte tension. Aujourd'hui, il a bondi de plus de 60 % en séance, vers 27 selon Yahoo Finance, ce qui montre que la nervosité a augmenté très vite. Cette notion est présentée à titre éducatif et ne constitue pas un conseil.",
-        "references": [
-          {
-            "titre": "AMF : Épisode de volatilité de début février 2018, l'impact des produits sur VIX",
-            "url": "https://www.amf-france.org/sites/institutionnel/files/contenu_simple/lettre_ou_cahier/risques_tendances/Episode%20de%20volatilite%20debut%20fevrier%202018%20%20l%27impact%20des%20produits%20sur%20VIX.pdf"
-          },
-          {
-            "titre": "Fortuneo : Qu'est-ce que l'indice de la peur ?",
-            "url": "https://www.fortuneo.fr/blog/qu-est-ce-que-l-indice-de-la-peur-594"
-          },
-          {
-            "titre": "Investopedia : VIX ⚠️",
-            "url": "https://www.investopedia.com/terms/v/vix.asp"
-          }
-        ]
-      },
-      "courtTerme": {
-        "contexte": "Le marché n'est pas porteur pour agir à court terme : le CAC 40 résiste, mais le Nasdaq est en correction, le VIX a bondi et l'emploi américain tombe demain à 14h30, avant l'inflation de mardi. Rien de solide ce soir, donc aucune idée Favorable. Le journal ne compte aucune idée close : l'échantillon est trop petit pour juger la méthode. Attention sur tes lignes : STMicroelectronics clôture à 37,09 €, sous ton niveau de sortie de 38,61 €, et Stellantis, vers 3,96 €, se rapproche de 3,75 €.",
-        "opportunites": [
-          {
-            "nom": "Air France-KLM",
-            "isin": "FR001400J770",
-            "compte": "PEA",
-            "avis": "Attendre",
-            "horizon": "2 à 10 jours",
-            "catalyseur": "Résultats du 3e trimestre publiés le 5 novembre, au-dessus des attentes",
-            "cours": "12,63 €",
-            "entree": "12,90 €",
-            "invalidation": "12,10 €",
-            "objectif": "14,50 €",
-            "ratio": "2,0",
-            "frais": "2 € soit 1,0 % sur 15 actions",
-            "these": "Le titre gagne 12,06 % à 12,63 € après un bénéfice net trimestriel de 938 millions d'euros contre 731 millions attendus, selon France Épargne. Le catalyseur est réel, mais le mouvement est fait : le titre a déjà dépassé l'objectif de 12,70 € du plan d'hier en séance, sans point d'entrée propre. Il est absent de data/suivi.json, donc sans ATR à jour, ce qui interdit un avis Favorable : il faudrait l'y ajouter. L'ATR du radar d'hier était de 0,39 €, avant le saut de cours. Ce qui contredit l'idée : le Brent rebondit de 2,45 % vers 97 dollars, et je n'ai pas vérifié le consensus révisé, les dirigeants ni les positions courtes. Les niveaux sont un plan conditionnel, seulement sur une clôture au-dessus de 12,90 €.",
-            "risque": "Une prise de bénéfices après +12 % et un pétrole qui repart peuvent effacer le saut de cours. L'objectif de 14,50 € suppose une nouvelle hausse de près de 15 % et n'a rien de garanti."
-          },
-          {
-            "nom": "STMicroelectronics",
-            "isin": "NL0000226223",
-            "compte": "PEA",
-            "avis": "Éviter",
-            "horizon": "2 à 10 jours",
-            "catalyseur": "Résultats d'Infineon le 10 novembre à 8h00",
-            "cours": "37,09 €",
-            "entree": "aucune",
-            "invalidation": "38,61 €, cassée à la clôture",
-            "objectif": "aucun",
-            "ratio": "sans objet",
-            "frais": "1 € à la vente, soit 1,3 % sur 2 actions",
-            "these": "Position détenue. Le titre perd 9,33 % à 37,09 €, plus bas sur six mois, sans nouvelle propre à la société trouvée : c'est toute la filière qui se vend, avec le SOX vers -10 % en séance et Soitec à -16,73 %. La clôture passe sous 38,61 €, le niveau fixé à l'avance, et sous les moyennes 20 et 50 jours (42,20 € et 44,15 €). Une chute n'est pas un catalyseur d'achat. Ce qui contredit la sortie : après une telle baisse, un rebond technique est possible, et Infineon peut rassurer le 10 novembre. La règle de sortie est tout de même déclenchée.",
-            "risque": "Vendre après -9 % peut faire manquer un rebond ; garder revient à abandonner la limite fixée d'avance. Aucun texte n'est adopté sur les centres de données : la peur peut retomber, ou se préciser."
-          }
-        ],
-        "retro": ""
-      },
-      "lecon": {
-        "titre": "Ordre au marché ou à cours limité : comment acheter et vendre",
-        "niveau": "Débutant",
-        "texte": "Pour acheter ou vendre une action, tu passes un ordre, et son type décide du prix et de la certitude d'exécution. L'ordre au marché s'exécute au prix disponible : il passe en priorité, mais tu ne connais pas le prix exact à l'avance. L'ordre à cours limité fixe un prix maximum à l'achat ou minimum à la vente : le prix est maîtrisé, mais l'ordre peut ne jamais s'exécuter. L'ordre à seuil de déclenchement, souvent appelé stop, envoie un ordre seulement si un cours est atteint, ce qui sert à automatiser une sortie. À la bourse, les ordres passent par priorité de prix, puis de temps. Sur un titre très agité ou peu liquide, un ordre au marché peut s'exécuter loin du dernier cours affiché. Tu choisis aussi une durée de validité, par exemple la journée ou jusqu'à une date. Le bon réflexe consiste à décider du prix avant d'ouvrir l'application, pas pendant la panique.",
-        "exemple": "Avec tes 2 actions STMicroelectronics à 37,09 € : un ordre au marché rapporterait environ 74,18 €, moins 1 € de frais, soit 73,18 €, si le cours n'a pas bougé entre-temps. Un ordre à cours limité à 38 € rapporterait 75 € après frais, mais il ne s'exécute que si le titre remonte à 38 €.",
-        "references": [
-          {
-            "titre": "AMF : Choisir et passer un ordre de bourse, ce qu'il faut savoir",
-            "url": "https://www.amf-france.org/fr/espace-epargnants/comprendre-les-marches-financiers/les-ordres-de-bourse/choisir-et-passer-un-ordre-de-bourse-ce-quil-faut-savoir"
-          }
-        ]
-      },
-      "quiz": [
-        {
-          "question": "Tu veux vendre sans passer sous 38 € la part. Quel ordre choisis-tu ?",
-          "choix": [
-            "Un ordre au marché",
-            "Un ordre à cours limité à 38 €",
-            "Un ordre d'achat à 38 €",
-            "Aucun ordre ne le permet"
-          ],
-          "bonne": 1,
-          "explication": "La limite fixe un prix minimum à la vente. En contrepartie, l'ordre peut ne pas s'exécuter si le cours n'atteint jamais 38 €."
-        },
-        {
-          "question": "Que mesure le VIX ?",
-          "choix": [
-            "Le bénéfice moyen du S&P 500",
-            "Le volume échangé à Wall Street",
-            "La volatilité attendue du S&P 500 à 30 jours",
-            "La direction future du marché"
-          ],
-          "bonne": 2,
-          "explication": "Le VIX vient du prix des options et mesure l'ampleur des mouvements attendus. Il ne dit pas si le marché va monter ou baisser."
-        },
-        {
-          "question": "Révision : que change le PEA pour un titre que tu détiens ?",
-          "choix": [
-            "Il change la fiscalité des gains, pas le risque du titre",
-            "Il garantit le capital investi",
-            "Il supprime les frais de courtage",
-            "Il empêche le cours de baisser"
-          ],
-          "bonne": 0,
-          "explication": "Le titre porte le risque et l'enveloppe porte la fiscalité. Le PEA ne protège pas d'une baisse."
-        }
-      ],
-      "rendezvous": [
-        {
-          "date": "2026-11-06",
-          "titre": "États-Unis : rapport sur l'emploi d'octobre (14h30)"
-        },
-        {
-          "date": "2026-11-10",
-          "titre": "États-Unis : inflation d'octobre (CPI, 14h30)"
-        },
-        {
-          "date": "2026-11-10",
-          "titre": "Infineon : résultats annuels (8h00)"
-        },
-        {
-          "date": "2026-11-11",
-          "titre": "OPEP : rapport mensuel"
-        },
-        {
-          "date": "2026-11-13",
-          "titre": "États-Unis : prix à la production d'octobre (date à confirmer)"
-        },
-        {
-          "date": "2026-11-17",
-          "titre": "États-Unis : ventes au détail d'octobre (date à confirmer)"
-        },
-        {
-          "date": "2026-11-18",
-          "titre": "Soitec : résultats du 1er semestre (date à confirmer)"
-        },
-        {
-          "date": "2026-11-18",
-          "titre": "Fed : compte rendu de la réunion d'octobre (date à confirmer)"
-        }
-      ],
-      "sources": [
-        {
-          "titre": "Boursorama : La Bourse de Paris termine en légère hausse",
-          "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-legere-hausse-ae5fec63ab8cc4466762250a0232725a"
-        },
-        {
-          "titre": "BFM Bourse : le CAC 40 résiste au-dessus des 8 200 points",
-          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-la-debacle-des-valeurs-liees-a-l-ia-fait-chuter-le-nasdaq-de-4-le-cac-40-resiste-au-dessus-des-8200-points-1173263.html"
-        },
-        {
-          "titre": "France Épargne : Nasdaq en correction, CAC 40 résiste",
-          "url": "https://www.france-epargne.fr/news/le-nasdaq-plonge-dans-la-correction-le-cac-40-tient-au-dessus-de-8-200-points"
-        },
-        {
-          "titre": "Yahoo Finance : direct des marchés du 5 novembre",
-          "url": "https://ca.finance.yahoo.com/news/live/stock-market-today-thursday-november-5-dow-sp-500-nasdaq-plunge-chip-stocks-melt-down-193726491.html"
-        },
-        {
-          "titre": "Reuters via Kitco : Wall Street et la tech",
-          "url": "https://www.kitco.com/news/off-the-wire/2026-11-05/wall-st-slumps-sharp-tech-losses-put-nasdaq-course-correction"
-        },
-        {
-          "titre": "Ad-hoc-news : clôture de l'Euro Stoxx 50 (chiffre non recoupé)",
-          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/euro-stoxx-50-closes-at-6-219-70-down-1-58-prozent/70466022"
-        },
-        {
-          "titre": "Cornerstone Futures : pétrole et Iran",
-          "url": "https://www.cornerstonefuturesllc.com/post/morning-highlights-eurasia-group-cuts-odds-of-an-iran-deal-to-10-as-oil-steadies-after-an-8-drop"
-        },
-        {
-          "titre": "AFP via TradingView : agenda de la semaine",
-          "url": "https://fr.tradingview.com/news/afp:cbb845dd0555c:0/"
         }
       ]
     }

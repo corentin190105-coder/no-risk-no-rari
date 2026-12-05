@@ -640,3 +640,13 @@ Le rendement obligataire, souvent appelé « taux à 10 ans », est l'intérêt 
 **Références**
 - [AMF : pourquoi le prix des obligations baisse lorsque les taux montent](https://www.amf-france.org/fr/espace-epargnants/comprendre-les-produits-financiers/actions-obligations/obligations/pourquoi-le-prix-des-obligations-baisse-lorsque-les-taux-montent)
 - [AMF : comprendre les obligations avant d'investir](https://www.amf-france.org/fr/espace-epargnants/comprendre-les-produits-financiers/actions-obligations/obligations/comprendre-les-obligations-avant-dinvestir)
+
+## Q: Qu'est-ce que le contrôle interne ?
+
+_2026-12-05 21:04 CET_
+
+Le contrôle interne regroupe les règles et vérifications qu'une entreprise met en place pour que ses comptes soient fiables, que ses opérations respectent la loi et que ses actifs soient protégés : séparation des tâches, validations, rapprochements, audits. L'AMF publie un cadre de référence sur ce sujet pour les sociétés cotées en France, car les investisseurs ne peuvent juger une entreprise que si ses chiffres sont sûrs. On parle de « faiblesse significative » quand un contrôle défaillant pourrait laisser passer une erreur importante dans les états financiers, même si aucune erreur n'a encore été trouvée. C'est ce que Nvidia a reconnu vendredi en reportant son rapport trimestriel, tout en précisant que ses comptes passés n'étaient pas faux (CASRAI, Bloomberg) ; l'action a perdu 7,8 %. Pour un investisseur, ce signal compte parce qu'il touche à la confiance : un marché peut pardonner un mauvais trimestre, beaucoup moins des chiffres dont il doute.
+
+**Références**
+- [AMF : cadre de référence des dispositifs de gestion des risques et de contrôle interne (PDF)](https://www.amf-france.org/sites/institutionnel/files/pdf/62757/fr/Cadre_de_reference_des_dispositifs_de_gestion_des_risques_et_de_controle_interne.pdf?1781690593)
+- [AccountingTools : Material weakness (faiblesse significative)](https://www.accountingtools.com/articles/material-weakness)

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "date": "2026-12-04T21:20:00+01:00",
-    "resume": "Vendredi 4 décembre 2026 : le CAC 40 cède 0,22 % à 8 347,40 points mais gagne 2,35 % sur la semaine. L'emploi américain recule de 6 000 postes en novembre et Wall Street chute avec Nvidia et les doutes sur OpenAI. STMicroelectronics perd 3,5 % à 39,80 €, sous le seuil de 40 € fixé hier pour vendre. Ton portefeuille vaut 768,03 € pour 799,28 € investis, soit -31,25 €. Cours de clôture des lignes détenues : Yahoo Finance via Firecrawl ; les actifs suivis non détenus gardent leur cours de jeudi faute de clôture vérifiée."
+    "date": "2026-12-05T21:00:00+01:00",
+    "resume": "Samedi 5 décembre 2026, marchés fermés : les cours sont ceux de la clôture de vendredi. Wall Street a fini en nette baisse (S&P 500 -1,47 %, Nasdaq -2,37 %) après la confirmation du report du rapport trimestriel de Nvidia, et l'indice des semi-conducteurs a chuté de 6,4 % après la clôture de Paris. Ton portefeuille vaut 768,03 € pour 799,28 € investis, soit -31,25 €. Les actifs suivis non détenus ont reçu leur clôture de vendredi (fichier de cours Yahoo), sauf iShares MSCI World Swap et Melanion, sans cours vérifié."
   },
   "actifs": [
     {
@@ -129,11 +129,15 @@
         {
           "d": "2026-12-03",
           "p": 7.16
+        },
+        {
+          "d": "2026-12-04",
+          "p": 7.24
         }
       ],
-      "prix": 7.16,
-      "prixDate": "2026-12-03",
-      "variationJour": 4.53
+      "prix": 7.24,
+      "prixDate": "2026-12-04",
+      "variationJour": 1.12
     },
     {
       "activite": "Leader mondial des gaz industriels, avec environ 600 sites de production d'hydrogène. L'hydrogène est une activité parmi d'autres.",
@@ -439,11 +443,15 @@
         {
           "d": "2026-12-03",
           "p": 258.7
+        },
+        {
+          "d": "2026-12-04",
+          "p": 260.3
         }
       ],
-      "prix": 258.7,
-      "prixDate": "2026-12-03",
-      "variationJour": 4.91
+      "prix": 260.3,
+      "prixDate": "2026-12-04",
+      "variationJour": 0.62
     },
     {
       "activite": "Premier gestionnaire d'actifs européen (filiale du Crédit Agricole) et leader européen des ETF. Il touche un pourcentage des sommes qu'il gère, dont les frais de tes ETF Amundi.",
@@ -564,15 +572,24 @@
         {
           "d": "2026-12-03",
           "p": 99.1
+        },
+        {
+          "d": "2026-12-04",
+          "p": 98.5
         }
       ],
-      "prix": 99.1,
-      "prixDate": "2026-12-03",
-      "variationJour": 0.66
+      "prix": 98.5,
+      "prixDate": "2026-12-04",
+      "variationJour": -0.61
     },
     {
       "activite": "Version historique (depuis 2012) de l'ETF Nasdaq-100 éligible PEA. Même indice et mêmes frais (0,30 %) que PNAS, mais une part autour de 80 €.",
       "actus": [
+        {
+          "date": "2026-12-04",
+          "titre": "Nvidia confirme le report de son rapport trimestriel et signale des faiblesses de contrôle interne ; le Nasdaq finit à -2,37 %",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal"
+        },
         {
           "date": "2026-12-04",
           "titre": "Le Nasdaq chute d'environ 2,3 % : Nvidia perd 7,5 % sur un possible report de son rapport trimestriel, Oracle près de 10 %",
@@ -597,11 +614,6 @@
           "date": "2026-11-25",
           "titre": "Inflation PCE plus forte que prévu et nouveaux droits de douane : le Nasdaq a chuté jusqu'à 4,6 % avant de réduire ses pertes",
           "url": "https://mlq.ai/news/dow-turns-positive-and-nasdaq-pares-a-46-drop-to-06-by-afternoon/"
-        },
-        {
-          "date": "2026-11-24",
-          "titre": "Prises de bénéfices sur l'IA : Nvidia rend environ 8 % au lendemain de son envolée et le Nasdaq recule (provisoire)",
-          "url": "https://www.moneyvox.fr/bourse/actualites/111392/le-cac-40-en-equilibre-carton-pour-sanofi-le-journal-de-la-bourse-du-mardi-24-novembre-2026"
         }
       ],
       "isin": "FR0011871110",
@@ -715,15 +727,24 @@
         {
           "d": "2026-12-03",
           "p": 102.54
+        },
+        {
+          "d": "2026-12-04",
+          "p": 100.06
         }
       ],
-      "prix": 102.54,
-      "prixDate": "2026-12-03",
-      "variationJour": 1.4
+      "prix": 100.06,
+      "prixDate": "2026-12-04",
+      "variationJour": -2.42
     },
     {
       "activite": "Entreprise iséroise (Bernin, environ 2 300 salariés) qui fabrique les plaques de silicium spéciales sur lesquelles d'autres gravent les puces. Elle ne fabrique pas de puces : elle vend le matériau de départ.",
       "actus": [
+        {
+          "date": "2026-12-04",
+          "titre": "Soitec rend 5,2 % à 105,10 € dans la vente des valeurs liées aux puces",
+          "url": "https://www.boursorama.com/bourse/actualites/wall-street-recule-et-cloture-une-semaine-mouvementee-la-ou-elle-avait-commence-d6f295fc75efbb4b30627e4b98588bb7"
+        },
         {
           "date": "2026-12-03",
           "titre": "Soitec gagne 5,3 % avec les fabricants de puces européens (ASML, Infineon, STMicroelectronics), en tête de l'Euro Stoxx 50",
@@ -748,11 +769,6 @@
           "date": "2026-11-25",
           "titre": "Soitec perd 6,9 % à 85,06 € dans la nouvelle vague de ventes sur les puces",
           "url": "https://mlq.ai/news/european-stocks-close-down-1-as-chipmakers-slide-with-a-4-nasdaq-drop-carmakers-hold-gains-on-eu-hybrid-caps/"
-        },
-        {
-          "date": "2026-11-24",
-          "titre": "Soitec abandonne 9,97 % à 91,38 € avec la rechute des semi-conducteurs",
-          "url": "https://www.moneyvox.fr/bourse/actualites/111392/le-cac-40-en-equilibre-carton-pour-sanofi-le-journal-de-la-bourse-du-mardi-24-novembre-2026"
         }
       ],
       "isin": "FR0013227113",
@@ -902,11 +918,15 @@
         {
           "d": "2026-12-03",
           "p": 110.9
+        },
+        {
+          "d": "2026-12-04",
+          "p": 105.1
         }
       ],
-      "prix": 110.9,
-      "prixDate": "2026-12-03",
-      "variationJour": 5.32
+      "prix": 105.1,
+      "prixDate": "2026-12-04",
+      "variationJour": -5.23
     },
     {
       "activite": "Seul moyen d'approcher le Bitcoin depuis un PEA. Attention, ce n'est pas du Bitcoin : l'ETF détient jusqu'à 30 entreprises liées au Bitcoin (MicroStrategy, mineurs comme Cleanspark ou Marathon, plateformes comme Coinbase).",
@@ -1135,6 +1155,11 @@
       "actus": [
         {
           "date": "2026-12-04",
+          "titre": "Nvidia confirme le report de son rapport trimestriel et signale des faiblesses de contrôle interne ; le Nasdaq finit à -2,37 %",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal"
+        },
+        {
+          "date": "2026-12-04",
           "titre": "Le Nasdaq chute d'environ 2,3 % : Nvidia perd 7,5 % sur un possible report de son rapport trimestriel, Oracle près de 10 %",
           "url": "https://www.boursorama.com/bourse/actualites/wall-street-s-effondre-alors-que-nvidia-attise-de-nouvelles-inquietudes-liees-a-l-ia-c629cce347f289829371f3913d0c936f"
         },
@@ -1157,11 +1182,6 @@
           "date": "2026-11-26",
           "titre": "Rebond des valeurs de l'IA en Europe et en Asie après un Nasdaq qui a effacé l'essentiel de sa chute mercredi",
           "url": "https://www.boursorama.com/bourse/actualites/l-europe-rebondit-thanksgiving-met-en-sourdine-les-craintes-sur-l-ia-76d5a6fc8193ab4edf5817126e19413b"
-        },
-        {
-          "date": "2026-11-25",
-          "titre": "Inflation PCE plus forte que prévu et nouveaux droits de douane : le Nasdaq a chuté jusqu'à 4,6 % avant de réduire ses pertes",
-          "url": "https://mlq.ai/news/dow-turns-positive-and-nasdaq-pares-a-46-drop-to-06-by-afternoon/"
         }
       ],
       "isin": "FR001400ZGR7",
@@ -1362,6 +1382,11 @@
       "actus": [
         {
           "date": "2026-12-04",
+          "titre": "L'indice américain des semi-conducteurs chute de 6,4 % après la clôture de Paris, un signal négatif pour lundi",
+          "url": "https://www.boursorama.com/bourse/actualites/wall-street-recule-et-cloture-une-semaine-mouvementee-la-ou-elle-avait-commence-d6f295fc75efbb4b30627e4b98588bb7"
+        },
+        {
+          "date": "2026-12-04",
           "titre": "STMicroelectronics recule de 3,6 % : les doutes sur les revenus d'OpenAI pèsent de nouveau sur les fabricants de puces",
           "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-legere-baisse-e08bd1ce9089881da28592e24aa9ee31"
         },
@@ -1384,11 +1409,6 @@
           "date": "2026-11-30",
           "titre": "STMicroelectronics mène le CAC 40 (+3,45 % à 38,43 €) avec le rebond des semi-conducteurs en Asie et à Wall Street",
           "url": "https://www.ideal-investisseur.fr/bourse-cryptos/le-cac-40-quasi-stable-a-8150-points-ecartele-entre-lelectronique-qui-progresse-et-le-luxe-qui-decroche-34126.html"
-        },
-        {
-          "date": "2026-11-27",
-          "titre": "STMicroelectronics gagne 3,9 % à 37,15 € ; Oddo BHF réitère son opinion « surperformance » avec un objectif de 72 € après une rencontre avec la direction",
-          "url": "https://www.boursier.com/indices/actualites/news/cloture-paris-le-cac-40-prolonge-son-rebond-mais-attention-a-la-mise-a-jour-de-la-note-de-la-france-par-sp-global-ratings-999110.html"
         }
       ],
       "isin": "NL0000226223",
@@ -1837,18 +1857,6 @@
   ],
   "agenda": [
     {
-      "id": "fr-ipc-2026-11-27",
-      "date": "2026-11-27",
-      "titre": "France : inflation préliminaire de novembre et PIB du 3e trimestre",
-      "detail": "8h45 (ABC Bourse). Wall Street ferme à 19h00 heure de Paris, au lendemain de Thanksgiving."
-    },
-    {
-      "id": "sp-france-2026-11-27",
-      "date": "2026-11-27",
-      "titre": "S&P : note de la France maintenue à A+, perspective abaissée à négative",
-      "detail": "Publié vendredi soir : l'agence menace d'une dégradation en raison du déficit et de l'entrée en récession ; Roland Lescure y voit un « avertissement » et maintient l'objectif d'un déficit à 5 % en 2027 (franceinfo, France 24). Premier test lundi pour l'OAT et les banques françaises."
-    },
-    {
       "id": "espagne-elections-2026-11-29",
       "date": "2026-11-29",
       "titre": "Espagne : le Parti populaire en tête des législatives, mais dépendant de Vox",
@@ -1935,8 +1943,8 @@
     {
       "id": "nvidia-10q-2026-12",
       "date": "2026-12-04",
-      "titre": "Nvidia : date limite du dépôt du rapport trimestriel (10-Q)",
-      "detail": "Selon Semafor, le groupe devrait reporter ce dépôt ; l'action perd environ 7,5 % et l'indice des semi-conducteurs plus de 5 % (Reuters via Boursorama). À suivre lundi pour STMicroelectronics et ton ETF Nasdaq-100."
+      "titre": "Nvidia : rapport trimestriel (10-Q) non déposé dans les délais",
+      "detail": "Nvidia a déposé un avis de retard (formulaire 12b-25) et signale des faiblesses importantes de contrôle interne, liées à une enquête interne et à des livraisons à Taïwan ; elle compte publier dans le délai supplémentaire de cinq jours. L'action perd 7,8 % et l'indice des semi-conducteurs 6,4 % (Boursorama, CASRAI)."
     },
     {
       "id": "fomc-2026-12",
@@ -1945,16 +1953,34 @@
       "detail": "Annonce à 20h00 heure de Paris. Après l'emploi décevant, une hausse de 0,25 point reste attendue mais n'est plus certaine (environ 77 % de probabilité selon Forex Québec, contre plus de 97 % avant le chiffre), et les paris sur d'autres hausses en 2027 reculent (Reuters via Boursorama)."
     },
     {
+      "id": "nvidia-10q-delai-2026-12-09",
+      "date": "2026-12-09",
+      "titre": "Nvidia : fin du délai supplémentaire pour déposer son rapport trimestriel",
+      "detail": "Même jour que la décision de la Fed. Un nouveau retard pèserait sur ton ETF Nasdaq-100 et sur STMicroelectronics (date selon TechCrunch, reprise par CASRAI)."
+    },
+    {
       "id": "us-cpi-2026-11",
       "date": "2026-12-10",
       "titre": "États-Unis : inflation de novembre (CPI)",
       "detail": "Publication le 10 décembre à 14h30 heure de Paris, le lendemain de la décision de la Fed."
     },
     {
+      "id": "us-budget-2026-12-11",
+      "date": "2026-12-11",
+      "titre": "États-Unis : fin du budget provisoire, risque de fermeture partielle de l'administration",
+      "detail": "Le financement provisoire expire après le vendredi 11 décembre ; les négociations portent notamment sur les dépenses militaires liées à l'Iran (Rio Times)."
+    },
+    {
       "id": "engie-be-2026-12-12",
       "date": "2026-12-12",
       "titre": "Engie : date butoir de l'accord sur le nucléaire belge",
       "detail": "Discussions avec l'État belge, avec des divergences sur la valorisation (ABC Bourse, 5 novembre)."
+    },
+    {
+      "id": "g20-2026-12-14",
+      "date": "2026-12-14",
+      "titre": "Sommet du G20 près de Miami (14 et 15 décembre)",
+      "detail": "Les droits de douane américains, notamment avec le Canada, seront au cœur des discussions (Rio Times)."
     },
     {
       "id": "bce-2026-12",
@@ -2252,6 +2278,11 @@
     },
     {
       "d": "2026-12-04",
+      "valeur": 768.03,
+      "investi": 799.28
+    },
+    {
+      "d": "2026-12-05",
       "valeur": 768.03,
       "investi": 799.28
     }
