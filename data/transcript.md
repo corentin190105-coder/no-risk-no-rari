@@ -650,3 +650,13 @@ Le contrôle interne regroupe les règles et vérifications qu'une entreprise me
 **Références**
 - [AMF : cadre de référence des dispositifs de gestion des risques et de contrôle interne (PDF)](https://www.amf-france.org/sites/institutionnel/files/pdf/62757/fr/Cadre_de_reference_des_dispositifs_de_gestion_des_risques_et_de_controle_interne.pdf?1781690593)
 - [AccountingTools : Material weakness (faiblesse significative)](https://www.accountingtools.com/articles/material-weakness)
+
+## Q: Qu'est-ce que le « dot plot » de la Fed ?
+
+_2026-12-06 21:08 CET_
+
+Le « dot plot », ou graphique à points, est un tableau publié par la Fed quatre fois par an avec ses projections économiques. Chaque point représente l'avis d'un membre du comité de politique monétaire sur le niveau approprié du taux directeur à la fin de l'année en cours, des deux années suivantes et à long terme. Ce n'est pas une promesse : c'est une photographie des opinions de chacun, qui change d'une réunion à l'autre selon l'inflation et l'emploi. Les marchés regardent surtout la médiane des points, car elle dit combien de hausses ou de baisses de taux la majorité envisage. Mercredi 9 décembre, la Fed publiera un nouveau graphique en même temps que sa décision : une hausse de 0,25 point est attendue, et le nombre de mouvements prévus pour 2027 pourrait faire bouger les actions de croissance autant que la décision elle-même.
+
+**Références**
+- [Réserve fédérale : guide des projections économiques (Summary of Economic Projections)](https://www.federalreserve.gov/monetarypolicy/guide-to-the-summary-of-economic-projections.htm)
+- [Réserve fédérale : qu'est-ce que le Summary of Economic Projections ?](https://www.federalreserve.gov/faqs/summary-economic-projections-sep.htm)

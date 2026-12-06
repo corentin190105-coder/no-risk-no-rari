@@ -1,6 +1,353 @@
 {
   "points": [
     {
+      "date": "2026-12-06",
+      "titre": "Dimanche sans cotation : cinq pétroliers en feu près d'Ormuz selon l'Iran, le pétrole sous tension avant la semaine de la Fed",
+      "resume": "Les marchés sont fermés et les cours restent ceux de vendredi. Ce week-end, l'Iran affirme que cinq pétroliers ont pris feu près d'Ormuz et l'organisme maritime britannique a signalé quatre incidents au large des Émirats, ce qui fait peser un risque de hausse du pétrole à l'ouverture de lundi. La semaine sera décisive : décision de la Fed, fin du délai de Nvidia et résultats de Broadcom mercredi, inflation américaine jeudi.",
+      "humeur": "baisse",
+      "indices": [
+        {
+          "nom": "CAC 40 (vendredi)",
+          "valeur": "8 347,40 pts",
+          "variation": -0.22
+        },
+        {
+          "nom": "Euro Stoxx 50 (vendredi)",
+          "valeur": "6 201,54 pts",
+          "variation": -0.31
+        },
+        {
+          "nom": "S&P 500 (clôture de vendredi)",
+          "valeur": "7 297,07 pts",
+          "variation": -1.47
+        },
+        {
+          "nom": "Nasdaq Composite (clôture de vendredi)",
+          "valeur": "24 186,78 pts",
+          "variation": -2.37
+        },
+        {
+          "nom": "Nikkei 225 (vendredi)",
+          "valeur": "59 944,73 pts",
+          "variation": -2.7
+        },
+        {
+          "nom": "Hang Seng (vendredi)",
+          "valeur": "22 272,52 pts",
+          "variation": -1.17
+        },
+        {
+          "nom": "Brent (clôture de vendredi)",
+          "valeur": "91,63 $",
+          "variation": -1.41
+        },
+        {
+          "nom": "Or (vendredi soir)",
+          "valeur": "≈ 3 764 $",
+          "variation": 0.55
+        },
+        {
+          "nom": "Euro/dollar (vendredi soir)",
+          "valeur": "1,0834 $",
+          "variation": 0.16
+        }
+      ],
+      "macro": [
+        {
+          "titre": "Ormuz : nouveaux incidents de pétroliers ce week-end",
+          "texte": "Les Gardiens de la révolution iraniens affirment que cinq pétroliers transportant du brut par des routes « non autorisées » ont pris feu samedi dans l'est du détroit d'Ormuz ; de son côté, l'organisme maritime britannique UKMTO a recensé quatre incidents vendredi et samedi au large des Émirats, dont un pétrolier touché par un projectile à l'est de Fujaïrah, sans victime (Al Jazeera). Le bilan exact n'est pas confirmé de façon indépendante. Le Brent avait fini vendredi en baisse à 91,63 dollars : une remontée à l'ouverture de lundi profiterait aux producteurs de pétrole mais pèserait sur l'inflation et les compagnies aériennes."
+        },
+        {
+          "titre": "BCE : Christine Lagarde partira en février 2027",
+          "texte": "Christine Lagarde a été élue à la présidence du Forum économique mondial et doit quitter la BCE en février 2027, après le sommet de Davos de janvier, pour une prise de fonctions vers la seconde quinzaine de mars (Al Jazeera, 4 décembre). Son successeur n'est pas encore désigné. La réunion du 17 décembre sera l'une de ses dernières, et le choix du prochain président pourra influencer les taux européens et l'euro."
+        },
+        {
+          "titre": "Fed : nouvelles projections mercredi soir",
+          "texte": "La Fed annonce sa décision mercredi 9 décembre à 20h00, heure de Paris : une hausse de 0,25 point est attendue de façon quasi unanime (ABC Bourse). Elle publiera aussi les projections de ses membres, dont le « dot plot » : le nombre de mouvements prévus pour 2027 comptera autant que la décision. La Banque du Canada (mercredi) et la Banque nationale suisse (jeudi) décident aussi, et l'inflation américaine tombe jeudi à 14h30."
+        },
+        {
+          "titre": "Nvidia et Broadcom : semaine test pour les semi-conducteurs",
+          "texte": "Nvidia doit déposer d'ici mercredi son rapport trimestriel en retard ; l'enquête du conseil, ouverte le 8 novembre sur les liens de Jensen Huang avec un client soupçonné d'avoir fait passer des puces en Chine, s'est élargie (Motley Fool, 6 décembre). Le même soir, Broadcom publie ses résultats, attendus vers 3,89 dollars de bénéfice par action (PreMarket Daily). Ces deux rendez-vous diront si la chute de 6,4 % des semi-conducteurs vendredi était un excès ou le début d'une baisse plus longue."
+        }
+      ],
+      "portefeuille": {
+        "valeur": 768.03,
+        "pv": -31.25,
+        "texte": "Marchés fermés : ton portefeuille vaut 768,03 € pour 799,28 € investis, soit -31,25 €, aux cours de vendredi. Lundi, STMicroelectronics et l'ETF Nasdaq-100 restent exposés à la chute des semi-conducteurs américains, tandis qu'un pétrole en hausse aurait peu d'effet direct sur tes lignes mais pourrait peser sur tout le marché."
+      },
+      "valeurs": [
+        {
+          "nom": "STMicroelectronics",
+          "texte": "Pas de nouvelle propre à la société ce week-end. Les résultats de Broadcom mercredi soir et les ventes de novembre de TSMC jeudi (ABC Bourse) seront les prochains tests pour le secteur ; le titre a fini vendredi à 39,80 €, sous le seuil de 40 € qui déclenche ta vente."
+        },
+        {
+          "nom": "Amundi PEA Nasdaq-100",
+          "texte": "Ce qui a changé : Nvidia, première ligne de l'indice, doit déposer son rapport trimestriel d'ici mercredi, et l'enquête interne visant son patron s'est élargie (Motley Fool). Un nouveau retard le même jour que la Fed serait un risque pour l'ETF."
+        }
+      ],
+      "idees": [
+        {
+          "nom": "Technip Energies",
+          "isin": "NL0014559478",
+          "risque": "Modéré",
+          "prix": "≈ 34,60 € la part",
+          "texte": "Technip Energies conçoit et construit des usines de gaz naturel liquéfié et des projets de décarbonation partout dans le monde. Les nouveaux incidents de pétroliers près d'Ormuz ce week-end (Al Jazeera) rappellent la fragilité des routes du Golfe et soutiennent les investissements énergétiques ailleurs, son cœur de métier. Le titre a fini vendredi à 34,62 €, au-dessus de ses moyennes 20 et 50 jours, et le groupe a confirmé ses objectifs annuels fin octobre. Le principal risque : aucun contrat nouveau n'est annoncé, et le plus haut de 6 mois vers 37,20 € peut freiner la hausse."
+        },
+        {
+          "nom": "Maurel & Prom",
+          "isin": "FR0000051070",
+          "risque": "Élevé",
+          "prix": "≈ 6,57 € la part",
+          "texte": "Maurel & Prom produit du pétrole au Gabon, en Angola et au Venezuela, hors du Golfe : un baril plus cher augmente directement ses revenus. Les attaques de pétroliers revendiquées par l'Iran samedi peuvent faire remonter le Brent, tombé à 91,63 dollars vendredi. Sur neuf mois, son chiffre d'affaires a progressé de 17 % à 574 millions de dollars (ABC Bourse), et une part d'environ 6,57 € convient à un petit budget. Le principal risque : le titre est en nette baisse depuis fin octobre (-19 % environ) et sous sa moyenne 20 jours, et le marché s'est habitué aux incidents près d'Ormuz."
+        },
+        {
+          "nom": "Infineon Technologies",
+          "isin": "DE0006231004",
+          "risque": "Très élevé",
+          "prix": "≈ 47 € la part",
+          "texte": "Infineon fabrique des puces de puissance pour l'automobile, l'industrie et l'alimentation électrique des centres de données d'IA. Mercredi soir, les résultats de Broadcom, puis jeudi les ventes de novembre de TSMC, diront si la chute des semi-conducteurs liée au report des comptes de Nvidia était excessive. Le titre a fini vendredi à 47,03 €, près de sa moyenne 20 jours mais à près de la moitié de son plus haut de 6 mois (88,83 €). Le principal risque : la tendance de fond reste baissière et l'amplitude moyenne d'une séance dépasse 5 %, donc une déception peut coûter cher très vite."
+        }
+      ],
+      "concept": {
+        "terme": "Le « dot plot » de la Fed",
+        "texte": "Le « dot plot », ou graphique à points, est un tableau publié par la Fed quatre fois par an avec ses projections économiques. Chaque point représente l'avis d'un membre du comité de politique monétaire sur le niveau approprié du taux directeur à la fin de l'année en cours, des deux années suivantes et à long terme. Ce n'est pas une promesse : c'est une photographie des opinions de chacun, qui change d'une réunion à l'autre selon l'inflation et l'emploi. Les marchés regardent surtout la médiane des points, car elle dit combien de hausses ou de baisses de taux la majorité envisage. Mercredi 9 décembre, la Fed publiera un nouveau graphique en même temps que sa décision : une hausse de 0,25 point est attendue, et le nombre de mouvements prévus pour 2027 pourrait faire bouger les actions de croissance autant que la décision elle-même.",
+        "references": [
+          {
+            "titre": "Réserve fédérale : guide des projections économiques (Summary of Economic Projections)",
+            "url": "https://www.federalreserve.gov/monetarypolicy/guide-to-the-summary-of-economic-projections.htm"
+          },
+          {
+            "titre": "Réserve fédérale : qu'est-ce que le Summary of Economic Projections ?",
+            "url": "https://www.federalreserve.gov/faqs/summary-economic-projections-sep.htm"
+          }
+        ]
+      },
+      "courtTerme": {
+        "contexte": "Dimanche sans séance, et le marché n'est pas porteur pour acheter lundi à l'ouverture : les incidents de pétroliers près d'Ormuz ce week-end peuvent faire bondir le pétrole, et la semaine concentre trois rendez-vous datés (Fed, fin du délai de Nvidia et résultats de Broadcom mercredi, inflation américaine jeudi). Le CAC 40 reste au-dessus de ses moyennes 20 et 50 jours (8 193 et 8 028 points), mais un choc pétrolier pèserait sur l'inflation et donc sur les banques centrales. Aucune nouvelle idée Favorable ou Spéculatif ce soir : les trois pistes ci-dessous sont en « Attendre », avec le niveau précis qui les rendrait jouables. Le journal compte 3 idées closes, toutes Spéculatif et perdantes (-7,05 % net en moyenne), aucune Favorable, et 2 idées ouvertes (Société Générale, Derichebourg) : l'échantillon reste trop petit (moins de 10) pour juger la méthode, mais il impose de rester sélectif. Sur tes lignes, STMicroelectronics (39,80 €) et Stellantis (3,18 €) restent dans leur plan de vente.",
+        "retro": "",
+        "opportunites": [
+          {
+            "nom": "Société Générale",
+            "isin": "FR0000130809",
+            "compte": "PEA",
+            "avis": "Spéculatif",
+            "horizon": "idée ouverte le 2 décembre, échéance 15 décembre",
+            "catalyseur": "Rachat exceptionnel de 1,25 milliard d'euros d'actions, qui peut se dérouler depuis le 4 décembre",
+            "cours": "67,85 €",
+            "entree": "67,70 €, déjà touchée jeudi",
+            "invalidation": "65,90 €",
+            "objectif": "71,50 €",
+            "ratio": "2,1",
+            "frais": "5 actions pour environ 338,50 € ; perte maximale environ 11 € et gain visé environ 17 €, nets de 2 € de frais",
+            "these": "Société Générale est la troisième banque française. L'idée repose sur son rachat d'actions de 1,25 milliard d'euros annoncé le 2 décembre, qui soutient la demande de titres. Le titre a fini vendredi à 67,85 €, au-dessus de l'invalidation de 65,90 € et de ses moyennes 20 et 50 jours (65,26 € et 64,65 €, Yahoo Finance). Ce qui a changé ce week-end : le départ annoncé de Christine Lagarde de la BCE en février 2027 ajoute une incertitude sur la politique de taux européenne, qui compte beaucoup pour les marges des banques. Ce qui contredit l'idée : un pétrole en forte hausse lundi pourrait faire reculer tout le marché.",
+            "risque": "Une ouverture en baisse lundi peut rapprocher le titre de l'invalidation ; elle reste fixée à 65,90 € et ne doit pas être déplacée."
+          },
+          {
+            "nom": "Derichebourg",
+            "isin": "FR0000053381",
+            "compte": "PEA",
+            "avis": "Spéculatif",
+            "horizon": "idée ouverte le 4 décembre, échéance 18 décembre",
+            "catalyseur": "Résultats annuels du 4 décembre supérieurs aux objectifs, dividende doublé et prévisions relevées",
+            "cours": "8,335 €",
+            "entree": "8,20 €, ordre à cours limité valable lundi 7 et mardi 8 décembre",
+            "invalidation": "7,78 €",
+            "objectif": "9,05 €",
+            "ratio": "2,0",
+            "frais": "48 actions pour environ 393,60 € ; perte maximale environ 22,20 € et gain visé environ 38,80 €, nets de 2 € de frais",
+            "these": "Derichebourg recycle des métaux et fournit des services aux entreprises. Ses résultats annuels du 4 décembre ont dépassé les objectifs (excédent brut d'exploitation courant +27,1 % à 406,1 millions d'euros, dividende doublé à 0,26 €), et le titre a fini à 8,335 € avec près de cinq fois son volume habituel (Idéal Investisseur, Yahoo Finance). L'entrée de 8,20 € n'a pas encore été touchée (plus bas de vendredi à 8,265 €). Rien de nouveau ce week-end sur la société. Ce qui contredit l'idée : le titre a rendu une bonne partie de sa hausse après 9 € et sa dette nette a fortement augmenté.",
+            "risque": "Si l'ordre à 8,20 € n'est pas exécuté lundi ou mardi, l'idée est abandonnée sans poursuivre le titre plus haut."
+          },
+          {
+            "nom": "Maurel & Prom",
+            "isin": "FR0000051070",
+            "compte": "PEA",
+            "avis": "Attendre",
+            "horizon": "2 à 10 jours (échéance 18 décembre)",
+            "catalyseur": "Incidents de pétroliers près d'Ormuz les 4 et 5 décembre, qui menacent l'offre de pétrole du Golfe",
+            "cours": "6,565 €",
+            "entree": "6,82 €, seulement après une clôture au-dessus de ce niveau",
+            "invalidation": "6,40 €",
+            "objectif": "7,70 €",
+            "ratio": "2,1",
+            "frais": "Si l'entrée est touchée : 54 actions pour environ 368 € ; perte maximale environ 24,70 € et gain visé environ 45,50 € (+12,9 %), nets de 2 € de frais",
+            "these": "Maurel & Prom produit du pétrole et du gaz hors du Golfe, surtout au Gabon, en Angola et au Venezuela. Le catalyseur est daté : l'Iran affirme que cinq pétroliers ont pris feu samedi près d'Ormuz, et l'organisme maritime britannique UKMTO a signalé quatre incidents vendredi et samedi au large des Émirats (Al Jazeera) ; un baril plus cher augmente directement le prix de vente de sa production. Sur neuf mois, son chiffre d'affaires a progressé de 17 % à 574 millions de dollars avec un brut vendu en moyenne 98,8 dollars le baril (ABC Bourse, 22 octobre). Mais la tendance est baissière : le titre est passé d'environ 8,14 € fin octobre à 6,565 € vendredi, sous sa moyenne 20 jours (6,77 €, calcul sur données Yahoo). Ce qui contredit l'idée : le Brent a reculé vendredi malgré les attaques, et les marchés se sont habitués aux incidents autour d'Ormuz depuis des mois. Pourquoi pas Favorable : la valeur n'est pas dans le fichier de suivi (pas d'ATR officiel), ni le consensus, ni les dirigeants, ni les positions courtes ne sont vérifiés, et l'entrée exige un retournement de tendance.",
+            "risque": "Profil très volatil : sans clôture au-dessus de 6,82 €, aucune entrée, et un baril qui retombe lundi annulerait le scénario."
+          },
+          {
+            "nom": "Technip Energies",
+            "isin": "NL0014559478",
+            "compte": "PEA",
+            "avis": "Attendre",
+            "horizon": "2 à 10 jours (échéance 18 décembre)",
+            "catalyseur": "Menaces sur les routes du Golfe, qui renforcent l'intérêt pour les projets de gaz naturel liquéfié et d'énergie hors de la zone",
+            "cours": "34,62 €",
+            "entree": "35,00 €, seulement après une clôture au-dessus avec un volume supérieur à la moyenne",
+            "invalidation": "33,95 €",
+            "objectif": "37,20 €",
+            "ratio": "2,1",
+            "frais": "Si l'entrée est touchée : 11 actions pour environ 385 € ; perte maximale environ 13,55 € et gain visé environ 22,20 €, nets de 2 € de frais",
+            "these": "Technip Energies conçoit et construit des usines de gaz naturel liquéfié, de chimie et de décarbonation. Le lien avec l'actualité : chaque incident près d'Ormuz rappelle la fragilité des approvisionnements et soutient les investissements énergétiques dans d'autres régions, son cœur de métier. Le titre a fini vendredi à 34,62 €, au-dessus de ses moyennes 20 et 50 jours (34,03 € et 31,95 €), avec un ATR de 0,93 € (fichier de cours Yahoo) ; l'invalidation est à environ 1,1 ATR sous l'entrée. Le groupe avait confirmé ses objectifs annuels avec ses résultats du 29 octobre (Bourse Direct). Ce qui contredit l'idée : aucun contrat nouveau n'est annoncé, le volume de la semaine est faible (volume relatif d'environ 0,5 jeudi, radar) et le plus haut de 6 mois à 37,20 € forme une résistance. Pourquoi pas Favorable : le catalyseur est indirect, sans fait nouveau propre à la société.",
+            "risque": "Le titre peut rester pris dans le mouvement général du marché ; sans clôture au-dessus de 35,00 €, rien à faire."
+          },
+          {
+            "nom": "Infineon Technologies",
+            "isin": "DE0006231004",
+            "compte": "PEA",
+            "avis": "Attendre",
+            "horizon": "2 à 8 jours (échéance 17 décembre)",
+            "catalyseur": "Résultats de Broadcom mercredi 9 décembre au soir et chiffre d'affaires de novembre de TSMC jeudi 10",
+            "cours": "47,03 €",
+            "entree": "48,50 €, seulement après les résultats de Broadcom et une clôture au-dessus",
+            "invalidation": "45,90 €",
+            "objectif": "54,00 €",
+            "ratio": "2,1",
+            "frais": "Si l'entrée est touchée : 8 actions pour environ 388 € ; perte maximale environ 22,80 € et gain visé environ 42 €, nets de 2 € de frais",
+            "these": "Infineon fabrique des puces de puissance pour l'automobile, l'industrie et l'alimentation des centres de données d'IA. Le catalyseur est daté : Broadcom publie mercredi soir, attendu vers 35,6 milliards de dollars de chiffre d'affaires (PreMarket Daily), puis TSMC donne ses ventes de novembre jeudi ; de bons chiffres pourraient calmer les doutes sur l'IA nés du report des comptes de Nvidia. Le titre a fini vendredi à 47,03 €, juste sous sa moyenne 20 jours (47,09 €) et loin sous sa moyenne 50 jours (51,92 €), avec un ATR de 2,52 € (fichier de cours Yahoo). Ce qui contredit l'idée : la tendance de fond est baissière, le titre a perdu près de la moitié de sa valeur depuis son plus haut de 6 mois (88,83 €), et l'issue de Broadcom est binaire. Pourquoi pas Favorable : on n'achète pas avant un résultat incertain, et la confirmation doit venir du cours.",
+            "risque": "Des résultats décevants de Broadcom ou un nouveau retard de Nvidia relanceraient la baisse des semi-conducteurs."
+          }
+        ]
+      },
+      "lecon": {
+        "titre": "Bases du PEA : la règle des 5 ans, le plafond et les titres éligibles",
+        "niveau": "Débutant",
+        "texte": "Le PEA est une enveloppe fiscale : à l'intérieur, tu peux acheter et vendre des actions et des ETF sans payer d'impôt sur les gains tant que l'argent reste dans le plan. Seuls certains titres y entrent : les actions de sociétés dont le siège est dans l'Union européenne ou l'Espace économique européen, et les fonds ou ETF investis au moins à 75 % dans ces actions ; c'est pour cela qu'un ETF Monde ou Nasdaq éligible passe par une réplication synthétique. Les versements sont plafonnés à 150 000 €, mais un jeune majeur rattaché au foyer fiscal de ses parents est limité à 20 000 €. La date clé est le 5e anniversaire du plan : avant, un retrait entraîne en général la clôture et les gains sont imposés à l'impôt sur le revenu en plus des prélèvements sociaux, sauf exceptions comme un licenciement ou une création d'entreprise. Après 5 ans, tu peux retirer sans clôturer le plan, et les gains ne supportent plus que les prélèvements sociaux. Les dividendes et plus-values réinvestis à l'intérieur ne sont jamais taxés tant qu'ils ne sortent pas. Le bon réflexe est donc d'ouvrir un PEA tôt, même avec peu d'argent, pour faire démarrer le compteur des 5 ans, et de n'y placer que de l'argent dont tu n'auras pas besoin avant.",
+        "exemple": "Ton premier achat date du 5 octobre 2026 : si ton plan a été ouvert ce jour-là, ses 5 ans tomberont en octobre 2031. Aujourd'hui, tu as versé 799,28 € et tes lignes valent 768,03 €. Imaginons que dans 6 ans le plan vaille 1 300 € pour 800 € versés : le gain de 500 € ne paierait que les prélèvements sociaux, soit 86 € au taux de 17,2 % longtemps appliqué (taux à vérifier au moment du retrait), alors qu'un retrait avant 5 ans ajouterait l'impôt sur le revenu et fermerait le plan.",
+        "references": [
+          {
+            "titre": "Service-public.fr : Plan d'épargne en actions (PEA)",
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2385"
+          },
+          {
+            "titre": "AMF : PEA, tout savoir sur le plan d'épargne en actions",
+            "url": "https://www.amf-france.org/fr/espace-epargnants/comprendre-les-produits-financiers/supports-dinvestissement/pea-tout-savoir-sur-le-plan-depargne-en-actions"
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Que se passe-t-il en général si tu retires de l'argent de ton PEA avant son 5e anniversaire, hors cas d'exception ?",
+          "choix": [
+            "Rien, seuls les gains sont taxés au taux habituel",
+            "Le plan est clôturé et les gains sont imposés, en plus des prélèvements sociaux",
+            "Le retrait est interdit par la banque",
+            "Tu perds la totalité des gains réalisés"
+          ],
+          "bonne": 1,
+          "explication": "Avant 5 ans, un retrait clôture en général le plan, et les gains supportent l'impôt sur le revenu en plus des prélèvements sociaux. Après 5 ans, seuls les prélèvements sociaux restent dus."
+        },
+        {
+          "question": "Dans le « dot plot » de la Fed, que représente chaque point ?",
+          "choix": [
+            "Une décision de taux déjà votée",
+            "Le taux prévu par les marchés financiers",
+            "L'avis d'un membre du comité sur le niveau approprié du taux directeur à une date donnée",
+            "L'inflation prévue pour l'année suivante"
+          ],
+          "bonne": 2,
+          "explication": "Chaque point est l'opinion d'un membre sur le taux approprié en fin d'année ou à long terme. Ce n'est pas un engagement, et les marchés regardent surtout la médiane."
+        },
+        {
+          "question": "Révision : à quoi sert l'ATR (Average True Range) quand tu places un niveau d'invalidation ?",
+          "choix": [
+            "À éviter un niveau placé dans le bruit normal du cours, en le mettant à au moins 1 ATR de l'entrée",
+            "À prévoir le sens de la prochaine séance",
+            "À calculer le dividende annuel",
+            "À mesurer le volume échangé"
+          ],
+          "bonne": 0,
+          "explication": "L'ATR mesure l'amplitude moyenne d'une séance. Une invalidation plus proche que 1 ATR risque d'être touchée par une simple fluctuation ordinaire."
+        }
+      ],
+      "rendezvous": [
+        {
+          "date": "2026-12-07",
+          "titre": "Zone euro : Sentix et PIB détaillé du 3e trimestre ; réaction du pétrole aux incidents d'Ormuz"
+        },
+        {
+          "date": "2026-12-09",
+          "titre": "Fed : décision et projections (20h00) ; fin du délai de Nvidia ; Broadcom et Adobe après Wall Street ; Banque du Canada"
+        },
+        {
+          "date": "2026-12-10",
+          "titre": "États-Unis : inflation de novembre (14h30) ; BNS ; ventes de novembre de TSMC"
+        },
+        {
+          "date": "2026-12-11",
+          "titre": "France : inflation définitive ; rapport de l'AIE ; fin du budget provisoire américain"
+        },
+        {
+          "date": "2026-12-12",
+          "titre": "Engie : date butoir de l'accord sur le nucléaire belge"
+        },
+        {
+          "date": "2026-12-14",
+          "titre": "Sommet du G20 près de Miami (14 et 15 décembre)"
+        },
+        {
+          "date": "2026-12-15",
+          "titre": "Échéance de l'idée Spéculatif sur Société Générale"
+        },
+        {
+          "date": "2026-12-17",
+          "titre": "BCE : décision sur les taux"
+        },
+        {
+          "date": "2026-12-18",
+          "titre": "Échéance de l'idée Spéculatif sur Derichebourg"
+        }
+      ],
+      "sources": [
+        {
+          "titre": "Al Jazeera : cinq pétroliers en feu dans le détroit d'Ormuz selon les Gardiens de la révolution (5 décembre)",
+          "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
+        },
+        {
+          "titre": "Al Jazeera : Christine Lagarde choisie pour présider le Forum économique mondial (4 décembre)",
+          "url": "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum"
+        },
+        {
+          "titre": "ABC Bourse : agenda du 7 au 11 décembre",
+          "url": "https://www.abcbourse.com/marches/newsContent/707177"
+        },
+        {
+          "titre": "PreMarket Daily : la semaine à venir, Fed, Broadcom, Adobe (6 décembre)",
+          "url": "https://premarketdaily.com/2026/12/06/fed-decision-and-broadcom-earnings-headline-a-defining-week-ahead/"
+        },
+        {
+          "titre": "Motley Fool : le rapport trimestriel de Nvidia est en retard (6 décembre)",
+          "url": "https://fool.com/investing/2026/12/06/nvidia-s-q-10-report-is-late-here-s-what-you-need-to-know"
+        },
+        {
+          "titre": "KuCoin : événements de marché du 7 au 13 décembre",
+          "url": "https://www.kucoin.com/fr/news/flash/key-market-events-and-data-releases-scheduled-for-december-7-13-2026"
+        },
+        {
+          "titre": "Prix du baril : pétrolier en feu à Ormuz, le Brent sous 93 dollars (4 décembre)",
+          "url": "https://prixdubaril.com/news-petrole/75275-petrolier-en-feu-a-ormuz-le-brent-reste-sous-93-dollars.html"
+        },
+        {
+          "titre": "ABC Bourse : Maurel & Prom, chiffre d'affaires de 574 M$ sur neuf mois (22 octobre)",
+          "url": "https://www.abcbourse.com/marches/maurel-prom-porte-son-chiffre-daffaires-consolide-a-574-m-sur-neuf-mois-en-2_704665"
+        },
+        {
+          "titre": "Bourse Direct : actualités Technip Energies",
+          "url": "https://www.boursedirect.fr/fr/actualites/valeur/technip-energies-n-v-NL0014559478-TE-EUR-XPAR"
+        },
+        {
+          "titre": "Yahoo Finance : historique de Maurel & Prom (MAU.PA)",
+          "url": "https://finance.yahoo.com/quote/MAU.PA/history/"
+        }
+      ],
+      "idee": {
+        "nom": "Technip Energies",
+        "isin": "NL0014559478",
+        "risque": "Modéré",
+        "prix": "≈ 34,60 € la part",
+        "texte": "Technip Energies conçoit et construit des usines de gaz naturel liquéfié et des projets de décarbonation partout dans le monde. Les nouveaux incidents de pétroliers près d'Ormuz ce week-end (Al Jazeera) rappellent la fragilité des routes du Golfe et soutiennent les investissements énergétiques ailleurs, son cœur de métier. Le titre a fini vendredi à 34,62 €, au-dessus de ses moyennes 20 et 50 jours, et le groupe a confirmé ses objectifs annuels fin octobre. Le principal risque : aucun contrat nouveau n'est annoncé, et le plus haut de 6 mois vers 37,20 € peut freiner la hausse."
+      }
+    },
+    {
       "date": "2026-12-05",
       "titre": "Samedi sans cotation : Nvidia confirme le report de ses comptes avant une semaine décisive avec la Fed",
       "resume": "Les marchés sont fermés et ce point reprend les clôtures de vendredi. Wall Street a fini en nette baisse (S&P 500 -1,47 %, Nasdaq -2,37 %) après la confirmation par Nvidia du report de son rapport trimestriel, et l'indice américain des semi-conducteurs a chuté de 6,4 % après la clôture de Paris, ce qui annonce une ouverture difficile lundi pour les puces européennes. La semaine prochaine concentre les rendez-vous : décision de la Fed et fin du délai de Nvidia mercredi, inflation américaine jeudi.",
@@ -9066,305 +9413,6 @@
         {
           "titre": "data/cours.json : clôtures Yahoo Finance du 6 novembre (source non officielle)",
           "url": "https://corentin190105-coder.github.io/no-risk-no-rari/data/cours.json"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-06",
-      "titre": "L'emploi américain surprend, le Nasdaq rebondit, mais le CAC 40 recule de 0,81 %",
-      "resume": "Le CAC 40 cède 0,81 % à 8 139 points, plus de 35 de ses valeurs étant en baisse, avec le luxe, Capgemini et Euronext parmi les plus pénalisés. L'emploi américain d'octobre, à 165 000 créations de postes contre environ 60 000 attendues, relance les paris sur une hausse des taux de la Fed en décembre. Wall Street rebondit pourtant après la déroute de jeudi, emmenée par les puces.",
-      "humeur": "baisse",
-      "indices": [
-        {
-          "nom": "CAC 40",
-          "valeur": "8 139,00 pts",
-          "variation": -0.81
-        },
-        {
-          "nom": "Euro Stoxx 50 (chiffre non recoupé)",
-          "valeur": "≈ 6 140 pts",
-          "variation": -1.4
-        },
-        {
-          "nom": "S&P 500 (provisoire, vers 18h)",
-          "valeur": "≈ 7 420 pts",
-          "variation": 0.9
-        },
-        {
-          "nom": "Nasdaq (provisoire, vers 18h)",
-          "valeur": "≈ 24 680 pts",
-          "variation": 1.5
-        },
-        {
-          "nom": "Nikkei 225",
-          "valeur": "57 434,77 pts",
-          "variation": -5.96
-        },
-        {
-          "nom": "Hang Seng",
-          "valeur": "24 481,86 pts",
-          "variation": -1.27
-        },
-        {
-          "nom": "Brent",
-          "valeur": "≈ 97,60 $",
-          "variation": -0.7
-        },
-        {
-          "nom": "Or",
-          "valeur": "≈ 4 062 $",
-          "variation": -0.62
-        },
-        {
-          "nom": "Euro/dollar",
-          "valeur": "1,114 $",
-          "variation": -0.72
-        }
-      ],
-      "macro": [
-        {
-          "titre": "Emploi américain et Fed",
-          "texte": "L'économie américaine a créé 165 000 postes en octobre, contre environ 60 000 attendus, et le chômage recule à 4,1 %, selon ABC Bourse et BFM Bourse. Ce chiffre conforte le scénario d'une nouvelle hausse des taux de la Fed en décembre, et le rendement américain à 10 ans se tient vers 4,86 %. L'inflation américaine de mardi sera le prochain test."
-        },
-        {
-          "titre": "IA et semi-conducteurs",
-          "texte": "Après la pire séance de l'indice américain des semi-conducteurs depuis mars 2020, jeudi, à -12,25 %, les puces rebondissent, avec AMD vers +11 % selon TheStreet. Le tableau reste contrasté : Microchip chute d'environ 13 % après une révision de ses prévisions, et TP (ex-Teleperformance) perd 15 % à Paris, vue comme une victime de l'IA. Wall Street n'est pas clôturée à l'heure de ce point : ses variations sont provisoires."
-        },
-        {
-          "titre": "Asie",
-          "texte": "Le Nikkei a chuté de 5,96 % à 57 434,77 points, rattrapant la déroute de la tech américaine de jeudi, et le Hang Seng recule de 1,27 %. Le Japon est très exposé aux équipements de puces, ce qui explique l'ampleur du repli."
-        },
-        {
-          "titre": "Pétrole, taux européens et euro",
-          "texte": "Le Brent recule d'environ 0,7 % vers 97,60 dollars selon BFM Bourse, toujours sous la tension liée à l'Iran et au détroit d'Ormuz. L'euro perd environ 0,7 % face au dollar, à 1,114, après le chiffre de l'emploi. L'OAT française à 10 ans se tient vers 4,77 % ; la BCE décidera le 17 décembre."
-        }
-      ],
-      "portefeuille": {
-        "valeur": 753.8,
-        "pv": -45.48,
-        "texte": "Ton portefeuille vaut environ 753,80 € pour 799,28 € investis, soit une moins-value d'environ 45,48 € : STMicroelectronics et Stellantis remontent, mais tes ETF et Air Liquide reculent. Cette valeur est prudente : tes ETF et Air Liquide sont au cours de 15h25, quand le CAC 40 perdait encore 1,85 %, et ils ont sans doute fini un peu plus haut."
-      },
-      "valeurs": [
-        {
-          "nom": "STMicroelectronics",
-          "texte": "Reprend 1,54 % à 37,64 € avec le rebond des puces, mais reste sous ton niveau de sortie de 38,61 € pour la deuxième séance."
-        },
-        {
-          "nom": "Stellantis",
-          "texte": "Gagne 1,39 % à 4,02 € et repasse juste au-dessus de ton prix d'achat de 4,04 € en séance ; le groupe a nommé un nouveau patron pour l'Amérique du Nord."
-        },
-        {
-          "nom": "Soitec",
-          "texte": "Rebondit d'environ 3 % vers 94 € après une chute de plus de 26 % en deux séances."
-        },
-        {
-          "nom": "Thales",
-          "texte": "La défense européenne reste sous pression après la victoire démocrate aux États-Unis ; Thales évoluait vers 221 € à 15h25, cours de clôture non trouvé."
-        }
-      ],
-      "idees": [
-        {
-          "nom": "Nexans",
-          "isin": "FR0000044448",
-          "risque": "Élevé",
-          "prix": "≈ 123 € la part",
-          "texte": "Le spécialiste des câbles gagne environ 4,4 % après un contrat en Grèce : il fournira les câbles 110 kV d'une interconnexion entre Corinthe et l'île de Kos, en sous-traitance de Hellenic Cables, selon ABC Bourse. Il illustre le thème de l'électrification et des réseaux, qui profite aussi des centres de données. Le montant du contrat n'est pas communiqué et le titre restait sous ses moyennes 50 et 200 jours hier. Le principal risque est que ce contrat soit trop petit pour changer la tendance de fond."
-        },
-        {
-          "nom": "Euronext",
-          "isin": "NL0006294274",
-          "risque": "Modéré",
-          "prix": "≈ 170 € la part",
-          "texte": "L'opérateur de la Bourse de Paris a publié ses résultats trimestriels et annoncé des rachats d'actions, selon Boursorama et Option Finance. Les séances agitées comme celles de cette semaine font monter les volumes échangés, donc ses revenus. Le titre recule pourtant d'environ 2,5 % aujourd'hui selon BFM Bourse, sans que j'aie lu le détail des chiffres. Le principal risque est une part chère pour un petit budget, presque le quart de ton portefeuille."
-        },
-        {
-          "nom": "Riber",
-          "isin": "FR0000075954",
-          "risque": "Très élevé",
-          "prix": "≈ 6 € la part (cours de 15h25)",
-          "texte": "Ce fabricant français de machines pour semi-conducteurs composés et photonique profite du rebond des puces, avec environ +5,9 % vers 5,95 € à 15h25, après un recul de 9,5 % la veille. La part est très abordable et donne une exposition directe aux équipements de puces. Le titre a perdu environ un tiers en 20 séances et reste loin de ses moyennes 20 et 50 jours. Le principal risque est une petite capitalisation très volatile, avec un ATR proche de 0,46 €, soit près de 8 % du cours."
-        }
-      ],
-      "idee": {
-        "nom": "Nexans",
-        "isin": "FR0000044448",
-        "risque": "Élevé",
-        "prix": "≈ 123 € la part",
-        "texte": "Le spécialiste des câbles gagne environ 4,4 % après un contrat en Grèce : il fournira les câbles 110 kV d'une interconnexion entre Corinthe et l'île de Kos, en sous-traitance de Hellenic Cables, selon ABC Bourse. Il illustre le thème de l'électrification et des réseaux, qui profite aussi des centres de données. Le montant du contrat n'est pas communiqué et le titre restait sous ses moyennes 50 et 200 jours hier. Le principal risque est que ce contrat soit trop petit pour changer la tendance de fond."
-      },
-      "concept": {
-        "terme": "Le rapport sur l'emploi américain (NFP)",
-        "texte": "Le rapport sur l'emploi américain, appelé NFP pour « non-farm payrolls », est publié en général le premier vendredi du mois à 14h30, heure de Paris, par le Bureau des statistiques du travail. Il donne le nombre d'emplois créés hors secteur agricole le mois précédent, le taux de chômage et l'évolution des salaires horaires. Les marchés le suivent de près, car la Fed fixe ses taux en regardant l'emploi et l'inflation : un marché du travail solide l'autorise à garder des taux élevés, voire à les relever. Ce qui fait bouger les cours, c'est l'écart avec la prévision des économistes, plus que le chiffre lui-même. Aujourd'hui, 165 000 créations de postes contre environ 60 000 attendues ont renforcé les paris sur une hausse des taux en décembre. Cette notion est présentée à titre éducatif et ne constitue pas un conseil.",
-        "references": [
-          {
-            "titre": "ABC Bourse : Créations d'emplois (USA), série statistique et analyse",
-            "url": "https://www.abcbourse.com/marches/economie_creation_emploi_usa-16"
-          },
-          {
-            "titre": "BLS : Employment Situation Summary ⚠️",
-            "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
-          },
-          {
-            "titre": "Investopedia : Nonfarm Payroll ⚠️",
-            "url": "https://www.investopedia.com/terms/n/nonfarmpayroll.asp"
-          }
-        ]
-      },
-      "courtTerme": {
-        "contexte": "Le marché n'est pas porteur pour agir à court terme : le CAC 40 recule de 0,81 % et un emploi américain très fort relance les paris sur une hausse des taux de la Fed en décembre, avant l'inflation américaine de mardi 10 novembre. Le rebond du Nasdaq après sa pire séance depuis 19 mois reste fragile. Le journal ne compte aucune idée close : l'échantillon est trop petit pour juger la méthode. Attention sur tes lignes : STMicroelectronics finit à 37,64 €, toujours sous ton niveau de sortie de 38,61 €, avec Infineon qui publie mardi ; Stellantis remonte à 4,02 €, loin de 3,75 €.",
-        "opportunites": [
-          {
-            "nom": "Air France-KLM",
-            "isin": "FR001400J770",
-            "compte": "PEA",
-            "avis": "Attendre",
-            "horizon": "2 à 10 jours",
-            "catalyseur": "Barclays passe à l'achat avec un objectif relevé de 9 € à 18 €, le 6 novembre, après les résultats du 3e trimestre",
-            "cours": "≈ 13,53 €",
-            "entree": "13,00 €, sur repli seulement",
-            "invalidation": "12,20 €",
-            "objectif": "15,00 €",
-            "ratio": "2,5",
-            "frais": "2 € soit 1,0 % sur 15 actions",
-            "these": "Le fait est nouveau depuis hier : Barclays passe de sous-pondérer à surpondérer et double son objectif à 18 €, selon Boursorama, ce qui porte le titre d'environ 7 % après +12 % jeudi. Le titre a donc pris près de 20 % en deux séances, avec un RSI déjà au-dessus de 75 hier : acheter maintenant revient à courir après le mouvement. Il reste absent de data/suivi.json, donc sans ATR à jour, ce qui interdit un avis Favorable. Ce qui contredit l'idée : un Brent proche de 98 dollars, et des dirigeants, positions courtes et consensus que je n'ai pas vérifiés. Les niveaux sont un plan conditionnel, sur un repli vers 13 € qui tient.",
-            "risque": "Une prise de bénéfices après une telle hausse peut ramener le titre vers 12 €. L'objectif de 15 € n'a rien de garanti, et le pétrole reste le premier risque du secteur."
-          },
-          {
-            "nom": "STMicroelectronics",
-            "isin": "NL0000226223",
-            "compte": "PEA",
-            "avis": "Éviter",
-            "horizon": "2 à 10 jours",
-            "catalyseur": "Résultats d'Infineon le 10 novembre à 8h00",
-            "cours": "37,64 €",
-            "entree": "aucune",
-            "invalidation": "38,61 €, toujours sous ce niveau",
-            "objectif": "aucun",
-            "ratio": "sans objet",
-            "frais": "1 € à la vente, soit 1,3 % sur 2 actions",
-            "these": "Position détenue. Le titre reprend 1,54 % à 37,64 €, porté par le rebond des puces américaines, avec AMD vers +11 %, mais il finit une deuxième séance sous 38,61 €, le niveau fixé à l'avance, et loin de ses moyennes 20 et 50 jours (41,72 € et 44,02 €). Le volume du jour, environ 1,1 million de titres à 15h25, reste inférieur à sa moyenne de 2,4 millions : le rebond manque de conviction. Ce qui contredit la sortie : Infineon peut rassurer mardi et l'indice des semi-conducteurs sort d'une chute de 12 %, un excès qui se corrige parfois vite. Microchip, qui chute d'environ 13 % après avoir abaissé ses prévisions, rappelle que la demande reste fragile.",
-            "risque": "Vendre peut faire manquer un rebond si Infineon rassure ; garder revient à ignorer la limite que tu t'étais fixée."
-          }
-        ],
-        "retro": ""
-      },
-      "lecon": {
-        "titre": "Lire un compte de résultat : du chiffre d'affaires au résultat net",
-        "niveau": "Débutant",
-        "texte": "Le compte de résultat raconte ce qu'une entreprise a gagné et dépensé sur une période, un trimestre ou une année. Il commence par le chiffre d'affaires, c'est-à-dire les ventes. On retire ensuite les coûts de l'activité (achats, salaires, amortissements) pour obtenir le résultat opérationnel, qui mesure la rentabilité du métier lui-même. Rapporté au chiffre d'affaires, il donne la marge opérationnelle, un bon repère pour comparer deux sociétés d'un même secteur. Après les frais financiers et l'impôt, il reste le résultat net, qui revient aux actionnaires. Pour une première lecture, regarde trois choses : la croissance des ventes, l'évolution de la marge et l'écart avec ce que le marché attendait. Une société peut gagner de l'argent et voir son cours chuter si ses ventes déçoivent ou si elle baisse ses objectifs, car le cours reflète surtout l'avenir.",
-        "exemple": "Ce vendredi, TP (ex-Teleperformance) a publié un chiffre d'affaires de 2,2 milliards d'euros au 3e trimestre, en baisse de 1,2 % à périmètre comparable, et vise désormais un recul de 1,5 % à 2,5 % de ses ventes en 2026, selon BFM Bourse. Sa marge opérationnelle visée reste à 14,6 %, soit environ 14,60 € de résultat opérationnel pour 100 € de ventes, et pourtant le titre a perdu environ 15 %, parce que ce sont les ventes futures qui ont déçu.",
-        "references": [
-          {
-            "titre": "La finance pour tous : Quelles informations comptables rechercher lorsqu'on est actionnaire ?",
-            "url": "https://www.lafinancepourtous.com/pratique/placements/actions-3/quelles-informations-comptables-rechercher-lorsquon-est-actionnaire/"
-          },
-          {
-            "titre": "AMF : Bien s'informer sur les sociétés cotées en bourse",
-            "url": "https://www.amf-france.org/sites/institutionnel/files/pdf/59207/fr/Bien_s%27informer_sur_les_societes_cotees_en_bourse.pdf?1713329565"
-          }
-        ]
-      },
-      "quiz": [
-        {
-          "question": "Quelle ligne du compte de résultat mesure la rentabilité du métier lui-même, avant frais financiers et impôt ?",
-          "choix": [
-            "Le chiffre d'affaires",
-            "Le résultat net",
-            "La trésorerie disponible",
-            "Le résultat opérationnel"
-          ],
-          "bonne": 3,
-          "explication": "Le résultat opérationnel retire des ventes les coûts de l'activité. Le résultat net vient après les frais financiers et l'impôt."
-        },
-        {
-          "question": "Pourquoi un rapport sur l'emploi américain très fort peut-il faire baisser les actions de croissance ?",
-          "choix": [
-            "Il augmente les chances que la Fed garde des taux élevés ou les relève",
-            "Il oblige les entreprises à verser plus de dividendes",
-            "Il fait automatiquement baisser le dollar",
-            "Il réduit le nombre d'actions en circulation"
-          ],
-          "bonne": 0,
-          "explication": "Un marché du travail solide laisse la Fed libre de resserrer sa politique. Des taux plus élevés pèsent sur la valeur des entreprises dont les profits sont attendus loin dans le futur."
-        },
-        {
-          "question": "Révision : tu veux être sûr de ne pas vendre en dessous de 4 € la part. Quel ordre utilises-tu ?",
-          "choix": [
-            "Un ordre au marché",
-            "Un ordre d'achat à 4 €",
-            "Un ordre de vente à cours limité à 4 €",
-            "Un ordre sans durée de validité"
-          ],
-          "bonne": 2,
-          "explication": "L'ordre à cours limité fixe un prix minimum à la vente. En échange, il peut ne jamais s'exécuter si le cours n'atteint pas 4 €."
-        }
-      ],
-      "rendezvous": [
-        {
-          "date": "2026-11-10",
-          "titre": "États-Unis : inflation d'octobre (CPI, 14h30)"
-        },
-        {
-          "date": "2026-11-10",
-          "titre": "Infineon : résultats annuels (8h00)"
-        },
-        {
-          "date": "2026-11-11",
-          "titre": "OPEP : rapport mensuel"
-        },
-        {
-          "date": "2026-11-13",
-          "titre": "États-Unis : prix à la production d'octobre (date à confirmer)"
-        },
-        {
-          "date": "2026-11-17",
-          "titre": "États-Unis : ventes au détail d'octobre (date à confirmer)"
-        },
-        {
-          "date": "2026-11-18",
-          "titre": "Soitec : résultats du 1er semestre (date à confirmer)"
-        },
-        {
-          "date": "2026-11-18",
-          "titre": "Fed : compte rendu de la réunion d'octobre (date à confirmer)"
-        }
-      ],
-      "sources": [
-        {
-          "titre": "Boursorama : La Bourse de Paris termine dans le rouge dans un climat d'aversion pour le risque",
-          "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-dans-le-rouge-dans-un-climat-d-aversion-pour-le-risque-65c78769cd39da733b365d299b55d622"
-        },
-        {
-          "titre": "BFM Bourse : malgré l'emploi américain et un sursaut du Nasdaq, le CAC 40 recule",
-          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-malgre-des-chiffres-de-l-emploi-americain-solides-et-un-sursaut-du-nasdaq-le-cac-40-recule-1173355.html"
-        },
-        {
-          "titre": "ABC Bourse : la Bourse de Paris termine en baisse",
-          "url": "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-termine-en-baisse-wall-street-ne-rassure-qu-a-moitie_705783"
-        },
-        {
-          "titre": "TheStreet : Stock Market Today, 6 novembre 2026",
-          "url": "https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-nov-06-2026"
-        },
-        {
-          "titre": "Trading Economics : Euro Stoxx 50",
-          "url": "https://tradingeconomics.com/euro-area/stock-market"
-        },
-        {
-          "titre": "ABC Bourse : Nexans grimpe après un contrat en Grèce",
-          "url": "https://www.abcbourse.com/marches/newsContent/705770"
-        },
-        {
-          "titre": "Boursorama : changements de recommandations, Air France-KLM",
-          "url": "https://www.boursorama.com/bourse/actualites/les-changements-de-recommandations-air-france-klm-solvay-36f568e94115b8960c932de481492e21"
-        },
-        {
-          "titre": "BFM Bourse : TP plonge de 15 %",
-          "url": "https://www.tradingsat.com/teleperformance-FR0000051807/actualites/plongeon-de-15-1173325.html"
-        },
-        {
-          "titre": "Boursorama : Euronext limite son recul après ses résultats",
-          "url": "https://www.boursorama.com/bourse/actualites/euronext-limite-son-recul-apres-ses-resultats-et-l-annonce-de-rachats-d-actions-437f3dae428d2c66717ead7868eaedd5"
         }
       ]
     }

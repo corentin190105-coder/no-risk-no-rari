@@ -1,7 +1,7 @@
 {
   "meta": {
-    "date": "2026-12-05T21:00:00+01:00",
-    "resume": "Samedi 5 décembre 2026, marchés fermés : les cours sont ceux de la clôture de vendredi. Wall Street a fini en nette baisse (S&P 500 -1,47 %, Nasdaq -2,37 %) après la confirmation du report du rapport trimestriel de Nvidia, et l'indice des semi-conducteurs a chuté de 6,4 % après la clôture de Paris. Ton portefeuille vaut 768,03 € pour 799,28 € investis, soit -31,25 €. Les actifs suivis non détenus ont reçu leur clôture de vendredi (fichier de cours Yahoo), sauf iShares MSCI World Swap et Melanion, sans cours vérifié."
+    "date": "2026-12-06T21:10:00+01:00",
+    "resume": "Dimanche 6 décembre 2026, marchés fermés : les cours restent ceux de la clôture de vendredi. Ce week-end, l'Iran affirme que cinq pétroliers ont pris feu près d'Ormuz et les autorités maritimes britanniques ont signalé quatre incidents au large des Émirats, ce qui peut faire remonter le pétrole lundi. Ton portefeuille vaut 768,03 € pour 799,28 € investis, soit -31,25 €. Semaine décisive : Fed et résultats de Broadcom mercredi, inflation américaine jeudi."
   },
   "actifs": [
     {
@@ -586,6 +586,11 @@
       "activite": "Version historique (depuis 2012) de l'ETF Nasdaq-100 éligible PEA. Même indice et mêmes frais (0,30 %) que PNAS, mais une part autour de 80 €.",
       "actus": [
         {
+          "date": "2026-12-06",
+          "titre": "Nvidia doit déposer son rapport trimestriel d'ici mercredi : l'enquête interne visant Jensen Huang s'est élargie",
+          "url": "https://fool.com/investing/2026/12/06/nvidia-s-q-10-report-is-late-here-s-what-you-need-to-know"
+        },
+        {
           "date": "2026-12-04",
           "titre": "Nvidia confirme le report de son rapport trimestriel et signale des faiblesses de contrôle interne ; le Nasdaq finit à -2,37 %",
           "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal"
@@ -609,11 +614,6 @@
           "date": "2026-11-26",
           "titre": "Rebond des valeurs de l'IA en Europe et en Asie après un Nasdaq qui a effacé l'essentiel de sa chute mercredi",
           "url": "https://www.boursorama.com/bourse/actualites/l-europe-rebondit-thanksgiving-met-en-sourdine-les-craintes-sur-l-ia-76d5a6fc8193ab4edf5817126e19413b"
-        },
-        {
-          "date": "2026-11-25",
-          "titre": "Inflation PCE plus forte que prévu et nouveaux droits de douane : le Nasdaq a chuté jusqu'à 4,6 % avant de réduire ses pertes",
-          "url": "https://mlq.ai/news/dow-turns-positive-and-nasdaq-pares-a-46-drop-to-06-by-afternoon/"
         }
       ],
       "isin": "FR0011871110",
@@ -1154,6 +1154,11 @@
       "activite": "Les 100 plus grosses entreprises non financières du Nasdaq : Nvidia, Microsoft, Apple, Amazon, Alphabet, Meta, Broadcom. Même indice et mêmes frais que PUST, avec une part autour de 5 € pensée pour investir chaque mois.",
       "actus": [
         {
+          "date": "2026-12-06",
+          "titre": "Nvidia doit déposer son rapport trimestriel d'ici mercredi : l'enquête interne visant Jensen Huang s'est élargie",
+          "url": "https://fool.com/investing/2026/12/06/nvidia-s-q-10-report-is-late-here-s-what-you-need-to-know"
+        },
+        {
           "date": "2026-12-04",
           "titre": "Nvidia confirme le report de son rapport trimestriel et signale des faiblesses de contrôle interne ; le Nasdaq finit à -2,37 %",
           "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal"
@@ -1177,11 +1182,6 @@
           "date": "2026-11-30",
           "titre": "Wall Street monte avec le rebond des valeurs de l'IA, Nvidia hésite avant les auditions de Jensen Huang au Congrès",
           "url": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/"
-        },
-        {
-          "date": "2026-11-26",
-          "titre": "Rebond des valeurs de l'IA en Europe et en Asie après un Nasdaq qui a effacé l'essentiel de sa chute mercredi",
-          "url": "https://www.boursorama.com/bourse/actualites/l-europe-rebondit-thanksgiving-met-en-sourdine-les-craintes-sur-l-ia-76d5a6fc8193ab4edf5817126e19413b"
         }
       ],
       "isin": "FR001400ZGR7",
@@ -1381,6 +1381,11 @@
       "activite": "Géant franco-italien (environ 49 000 salariés) qui conçoit et fabrique ses propres puces : microcontrôleurs, capteurs, puces de puissance pour voitures électriques, et photonique sur silicium à Crolles.",
       "actus": [
         {
+          "date": "2026-12-06",
+          "titre": "Semaine test pour les puces : résultats de Broadcom mercredi soir et chiffre d'affaires de novembre de TSMC jeudi",
+          "url": "https://www.abcbourse.com/marches/newsContent/707177"
+        },
+        {
           "date": "2026-12-04",
           "titre": "L'indice américain des semi-conducteurs chute de 6,4 % après la clôture de Paris, un signal négatif pour lundi",
           "url": "https://www.boursorama.com/bourse/actualites/wall-street-recule-et-cloture-une-semaine-mouvementee-la-ou-elle-avait-commence-d6f295fc75efbb4b30627e4b98588bb7"
@@ -1404,11 +1409,6 @@
           "date": "2026-12-01",
           "titre": "STMicroelectronics mène encore le CAC 40 (+3,17 % à 39,65 €) : BNP Paribas Exane confirme « surperformance » et relève son objectif à 55 €",
           "url": "https://www.ideal-investisseur.fr/bourse-cryptos/le-cac-40-commence-decembre-en-force-a-8-217-points-porte-par-la-vague-ia-et-les-puces-34135.html"
-        },
-        {
-          "date": "2026-11-30",
-          "titre": "STMicroelectronics mène le CAC 40 (+3,45 % à 38,43 €) avec le rebond des semi-conducteurs en Asie et à Wall Street",
-          "url": "https://www.ideal-investisseur.fr/bourse-cryptos/le-cac-40-quasi-stable-a-8150-points-ecartele-entre-lelectronique-qui-progresse-et-le-luxe-qui-decroche-34126.html"
         }
       ],
       "isin": "NL0000226223",
@@ -1947,10 +1947,16 @@
       "detail": "Nvidia a déposé un avis de retard (formulaire 12b-25) et signale des faiblesses importantes de contrôle interne, liées à une enquête interne et à des livraisons à Taïwan ; elle compte publier dans le délai supplémentaire de cinq jours. L'action perd 7,8 % et l'indice des semi-conducteurs 6,4 % (Boursorama, CASRAI)."
     },
     {
+      "id": "sentix-ez-pib-2026-12-07",
+      "date": "2026-12-07",
+      "titre": "Zone euro : indice Sentix (10h30) et PIB du 3e trimestre détaillé (11h00)",
+      "detail": "Premiers chiffres de la semaine, sans grand enjeu attendu (ABC Bourse). L'ouverture de lundi dépendra surtout du pétrole après les incidents de pétroliers près d'Ormuz ce week-end."
+    },
+    {
       "id": "fomc-2026-12",
       "date": "2026-12-09",
       "titre": "Fed : décision sur les taux (hausse de 0,25 point attendue par les marchés)",
-      "detail": "Annonce à 20h00 heure de Paris. Après l'emploi décevant, une hausse de 0,25 point reste attendue mais n'est plus certaine (environ 77 % de probabilité selon Forex Québec, contre plus de 97 % avant le chiffre), et les paris sur d'autres hausses en 2027 reculent (Reuters via Boursorama)."
+      "detail": "Annonce à 20h00 heure de Paris, avec de nouvelles projections des membres (le « dot plot »). Les investisseurs anticipent une hausse de 0,25 point quasi unanime (ABC Bourse) ; le message sur 2027 comptera autant que la décision."
     },
     {
       "id": "nvidia-10q-delai-2026-12-09",
@@ -1959,16 +1965,40 @@
       "detail": "Même jour que la décision de la Fed. Un nouveau retard pèserait sur ton ETF Nasdaq-100 et sur STMicroelectronics (date selon TechCrunch, reprise par CASRAI)."
     },
     {
+      "id": "bdc-2026-12-09",
+      "date": "2026-12-09",
+      "titre": "Banque du Canada : décision sur les taux (15h45 heure de Paris)",
+      "detail": "Quelques heures avant la Fed, dans une semaine chargée en banques centrales (ABC Bourse)."
+    },
+    {
+      "id": "avgo-adbe-2026-12-09",
+      "date": "2026-12-09",
+      "titre": "Broadcom et Adobe : résultats trimestriels après la clôture de Wall Street",
+      "detail": "Broadcom est attendu vers 3,89 dollars de bénéfice par action pour environ 35,6 milliards de dollars de chiffre d'affaires (PreMarket Daily). Test majeur pour les semi-conducteurs, donc pour STMicroelectronics et ton ETF Nasdaq-100."
+    },
+    {
       "id": "us-cpi-2026-11",
       "date": "2026-12-10",
       "titre": "États-Unis : inflation de novembre (CPI)",
       "detail": "Publication le 10 décembre à 14h30 heure de Paris, le lendemain de la décision de la Fed."
     },
     {
+      "id": "bns-tsmc-2026-12-10",
+      "date": "2026-12-10",
+      "titre": "Banque nationale suisse (9h30) et chiffre d'affaires de novembre de TSMC",
+      "detail": "TSMC publie ses ventes mensuelles, un baromètre suivi de la demande en puces pour l'IA (KuCoin, ABC Bourse)."
+    },
+    {
       "id": "us-budget-2026-12-11",
       "date": "2026-12-11",
       "titre": "États-Unis : fin du budget provisoire, risque de fermeture partielle de l'administration",
       "detail": "Le financement provisoire expire après le vendredi 11 décembre ; les négociations portent notamment sur les dépenses militaires liées à l'Iran (Rio Times)."
+    },
+    {
+      "id": "fr-ipc-def-2026-11",
+      "date": "2026-12-11",
+      "titre": "France : inflation définitive de novembre (8h45) ; rapport mensuel de l'AIE sur le pétrole",
+      "detail": "L'AIE donnera sa lecture de l'offre de pétrole après les attaques répétées autour d'Ormuz (KuCoin, ABC Bourse)."
     },
     {
       "id": "engie-be-2026-12-12",
@@ -2283,6 +2313,11 @@
     },
     {
       "d": "2026-12-05",
+      "valeur": 768.03,
+      "investi": 799.28
+    },
+    {
+      "d": "2026-12-06",
       "valeur": 768.03,
       "investi": 799.28
     }

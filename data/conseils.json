@@ -1,8 +1,8 @@
 {
-  "maj": "2026-12-05T21:00:00+01:00",
+  "maj": "2026-12-06T21:10:00+01:00",
   "verdict": {
-    "titre": "Week-end sans cotation : le plan de vente de STMicroelectronics et de Stellantis s'applique lundi",
-    "texte": "Ton portefeuille vaut toujours 768,03 €, soit -31,25 €, aux clôtures de vendredi. Depuis, Nvidia a confirmé le report de ses comptes et l'indice américain des semi-conducteurs a fini à -6,4 % : STMicroelectronics risque d'ouvrir en baisse lundi. La vente de ses 2 actions et des 13 actions Stellantis reste l'action la plus importante, avec des ordres à cours limité proches du cours d'ouverture plutôt qu'en pleine panique. Côté achats, rien de nouveau : Derichebourg reste une idée Spéculatif à 8,20 € lundi et mardi, Engie passe en surveillance avant le 12 décembre, et le socle ETF Monde reste le seul achat sans condition de marché."
+    "titre": "Dimanche sans cotation : le plan de vente de STMicroelectronics et de Stellantis s'applique toujours lundi",
+    "texte": "Ton portefeuille vaut 768,03 €, soit -31,25 €, aux clôtures de vendredi. Ce week-end, l'Iran affirme que cinq pétroliers ont pris feu près d'Ormuz : le pétrole peut remonter lundi, ce qui touche peu tes lignes directement mais peut peser sur tout le marché. La vente des 2 actions STMicroelectronics et des 13 actions Stellantis reste l'action la plus importante, avec des ordres à cours limité après l'ouverture plutôt qu'au marché à 9h00. Côté achats, rien de nouveau : Derichebourg reste une idée Spéculatif à 8,20 € lundi et mardi, l'idée Air France-KLM expire le 8 décembre car le pétrole remonte, et le socle ETF Monde reste le seul achat sans condition de marché."
   },
   "lecture": "J'ai testé 5 ans d'historique sur environ 95 actions françaises. Résultat : aucun des trois signaux techniques ne bat des entrées au hasard, et tous perdent environ 0,7 à 0,9 % par opération après 2 € de frais sur 200 €. Un signal technique seul n'est donc pas une raison d'acheter. Il aide à trouver des valeurs à étudier, pas à décider. Les frais pèsent lourd sur de petits montants : mieux vaut peu d'ordres, bien choisis. J'ai aussi testé des méthodes plus longues, revues chaque mois : momentum et actions calmes font moins bien qu'un panier égal de toutes les actions. Ce panier est flatté car il exclut les sociétés disparues, mais aucune règle simple de sélection ne le bat.",
   "positions": [
@@ -246,7 +246,7 @@
           "8 décembre"
         ]
       ],
-      "quand": "Seulement sur un repli vers 14 € qui tient en clôture, avec un Brent sous 90 dollars. Le Brent recule à 90,73 dollars et le titre évolue vers 14,77 € (16h36, Yahoo) : l'échéance du 8 décembre approche, l'idée sera abandonnée si rien ne se passe d'ici là.",
+      "quand": "Seulement sur un repli vers 14 € qui tient en clôture, avec un Brent sous 90 dollars. Les incidents de pétroliers près d'Ormuz ce week-end rendent ce scénario peu probable avant l'échéance du 8 décembre : l'idée sera abandonnée mardi soir si rien ne se passe.",
       "pourquoi": "Le groupe a battu le consensus au 3e trimestre, et un pétrole moins cher allège sa facture de carburant.",
       "contre": "Le Brent a gagné environ 1,4 % vers 95,95 dollars jeudi après des attaques contre des installations pétrolières au Moyen-Orient, le titre a déjà beaucoup monté en novembre, et l'OPEP+ se réunit le 29 novembre."
     },
@@ -328,7 +328,7 @@
           "11 décembre"
         ]
       ],
-      "quand": "Seulement sur un repli vers 81,20 € qui tient en clôture. Le titre évolue vers 80,73 € (16h36, Yahoo) avec un Brent en baisse de 2,4 % : l'entrée a été franchie, mais un pétrole qui baisse affaiblit l'idée ; abandonne sous 79,80 € en clôture.",
+      "quand": "Seulement sur un repli vers 81,20 € qui tient en clôture, et abandonne sous 79,80 € en clôture. Le titre a fini vendredi à 80,55 € ; une remontée du pétrole lundi après les incidents d'Ormuz pourrait le relancer, mais ne poursuis pas un écart d'ouverture.",
       "pourquoi": "Le Brent reste vers 95,5 dollars avec les mines signalées près d'Ormuz, et le titre repasse au-dessus de ses moyennes 20 et 50 jours.",
       "contre": "Volume un peu sous la moyenne, risque de détente géopolitique, et le dernier plan sur ce titre a fini sous son invalidation le 25 novembre."
     }
@@ -343,16 +343,6 @@
       "pourquoi": "Tu n'as aucune foncière. Klépierre possède et loue des centres commerciaux en Europe ; ses revenus sont des loyers, souvent indexés sur l'inflation. Les foncières sont très sensibles aux taux : ce vendredi 4 décembre, le taux à 10 ans français est revenu de 4,61 % à 4,53 % après l'emploi américain (Boursorama), et le titre était en tendance haussière jeudi à 39,24 € (radar).",
       "aBorder": "À étudier pour le long terme : taux d'occupation, niveau d'endettement, rendement du dividende et décote par rapport à la valeur des immeubles. Une part vaut environ 39 €.",
       "faux": "Une remontée des taux, par exemple si la BCE relève les siens le 17 décembre, ou un recul de la consommation dans les centres commerciaux pèseraient sur le titre."
-    },
-    {
-      "nom": "Groupe ADP",
-      "isin": "FR0010340141",
-      "symbole": "ADP.PA",
-      "theme": "Les infrastructures régulées : des revenus fixés pour huit ans",
-      "risque": "Modéré",
-      "pourquoi": "Tu n'as aucune valeur d'infrastructure. ADP exploite Roissy et Orly, et le régulateur des transports a validé jeudi, avec cinq réserves, son contrat 2027-2034 : 8,2 milliards d'euros d'investissements régulés et une rémunération moyenne des capitaux de 5,8 % (Boursier.com, Moneyvox). Ce type de contrat donne une visibilité rare sur les revenus. Le titre a gagné 3,9 % à 119,50 € le 19 novembre, +17 % depuis janvier.",
-      "aBorder": "À étudier pour le long terme, après la signature du contrat prévue d'ici la fin 2026. Une part coûte environ 120 € : une seule action serait une petite ligne.",
-      "faux": "Un recul du trafic aérien lié au conflit au Moyen-Orient, ou des réserves du régulateur qui réduisent les redevances prévues."
     },
     {
       "nom": "Amundi PEA Émergents",
@@ -383,6 +373,16 @@
       "pourquoi": "Tu n'as aucune valeur exposée à l'Afrique ou aux Caraïbes. Rubis distribue des carburants, du gaz de pétrole liquéfié et du bitume dans des régions où il occupe souvent une position forte, et développe aussi de la production d'électricité solaire. Au 3 décembre, le titre était en tendance haussière à 36,42 €, au-dessus de ses moyennes 20, 50 et 200 jours (35,94 €, 35,46 € et 34,48 €), sur un léger repli (radar, données Yahoo).",
       "aBorder": "À étudier pour le long terme : rendement du dividende, stabilité des marges de distribution et exposition aux devises africaines. Une part vaut environ 36 €.",
       "faux": "Une dévaluation dans un pays clé, une instabilité politique locale ou une baisse des marges de distribution pèseraient sur le titre. Les données de tendance viennent d'une seule source."
+    },
+    {
+      "nom": "Spie",
+      "isin": "FR0012757854",
+      "symbole": "SPIE.PA",
+      "theme": "Les services techniques de l'électrification : installer et entretenir plutôt que fabriquer",
+      "risque": "Modéré",
+      "pourquoi": "Tu n'as aucune valeur de services aux entreprises. Spie installe et entretient des équipements électriques, de chauffage, de réseaux et de communication pour les bâtiments, l'industrie et les centres de données en Europe : un métier de contrats récurrents, lié à l'électrification et à la rénovation énergétique. Au 3 décembre, le titre valait 47,46 €, au-dessus de ses moyennes 20, 50 et 200 jours (45,37 €, 43,54 € et 46,48 €), avec une hausse d'environ 5,7 % en vingt séances (radar, données Yahoo).",
+      "aBorder": "À étudier pour le long terme : croissance organique, marge opérationnelle, part des contrats de maintenance et endettement lié aux acquisitions. Une part vaut environ 47 €.",
+      "faux": "Un ralentissement de l'investissement des entreprises, des acquisitions trop chères ou une hausse des taux pèseraient sur le titre. Les données de tendance viennent d'une seule source."
     }
   ]
 }
