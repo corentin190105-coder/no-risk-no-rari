@@ -660,3 +660,13 @@ Le « dot plot », ou graphique à points, est un tableau publié par la Fed qua
 **Références**
 - [Réserve fédérale : guide des projections économiques (Summary of Economic Projections)](https://www.federalreserve.gov/monetarypolicy/guide-to-the-summary-of-economic-projections.htm)
 - [Réserve fédérale : qu'est-ce que le Summary of Economic Projections ?](https://www.federalreserve.gov/faqs/summary-economic-projections-sep.htm)
+
+## Q: Qu'est-ce que le spread OAT-Bund ?
+
+_2026-12-07 21:07 CET_
+
+Le spread OAT-Bund est l'écart entre le taux auquel l'État français emprunte à 10 ans (l'OAT) et celui de l'État allemand (le Bund), considéré comme l'emprunteur le plus sûr de la zone euro. Il se mesure en points de base : 1 point de base vaut 0,01 point de pourcentage. Plus l'écart est grand, plus les investisseurs exigent une prime pour prêter à la France plutôt qu'à l'Allemagne, signe de méfiance envers ses finances publiques ou sa stabilité politique. Ce lundi, l'OAT à 10 ans est revenue vers 4,47 % contre 3,22 % pour le Bund (Boursorama), soit un spread d'environ 125 points de base, contre 174 le 22 octobre, un plus haut depuis 2011 (MoneyVox). Un spread élevé renchérit le financement de l'État, mais aussi celui des banques et des entreprises françaises, ce qui pèse sur leurs actions.
+
+**Références**
+- [La finance pour tous : qu'est-ce qu'un spread de taux ?](https://www.lafinancepourtous.com/outils/questions-reponses/quest-ce-quun-spread-de-taux/)
+- [MoneyVox : le « spread », mesure de la méfiance des marchés envers la dette française (23 octobre 2026)](https://www.moneyvox.fr/actu/110964/le-spread-mesure-de-la-mefiance-des-marches-envers-la-dette-francaise)

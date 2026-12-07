@@ -1,8 +1,8 @@
 {
-  "maj": "2026-12-06T21:10:00+01:00",
+  "maj": "2026-12-07T21:10:00+01:00",
   "verdict": {
-    "titre": "Dimanche sans cotation : le plan de vente de STMicroelectronics et de Stellantis s'applique toujours lundi",
-    "texte": "Ton portefeuille vaut 768,03 €, soit -31,25 €, aux clôtures de vendredi. Ce week-end, l'Iran affirme que cinq pétroliers ont pris feu près d'Ormuz : le pétrole peut remonter lundi, ce qui touche peu tes lignes directement mais peut peser sur tout le marché. La vente des 2 actions STMicroelectronics et des 13 actions Stellantis reste l'action la plus importante, avec des ordres à cours limité après l'ouverture plutôt qu'au marché à 9h00. Côté achats, rien de nouveau : Derichebourg reste une idée Spéculatif à 8,20 € lundi et mardi, l'idée Air France-KLM expire le 8 décembre car le pétrole remonte, et le socle ETF Monde reste le seul achat sans condition de marché."
+    "titre": "STMicroelectronics passe sous son niveau de sortie : la vente reste l'action la plus importante",
+    "texte": "Ton portefeuille vaut 763,77 €, soit -35,51 € (ETF et Air Liquide aux cours de vendredi). STMicroelectronics a fini à 37,85 € (-4,9 %), sous son niveau de sortie de 38,61 €, et Stellantis à 3,15 €, sous 3,75 € : vends les 2 et les 13 actions avec des ordres à cours limité après l'ouverture de mardi, plutôt qu'au marché à 9h00. Côté achats, rien de nouveau ne passe les critères avant la Fed de mercredi : l'ordre Derichebourg à 8,20 € n'a pas été exécuté et expire mardi, Société Générale approche de son objectif de 71,50 €, et le socle ETF Monde reste le seul achat sans condition de marché."
   },
   "lecture": "J'ai testé 5 ans d'historique sur environ 95 actions françaises. Résultat : aucun des trois signaux techniques ne bat des entrées au hasard, et tous perdent environ 0,7 à 0,9 % par opération après 2 € de frais sur 200 €. Un signal technique seul n'est donc pas une raison d'acheter. Il aide à trouver des valeurs à étudier, pas à décider. Les frais pèsent lourd sur de petits montants : mieux vaut peu d'ordres, bien choisis. J'ai aussi testé des méthodes plus longues, revues chaque mois : momentum et actions calmes font moins bien qu'un panier égal de toutes les actions. Ce panier est flatté car il exclut les sociétés disparues, mais aucune règle simple de sélection ne le bat.",
   "positions": [
@@ -49,8 +49,8 @@
       "symbole": "STLAP.PA",
       "action": "Vendre",
       "sortie": 3.75,
-      "pourquoi": "Le titre a touché 3,085 €, son plus bas annuel, avant de finir à 3,178 € (-0,7 %), après trois baisses d'objectif d'analystes cette semaine (HSBC, Citi, UBS à 2,80 €). Il reste sous ses moyennes 20 jours (3,41 €) et 50 jours (3,74 €) et sous le niveau de sortie de 3,75 €, cassé depuis le 11 novembre : la tendance ne s'est pas retournée.",
-      "vendreSi": "c'est le cas : vends les 13 actions avec un ordre à cours limité proche du cours, puis saisis la vente dans ton journal. Vers 3,18 €, la perte totale serait d'environ 13,20 €, frais d'achat et de vente compris. Le prix d'achat ne doit pas guider la décision : seule compte la tendance.",
+      "pourquoi": "Le titre finit à 3,15 € (-0,9 %), juste au-dessus de son support cassé de 3,12 €, sous ses moyennes 20 et 50 jours et sous le niveau de sortie de 3,75 €. Nouveau coup de froid : Evercore abaisse son objectif à 4,00 € et Citi estime les ventes américaines de novembre en baisse d'environ 19 % (Idéal Investisseur).",
+      "vendreSi": "c'est le cas : vends les 13 actions avec un ordre à cours limité proche du cours, puis saisis la vente dans ton journal. Vers 3,15 €, la perte totale serait d'environ 13,60 €, frais d'achat et de vente compris. Le prix d'achat ne doit pas guider la décision : seule compte la tendance.",
       "renforcerSi": "non. Un rachat ne serait à étudier qu'après un fait nouveau et une clôture au-dessus de sa moyenne 50 jours (environ 3,76 €)."
     },
     {
@@ -59,8 +59,8 @@
       "symbole": "STMPA.PA",
       "action": "Vendre",
       "sortie": 38.61,
-      "pourquoi": "Le titre a clôturé vendredi à 39,80 € (-3,47 %), sous le seuil de 40 € fixé jeudi pour vendre et sous sa moyenne 50 jours (environ 42,20 €). Après la clôture de Paris, Nvidia a confirmé le report de son rapport trimestriel et l'indice américain des semi-conducteurs a fini à -6,4 % (Boursorama) : une ouverture en baisse lundi est probable.",
-      "vendreSi": "la condition est remplie (clôture sous 40 €) : vends les 2 actions lundi avec un ordre à cours limité légèrement sous le cours affiché après l'ouverture, plutôt qu'un ordre au marché à 9h00. Vers 39,80 €, la perte totale serait d'environ 22,50 €, frais d'achat et de vente compris ; une ouverture plus basse l'augmenterait de 2 € par euro de baisse. Le prix d'achat ne doit pas guider la décision.",
+      "pourquoi": "Le titre a clôturé à 37,85 € (-4,90 %), lanterne rouge du CAC 40, sous ton niveau de sortie de 38,61 € et loin sous sa moyenne 50 jours (environ 42,20 € vendredi). Aucune nouvelle propre à la société : le secteur recule avec Nvidia, qui n'a toujours pas déposé son rapport trimestriel, et le prochain test est Broadcom mercredi soir.",
+      "vendreSi": "la condition est remplie : vends les 2 actions mardi avec un ordre à cours limité légèrement sous le cours affiché après l'ouverture. Vers 37,85 €, la perte totale serait d'environ 26,40 €, frais d'achat et de vente compris. Le prix d'achat ne doit pas guider la décision.",
       "renforcerSi": "non : un rachat ne serait à étudier qu'après une clôture au-dessus de sa moyenne 50 jours (environ 42,10 €)."
     }
   ],
@@ -123,7 +123,7 @@
           "18 décembre"
         ]
       ],
-      "quand": "Seulement via un ordre à cours limité à 8,20 €, valable lundi 7 et mardi 8 décembre. L'entrée n'a pas été touchée vendredi (plus bas 8,265 €). Si le titre repart sans toucher 8,20 €, ne le poursuis pas plus haut.",
+      "quand": "Seulement via l'ordre à cours limité à 8,20 €, valable jusqu'à mardi 8 décembre. Lundi, le titre a ouvert en forte hausse (jusqu'à 8,68 €) et l'entrée n'a pas été touchée. Sans exécution mardi, l'idée est abandonnée : ne poursuis pas le titre plus haut.",
       "pourquoi": "Résultats annuels du 4 décembre au-dessus des objectifs : EBE courant +27,1 % à 406,1 millions d'euros, dividende doublé à 0,26 €, prévisions 2026-2027 relevées ; le titre gagne 5,1 % avec près de cinq fois son volume habituel et repasse au-dessus de ses moyennes 20 et 50 jours (Idéal Investisseur, Yahoo Finance).",
       "contre": "Il a reperdu environ 60 % de sa hausse après 9 €, la dette nette a bondi à environ 1 milliard d'euros, la Fed et la BCE tombent avant l'échéance, et l'ATR vient d'une seule source : c'est une idée Spéculatif, pas Favorable, avec une probabilité d'échec estimée autour de 55 %."
     },
@@ -335,14 +335,14 @@
   ],
   "decouvertes": [
     {
-      "nom": "Klépierre",
-      "isin": "FR0000121964",
-      "symbole": "LI.PA",
-      "theme": "L'immobilier coté : des loyers de centres commerciaux sensibles aux taux",
-      "risque": "Modéré",
-      "pourquoi": "Tu n'as aucune foncière. Klépierre possède et loue des centres commerciaux en Europe ; ses revenus sont des loyers, souvent indexés sur l'inflation. Les foncières sont très sensibles aux taux : ce vendredi 4 décembre, le taux à 10 ans français est revenu de 4,61 % à 4,53 % après l'emploi américain (Boursorama), et le titre était en tendance haussière jeudi à 39,24 € (radar).",
-      "aBorder": "À étudier pour le long terme : taux d'occupation, niveau d'endettement, rendement du dividende et décote par rapport à la valeur des immeubles. Une part vaut environ 39 €.",
-      "faux": "Une remontée des taux, par exemple si la BCE relève les siens le 17 décembre, ou un recul de la consommation dans les centres commerciaux pèseraient sur le titre."
+      "nom": "Befesa",
+      "isin": "LU1704650164",
+      "symbole": "BFSA.DE",
+      "theme": "Le recyclage industriel : extraire du zinc et de l'alumine des déchets de l'acier et de l'aluminium",
+      "risque": "Élevé",
+      "pourquoi": "Tu n'as aucune valeur de recyclage ni de société cotée hors de Paris. Befesa, société luxembourgeoise cotée en euros à Francfort, traite les poussières des aciéries électriques et les déchets de l'aluminium. Le 4 décembre, un analyste l'a relevée à l'achat avec un objectif porté de 36 à 46 €, en citant le crédit d'impôt américain 45X (Goldesel), et le titre a encore gagné environ 3,4 % lundi 7 décembre (Boursorama).",
+      "aBorder": "À étudier : poids du zinc dans les résultats, niveau de dette, durée de l'aide fiscale américaine et disponibilité chez Trade Republic. Une part vaut environ 40 €.",
+      "faux": "Une baisse du zinc, une remise en cause du crédit d'impôt américain ou un ralentissement de la sidérurgie pèseraient sur le titre."
     },
     {
       "nom": "Amundi PEA Émergents",

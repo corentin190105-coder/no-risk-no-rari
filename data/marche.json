@@ -1,7 +1,7 @@
 {
   "meta": {
-    "date": "2026-12-06T21:10:00+01:00",
-    "resume": "Dimanche 6 décembre 2026, marchés fermés : les cours restent ceux de la clôture de vendredi. Ce week-end, l'Iran affirme que cinq pétroliers ont pris feu près d'Ormuz et les autorités maritimes britanniques ont signalé quatre incidents au large des Émirats, ce qui peut faire remonter le pétrole lundi. Ton portefeuille vaut 768,03 € pour 799,28 € investis, soit -31,25 €. Semaine décisive : Fed et résultats de Broadcom mercredi, inflation américaine jeudi."
+    "date": "2026-12-07T21:10:00+01:00",
+    "resume": "Lundi 7 décembre 2026 : le CAC 40 finit à plat (8 346,75 points, -0,01 %), les banques compensant la chute des semi-conducteurs après le report des comptes de Nvidia. Ton portefeuille vaut 763,77 € pour 799,28 € investis, soit -35,51 €. STMicroelectronics (-4,9 % à 37,85 €) passe sous son niveau de sortie ; les deux ETF et Air Liquide restent aux cours de vendredi, faute de clôture fiable ce soir."
   },
   "actifs": [
     {
@@ -586,6 +586,11 @@
       "activite": "Version historique (depuis 2012) de l'ETF Nasdaq-100 éligible PEA. Même indice et mêmes frais (0,30 %) que PNAS, mais une part autour de 80 €.",
       "actus": [
         {
+          "date": "2026-12-07",
+          "titre": "Nvidia recule encore d'environ 6 % après le report de son rapport trimestriel, Tesla chute d'environ 10 % après l'abandon de la fusion avec SpaceX",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout/"
+        },
+        {
           "date": "2026-12-06",
           "titre": "Nvidia doit déposer son rapport trimestriel d'ici mercredi : l'enquête interne visant Jensen Huang s'est élargie",
           "url": "https://fool.com/investing/2026/12/06/nvidia-s-q-10-report-is-late-here-s-what-you-need-to-know"
@@ -609,11 +614,6 @@
           "date": "2026-12-01",
           "titre": "Le Nasdaq rebondit avec les valeurs de l'IA pendant que Jensen Huang (Nvidia) est auditionné par le Congrès sur des ventes de puces à la Chine",
           "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-alors-que-jensen-huang-passe-sous-les-fourches-caudines-du-congres-americain-le-cac-40-termine-en-hausse-1174757.html"
-        },
-        {
-          "date": "2026-11-26",
-          "titre": "Rebond des valeurs de l'IA en Europe et en Asie après un Nasdaq qui a effacé l'essentiel de sa chute mercredi",
-          "url": "https://www.boursorama.com/bourse/actualites/l-europe-rebondit-thanksgiving-met-en-sourdine-les-craintes-sur-l-ia-76d5a6fc8193ab4edf5817126e19413b"
         }
       ],
       "isin": "FR0011871110",
@@ -1154,6 +1154,11 @@
       "activite": "Les 100 plus grosses entreprises non financières du Nasdaq : Nvidia, Microsoft, Apple, Amazon, Alphabet, Meta, Broadcom. Même indice et mêmes frais que PUST, avec une part autour de 5 € pensée pour investir chaque mois.",
       "actus": [
         {
+          "date": "2026-12-07",
+          "titre": "Nvidia recule encore d'environ 6 % après le report de son rapport trimestriel, Tesla chute d'environ 10 % après l'abandon de la fusion avec SpaceX",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout/"
+        },
+        {
           "date": "2026-12-06",
           "titre": "Nvidia doit déposer son rapport trimestriel d'ici mercredi : l'enquête interne visant Jensen Huang s'est élargie",
           "url": "https://fool.com/investing/2026/12/06/nvidia-s-q-10-report-is-late-here-s-what-you-need-to-know"
@@ -1177,11 +1182,6 @@
           "date": "2026-12-01",
           "titre": "Le Nasdaq rebondit avec les valeurs de l'IA pendant que Jensen Huang (Nvidia) est auditionné par le Congrès sur des ventes de puces à la Chine",
           "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-alors-que-jensen-huang-passe-sous-les-fourches-caudines-du-congres-americain-le-cac-40-termine-en-hausse-1174757.html"
-        },
-        {
-          "date": "2026-11-30",
-          "titre": "Wall Street monte avec le rebond des valeurs de l'IA, Nvidia hésite avant les auditions de Jensen Huang au Congrès",
-          "url": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/"
         }
       ],
       "isin": "FR001400ZGR7",
@@ -1381,6 +1381,11 @@
       "activite": "Géant franco-italien (environ 49 000 salariés) qui conçoit et fabrique ses propres puces : microcontrôleurs, capteurs, puces de puissance pour voitures électriques, et photonique sur silicium à Crolles.",
       "actus": [
         {
+          "date": "2026-12-07",
+          "titre": "STMicroelectronics finit lanterne rouge du CAC 40 (-4,9 %) avec les puces, après le report des comptes de Nvidia",
+          "url": "https://www.boursorama.com/bourse/actualites/le-cac-40-finit-a-plat-la-fed-et-nvidia-donnent-le-la-eae1a4dbc7bcc04b48725e3f553556a1"
+        },
+        {
           "date": "2026-12-06",
           "titre": "Semaine test pour les puces : résultats de Broadcom mercredi soir et chiffre d'affaires de novembre de TSMC jeudi",
           "url": "https://www.abcbourse.com/marches/newsContent/707177"
@@ -1404,11 +1409,6 @@
           "date": "2026-12-02",
           "titre": "STMicroelectronics recule de 1,44 % à 39,08 €, les puces restant freinées par l'enquête américaine sur les exportations de Nvidia vers la Chine",
           "url": "https://www.zonebourse.com/actualite-bourse/l-europe-prolonge-son-rebond-le-cac-40-en-tete-ce7851dcde8aff25"
-        },
-        {
-          "date": "2026-12-01",
-          "titre": "STMicroelectronics mène encore le CAC 40 (+3,17 % à 39,65 €) : BNP Paribas Exane confirme « surperformance » et relève son objectif à 55 €",
-          "url": "https://www.ideal-investisseur.fr/bourse-cryptos/le-cac-40-commence-decembre-en-force-a-8-217-points-porte-par-la-vague-ia-et-les-puces-34135.html"
         }
       ],
       "isin": "NL0000226223",
@@ -1562,11 +1562,15 @@
         {
           "d": "2026-12-04",
           "p": 39.8
+        },
+        {
+          "d": "2026-12-07",
+          "p": 37.85
         }
       ],
-      "prix": 39.8,
-      "prixDate": "2026-12-04",
-      "variationJour": -3.47
+      "prix": 37.85,
+      "prixDate": "2026-12-07",
+      "variationJour": -4.9
     },
     {
       "isin": "NL00150001Q9",
@@ -1582,6 +1586,11 @@
       "risques": "Le titre reste en tendance baissière et très loin de sa moyenne 200 jours. Un nouveau recul des ventes, des dépréciations ou des droits de douane pèseraient encore. Un cours bas ne suffit jamais à faire une bonne affaire.",
       "rendezvous": [],
       "actus": [
+        {
+          "date": "2026-12-07",
+          "titre": "Evercore abaisse son objectif de 4,50 € à 4,00 € ; Citi estime les ventes américaines de novembre en baisse d'environ 19 %",
+          "url": "https://www.ideal-investisseur.fr/actions-b/laction-stellantis-chute-de-205-sur-un-mois-renault-limite-a-7/31165.html"
+        },
         {
           "date": "2026-12-03",
           "titre": "UBS passe de « neutre » à « vendre » sur Stellantis et ramène son objectif de 4,50 € à 2,80 € : le titre chute de 6 % à 3,20 €",
@@ -1606,16 +1615,11 @@
           "date": "2026-11-25",
           "titre": "Bruxelles plafonne les importations de voitures hybrides dès le 1er décembre : Stellantis rebondit de 3,75 % à 3,24 €",
           "url": "https://www.lesechos.fr/industrie-services/automobile/automobile-comment-les-quotas-sur-les-voitures-hybrides-vont-rebattre-les-cartes-en-europe-et-penaliser-certains-geants-chinois-2264668"
-        },
-        {
-          "date": "2026-11-23",
-          "titre": "Stellantis arrête ses programmes officiels en endurance et en Formule E pour économiser ses ressources",
-          "url": "https://www.lequipe.fr/Sport-auto/Actualites/Le-groupe-stellantis-annonce-l-arret-immediat-de-peugeot-en-endurance-et-de-citroen-et-opel-en-formule-e-en-2027/1745606"
         }
       ],
-      "prix": 3.178,
-      "prixDate": "2026-12-04",
-      "variationJour": -0.7,
+      "prix": 3.15,
+      "prixDate": "2026-12-07",
+      "variationJour": -0.88,
       "historique": [
         {
           "d": "2026-11-04",
@@ -1708,6 +1712,10 @@
         {
           "d": "2026-12-04",
           "p": 3.178
+        },
+        {
+          "d": "2026-12-07",
+          "p": 3.15
         }
       ]
     },
@@ -1857,18 +1865,6 @@
   ],
   "agenda": [
     {
-      "id": "espagne-elections-2026-11-29",
-      "date": "2026-11-29",
-      "titre": "Espagne : le Parti populaire en tête des législatives, mais dépendant de Vox",
-      "detail": "Résultat : le Parti populaire remporte le plus de sièges et devrait gouverner avec Vox, une première pour ce parti (Agefi-Dow Jones via ABC Bourse). Lundi, les Bourses européennes sont restées proches de l'équilibre."
-    },
-    {
-      "id": "opep-2026-11-29",
-      "date": "2026-11-29",
-      "titre": "OPEP+ : quotas inchangés, décision sur 2027 repoussée à juin",
-      "detail": "Décidé dimanche : les objectifs de production restent inchangés et la révision des capacités servant de base aux quotas 2027 est reportée à la réunion de juin 2027, l'Irak contestant l'évaluation de sa capacité (Business Upturn). Le Brent avait fini vendredi vers 94 dollars : pas de choc d'offre, réaction à suivre lundi."
-    },
-    {
       "id": "de-ipc-2026-11",
       "date": "2026-11-30",
       "titre": "Allemagne : inflation de novembre (estimation provisoire)",
@@ -1949,14 +1945,20 @@
     {
       "id": "sentix-ez-pib-2026-12-07",
       "date": "2026-12-07",
-      "titre": "Zone euro : indice Sentix (10h30) et PIB du 3e trimestre détaillé (11h00)",
-      "detail": "Premiers chiffres de la semaine, sans grand enjeu attendu (ABC Bourse). L'ouverture de lundi dépendra surtout du pétrole après les incidents de pétroliers près d'Ormuz ce week-end."
+      "titre": "Zone euro : PIB du 3e trimestre confirmé (publié)",
+      "detail": "Croissance de 0,4 % sur le trimestre, contre 0,7 % au deuxième, et 1,3 % sur un an ; les commandes industrielles allemandes d'octobre reculent de 3,1 % (Boursorama)."
+    },
+    {
+      "id": "dbg-ordre-2026-12-08",
+      "date": "2026-12-08",
+      "titre": "Derichebourg : dernier jour de l'ordre d'achat à 8,20 € (idée Spéculatif)",
+      "detail": "L'entrée n'a pas été touchée lundi, le titre ayant ouvert en forte hausse. Sans exécution mardi, l'idée est abandonnée sans poursuivre le titre."
     },
     {
       "id": "fomc-2026-12",
       "date": "2026-12-09",
       "titre": "Fed : décision sur les taux (hausse de 0,25 point attendue par les marchés)",
-      "detail": "Annonce à 20h00 heure de Paris, avec de nouvelles projections des membres (le « dot plot »). Les investisseurs anticipent une hausse de 0,25 point quasi unanime (ABC Bourse) ; le message sur 2027 comptera autant que la décision."
+      "detail": "Annonce à 20h00 heure de Paris, conférence de presse du président Kevin Warsh à 20h30. Une hausse de 0,25 point, vers 4 % à 4,25 %, est attendue (Boursorama) ; le « dot plot » dira combien de mouvements sont prévus en 2027."
     },
     {
       "id": "nvidia-10q-delai-2026-12-09",
@@ -2319,6 +2321,11 @@
     {
       "d": "2026-12-06",
       "valeur": 768.03,
+      "investi": 799.28
+    },
+    {
+      "d": "2026-12-07",
+      "valeur": 763.77,
       "investi": 799.28
     }
   ]
