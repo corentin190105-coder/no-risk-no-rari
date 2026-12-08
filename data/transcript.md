@@ -670,3 +670,13 @@ Le spread OAT-Bund est l'écart entre le taux auquel l'État français emprunte 
 **Références**
 - [La finance pour tous : qu'est-ce qu'un spread de taux ?](https://www.lafinancepourtous.com/outils/questions-reponses/quest-ce-quun-spread-de-taux/)
 - [MoneyVox : le « spread », mesure de la méfiance des marchés envers la dette française (23 octobre 2026)](https://www.moneyvox.fr/actu/110964/le-spread-mesure-de-la-mefiance-des-marches-envers-la-dette-francaise)
+
+## Q: Qu'est-ce que la perspective négative d'une agence de notation ?
+
+_2026-12-08 21:02 CET_
+
+Une agence de notation comme Moody's, S&P ou Fitch attribue à une entreprise ou à un État une note qui mesure sa capacité à rembourser ses dettes. Les notes les plus hautes, jusqu'à BBB- chez S&P ou Baa3 chez Moody's, forment la catégorie « investissement » ; en dessous, on parle de catégorie spéculative, où l'emprunteur doit payer des taux plus élevés. La perspective accompagne la note et indique son évolution la plus probable sur 6 à 24 mois : stable, positive ou négative. Une perspective négative n'est pas encore une dégradation, mais un avertissement sérieux. Ce mardi, Moody's a gardé Stellantis à Baa3, le dernier cran de la catégorie investissement, en passant sa perspective à négative (MoneyVox) : une baisse d'un cran ferait basculer sa dette en spéculatif, et le titre a perdu 6 % à 2,96 €.
+
+**Références**
+- [Test Achats Invest : lexique, la perspective de notation](https://www.test-achats.be/invest/lexicon/p/perspective-notation)
+- [Association of Corporate Treasurers : Negative outlook (en anglais)](https://wiki.treasurers.org/wiki/Negative_outlook)

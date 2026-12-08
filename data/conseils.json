@@ -1,8 +1,8 @@
 {
-  "maj": "2026-12-07T21:10:00+01:00",
+  "maj": "2026-12-08T21:00:00+01:00",
   "verdict": {
-    "titre": "STMicroelectronics passe sous son niveau de sortie : la vente reste l'action la plus importante",
-    "texte": "Ton portefeuille vaut 763,77 €, soit -35,51 € (ETF et Air Liquide aux cours de vendredi). STMicroelectronics a fini à 37,85 € (-4,9 %), sous son niveau de sortie de 38,61 €, et Stellantis à 3,15 €, sous 3,75 € : vends les 2 et les 13 actions avec des ordres à cours limité après l'ouverture de mardi, plutôt qu'au marché à 9h00. Côté achats, rien de nouveau ne passe les critères avant la Fed de mercredi : l'ordre Derichebourg à 8,20 € n'a pas été exécuté et expire mardi, Société Générale approche de son objectif de 71,50 €, et le socle ETF Monde reste le seul achat sans condition de marché."
+    "titre": "Stellantis et STMicroelectronics restent sous leurs niveaux de sortie : la vente reste l'action la plus importante",
+    "texte": "Ton portefeuille vaut 753,43 €, soit -45,85 €. Stellantis a chuté de 6 % à 2,96 € après la perspective négative de Moody's et STMicroelectronics finit à 37,28 €, toutes deux sous leurs niveaux de sortie (3,75 € et 38,61 €) : si tu ne les as pas encore vendues, place des ordres à cours limité proches du cours mercredi, et saisis les ventes dans ton journal. Côté achats, rien ne passe les critères avant la Fed de mercredi soir : vérifie sur ton relevé si l'ordre Derichebourg à 8,20 € a été exécuté, et le socle ETF Monde reste le seul achat sans condition de marché."
   },
   "lecture": "J'ai testé 5 ans d'historique sur environ 95 actions françaises. Résultat : aucun des trois signaux techniques ne bat des entrées au hasard, et tous perdent environ 0,7 à 0,9 % par opération après 2 € de frais sur 200 €. Un signal technique seul n'est donc pas une raison d'acheter. Il aide à trouver des valeurs à étudier, pas à décider. Les frais pèsent lourd sur de petits montants : mieux vaut peu d'ordres, bien choisis. J'ai aussi testé des méthodes plus longues, revues chaque mois : momentum et actions calmes font moins bien qu'un panier égal de toutes les actions. Ce panier est flatté car il exclut les sociétés disparues, mais aucune règle simple de sélection ne le bat.",
   "positions": [
@@ -11,16 +11,16 @@
       "isin": "FR001400U5Q4",
       "symbole": "DCAM.PA",
       "action": "Garder",
-      "pourquoi": "C'est ton socle. Il recule de 0,96 % à 6,29 € avec la baisse de Wall Street, mais reste au-dessus de sa moyenne 20 jours (6,21 €) et au niveau de sa moyenne 50 jours (6,28 €). Pour un placement de long terme, ces variations ne changent pas le plan.",
+      "pourquoi": "C'est ton socle. Il finit à 6,187 €, juste sous ses moyennes 20 et 50 jours (6,21 € et 6,28 €), après la baisse de Wall Street lundi. Pour un placement de long terme, ces variations ne changent pas le plan.",
       "vendreSi": "pas de niveau de vente. Tu vends seulement si ton projet change ou si tu as besoin de cet argent.",
-      "renforcerSi": "tu as de l'épargne disponible : achats réguliers, sans chercher le meilleur moment. Avec 100 €, cela fait 15 parts à 6,29 €."
+      "renforcerSi": "tu as de l'épargne disponible : achats réguliers, sans chercher le meilleur moment. Avec 100 €, cela fait 16 parts à 6,187 €."
     },
     {
       "nom": "Amundi PEA Nasdaq-100",
       "isin": "FR001400ZGR7",
       "symbole": "PNAS.PA",
       "action": "Garder",
-      "pourquoi": "L'ETF a fini vendredi à 6,569 € (-2,35 %). Le Nasdaq a clôturé à -2,37 % le soir après la confirmation du report des comptes de Nvidia, première ligne de l'indice. L'ETF reste au-dessus de sa moyenne 20 jours (6,49 €) mais sous sa moyenne 50 jours (6,80 €). Pour un placement de long terme, le plan ne change pas, mais la semaine sera agitée (Fed et délai de Nvidia mercredi).",
+      "pourquoi": "L'ETF finit à 6,411 € (+0,3 %), sous ses moyennes 20 et 50 jours (6,48 € et 6,76 €), dans le sillage de Nvidia qui n'a toujours pas déposé son rapport trimestriel. La Fed décide mercredi soir : une hausse des taux pèse d'abord sur ces valeurs de croissance. Pour un placement de long terme, le plan ne change pas.",
       "vendreSi": "pas de vente de panique. Revois la taille de la ligne si tu ne supportes pas ses variations.",
       "renforcerSi": "seulement après le Monde : cette ligne pèse déjà lourd dans ton portefeuille."
     },
@@ -29,7 +29,7 @@
       "isin": "FR0013380607",
       "symbole": "CACC.PA",
       "action": "Garder",
-      "pourquoi": "Le CAC 40 cède 0,22 % à 8 347,40 points mais gagne 2,35 % sur la semaine ; l'ETF finit à 42,63 € (-0,23 %), au-dessus de ses moyennes 20 jours (41,83 €) et 50 jours (40,90 €). Pour une ligne de fond, rien ne change.",
+      "pourquoi": "Le CAC 40 cède 0,43 % à 8 310 points, troisième baisse d'affilée ; l'ETF finit à 42,445 €, toujours au-dessus de ses moyennes 20 jours (41,87 €) et 50 jours (40,96 €). Pour une ligne de fond, rien ne change.",
       "vendreSi": "pas de niveau de vente, c'est un placement de fond.",
       "renforcerSi": "inutile à court terme : tu détiens déjà le Monde, plus diversifié."
     },
@@ -39,7 +39,7 @@
       "symbole": "AI.PA",
       "action": "Garder",
       "sortie": 171.03,
-      "pourquoi": "Le titre a inscrit un record en séance à 196,20 € puis finit à 194,26 € (-0,21 %), au-dessus de ses moyennes 20 jours (191,14 €) et 50 jours (180,94 €) et loin de ton niveau de sortie : ta ligne la plus solide, en gain d'environ 11,20 €, frais d'achat et de vente compris.",
+      "pourquoi": "Le titre finit à 193,86 € (-0,6 %), au-dessus de ses moyennes 20 jours (191,55 €) et 50 jours (181,96 €) et loin de ton niveau de sortie : ta ligne la plus solide, en gain d'environ 10,80 €, frais d'achat et de vente compris.",
       "vendreSi": "clôture sous 171 €, sa moyenne 50 jours, ce qui casserait la tendance.",
       "renforcerSi": "pas maintenant : une part vaut environ 193 € et le mouvement est déjà fait."
     },
@@ -49,8 +49,8 @@
       "symbole": "STLAP.PA",
       "action": "Vendre",
       "sortie": 3.75,
-      "pourquoi": "Le titre finit à 3,15 € (-0,9 %), juste au-dessus de son support cassé de 3,12 €, sous ses moyennes 20 et 50 jours et sous le niveau de sortie de 3,75 €. Nouveau coup de froid : Evercore abaisse son objectif à 4,00 € et Citi estime les ventes américaines de novembre en baisse d'environ 19 % (Idéal Investisseur).",
-      "vendreSi": "c'est le cas : vends les 13 actions avec un ordre à cours limité proche du cours, puis saisis la vente dans ton journal. Vers 3,15 €, la perte totale serait d'environ 13,60 €, frais d'achat et de vente compris. Le prix d'achat ne doit pas guider la décision : seule compte la tendance.",
+      "pourquoi": "Le titre chute de 6 % à 2,96 €, plus bas depuis la fusion de 2021, sous ses moyennes 20 et 50 jours (3,33 € et 3,70 €) et très loin sous le niveau de sortie de 3,75 €. Fait nouveau : Moody's maintient la note Baa3 mais passe la perspective à négative, ce qui ouvre la porte à une dette classée spéculative (MoneyVox).",
+      "vendreSi": "c'est le cas : vends les 13 actions avec un ordre à cours limité proche du cours, puis saisis la vente dans ton journal. Vers 2,96 €, la perte totale serait d'environ 16 €, frais d'achat et de vente compris. Le prix d'achat ne doit pas guider la décision : seule compte la tendance.",
       "renforcerSi": "non. Un rachat ne serait à étudier qu'après un fait nouveau et une clôture au-dessus de sa moyenne 50 jours (environ 3,76 €)."
     },
     {
@@ -59,8 +59,8 @@
       "symbole": "STMPA.PA",
       "action": "Vendre",
       "sortie": 38.61,
-      "pourquoi": "Le titre a clôturé à 37,85 € (-4,90 %), lanterne rouge du CAC 40, sous ton niveau de sortie de 38,61 € et loin sous sa moyenne 50 jours (environ 42,20 € vendredi). Aucune nouvelle propre à la société : le secteur recule avec Nvidia, qui n'a toujours pas déposé son rapport trimestriel, et le prochain test est Broadcom mercredi soir.",
-      "vendreSi": "la condition est remplie : vends les 2 actions mardi avec un ordre à cours limité légèrement sous le cours affiché après l'ouverture. Vers 37,85 €, la perte totale serait d'environ 26,40 €, frais d'achat et de vente compris. Le prix d'achat ne doit pas guider la décision.",
+      "pourquoi": "Le titre recule de 1,5 % à 37,28 €, sous ton niveau de sortie de 38,61 € depuis lundi et sous ses moyennes 20 et 50 jours (39,11 € et 41,75 €). Aucune nouvelle propre à la société : le secteur suit Nvidia, et Broadcom publie mercredi soir.",
+      "vendreSi": "la condition est remplie : vends les 2 actions avec un ordre à cours limité légèrement sous le cours affiché. Vers 37,28 €, la perte totale serait d'environ 27,60 €, frais d'achat et de vente compris. Le prix d'achat ne doit pas guider la décision.",
       "renforcerSi": "non : un rachat ne serait à étudier qu'après une clôture au-dessus de sa moyenne 50 jours (environ 42,10 €)."
     }
   ],
@@ -123,7 +123,7 @@
           "18 décembre"
         ]
       ],
-      "quand": "Seulement via l'ordre à cours limité à 8,20 €, valable jusqu'à mardi 8 décembre. Lundi, le titre a ouvert en forte hausse (jusqu'à 8,68 €) et l'entrée n'a pas été touchée. Sans exécution mardi, l'idée est abandonnée : ne poursuis pas le titre plus haut.",
+      "quand": "L'ordre à 8,20 € était valable jusqu'à mardi : le plus bas de séance est 8,20 € selon ABC Bourse et 8,21 € selon Yahoo Finance. Vérifie ton relevé. Exécuté : garde l'invalidation à 7,78 € et l'objectif à 9,05 € jusqu'au 18 décembre. Non exécuté : l'idée est abandonnée, ne poursuis pas le titre.",
       "pourquoi": "Résultats annuels du 4 décembre au-dessus des objectifs : EBE courant +27,1 % à 406,1 millions d'euros, dividende doublé à 0,26 €, prévisions 2026-2027 relevées ; le titre gagne 5,1 % avec près de cinq fois son volume habituel et repasse au-dessus de ses moyennes 20 et 50 jours (Idéal Investisseur, Yahoo Finance).",
       "contre": "Il a reperdu environ 60 % de sa hausse après 9 €, la dette nette a bondi à environ 1 milliard d'euros, la Fed et la BCE tombent avant l'échéance, et l'ATR vient d'une seule source : c'est une idée Spéculatif, pas Favorable, avec une probabilité d'échec estimée autour de 55 %."
     },
@@ -375,14 +375,14 @@
       "faux": "Une dévaluation dans un pays clé, une instabilité politique locale ou une baisse des marges de distribution pèseraient sur le titre. Les données de tendance viennent d'une seule source."
     },
     {
-      "nom": "Spie",
-      "isin": "FR0012757854",
-      "symbole": "SPIE.PA",
-      "theme": "Les services techniques de l'électrification : installer et entretenir plutôt que fabriquer",
-      "risque": "Modéré",
-      "pourquoi": "Tu n'as aucune valeur de services aux entreprises. Spie installe et entretient des équipements électriques, de chauffage, de réseaux et de communication pour les bâtiments, l'industrie et les centres de données en Europe : un métier de contrats récurrents, lié à l'électrification et à la rénovation énergétique. Au 3 décembre, le titre valait 47,46 €, au-dessus de ses moyennes 20, 50 et 200 jours (45,37 €, 43,54 € et 46,48 €), avec une hausse d'environ 5,7 % en vingt séances (radar, données Yahoo).",
-      "aBorder": "À étudier pour le long terme : croissance organique, marge opérationnelle, part des contrats de maintenance et endettement lié aux acquisitions. Une part vaut environ 47 €.",
-      "faux": "Un ralentissement de l'investissement des entreprises, des acquisitions trop chères ou une hausse des taux pèseraient sur le titre. Les données de tendance viennent d'une seule source."
+      "nom": "Wallix",
+      "isin": "FR0010131409",
+      "symbole": "ALLIX.PA",
+      "theme": "Cybersécurité et transition post-quantique",
+      "risque": "Très élevé",
+      "pourquoi": "Éditeur français de logiciels qui contrôlent l'accès aux systèmes sensibles. Le 4 décembre, l'ANSSI a confirmé l'objectif de 2030 pour passer à la cryptographie post-quantique, après les travaux d'Anthropic et d'OpenAI sur le chiffrement (Le Monde Informatique). Le titre gagne environ 7 % depuis le 2 décembre, à 24,65 € (Yahoo Finance, 8 décembre).",
+      "aBorder": "Comme piste à étudier : ajouté au fichier de suivi pour obtenir ATR et moyennes dès demain. Petite position seulement, avec un ordre à cours limité.",
+      "faux": "Le lien entre le thème post-quantique et ses ventes n'est pas démontré, et les volumes sont très faibles (environ 18 000 titres mardi)."
     }
   ]
 }

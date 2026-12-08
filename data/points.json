@@ -1,6 +1,321 @@
 {
   "points": [
     {
+      "date": "2026-12-08",
+      "titre": "Stellantis s'effondre sous 3 € sur un avertissement de Moody's, Paris recule avant la Fed",
+      "resume": "Le CAC 40 cède 0,43 % à 8 310,46 points, sa troisième baisse d'affilée, dans l'attente de la Fed mercredi soir. Stellantis plonge de 6 % à 2,96 €, au plus bas depuis la fusion de 2021, après le passage de sa perspective à négative chez Moody's, tandis que Dassault Aviation gagne 2,7 % sur un relèvement de JPMorgan. Wall Street rebondit timidement et le pétrole reste à son plus bas de deux semaines.",
+      "humeur": "baisse",
+      "indices": [
+        {
+          "nom": "CAC 40",
+          "valeur": "8 310,46 pts",
+          "variation": -0.43
+        },
+        {
+          "nom": "Euro Stoxx 50",
+          "valeur": "≈ 6 174 pts",
+          "variation": -0.23
+        },
+        {
+          "nom": "S&P 500 (provisoire, 20h30)",
+          "valeur": "≈ 7 255 pts",
+          "variation": 0.45
+        },
+        {
+          "nom": "Nasdaq Composite (provisoire, 20h30)",
+          "valeur": "≈ 24 009 pts",
+          "variation": 0.77
+        },
+        {
+          "nom": "Nikkei 225",
+          "valeur": "≈ 60 012 pts",
+          "variation": 0.65
+        },
+        {
+          "nom": "Hang Seng",
+          "valeur": "≈ 22 553 pts",
+          "variation": 0.9
+        },
+        {
+          "nom": "Brent",
+          "valeur": "≈ 89,9 $",
+          "variation": -0.01
+        },
+        {
+          "nom": "Or",
+          "valeur": "≈ 3 779 $",
+          "variation": -0.05
+        },
+        {
+          "nom": "Euro/dollar",
+          "valeur": "1,0871 $",
+          "variation": -0.2
+        }
+      ],
+      "macro": [
+        {
+          "titre": "Fed : une hausse de taux quasi certaine mercredi",
+          "texte": "Les marchés donnent 95 % de chances à une hausse de 0,25 point mercredi à 20h00, la dernière de l'année (MoneyVox). Le taux américain à 10 ans recule légèrement vers 4,99 %, et l'inflation de novembre tombe jeudi à 14h30. Le « dot plot » sur 2027 comptera autant que la décision pour les valeurs de croissance."
+        },
+        {
+          "titre": "Tech : Nvidia ne se redresse pas",
+          "texte": "Nvidia cède encore environ 0,8 % après plus de 16 % de baisse en quatre séances, en attendant son rapport trimestriel reporté, attendu d'ici mercredi soir (Reuters via Boursorama). Intel, AMD et Micron reculent de 2 à 3 %, et Tesla perd environ 3 % au lendemain de l'abandon de la fusion avec SpaceX."
+        },
+        {
+          "titre": "Taux et pétrole : calme avant les banques centrales",
+          "texte": "L'OAT française à 10 ans est stable vers 4,46 % et le Bund vers 3,18 %, soit un écart d'environ 128 points de base (Reuters via Boursorama). Le Brent reste vers 89,9 dollars, son plus bas de deux semaines, et l'euro cède 0,2 % à 1,0871 dollar, le dollar restant proche d'un plus haut de 21 mois."
+        },
+        {
+          "titre": "Washington : budget et présence militaire en Europe",
+          "texte": "Donald Trump menace de réduire la présence militaire américaine en Europe si le Congrès n'évite pas un blocage budgétaire avant le 11 décembre (MoneyVox). Ce n'est qu'une menace, mais elle soutient l'idée d'un réarmement européen et a accompagné la hausse de Dassault Aviation."
+        }
+      ],
+      "portefeuille": {
+        "valeur": 753.43,
+        "pv": -45.85,
+        "texte": "Ton portefeuille vaut 753,43 € pour 799,28 € investis, soit -45,85 €, contre -35,51 € hier soir. Sur ces 10,34 € de recul, environ 5,60 € viennent des deux ETF Monde et Nasdaq-100, revalorisés avec leurs vrais cours de lundi et mardi, et environ 3,60 € de Stellantis (-6 %) et STMicroelectronics (-1,5 %)."
+      },
+      "valeurs": [
+        {
+          "nom": "Stellantis",
+          "texte": "Chute de 6 % à 2,96 €, plus bas depuis 2021 et -69 % depuis janvier : Moody's maintient la note Baa3 mais passe la perspective à négative, après une marge opérationnelle de 1,1 % sur neuf mois et 4,9 milliards d'euros de trésorerie consommés (MoneyVox). Ta ligne reste très loin sous ton niveau de sortie de 3,75 €."
+        },
+        {
+          "nom": "STMicroelectronics",
+          "texte": "Recul de 1,5 % à 37,28 € avec le secteur, sans nouvelle propre à la société : le titre reste sous ton niveau de sortie de 38,61 € et sous ses moyennes 20 et 50 jours (39,11 € et 41,75 €). Broadcom mercredi soir sera le prochain test."
+        },
+        {
+          "nom": "Amundi PEA Nasdaq-100",
+          "texte": "L'ETF finit à 6,411 € (+0,3 %), sous ses moyennes 20 et 50 jours (6,48 € et 6,76 €) : Nvidia, première ligne de l'indice, recule encore et la Fed décide mercredi soir."
+        }
+      ],
+      "idees": [
+        {
+          "nom": "Wallix",
+          "isin": "FR0010131409",
+          "risque": "Très élevé",
+          "prix": "≈ 24,65 € la part",
+          "texte": "Wallix, éditeur français de cybersécurité spécialisé dans le contrôle des accès sensibles, profite d'un thème revenu au premier plan : après les travaux d'Anthropic et d'OpenAI sur des faiblesses de certains systèmes de chiffrement, l'ANSSI a confirmé le cap d'une transition vers la cryptographie post-quantique d'ici 2030 (Le Monde Informatique). Le titre gagne 2,7 % à 24,65 € ce mardi et environ 7 % depuis le 2 décembre (Yahoo Finance). Le principal risque est la taille : petite capitalisation, à peine 18 000 titres échangés ce jour, et aucun lien direct prouvé entre ces annonces et ses ventes."
+        },
+        {
+          "nom": "Dassault Aviation",
+          "isin": "FR0014004L86",
+          "risque": "Élevé",
+          "prix": "≈ 336 € la part",
+          "texte": "Le constructeur du Rafale gagne 2,69 % à 336,20 € après le passage de JPMorgan à « surpondérer », avec un objectif relevé de 350 € à 430 € (MoneyVox). Le contexte reste porteur pour la défense européenne : Donald Trump menace de réduire la présence militaire américaine en Europe si le Congrès n'évite pas un blocage budgétaire avant le 11 décembre, ce qui pousserait l'Europe à s'équiper elle-même. Le risque principal : le titre a déjà gagné environ 23 % depuis janvier, et une part à 336 € pèse lourd dans un petit portefeuille."
+        },
+        {
+          "nom": "X-FAB Silicon Foundries",
+          "isin": "BE0974310428",
+          "risque": "Très élevé",
+          "prix": "≈ 4,55 € la part",
+          "texte": "X-FAB, fonderie belge cotée à Paris, fabrique pour d'autres des puces analogiques, des capteurs et des composants de photonique sur silicium, loin des processeurs d'IA de Nvidia. Le titre glisse de 0,8 % à 4,546 € et d'environ 6 % depuis le 3 décembre avec la défiance qui frappe tout le secteur (Yahoo Finance) : les résultats de Broadcom mercredi soir et les ventes de TSMC jeudi diront si cette pression se calme. Le principal risque est sa forte dépendance à l'automobile, qui pèse déjà sur ses résultats (Fortuneo) ; l'éligibilité PEA est à vérifier chez Trade Republic."
+        }
+      ],
+      "idee": {
+        "nom": "Wallix",
+        "isin": "FR0010131409",
+        "risque": "Très élevé",
+        "prix": "≈ 24,65 € la part",
+        "texte": "Wallix, éditeur français de cybersécurité spécialisé dans le contrôle des accès sensibles, profite d'un thème revenu au premier plan : après les travaux d'Anthropic et d'OpenAI sur des faiblesses de certains systèmes de chiffrement, l'ANSSI a confirmé le cap d'une transition vers la cryptographie post-quantique d'ici 2030 (Le Monde Informatique). Le titre gagne 2,7 % à 24,65 € ce mardi et environ 7 % depuis le 2 décembre (Yahoo Finance). Le principal risque est la taille : petite capitalisation, à peine 18 000 titres échangés ce jour, et aucun lien direct prouvé entre ces annonces et ses ventes."
+      },
+      "concept": {
+        "terme": "La perspective négative d'une agence de notation",
+        "texte": "Une agence de notation comme Moody's, S&P ou Fitch attribue à une entreprise ou à un État une note qui mesure sa capacité à rembourser ses dettes. Les notes les plus hautes, jusqu'à BBB- chez S&P ou Baa3 chez Moody's, forment la catégorie « investissement » ; en dessous, on parle de catégorie spéculative, où l'emprunteur doit payer des taux plus élevés. La perspective accompagne la note et indique son évolution la plus probable sur 6 à 24 mois : stable, positive ou négative. Une perspective négative n'est pas encore une dégradation, mais un avertissement sérieux. Ce mardi, Moody's a gardé Stellantis à Baa3, le dernier cran de la catégorie investissement, en passant sa perspective à négative (MoneyVox) : une baisse d'un cran ferait basculer sa dette en spéculatif, et le titre a perdu 6 % à 2,96 €.",
+        "references": [
+          {
+            "titre": "Test Achats Invest : lexique, la perspective de notation",
+            "url": "https://www.test-achats.be/invest/lexicon/p/perspective-notation"
+          },
+          {
+            "titre": "Association of Corporate Treasurers : Negative outlook (en anglais)",
+            "url": "https://wiki.treasurers.org/wiki/Negative_outlook"
+          }
+        ]
+      },
+      "courtTerme": {
+        "contexte": "Le marché n'est pas porteur pour ouvrir une position avant mercredi soir : le CAC 40 aligne trois baisses et finit à 8 310 points, encore au-dessus de ses moyennes 20 et 50 jours (8 211 et 8 044 points), mais la Fed, la date limite de Nvidia et Broadcom tombent dans moins de 24 heures, puis l'inflation américaine jeudi. Le fichier de cours automatique est de nouveau à jour (clôture de 17h35). Le journal compte 4 idées closes, toutes Spéculatif : une gagnante (Société Générale, +5,61 %) et trois perdantes, soit -3,88 % net en moyenne ; l'échantillon est trop petit (moins de 10) pour juger la méthode, mais il impose de rester sélectif. Sur tes lignes, Stellantis (2,96 €) et STMicroelectronics (37,28 €) restent sous leurs niveaux de sortie de 3,75 € et 38,61 €, et la perspective négative de Moody's ajoute un risque sur Stellantis.",
+        "retro": "Bilan à 5 jours (avis du 1er décembre) : TotalEnergies (Attendre) a déclenché l'entrée de 81,90 € le 3 décembre après une clôture à 82,25 €, sans jamais toucher l'objectif de 85 €, et finit à 80,46 €, soit environ -2,8 % net : l'avis a mené à une perte. Gaztransport & Technigaz n'est jamais revenu vers 191 € (plus bas 196 €) et a touché 202,80 € lundi, un gain d'environ 3 % manqué ; Sanofi n'a touché l'entrée de 96 € qu'aujourd'hui, avec un plus bas à 94 € selon Yahoo Finance (à recouper), avant de finir à 98,83 €. Bilan définitif à 10 jours (avis du 24 novembre) : Air France-KLM a tenu le support de 14 € en clôture le 1er décembre et finit à 14,52 €, environ +2,7 % net, sans atteindre l'objectif de 15,60 € ; Rémy Cointreau a ouvert en hausse de 10 % après ses résultats du 25 novembre, l'entrée de 52,50 € n'a jamais été touchée et l'objectif de 57,50 € a été dépassé : l'avis Attendre a fait rater environ 13 %. Leçon : une entrée conditionnée à une clôture au-dessus d'un seuil protège, mais elle rate les sauts de cours après un résultat.",
+        "opportunites": [
+          {
+            "nom": "Derichebourg",
+            "isin": "FR0000053381",
+            "compte": "PEA",
+            "avis": "Spéculatif",
+            "horizon": "idée ouverte le 4 décembre, échéance 18 décembre",
+            "catalyseur": "Résultats annuels du 4 décembre supérieurs aux objectifs, dividende doublé et prévisions relevées",
+            "cours": "8,235 €",
+            "entree": "8,20 €, touchée mardi selon ABC Bourse (plus bas à 8,21 € selon Yahoo Finance)",
+            "invalidation": "7,78 €",
+            "objectif": "9,05 €",
+            "ratio": "2,0",
+            "frais": "48 actions pour environ 393,60 € ; perte maximale environ 22,20 € et gain visé environ 38,80 €, nets de 2 € de frais",
+            "these": "Derichebourg recycle des métaux et fournit des services aux entreprises. Ce qui a changé : après un pic à 8,68 € lundi, le titre a reculé à 8,235 € mardi (-1,67 %), avec un plus bas à 8,20 € selon ABC Bourse et 8,21 € selon Yahoo Finance, un écart de 1 centime qui décide de l'exécution de l'ordre : vérifie ton relevé. Le volume reste élevé, 269 000 titres contre 156 000 en moyenne sur 20 jours, et le cours tient au-dessus de ses moyennes 20 et 50 jours (7,82 € et 7,86 €), avec un ATR de 0,33 € (fichier de cours). Le catalyseur reste celui du 4 décembre : un EBE courant en hausse de 27,1 % et un dividende doublé. Ce qui contredit l'idée : le titre a déjà rendu une partie de sa hausse, la dette nette est d'environ 1 milliard d'euros, et la Fed puis la BCE tombent avant l'échéance. Probabilité d'échec estimée autour de 55 %.",
+            "risque": "Si l'ordre n'a pas été exécuté, l'idée est abandonnée : ne poursuis pas le titre plus haut. S'il l'a été, l'invalidation reste à 7,78 € sans la déplacer."
+          },
+          {
+            "nom": "Infineon Technologies",
+            "isin": "DE0006231004",
+            "compte": "PEA",
+            "avis": "Attendre",
+            "horizon": "2 à 8 jours (échéance 18 décembre)",
+            "catalyseur": "Résultats de Broadcom mercredi 9 décembre au soir et chiffre d'affaires de novembre de TSMC jeudi 10",
+            "cours": "45,77 €",
+            "entree": "48,50 €, seulement après Broadcom et une clôture au-dessus",
+            "invalidation": "45,85 €",
+            "objectif": "54,00 €",
+            "ratio": "2,1",
+            "frais": "Si l'entrée est touchée : 8 actions pour environ 388 € ; perte maximale environ 23,20 € et gain visé environ 42 €, nets de 2 € de frais",
+            "these": "Infineon fabrique des puces de puissance pour l'automobile, l'industrie et l'alimentation des centres de données. Ce qui a changé : le titre se stabilise à 45,77 € (+0,8 %), mais reste sous ses moyennes 20 et 50 jours (46,82 € et 51,23 €), avec un ATR de 2,63 € (fichier de cours). Le catalyseur est daté : Broadcom mercredi soir puis TSMC jeudi diront si la défiance sur l'IA, alimentée par le report du rapport de Nvidia, se calme. Ce qui contredit l'idée : la tendance de fond reste baissière et Nvidia a encore reculé de 0,8 % mardi (Boursorama).",
+            "risque": "Un nouveau retard de Nvidia mercredi ou des chiffres décevants de Broadcom relanceraient la baisse : sans clôture au-dessus de 48,50 €, aucun achat."
+          },
+          {
+            "nom": "Wallix",
+            "isin": "FR0010131409",
+            "compte": "PEA",
+            "avis": "Attendre",
+            "horizon": "à définir après ajout au fichier de suivi",
+            "catalyseur": "Avis de l'ANSSI du 4 décembre sur la transition post-quantique, après les travaux d'Anthropic et d'OpenAI sur le chiffrement",
+            "cours": "24,65 €",
+            "entree": "à définir",
+            "invalidation": "à définir",
+            "objectif": "à définir",
+            "ratio": "non calculé",
+            "frais": "Pas de plan tant que l'ATR n'est pas calculé",
+            "these": "Wallix édite des logiciels qui contrôlent l'accès aux systèmes informatiques sensibles. Le thème de la cryptographie post-quantique revient au premier plan, et le titre a gagné environ 7 % depuis le 2 décembre jusqu'à 24,65 € (Yahoo Finance). Mais le lien entre ces annonces et ses ventes n'est pas démontré, et aucun rendez-vous daté de la société n'est connu. La valeur était absente du fichier de suivi : je l'y ajoute (ALLIX.PA) pour disposer dès demain de l'ATR et des moyennes. Ce qui contredit l'idée : volumes très faibles, environ 18 000 titres mardi, donc un écart achat-vente qui peut coûter cher.",
+            "risque": "Petite valeur peu liquide : un mouvement de quelques milliers de titres peut faire bouger le cours de plusieurs pourcents."
+          }
+        ]
+      },
+      "lecon": {
+        "titre": "Macroéconomie : pourquoi une hausse des taux pèse sur les actions de croissance",
+        "niveau": "Intermédiaire",
+        "texte": "Le prix d'une action reflète la valeur, ramenée à aujourd'hui, des bénéfices que l'entreprise doit gagner dans le futur. Pour ramener un euro futur à aujourd'hui, on le divise par un facteur qui dépend des taux d'intérêt : c'est l'actualisation. Quand la banque centrale relève ses taux, les obligations rapportent davantage sans risque, et les investisseurs exigent donc un rendement plus élevé des actions, ce qui augmente le taux d'actualisation. Cette hausse frappe surtout les bénéfices lointains, car l'effet se cumule chaque année. Or une entreprise de croissance, comme beaucoup de valeurs technologiques, promet l'essentiel de ses profits dans dix ans ou plus, alors qu'une entreprise mûre distribue déjà ses bénéfices aujourd'hui. C'est pourquoi le Nasdaq réagit souvent plus fort que les indices de valeurs bancaires ou industrielles aux annonces de la Fed. Ce qui compte n'est pas seulement la hausse elle-même, déjà attendue, mais le message sur les taux futurs, que le marché lit dans le « dot plot ». La Banque de France rappelle que ce canal des prix d'actifs joue dans les deux sens : une baisse des taux soutient au contraire les actions.",
+        "exemple": "Un bénéfice de 100 € attendu dans 10 ans vaut aujourd'hui 67,56 € avec un taux d'actualisation de 4 % (100 ÷ 1,04 puissance 10), mais seulement 61,39 € à 5 %, soit 9,1 % de moins. Le même bénéfice attendu dans un an passe de 96,15 € à 95,24 €, soit 0,9 % de moins. C'est le mécanisme qui explique en partie le recul de ton ETF Nasdaq-100 (6,411 € ce soir contre 7,223 € à l'achat) avant la décision de la Fed de mercredi, où une hausse de 0,25 point est attendue à 95 % (MoneyVox).",
+        "references": [
+          {
+            "titre": "Banque de France : la transmission de la politique monétaire",
+            "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/la-transmission-de-la-politique-monetaire"
+          },
+          {
+            "titre": "ABC Bourse : hausse des taux d'intérêt, quels impacts sur les actions ?",
+            "url": "https://www.abcbourse.com/analyses/chronique-hausse_des_taux_d_interet_quels_impacts_sur_les_actions_-1306"
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Pourquoi une hausse des taux d'intérêt pèse-t-elle davantage sur une entreprise de croissance que sur une entreprise mûre ?",
+          "choix": [
+            "Parce que les entreprises de croissance ont toujours plus de dettes",
+            "Parce que la Fed vise directement les valeurs technologiques",
+            "Parce que leurs bénéfices sont attendus loin dans le futur, et l'actualisation pèse plus fort sur les montants lointains",
+            "Parce que leurs actions ne versent jamais de dividende"
+          ],
+          "bonne": 2,
+          "explication": "L'effet d'un taux d'actualisation plus élevé se cumule chaque année : un bénéfice attendu dans 10 ans perd beaucoup plus de valeur qu'un bénéfice attendu dans un an."
+        },
+        {
+          "question": "Moody's maintient la note Baa3 de Stellantis mais passe sa perspective à négative. Qu'est-ce que cela signifie ?",
+          "choix": [
+            "La note risque d'être abaissée dans les 6 à 24 mois, ce qui ferait passer la dette en catégorie spéculative",
+            "La note vient d'être abaissée en catégorie spéculative",
+            "L'action va forcément baisser de 10 %",
+            "Stellantis ne peut plus emprunter"
+          ],
+          "bonne": 0,
+          "explication": "La perspective annonce l'évolution probable de la note. Baa3 est le dernier cran de la catégorie investissement : un cran de moins et la dette deviendrait spéculative."
+        },
+        {
+          "question": "Révision (leçon du 1er décembre sur l'ATR) : entrée à 8,20 € et ATR de 0,33 €. Quel niveau d'invalidation respecte la règle « au moins 1 ATR sous l'entrée » ?",
+          "choix": [
+            "8,10 €",
+            "8,00 €",
+            "7,95 €",
+            "7,78 €"
+          ],
+          "bonne": 3,
+          "explication": "8,20 € moins 0,33 € donne 7,87 € : l'invalidation doit être à 7,87 € ou plus bas. Seul 7,78 € respecte la règle, les autres niveaux seraient touchés par l'agitation normale du cours."
+        }
+      ],
+      "rendezvous": [
+        {
+          "date": "2026-12-09",
+          "titre": "Fed : décision à 20h00, conférence de Kevin Warsh à 20h30 ; Banque du Canada à 15h45"
+        },
+        {
+          "date": "2026-12-09",
+          "titre": "Nvidia : date limite de son rapport trimestriel ; Broadcom et Adobe publient après la clôture de Wall Street"
+        },
+        {
+          "date": "2026-12-10",
+          "titre": "États-Unis : inflation de novembre à 14h30 ; audition de Jensen Huang ; ventes de novembre de TSMC ; Banque nationale suisse"
+        },
+        {
+          "date": "2026-12-11",
+          "titre": "France : inflation définitive de novembre ; rapport pétrolier de l'AIE ; fin du budget provisoire américain"
+        },
+        {
+          "date": "2026-12-14",
+          "titre": "Sommet du G20 près de Miami (14 et 15 décembre)"
+        },
+        {
+          "date": "2026-12-15",
+          "titre": "Échéance de l'idée Spéculatif sur Société Générale (déjà close à l'objectif)"
+        },
+        {
+          "date": "2026-12-17",
+          "titre": "BCE : décision sur les taux, hausse attendue"
+        },
+        {
+          "date": "2026-12-18",
+          "titre": "Échéance de l'idée Spéculatif sur Derichebourg"
+        }
+      ],
+      "sources": [
+        {
+          "titre": "MoneyVox : le journal de la Bourse du mardi 8 décembre 2026",
+          "url": "https://www.moneyvox.fr/bourse/actualites/111620/cac-40-a-8-310-points-fed-dot-plot-le-journal-de-la-bourse-du-mardi-8-decembre-2026"
+        },
+        {
+          "titre": "Boursorama (Reuters) : l'Europe finit dans le rouge, prudence à la veille de la Fed",
+          "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-prudence-a-la-veille-de-la-fed-d249df8fa7989a523a6f611543f7858c"
+        },
+        {
+          "titre": "Boursorama : le CAC 40 poursuit sa glissade à la veille de la Fed",
+          "url": "https://www.boursorama.com/bourse/actualites/le-cac-40-poursuit-sa-glissade-a-la-veille-de-la-fed-66d1ec0253d91695753354c50fc248ba"
+        },
+        {
+          "titre": "USAGOLD : l'or à 3 779 dollars avant la Fed (8 décembre 2026)",
+          "url": "https://www.usagold.com/daily-precious-metals-market-report-december-8-2026/"
+        },
+        {
+          "titre": "Le Monde Informatique : l'ANSSI maintient le cap sur 2030 pour le post-quantique",
+          "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-et-cryptographie-l-anssi-maintient-le-cap-sur-2030"
+        },
+        {
+          "titre": "Yahoo Finance : historique de Wallix",
+          "url": "https://finance.yahoo.com/quote/ALLIX.PA/history/"
+        },
+        {
+          "titre": "Yahoo Finance : historique de Dassault Aviation",
+          "url": "https://finance.yahoo.com/quote/AM.PA/history/"
+        },
+        {
+          "titre": "Yahoo Finance : historique de X-FAB",
+          "url": "https://finance.yahoo.com/quote/XFAB.PA/history/"
+        },
+        {
+          "titre": "Fortuneo : X-FAB pénalisé par l'automobile",
+          "url": "https://bourse.fortuneo.fr/actualites-amp/x-fab-silicon-foundries-penalise-par-l-automobile-mais-soutenu-par-ses-technologies-de-croissance-9415685"
+        },
+        {
+          "titre": "Yahoo Finance : historiques de Sanofi, TotalEnergies, GTT, Rémy Cointreau et Air France-KLM (rétrospective)",
+          "url": "https://finance.yahoo.com/quote/TTE.PA/history/"
+        }
+      ]
+    },
+    {
       "date": "2026-12-07",
       "titre": "Nvidia et Tesla font chuter les puces, Paris finit à plat grâce aux banques avant la Fed",
       "resume": "Le CAC 40 termine quasi stable à 8 346,75 points (-0,01 %) après avoir gagné jusqu'à 0,37 % : les banques, Société Générale en tête (+2,87 %), ont compensé la chute des semi-conducteurs, dont STMicroelectronics (-4,90 %). Wall Street recule nettement, Nvidia perdant près de 6 % après le report de son rapport trimestriel et Tesla environ 10 % après l'abandon des discussions de fusion avec SpaceX. Le Brent reflue vers 90,8 dollars malgré les incidents du week-end près d'Ormuz.",
@@ -9227,264 +9542,6 @@
         {
           "titre": "data/cours.json : cours Yahoo Finance de 17h58 (source non officielle)",
           "url": "https://corentin190105-coder.github.io/no-risk-no-rari/data/cours.json"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-08",
-      "titre": "Dimanche sans cotation : nouvelles frappes américaines en Iran, le pétrole et l'inflation de mardi dicteront la semaine",
-      "resume": "Les marchés sont fermés et ton portefeuille reste valorisé aux cours de clôture de vendredi. Le fait du week-end est géopolitique : Donald Trump a confirmé dimanche des frappes limitées sur une défense aérienne iranienne, alors que les discussions se poursuivent via le Qatar. La semaine qui s'ouvre concentre les risques sur mardi, avec l'inflation américaine et les résultats d'Infineon, puis les résultats de CoreWeave et Nebius jeudi pour juger la solidité de l'IA.",
-      "humeur": "stable",
-      "indices": [
-        {
-          "nom": "CAC 40 (vendredi)",
-          "valeur": "8 139,00 pts",
-          "variation": -0.81
-        },
-        {
-          "nom": "Euro Stoxx 50 (vendredi)",
-          "valeur": "6 170,49 pts",
-          "variation": -0.98
-        },
-        {
-          "nom": "S&P 500 (vendredi, estimé d'après l'ETF SPY)",
-          "valeur": "≈ 7 376 pts",
-          "variation": 0.31
-        },
-        {
-          "nom": "Nasdaq (vendredi, cours de 21h39)",
-          "valeur": "≈ 24 641 pts",
-          "variation": 1.34
-        },
-        {
-          "nom": "Nikkei 225 (vendredi)",
-          "valeur": "57 434,77 pts",
-          "variation": -5.96
-        },
-        {
-          "nom": "Hang Seng (vendredi)",
-          "valeur": "24 481,86 pts",
-          "variation": -1.27
-        },
-        {
-          "nom": "Brent (sur la semaine)",
-          "valeur": "98,32 $",
-          "variation": -16.0
-        },
-        {
-          "nom": "Or (vendredi)",
-          "valeur": "≈ 4 063 $",
-          "variation": -1.24
-        },
-        {
-          "nom": "Euro/dollar (vendredi)",
-          "valeur": "1,1140 $",
-          "variation": -0.75
-        }
-      ],
-      "macro": [
-        {
-          "titre": "Iran : frappes et négociations en parallèle",
-          "texte": "Dimanche, Donald Trump a confirmé de nouvelles frappes américaines visant une défense aérienne iranienne sur l'île de Qeshm, près du détroit d'Ormuz, selon KCCR. Les discussions continuent pourtant avec une médiation du Qatar, autour d'un accès des inspecteurs nucléaires en échange d'un allègement des sanctions, mais de profonds désaccords demeurent. Après une semaine de baisse d'environ 16 %, le Brent peut donc ouvrir lundi en hausse si le marché juge l'accord plus lointain."
-        },
-        {
-          "titre": "Fed : l'inflation de mardi au centre de tout",
-          "texte": "La semaine américaine a fini en baisse, le S&P 500 perdant 2,7 % et le Nasdaq 3,4 %, avec un taux à dix ans vers 4,86 % et un VIX à 25,6, selon TipRanks. L'inflation d'octobre, publiée mardi à 14h30, dira si la Fed doit relever ses taux en décembre ; les prix à la production suivent vendredi. Christopher Waller, Lorie Logan et Michelle Bowman s'exprimeront aussi mardi, selon l'agenda de l'AFP."
-        },
-        {
-          "titre": "BCE : la succession se prépare",
-          "texte": "Lundi, les ministres des Finances de la zone euro puis de l'UE doivent examiner les candidatures pour la présidence de la BCE, selon l'agenda de l'AFP. Avec une inflation de 4,0 % en octobre dans la zone euro, le profil du futur président compte pour la trajectoire des taux. La prochaine décision de la BCE reste fixée au 17 décembre."
-        },
-        {
-          "titre": "IA : la semaine de vérité pour les investissements",
-          "texte": "Après la chute de la tech liée à la crainte d'un frein aux centres de données, les résultats de CoreWeave et de Nebius jeudi seront scrutés pour juger la demande en IA, selon CNBC. En Europe, Infineon publie mardi pendant le salon electronica de Munich, Siemens Energy mercredi et Siemens jeudi. La Chine publie son inflation lundi et son commerce extérieur mardi."
-        }
-      ],
-      "portefeuille": {
-        "valeur": 757.52,
-        "pv": -41.76,
-        "texte": "Rien ne bouge ce week-end : ton portefeuille vaut 757,52 € pour 799,28 € investis, soit une moins-value de 41,76 €. La semaine se jouera surtout sur STMicroelectronics, toujours sous ton niveau de sortie avant les résultats d'Infineon, et sur l'ETF Nasdaq-100, sensible à l'inflation américaine de mardi."
-      },
-      "valeurs": [
-        {
-          "nom": "STMicroelectronics",
-          "texte": "Pas de nouvelle propre ce week-end. Le rendez-vous est mardi 8h00 avec les résultats annuels d'Infineon, présentés au salon electronica de Munich : une déception pèserait sur tout le secteur, une bonne surprise pourrait relancer le titre, encore à 37,64 € sous ton niveau de 38,61 €."
-        }
-      ],
-      "idees": [
-        {
-          "nom": "Spie",
-          "isin": "FR0012757854",
-          "risque": "Modéré",
-          "prix": "≈ 44,50 € la part",
-          "texte": "Les géants de l'IA continuent de construire : Google a acheté un site à Crusoe pour un centre de données de 17 milliards de dollars dans le Wyoming, et OpenAI maintient ses investissements, selon Option Finance le 6 novembre. Spie installe et entretient les équipements électriques de ces sites, et sa production a bondi de 13,7 % au 3e trimestre, dont 4,7 % de croissance organique, avec des objectifs 2026 confirmés selon ABC Bourse. C'est une façon peu spéculative de suivre l'IA, et une part reste abordable. Le principal risque : le doute sur les dépenses d'IA après les élections américaines, qui a fait chuter la tech la semaine dernière, peut aussi toucher les sous-traitants."
-        },
-        {
-          "nom": "TotalEnergies",
-          "isin": "FR0000120271",
-          "risque": "Élevé",
-          "prix": "≈ 80 € la part",
-          "texte": "Dimanche, Donald Trump a confirmé de nouvelles frappes sur une défense aérienne iranienne de l'île de Qeshm, près du détroit d'Ormuz, alors que les discussions continuent avec une médiation du Qatar, selon KCCR. Après une baisse du Brent d'environ 16 % la semaine dernière, le pétrole peut rebondir vite si les négociations patinent, et TotalEnergies en profiterait directement. Le titre a déjà perdu 6,7 % en cinq séances, à 79,73 € vendredi. Le principal risque est l'inverse : un accord ferait encore baisser le baril, et ABC Bourse voit l'action se stabiliser plus bas, vers 66 €."
-        },
-        {
-          "nom": "Teleperformance",
-          "isin": "FR0000051807",
-          "risque": "Très élevé",
-          "prix": "≈ 68 € la part",
-          "texte": "Le spécialiste de la relation client a abaissé jeudi sa prévision de ventes 2026, désormais en baisse de 1,5 à 2,5 % à périmètre constant, mais il maintient sa marge d'environ 14,6 % et une trésorerie annuelle de 800 à 850 millions d'euros, selon Option Finance. Le titre a chuté d'environ 15 % vendredi, à 68,44 €, sur la peur que l'IA remplace ses centres d'appels. Avec le Web Summit qui s'ouvre lundi, c'est le pari inverse de Spie : une valeur jugée perdante de l'IA, devenue très peu chère. Le principal risque est le piège de valorisation : une action qui paraît bon marché peut le rester longtemps si ses ventes continuent de baisser."
-        }
-      ],
-      "idee": {
-        "nom": "Spie",
-        "isin": "FR0012757854",
-        "risque": "Modéré",
-        "prix": "≈ 44,50 € la part",
-        "texte": "Les géants de l'IA continuent de construire : Google a acheté un site à Crusoe pour un centre de données de 17 milliards de dollars dans le Wyoming, et OpenAI maintient ses investissements, selon Option Finance le 6 novembre. Spie installe et entretient les équipements électriques de ces sites, et sa production a bondi de 13,7 % au 3e trimestre, dont 4,7 % de croissance organique, avec des objectifs 2026 confirmés selon ABC Bourse. C'est une façon peu spéculative de suivre l'IA, et une part reste abordable. Le principal risque : le doute sur les dépenses d'IA après les élections américaines, qui a fait chuter la tech la semaine dernière, peut aussi toucher les sous-traitants."
-      },
-      "concept": {
-        "terme": "Les sanctions économiques",
-        "texte": "Les sanctions économiques sont des mesures prises par un État, l'Union européenne ou l'ONU pour faire pression sur un pays, une entreprise ou une personne sans recourir aux armes. Elles prennent la forme d'interdictions de commercer, d'embargos sur certains produits comme le pétrole, de gel des avoirs ou d'exclusion des circuits bancaires internationaux. Pour les marchés, elles comptent parce qu'elles réduisent l'offre de matières premières ou ferment des débouchés aux entreprises : quand un grand producteur de pétrole est sanctionné, le baril a tendance à monter, et leur levée a l'effet inverse. Ce week-end, les discussions entre les États-Unis et l'Iran portent justement sur la levée d'une partie des sanctions américaines en échange de l'accès d'inspecteurs nucléaires, ce qui explique pourquoi chaque nouvelle fait bouger le Brent. Cette notion est présentée à titre éducatif et ne constitue pas un conseil.",
-        "references": [
-          {
-            "titre": "Direction générale du Trésor : Sanctions économiques et financières",
-            "url": "https://www.tresor.economie.gouv.fr/services-aux-entreprises/sanctions-economiques"
-          },
-          {
-            "titre": "Conseil de l'UE : Sanctions de l'UE à l'encontre de l'Iran",
-            "url": "https://www.consilium.europa.eu/fr/policies/sanctions-against-iran/"
-          }
-        ]
-      },
-      "courtTerme": {
-        "contexte": "Les marchés sont fermés et rien de nouveau ne justifie une prise de position lundi : les frappes du week-end en Iran rendent l'ouverture du pétrole imprévisible, et mardi concentre l'inflation américaine et les résultats d'Infineon. Le plan d'hier sur Infineon reste valable tel quel : seulement après la publication et une clôture au-dessus de 48 €. Le journal ne compte toujours aucune idée close, l'échantillon est trop petit pour juger la méthode. Sur tes lignes, STMicroelectronics reste sous son niveau de sortie de 38,61 € depuis deux séances, tandis que Stellantis (4,02 €) et Air Liquide (187,78 €) restent loin des leurs. Spie, citée dans les idées du soir, n'est pas dans la liste suivie : elle devrait y entrer avant de pouvoir devenir une idée court terme.",
-        "opportunites": [],
-        "retro": ""
-      },
-      "lecon": {
-        "titre": "Valoriser une action : le PER et le piège de l'action « pas chère »",
-        "niveau": "Intermédiaire",
-        "texte": "Après le compte de résultat et le bilan, l'étape suivante consiste à se demander combien on paie l'entreprise. L'outil le plus courant est le PER, le cours divisé par le bénéfice par action : un PER de 10 signifie qu'on paie 10 € pour 1 € de bénéfice annuel. Un PER bas peut signaler une bonne affaire, mais il traduit souvent une inquiétude du marché sur les bénéfices futurs. Car le PER se calcule sur un bénéfice passé ou estimé : si ce bénéfice baisse, le PER réel est plus élevé qu'il n'en a l'air. C'est ce qu'on appelle le piège de valorisation, une action qui paraît bon marché et qui le reste, voire continue de baisser. Pour l'éviter, on compare le PER à celui des concurrents et à l'historique de la société, et surtout on vérifie la tendance des ventes et de la trésorerie. Un PER n'a de sens que rapporté à la croissance attendue : une société en croissance mérite un PER plus élevé qu'une société en déclin.",
-        "exemple": "Imagine une action à 68 € avec un bénéfice attendu de 9 € par action : son PER vaut 68 / 9 ≈ 7,6, ce qui paraît très peu cher. Si les ventes reculent et que le bénéfice tombe à 6 €, le PER au même cours monte à 68 / 6 ≈ 11,3 : l'action n'était pas si bon marché. C'est tout le débat autour de Teleperformance, qui a chuté d'environ 15 % vendredi après une baisse de sa prévision de ventes : ces chiffres sont des exemples ronds, pas ses vrais résultats.",
-        "references": [
-          {
-            "titre": "La finance pour tous : Price earning ratio (PER)",
-            "url": "https://www.lafinancepourtous.com/outils/dictionnaire/per/"
-          },
-          {
-            "titre": "Investopedia : Value Trap ⚠️",
-            "url": "https://www.investopedia.com/terms/v/valuetrap.asp"
-          }
-        ]
-      },
-      "quiz": [
-        {
-          "question": "Une action vaut 50 € et son bénéfice par action attendu est de 5 €. Le bénéfice baisse ensuite à 4 € sans que le cours bouge. Que devient son PER ?",
-          "choix": [
-            "Il passe de 10 à 8",
-            "Il reste à 10",
-            "Il passe de 10 à 12,5",
-            "Il passe de 10 à 5"
-          ],
-          "bonne": 2,
-          "explication": "50 / 5 = 10, puis 50 / 4 = 12,5. Une baisse des bénéfices rend l'action plus chère qu'elle ne le paraissait : c'est le piège de valorisation."
-        },
-        {
-          "question": "Les États-Unis lèvent une partie des sanctions sur un grand pays producteur de pétrole. Quel effet attend-on en général sur le prix du baril ?",
-          "choix": [
-            "Une hausse, car la demande augmente",
-            "Une baisse, car l'offre disponible augmente",
-            "Aucun effet, les sanctions ne touchent que les banques",
-            "Une hausse, car le dollar baisse forcément"
-          ],
-          "bonne": 1,
-          "explication": "Lever des sanctions permet au pays de vendre davantage de pétrole. Plus d'offre tend à faire baisser le prix."
-        },
-        {
-          "question": "Révision : dans un bilan, comment calcule-t-on la dette nette ?",
-          "choix": [
-            "Capitaux propres moins dettes",
-            "Dette financière moins trésorerie",
-            "Chiffre d'affaires moins charges",
-            "Actif total moins passif total"
-          ],
-          "bonne": 1,
-          "explication": "La dette nette retire la trésorerie disponible de la dette financière. Elle indique si l'entreprise pourrait rembourser facilement ses emprunts."
-        }
-      ],
-      "rendezvous": [
-        {
-          "date": "2026-11-09",
-          "titre": "Eurogroupe : candidatures à la présidence de la BCE ; Chine : inflation d'octobre"
-        },
-        {
-          "date": "2026-11-10",
-          "titre": "Infineon : résultats annuels (8h00)"
-        },
-        {
-          "date": "2026-11-10",
-          "titre": "États-Unis : inflation d'octobre (CPI, 14h30)"
-        },
-        {
-          "date": "2026-11-11",
-          "titre": "Siemens Energy et Vestas : résultats ; OPEP : rapport mensuel"
-        },
-        {
-          "date": "2026-11-12",
-          "titre": "Siemens, Allianz : résultats ; Nebius, CoreWeave, Applied Materials, Cisco"
-        },
-        {
-          "date": "2026-11-13",
-          "titre": "États-Unis : prix à la production (14h30) ; zone euro : PIB du 3e trimestre (11h00)"
-        },
-        {
-          "date": "2026-11-17",
-          "titre": "États-Unis : ventes au détail d'octobre (date à confirmer)"
-        },
-        {
-          "date": "2026-11-18",
-          "titre": "Soitec : résultats semestriels ; Fed : compte rendu de la réunion d'octobre (dates à confirmer)"
-        }
-      ],
-      "sources": [
-        {
-          "titre": "KCCR : Trump confirme de nouvelles frappes en Iran pendant les discussions (8 novembre)",
-          "url": "https://www.kccrradio.com/2026/11/08/trump-confirms-new-strikes-on-iran-as-u-s-and-tehran-continue-diplomatic-talks/"
-        },
-        {
-          "titre": "TipRanks : la semaine passée et la semaine à venir (8 novembre)",
-          "url": "https://www.tipranks.com/news/the-week-that-was-the-week-ahead-macro-and-markets-november-8"
-        },
-        {
-          "titre": "CNBC : les deux sujets à suivre cette semaine (8 novembre)",
-          "url": "https://www.cnbc.com/investingclub/2026/11/08/here-are-the-2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html"
-        },
-        {
-          "titre": "AFP via TradingView : agenda économique international du 7 au 14 novembre",
-          "url": "https://fr.tradingview.com/news/afp:fc968e06994b0:0/"
-        },
-        {
-          "titre": "Boursorama : agenda macro Zonebourse du 9 au 13 novembre",
-          "url": "https://www.boursorama.com/bourse/actualites/agenda-macro-zonebourse-semaine-du-9-au-13-novembre-2026-53fac9cecdb447c1c4f141e8c9181f21"
-        },
-        {
-          "titre": "Option Finance : agenda des résultats du 9 au 13 novembre",
-          "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-11-06-agenda-zonebourse-des-resultats-de-societes-semaine-du-9-au-13-novembre-2026.html"
-        },
-        {
-          "titre": "ABC Bourse : Spie confirme ses objectifs 2026 (30 octobre)",
-          "url": "https://www.abcbourse.com/marches/spie-confirme-ses-objectifs-pour-2026-apres-l-acceleration-de-sa-production-au-3_705258"
-        },
-        {
-          "titre": "Option Finance : Teleperformance abaisse ses prévisions 2026 (5 novembre)",
-          "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-11-05-teleperformance-abaisse-ses-previsions-pour-2026.html"
-        },
-        {
-          "titre": "ABC Bourse : TotalEnergies, l'action corrige avec la baisse du brut",
-          "url": "https://www.abcbourse.com/analyses/totalenergies_la_fete_est_finie_avec_la_baisse_du_brut_l_action_corrige-7076"
-        },
-        {
-          "titre": "data/radar.json : clôtures Yahoo Finance du 6 novembre (source non officielle)",
-          "url": "https://corentin190105-coder.github.io/no-risk-no-rari/data/radar.json"
         }
       ]
     }
