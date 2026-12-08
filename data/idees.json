@@ -60,9 +60,9 @@
       "invalidation": 65.9,
       "objectif": 71.5,
       "echeance": "2026-12-15",
-      "statut": "ouverte",
-      "dateCloture": null,
-      "perfPct": null
+      "statut": "atteinte",
+      "dateCloture": "2026-12-08",
+      "perfPct": 5.61
     },
     {
       "id": "dbg-2026-12-04",
