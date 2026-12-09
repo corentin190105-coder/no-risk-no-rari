@@ -1,8 +1,8 @@
 {
-  "maj": "2026-12-08T21:00:00+01:00",
+  "maj": "2026-12-09T21:30:00+01:00",
   "verdict": {
     "titre": "Stellantis et STMicroelectronics restent sous leurs niveaux de sortie : la vente reste l'action la plus importante",
-    "texte": "Ton portefeuille vaut 753,43 €, soit -45,85 €. Stellantis a chuté de 6 % à 2,96 € après la perspective négative de Moody's et STMicroelectronics finit à 37,28 €, toutes deux sous leurs niveaux de sortie (3,75 € et 38,61 €) : si tu ne les as pas encore vendues, place des ordres à cours limité proches du cours mercredi, et saisis les ventes dans ton journal. Côté achats, rien ne passe les critères avant la Fed de mercredi soir : vérifie sur ton relevé si l'ordre Derichebourg à 8,20 € a été exécuté, et le socle ETF Monde reste le seul achat sans condition de marché."
+    "texte": "Ton portefeuille vaut 757,73 €, soit -41,55 €. STMicroelectronics (37,82 €) et Stellantis (2,99 €) ont un peu rebondi mais restent sous leurs niveaux de sortie de 38,61 € et 3,75 € : si tu ne les as pas encore vendues, place des ordres à cours limité proches du cours jeudi, puis saisis les ventes dans ton journal. Côté achats, rien ne passe les critères après une Fed plus restrictive : l'idée Derichebourg reste ouverte avec son invalidation à 7,78 €, BNP Paribas attend vendredi, et le socle ETF Monde reste le seul achat sans condition de marché."
   },
   "lecture": "J'ai testé 5 ans d'historique sur environ 95 actions françaises. Résultat : aucun des trois signaux techniques ne bat des entrées au hasard, et tous perdent environ 0,7 à 0,9 % par opération après 2 € de frais sur 200 €. Un signal technique seul n'est donc pas une raison d'acheter. Il aide à trouver des valeurs à étudier, pas à décider. Les frais pèsent lourd sur de petits montants : mieux vaut peu d'ordres, bien choisis. J'ai aussi testé des méthodes plus longues, revues chaque mois : momentum et actions calmes font moins bien qu'un panier égal de toutes les actions. Ce panier est flatté car il exclut les sociétés disparues, mais aucune règle simple de sélection ne le bat.",
   "positions": [
@@ -11,16 +11,16 @@
       "isin": "FR001400U5Q4",
       "symbole": "DCAM.PA",
       "action": "Garder",
-      "pourquoi": "C'est ton socle. Il finit à 6,187 €, juste sous ses moyennes 20 et 50 jours (6,21 € et 6,28 €), après la baisse de Wall Street lundi. Pour un placement de long terme, ces variations ne changent pas le plan.",
+      "pourquoi": "C'est ton socle. Il finit à 6,225 € (+0,6 %), revenu au niveau de sa moyenne 20 jours (6,21 €) mais sous sa moyenne 50 jours (6,28 €). La Fed plus restrictive peut secouer les marchés, sans changer un plan de long terme.",
       "vendreSi": "pas de niveau de vente. Tu vends seulement si ton projet change ou si tu as besoin de cet argent.",
-      "renforcerSi": "tu as de l'épargne disponible : achats réguliers, sans chercher le meilleur moment. Avec 100 €, cela fait 16 parts à 6,187 €."
+      "renforcerSi": "tu as de l'épargne disponible : achats réguliers, sans chercher le meilleur moment. Avec 100 €, cela fait 16 parts à 6,225 €."
     },
     {
       "nom": "Amundi PEA Nasdaq-100",
       "isin": "FR001400ZGR7",
       "symbole": "PNAS.PA",
       "action": "Garder",
-      "pourquoi": "L'ETF finit à 6,411 € (+0,3 %), sous ses moyennes 20 et 50 jours (6,48 € et 6,76 €), dans le sillage de Nvidia qui n'a toujours pas déposé son rapport trimestriel. La Fed décide mercredi soir : une hausse des taux pèse d'abord sur ces valeurs de croissance. Pour un placement de long terme, le plan ne change pas.",
+      "pourquoi": "L'ETF gagne 1,1 % à 6,484 €, autour de sa moyenne 20 jours (6,48 €) et sous sa moyenne 50 jours (6,76 €). Après la clôture de Paris, la Fed a relevé ses taux et prévu deux hausses en 2027, et le Nasdaq a reculé d'environ 0,5 % : jeudi pourrait effacer ce gain. Pour un placement de long terme, le plan ne change pas.",
       "vendreSi": "pas de vente de panique. Revois la taille de la ligne si tu ne supportes pas ses variations.",
       "renforcerSi": "seulement après le Monde : cette ligne pèse déjà lourd dans ton portefeuille."
     },
@@ -29,7 +29,7 @@
       "isin": "FR0013380607",
       "symbole": "CACC.PA",
       "action": "Garder",
-      "pourquoi": "Le CAC 40 cède 0,43 % à 8 310 points, troisième baisse d'affilée ; l'ETF finit à 42,445 €, toujours au-dessus de ses moyennes 20 jours (41,87 €) et 50 jours (40,96 €). Pour une ligne de fond, rien ne change.",
+      "pourquoi": "Le CAC 40 gagne 0,79 % à 8 375,78 points ; l'ETF finit à 42,785 €, au-dessus de ses moyennes 20 jours (41,87 €) et 50 jours (40,96 €). Pour une ligne de fond, rien ne change.",
       "vendreSi": "pas de niveau de vente, c'est un placement de fond.",
       "renforcerSi": "inutile à court terme : tu détiens déjà le Monde, plus diversifié."
     },
@@ -39,7 +39,7 @@
       "symbole": "AI.PA",
       "action": "Garder",
       "sortie": 171.03,
-      "pourquoi": "Le titre finit à 193,86 € (-0,6 %), au-dessus de ses moyennes 20 jours (191,55 €) et 50 jours (181,96 €) et loin de ton niveau de sortie : ta ligne la plus solide, en gain d'environ 10,80 €, frais d'achat et de vente compris.",
+      "pourquoi": "Le titre cède 0,5 % à 192,96 €, au-dessus de ses moyennes 20 jours (191,55 €) et 50 jours (181,96 €) et loin de ton niveau de sortie : ta ligne la plus solide, en gain d'environ 10,90 € frais d'achat compris.",
       "vendreSi": "clôture sous 171 €, sa moyenne 50 jours, ce qui casserait la tendance.",
       "renforcerSi": "pas maintenant : une part vaut environ 193 € et le mouvement est déjà fait."
     },
@@ -49,8 +49,8 @@
       "symbole": "STLAP.PA",
       "action": "Vendre",
       "sortie": 3.75,
-      "pourquoi": "Le titre chute de 6 % à 2,96 €, plus bas depuis la fusion de 2021, sous ses moyennes 20 et 50 jours (3,33 € et 3,70 €) et très loin sous le niveau de sortie de 3,75 €. Fait nouveau : Moody's maintient la note Baa3 mais passe la perspective à négative, ce qui ouvre la porte à une dette classée spéculative (MoneyVox).",
-      "vendreSi": "c'est le cas : vends les 13 actions avec un ordre à cours limité proche du cours, puis saisis la vente dans ton journal. Vers 2,96 €, la perte totale serait d'environ 16 €, frais d'achat et de vente compris. Le prix d'achat ne doit pas guider la décision : seule compte la tendance.",
+      "pourquoi": "Le titre a touché un nouveau plancher à 2,92 € avant de finir à 2,99 € (+1 %), sous ses moyennes 20 et 50 jours (3,33 € et 3,70 €) et très loin sous le niveau de sortie de 3,75 €. Le gros volume (12,4 millions de titres) montre que des vendeurs restent présents après la perspective négative de Moody's.",
+      "vendreSi": "c'est le cas : vends les 13 actions avec un ordre à cours limité proche du cours, puis saisis la vente dans ton journal. Vers 2,99 €, la perte totale serait d'environ 15,60 €, frais d'achat et de vente compris. Le prix d'achat ne doit pas guider la décision : seule compte la tendance.",
       "renforcerSi": "non. Un rachat ne serait à étudier qu'après un fait nouveau et une clôture au-dessus de sa moyenne 50 jours (environ 3,76 €)."
     },
     {
@@ -59,8 +59,8 @@
       "symbole": "STMPA.PA",
       "action": "Vendre",
       "sortie": 38.61,
-      "pourquoi": "Le titre recule de 1,5 % à 37,28 €, sous ton niveau de sortie de 38,61 € depuis lundi et sous ses moyennes 20 et 50 jours (39,11 € et 41,75 €). Aucune nouvelle propre à la société : le secteur suit Nvidia, et Broadcom publie mercredi soir.",
-      "vendreSi": "la condition est remplie : vends les 2 actions avec un ordre à cours limité légèrement sous le cours affiché. Vers 37,28 €, la perte totale serait d'environ 27,60 €, frais d'achat et de vente compris. Le prix d'achat ne doit pas guider la décision.",
+      "pourquoi": "Le titre rebondit de 1,4 % à 37,82 € après un plus bas à 36,67 €, mais reste sous ton niveau de sortie de 38,61 € et sous ses moyennes 20 et 50 jours (39,11 € et 41,75 €). Broadcom publie ce soir et un acompte de 0,08 € est détaché lundi 14 décembre.",
+      "vendreSi": "la condition est remplie : vends les 2 actions avec un ordre à cours limité légèrement sous le cours affiché. Vers 37,82 €, la perte totale serait d'environ 26,50 €, frais d'achat et de vente compris. Une clôture au-dessus de 38,61 € avant ta vente serait un fait nouveau à réexaminer, pas une raison de relever le seuil.",
       "renforcerSi": "non : un rachat ne serait à étudier qu'après une clôture au-dessus de sa moyenne 50 jours (environ 42,10 €)."
     }
   ],
@@ -75,7 +75,7 @@
         ],
         [
           "Exemple",
-          "15 parts, environ 94,35 €"
+          "15 parts, environ 93,40 €"
         ],
         [
           "Frais",
@@ -91,16 +91,12 @@
       "statut": "Attendre",
       "plan": [
         [
-          "Déclencheur",
-          "Repli en séance vers 8,20 € (idée Spéculatif)"
-        ],
-        [
-          "Entrée",
-          "8,20 €, ordre à cours limité"
+          "Situation",
+          "Entrée de 8,20 € touchée mardi"
         ],
         [
           "Sortie",
-          "7,78 €"
+          "7,78 € en clôture"
         ],
         [
           "Objectif",
@@ -123,226 +119,62 @@
           "18 décembre"
         ]
       ],
-      "quand": "L'ordre à 8,20 € était valable jusqu'à mardi : le plus bas de séance est 8,20 € selon ABC Bourse et 8,21 € selon Yahoo Finance. Vérifie ton relevé. Exécuté : garde l'invalidation à 7,78 € et l'objectif à 9,05 € jusqu'au 18 décembre. Non exécuté : l'idée est abandonnée, ne poursuis pas le titre.",
+      "quand": "Pas de nouvel achat. Si ton ordre a été exécuté mardi, garde l'invalidation à 7,78 € et l'objectif à 9,05 € jusqu'au 18 décembre, sans les déplacer. S'il ne l'a pas été, l'idée est abandonnée.",
       "pourquoi": "Résultats annuels du 4 décembre au-dessus des objectifs : EBE courant +27,1 % à 406,1 millions d'euros, dividende doublé à 0,26 €, prévisions 2026-2027 relevées ; le titre gagne 5,1 % avec près de cinq fois son volume habituel et repasse au-dessus de ses moyennes 20 et 50 jours (Idéal Investisseur, Yahoo Finance).",
-      "contre": "Il a reperdu environ 60 % de sa hausse après 9 €, la dette nette a bondi à environ 1 milliard d'euros, la Fed et la BCE tombent avant l'échéance, et l'ATR vient d'une seule source : c'est une idée Spéculatif, pas Favorable, avec une probabilité d'échec estimée autour de 55 %."
+      "contre": "Le titre finit à 8,145 € avec un plus bas à 8,06 € et un volume plus de deux fois supérieur à la normale : des vendeurs sont présents sous l'entrée. Dette nette d'environ 1 milliard d'euros, BCE avant l'échéance ; probabilité d'échec estimée autour de 60 %."
     },
     {
-      "nom": "Sanofi",
+      "nom": "BNP Paribas",
       "statut": "Attendre",
       "plan": [
         [
           "Déclencheur",
-          "Repli vers 94,00 € qui tient en clôture"
+          "Clôture au-dessus de 96,60 €, après le vote des motions de censure vendredi"
         ],
         [
           "Entrée",
-          "94,00 €"
+          "96,60 €"
         ],
         [
           "Sortie",
-          "91,00 €"
+          "94,30 €"
         ],
         [
           "Objectif",
-          "100,50 €"
+          "101,30 €"
         ],
         [
           "Exemple",
-          "4 actions, environ 376 €"
+          "4 actions, environ 386,40 €"
         ],
         [
           "Perte max",
-          "environ 14 €, frais compris"
+          "environ 11,20 €, frais compris"
         ],
         [
           "Gain visé",
-          "environ 24 €, net de 2 € de frais"
+          "environ 16,80 €, net de 2 € de frais"
         ],
         [
           "Échéance",
-          "14 décembre"
+          "18 décembre"
         ]
       ],
-      "quand": "Seulement sur un repli vers 94 € qui tient en clôture. Le titre évolue vers 99,70 € (cours de 16h36, Yahoo), toujours loin de l'entrée : ce repli peut ne jamais venir, et c'est acceptable.",
-      "pourquoi": "Citi l'a relevé à l'achat avec un objectif de 120 € (ABC Bourse), et Sanofi prépare selon Bloomberg une émission obligataire d'environ 35 milliards de dollars pour financer le rachat d'Insmed (Investing.com). La tendance est nettement haussière, au-dessus des moyennes 20 et 50 jours.",
-      "contre": "Plus de 4 ATR de hausse en sept séances, résistance vers 99,90 €, rachat coûteux ; valeur absente du fichier de suivi, indicateurs sur une seule source."
-    },
-    {
-      "nom": "Legrand",
-      "statut": "Attendre",
-      "plan": [
-        [
-          "Déclencheur",
-          "Clôture au-dessus de 131,20 €"
-        ],
-        [
-          "Entrée",
-          "131,20 €"
-        ],
-        [
-          "Sortie",
-          "126,00 €"
-        ],
-        [
-          "Objectif",
-          "142,00 €"
-        ],
-        [
-          "Exemple",
-          "3 actions, environ 394 €"
-        ],
-        [
-          "Perte max",
-          "environ 17,60 €, frais compris"
-        ],
-        [
-          "Gain visé",
-          "environ 30,40 €, net de 2 € de frais"
-        ],
-        [
-          "Échéance",
-          "14 décembre"
-        ]
-      ],
-      "quand": "Seulement après une clôture au-dessus de sa moyenne 20 jours, vers 131,20 €. Vendredi, le titre a reculé de 1,85 % avec les valeurs liées à l'IA (Boursorama) : le déclencheur s'éloigne.",
-      "pourquoi": "RBC a relevé son objectif à 175 € lundi (Idéal Investisseur) et l'électrification des centres de données reste un thème porteur.",
-      "contre": "La tendance reste baissière sous les moyennes 20 et 50 jours, l'ATR est élevé (4,73 €) et le thème dépend du moral sur l'IA, testé par les auditions de Nvidia cette semaine."
-    },
-    {
-      "nom": "Air France-KLM",
-      "statut": "Attendre",
-      "plan": [
-        [
-          "Déclencheur",
-          "Repli vers 14,00 € qui tient en clôture, avec un Brent sous 90 dollars"
-        ],
-        [
-          "Entrée",
-          "14,00 €"
-        ],
-        [
-          "Sortie",
-          "13,30 €"
-        ],
-        [
-          "Objectif",
-          "15,60 €"
-        ],
-        [
-          "Exemple",
-          "28 actions, environ 392 €"
-        ],
-        [
-          "Perte max",
-          "environ 21,60 €, frais compris"
-        ],
-        [
-          "Gain visé",
-          "environ 42,80 €, net de 2 € de frais"
-        ],
-        [
-          "Échéance",
-          "8 décembre"
-        ]
-      ],
-      "quand": "Seulement sur un repli vers 14 € qui tient en clôture, avec un Brent sous 90 dollars. Les incidents de pétroliers près d'Ormuz ce week-end rendent ce scénario peu probable avant l'échéance du 8 décembre : l'idée sera abandonnée mardi soir si rien ne se passe.",
-      "pourquoi": "Le groupe a battu le consensus au 3e trimestre, et un pétrole moins cher allège sa facture de carburant.",
-      "contre": "Le Brent a gagné environ 1,4 % vers 95,95 dollars jeudi après des attaques contre des installations pétrolières au Moyen-Orient, le titre a déjà beaucoup monté en novembre, et l'OPEP+ se réunit le 29 novembre."
-    },
-    {
-      "nom": "Société Générale",
-      "statut": "Attendre",
-      "plan": [
-        [
-          "Déclencheur",
-          "Repli en séance vers 67,70 € (idée Spéculatif)"
-        ],
-        [
-          "Entrée",
-          "67,70 €"
-        ],
-        [
-          "Sortie",
-          "65,90 €"
-        ],
-        [
-          "Objectif",
-          "71,50 €"
-        ],
-        [
-          "Exemple",
-          "5 actions, environ 338,50 €"
-        ],
-        [
-          "Perte max",
-          "environ 11 €, frais compris"
-        ],
-        [
-          "Gain visé",
-          "environ 17 €, net de 2 € de frais"
-        ],
-        [
-          "Échéance",
-          "15 décembre"
-        ]
-      ],
-      "quand": "L'entrée de 67,70 € a été touchée jeudi ; vendredi, le titre a fini à 67,85 € (plus bas 67,50 €). N'achète que sur un repli vers 67,70 €, jamais plus haut, et abandonne si 65,90 € casse en clôture.",
-      "pourquoi": "Rachat exceptionnel de 1,25 milliard d'euros d'actions annoncé le 2 décembre après la clôture, qui peut démarrer dès le 4 décembre ; objectif médian des analystes de 82,75 €.",
-      "contre": "Avis Spéculatif : achats des dirigeants et positions courtes non vérifiés, moyenne 200 jours vers 70,63 € qui peut freiner, emploi américain vendredi et Fed du 9 décembre. Les 3 idées Spéculatif précédentes ont toutes perdu."
-    },
-    {
-      "nom": "TotalEnergies",
-      "statut": "Attendre",
-      "plan": [
-        [
-          "Déclencheur",
-          "Repli vers 81,20 € qui tient en clôture"
-        ],
-        [
-          "Entrée",
-          "81,20 €"
-        ],
-        [
-          "Sortie",
-          "79,80 €"
-        ],
-        [
-          "Objectif",
-          "84,40 €"
-        ],
-        [
-          "Exemple",
-          "4 actions, environ 325 €"
-        ],
-        [
-          "Perte max",
-          "environ 7,60 €, frais compris"
-        ],
-        [
-          "Gain visé",
-          "environ 10,80 €, net de 2 € de frais"
-        ],
-        [
-          "Échéance",
-          "11 décembre"
-        ]
-      ],
-      "quand": "Seulement sur un repli vers 81,20 € qui tient en clôture, et abandonne sous 79,80 € en clôture. Le titre a fini vendredi à 80,55 € ; une remontée du pétrole lundi après les incidents d'Ormuz pourrait le relancer, mais ne poursuis pas un écart d'ouverture.",
-      "pourquoi": "Le Brent reste vers 95,5 dollars avec les mines signalées près d'Ormuz, et le titre repasse au-dessus de ses moyennes 20 et 50 jours.",
-      "contre": "Volume un peu sous la moyenne, risque de détente géopolitique, et le dernier plan sur ce titre a fini sous son invalidation le 25 novembre."
+      "quand": "Pas avant vendredi soir : le vote des motions de censure peut faire bouger fortement les banques françaises. Sans clôture au-dessus de 96,60 €, rien.",
+      "pourquoi": "Deutsche Bank l'a relevée à l'achat le 9 décembre, les banques européennes ont gagné environ 1,5 % (Reuters) et la hausse des taux attendue à la BCE le 17 décembre améliore leur marge d'intérêt. Le titre est au-dessus de ses moyennes 20 et 50 jours.",
+      "contre": "Récession française, taux à 10 ans à 4,49 %, volume moyen, et positions courtes et dirigeants non vérifiés ce soir : ce n'est pas encore une idée Favorable."
     }
   ],
   "decouvertes": [
     {
-      "nom": "Befesa",
-      "isin": "LU1704650164",
-      "symbole": "BFSA.DE",
-      "theme": "Le recyclage industriel : extraire du zinc et de l'alumine des déchets de l'acier et de l'aluminium",
+      "nom": "Renk Group",
+      "isin": "DE000RENK730",
+      "symbole": "R3NK.DE",
+      "theme": "La défense terrestre et navale : les boîtes de vitesses des chars et des navires",
       "risque": "Élevé",
-      "pourquoi": "Tu n'as aucune valeur de recyclage ni de société cotée hors de Paris. Befesa, société luxembourgeoise cotée en euros à Francfort, traite les poussières des aciéries électriques et les déchets de l'aluminium. Le 4 décembre, un analyste l'a relevée à l'achat avec un objectif porté de 36 à 46 €, en citant le crédit d'impôt américain 45X (Goldesel), et le titre a encore gagné environ 3,4 % lundi 7 décembre (Boursorama).",
-      "aBorder": "À étudier : poids du zinc dans les résultats, niveau de dette, durée de l'aide fiscale américaine et disponibilité chez Trade Republic. Une part vaut environ 40 €.",
-      "faux": "Une baisse du zinc, une remise en cause du crédit d'impôt américain ou un ralentissement de la sidérurgie pèseraient sur le titre."
+      "pourquoi": "Tu n'as aucune valeur de défense. Renk, société allemande cotée en euros à Francfort, fournit les transmissions de nombreux chars européens et de navires. Mardi 8 décembre, elle a confirmé ses objectifs 2030 et visé plus de 4 milliards d'euros de chiffre d'affaires en 2035, dont jusqu'à 2 milliards dans les pièces et le service, une activité récurrente ; le titre a gagné 5,5 % à 37,25 € mercredi 9 décembre (Aktiencheck).",
+      "aBorder": "À étudier : poids du service dans les marges, dépendance aux commandes de chars, et disponibilité chez Trade Republic. Une part vaut environ 37 €, presque deux fois moins que son plus haut annuel de 66,88 €.",
+      "faux": "Un accord de paix en Ukraine ou un ralentissement des budgets militaires ferait rechuter le secteur ; les analystes sont partagés (Deutsche Bank à l'achat, JPMorgan neutre depuis le 7 décembre)."
     },
     {
       "nom": "Amundi PEA Émergents",

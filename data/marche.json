@@ -1,7 +1,7 @@
 {
   "meta": {
-    "date": "2026-12-08T21:00:00+01:00",
-    "resume": "Mardi 8 décembre 2026 : le CAC 40 recule de 0,43 % à 8 310,46 points, troisième baisse d'affilée avant la Fed. Ton portefeuille vaut 753,43 € pour 799,28 € investis, soit -45,85 €. Stellantis chute de 6 % à 2,96 € après la perspective négative de Moody's, et STMicroelectronics finit à 37,28 €, toujours sous son niveau de sortie."
+    "date": "2026-12-09T21:30:00+01:00",
+    "resume": "Mercredi 9 décembre 2026 : le CAC 40 gagne 0,79 % à 8 375,78 points avant la Fed, qui relève ensuite ses taux à 4 %-4,25 % et prévoit au moins deux hausses en 2027. Ton portefeuille vaut 757,73 € pour 799,28 € investis, soit -41,55 €. STMicroelectronics (37,82 €) et Stellantis (2,99 €) rebondissent un peu mais restent sous leurs niveaux de sortie."
   },
   "actifs": [
     {
@@ -304,11 +304,15 @@
         {
           "d": "2026-12-08",
           "p": 193.86
+        },
+        {
+          "d": "2026-12-09",
+          "p": 192.96
         }
       ],
-      "prix": 193.86,
-      "prixDate": "2026-12-08",
-      "variationJour": -0.58
+      "prix": 192.96,
+      "prixDate": "2026-12-09",
+      "variationJour": -0.46
     },
     {
       "activite": "Groupe français de défense, aéronautique, spatial et cybersécurité. Il développe aussi des capteurs quantiques et de la cryptographie post-quantique.",
@@ -618,6 +622,11 @@
       "activite": "Version historique (depuis 2012) de l'ETF Nasdaq-100 éligible PEA. Même indice et mêmes frais (0,30 %) que PNAS, mais une part autour de 80 €.",
       "actus": [
         {
+          "date": "2026-12-09",
+          "titre": "La Fed relève ses taux de 0,25 point à 4 %-4,25 % et prévoit au moins deux hausses en 2027 : le Nasdaq recule d'environ 0,5 % après l'annonce",
+          "url": "https://finance.yahoo.com/news/fed-raises-rates-quarter-percentage-190348138.html"
+        },
+        {
           "date": "2026-12-08",
           "titre": "Nvidia recule encore de 0,8 % après plus de 16 % de baisse en quatre séances ; son rapport trimestriel est attendu d'ici mercredi soir",
           "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-prudence-a-la-veille-de-la-fed-d249df8fa7989a523a6f611543f7858c"
@@ -641,11 +650,6 @@
           "date": "2026-12-04",
           "titre": "Le Nasdaq chute d'environ 2,3 % : Nvidia perd 7,5 % sur un possible report de son rapport trimestriel, Oracle près de 10 %",
           "url": "https://www.boursorama.com/bourse/actualites/wall-street-s-effondre-alors-que-nvidia-attise-de-nouvelles-inquietudes-liees-a-l-ia-c629cce347f289829371f3913d0c936f"
-        },
-        {
-          "date": "2026-12-02",
-          "titre": "Nvidia recule d'environ 3 % à Wall Street sur les exportations de puces vers la Chine, le Nasdaq est freiné",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/"
         }
       ],
       "isin": "FR0011871110",
@@ -1043,6 +1047,11 @@
       "activite": "Un seul produit qui achète environ 1 400 grandes entreprises de 23 pays développés, pondérées selon leur taille. Les États-Unis pèsent environ 70 % et la tech environ 25 %.",
       "actus": [
         {
+          "date": "2026-12-09",
+          "titre": "La Fed relève ses taux à 4 %-4,25 % à l'unanimité ; le dollar se raffermit et Wall Street recule d'environ 0,5 % après l'annonce",
+          "url": "https://finance.yahoo.com/economy/policy/articles/instant-view-fed-unanimously-raises-191427709.html"
+        },
+        {
           "date": "2026-12-04",
           "titre": "Emploi américain : 6 000 postes perdus en novembre, la Fed reste attendue en hausse le 9 décembre",
           "url": "https://www.boursorama.com/bourse/actualites/wall-street-s-effondre-alors-que-nvidia-attise-de-nouvelles-inquietudes-liees-a-l-ia-c629cce347f289829371f3913d0c936f"
@@ -1066,11 +1075,6 @@
           "date": "2026-11-23",
           "titre": "Wall Street s'envole : le S&P 500 vise sa meilleure séance depuis avril 2025 après le retour de Jensen Huang",
           "url": "https://www.benzinga.com/markets/equities/26/11/63551516/stock-market-today-nvidia-jensen-huang-return-nasdaq-100-anthropic-crowdstrike"
-        },
-        {
-          "date": "2026-11-20",
-          "titre": "Wall Street aggrave sa baisse sur les doutes autour de la rentabilité de l'IA ; Nikkei -5,1 % en Asie",
-          "url": "https://www.zonebourse.com/actualite-bourse/l-ia-fait-de-nouveau-derailler-les-bourses-mondiales-ce785ed3dd88f32d"
         }
       ],
       "isin": "FR001400U5Q4",
@@ -1200,15 +1204,24 @@
         {
           "d": "2026-12-08",
           "p": 6.187
+        },
+        {
+          "d": "2026-12-09",
+          "p": 6.225
         }
       ],
-      "prix": 6.187,
-      "prixDate": "2026-12-08",
-      "variationJour": -0.16
+      "prix": 6.225,
+      "prixDate": "2026-12-09",
+      "variationJour": 0.61
     },
     {
       "activite": "Les 100 plus grosses entreprises non financières du Nasdaq : Nvidia, Microsoft, Apple, Amazon, Alphabet, Meta, Broadcom. Même indice et mêmes frais que PUST, avec une part autour de 5 € pensée pour investir chaque mois.",
       "actus": [
+        {
+          "date": "2026-12-09",
+          "titre": "La Fed relève ses taux de 0,25 point à 4 %-4,25 % et prévoit au moins deux hausses en 2027 : le Nasdaq recule d'environ 0,5 % après l'annonce",
+          "url": "https://finance.yahoo.com/news/fed-raises-rates-quarter-percentage-190348138.html"
+        },
         {
           "date": "2026-12-08",
           "titre": "Nvidia recule encore de 0,8 % après plus de 16 % de baisse en quatre séances ; son rapport trimestriel est attendu d'ici mercredi soir",
@@ -1233,11 +1246,6 @@
           "date": "2026-12-04",
           "titre": "Le Nasdaq chute d'environ 2,3 % : Nvidia perd 7,5 % sur un possible report de son rapport trimestriel, Oracle près de 10 %",
           "url": "https://www.boursorama.com/bourse/actualites/wall-street-s-effondre-alors-que-nvidia-attise-de-nouvelles-inquietudes-liees-a-l-ia-c629cce347f289829371f3913d0c936f"
-        },
-        {
-          "date": "2026-12-02",
-          "titre": "Nvidia recule d'environ 3 % à Wall Street sur les exportations de puces vers la Chine, le Nasdaq est freiné",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/"
         }
       ],
       "isin": "FR001400ZGR7",
@@ -1367,11 +1375,15 @@
         {
           "d": "2026-12-08",
           "p": 6.411
+        },
+        {
+          "d": "2026-12-09",
+          "p": 6.484
         }
       ],
-      "prix": 6.411,
-      "prixDate": "2026-12-08",
-      "variationJour": 0.3
+      "prix": 6.484,
+      "prixDate": "2026-12-09",
+      "variationJour": 1.14
     },
     {
       "activite": "Même indice que DCAM (MSCI World, environ 1 400 entreprises de 23 pays développés), géré par BlackRock. Exception à retenir : il est irlandais mais bien éligible au PEA grâce à sa réplication par swap.",
@@ -1445,6 +1457,11 @@
       "activite": "Géant franco-italien (environ 49 000 salariés) qui conçoit et fabrique ses propres puces : microcontrôleurs, capteurs, puces de puissance pour voitures électriques, et photonique sur silicium à Crolles.",
       "actus": [
         {
+          "date": "2026-12-09",
+          "titre": "STMicroelectronics remonte de 1,4 % à 37,82 € après un plus bas à 36,67 €, sans repasser son seuil de 38,61 € ; acompte sur dividende de 0,08 € détaché lundi 14 décembre",
+          "url": "https://finance.yahoo.com/quote/STMPA.PA/history/"
+        },
+        {
           "date": "2026-12-08",
           "titre": "Les puces restent sous pression avec Nvidia (Intel -2,2 %, AMD -2,7 %) : STMicroelectronics finit vers 37,28 €",
           "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-prudence-a-la-veille-de-la-fed-d249df8fa7989a523a6f611543f7858c"
@@ -1468,11 +1485,6 @@
           "date": "2026-12-04",
           "titre": "STMicroelectronics recule de 3,6 % : les doutes sur les revenus d'OpenAI pèsent de nouveau sur les fabricants de puces",
           "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-legere-baisse-e08bd1ce9089881da28592e24aa9ee31"
-        },
-        {
-          "date": "2026-12-03",
-          "titre": "STMicroelectronics rachète le portugais PICadvanced pour renforcer sa connectivité optique et bondit de 5,5 % à 41,23 €",
-          "url": "https://www.ideal-investisseur.fr/bourse-cryptos/stmicroelectronics-s-envole-en-cloture-le-cac-40-finit-a-l-equilibre-sous-la-nervosite-technologique-34161.html"
         }
       ],
       "isin": "NL0000226223",
@@ -1480,7 +1492,12 @@
       "nom": "STMicroelectronics",
       "pea": true,
       "potentiel": "Revenus data centers IA visés au-dessus de 1 milliard de dollars en 2026 et bien au-dessus de 2 milliards en 2027, dont environ 80 % viendront des puces de liaisons par fibre optique. Le cycle des semi-conducteurs repart (stocks des distributeurs bas) et la direction vise une marge brute de 44 à 46 %.",
-      "rendezvous": [],
+      "rendezvous": [
+        {
+          "date": "2026-12-14",
+          "titre": "Détachement d'un acompte sur dividende de 0,08 € par action"
+        }
+      ],
       "risque": "Élevé",
       "risques": "Dépendance à l'automobile. Le 23 juillet 2026, l'action a chuté de 15 % malgré de bons résultats car la prévision était légèrement sous les attentes : ce sont les prévisions qui font le cours. Sensible aux annonces sur l'IA (-6,6 % le 14 septembre).",
       "secteur": "Semi-conducteurs",
@@ -1634,11 +1651,15 @@
         {
           "d": "2026-12-08",
           "p": 37.275
+        },
+        {
+          "d": "2026-12-09",
+          "p": 37.815
         }
       ],
-      "prix": 37.275,
-      "prixDate": "2026-12-08",
-      "variationJour": -1.52
+      "prix": 37.815,
+      "prixDate": "2026-12-09",
+      "variationJour": 1.45
     },
     {
       "isin": "NL00150001Q9",
@@ -1654,6 +1675,11 @@
       "risques": "Moody's a maintenu la note Baa3, dernier cran de la catégorie investissement, mais avec une perspective négative le 8 décembre : une dégradation ferait basculer la dette en catégorie spéculative et renchérirait le financement du groupe. Le titre reste en tendance baissière, très loin de ses moyennes, avec une marge opérationnelle de 1,1 % sur neuf mois. Un cours bas ne suffit jamais à faire une bonne affaire.",
       "rendezvous": [],
       "actus": [
+        {
+          "date": "2026-12-09",
+          "titre": "Stellantis inscrit un nouveau plancher à 2,92 € puis finit à 2,99 € (+1 %), sur un volume de 12,4 millions de titres, le plus fort de la semaine",
+          "url": "https://finance.yahoo.com/quote/STLAP.PA/history/"
+        },
         {
           "date": "2026-12-08",
           "titre": "Moody's passe la perspective de la note Baa3 à négative : le titre chute de 6 % à 2,96 €, plus bas depuis la fusion de 2021",
@@ -1678,16 +1704,11 @@
           "date": "2026-11-30",
           "titre": "HSBC garde son avis « alléger » et abaisse son objectif de 3,50 € à 3 € : Stellantis, plus forte baisse du CAC 40 (-4,3 %)",
           "url": "https://www.zonebourse.com/actualite-bourse/stellantis-hsbc-reste-a-alleger-avec-un-objectif-de-cours-reduit-de-3-50-a-3-eur-ce7851dedb8dfe20"
-        },
-        {
-          "date": "2026-11-26",
-          "titre": "Stellantis s'envole de 8,9 % à 3,53 €, en tête du CAC 40, porté par les quotas européens sur les hybrides importés",
-          "url": "https://investir.lesechos.fr/marches-indices/les-points-bourse/alors-que-wall-street-celebre-thanksgiving-retour-en-grace-du-cac-40-au-dessus-des-8100-points-2264861"
         }
       ],
-      "prix": 2.964,
-      "prixDate": "2026-12-08",
-      "variationJour": -5.99,
+      "prix": 2.994,
+      "prixDate": "2026-12-09",
+      "variationJour": 1.01,
       "historique": [
         {
           "d": "2026-11-04",
@@ -1788,6 +1809,10 @@
         {
           "d": "2026-12-08",
           "p": 2.964
+        },
+        {
+          "d": "2026-12-09",
+          "p": 2.994
         }
       ]
     },
@@ -1805,6 +1830,11 @@
       "risques": "Il dépend d'un seul pays et de quelques secteurs, avec un poids important du luxe. Il recoupe en partie l'ETF Monde pour ce qui concerne les grandes valeurs françaises.",
       "rendezvous": [],
       "actus": [
+        {
+          "date": "2026-12-09",
+          "titre": "Le CAC 40 gagne 0,79 % à 8 375,78 points avant la Fed, porté par la défense et les banques ; Nexans chute de 20,6 % après le rachat de Viakable",
+          "url": "https://fr.finance.yahoo.com/actualites/bourse-paris-termine-hausse-avant-180003294.html"
+        },
         {
           "date": "2026-12-08",
           "titre": "Le CAC 40 cède 0,43 % à 8 310 points, troisième baisse d'affilée à la veille de la Fed",
@@ -1829,16 +1859,11 @@
           "date": "2026-11-30",
           "titre": "Le CAC 40 finit quasi stable (-0,07 %) pour son premier test après la perspective négative de S&P sur la France",
           "url": "https://www.abcbourse.com/marches/l-europe-en-panne-pour-la-derniere-seance-de-novembre_706864"
-        },
-        {
-          "date": "2026-11-27",
-          "titre": "S&P maintient la note A+ de la France mais abaisse sa perspective à négative, un risque pour les banques et l'OAT lundi",
-          "url": "https://www.franceinfo.fr/economie/crise/crise-de-la-dette/roland-lescure-voit-un-avertissement-dans-la-decision-de-s-p-et-maintient-l-objectif-d-un-deficit-public-a-5-en-2027_8304339.html"
         }
       ],
-      "prix": 42.445,
-      "prixDate": "2026-12-08",
-      "variationJour": -0.36,
+      "prix": 42.785,
+      "prixDate": "2026-12-09",
+      "variationJour": 0.8,
       "historique": [
         {
           "d": "2026-11-04",
@@ -1939,35 +1964,15 @@
         {
           "d": "2026-12-08",
           "p": 42.445
+        },
+        {
+          "d": "2026-12-09",
+          "p": 42.785
         }
       ]
     }
   ],
   "agenda": [
-    {
-      "id": "ez-flash-hicp-2026-11",
-      "date": "2026-12-01",
-      "titre": "Zone euro : estimation rapide de l'inflation de novembre",
-      "detail": "Mardi à 11h00 : les économistes attendent 3,9 % après 4,0 % en octobre, et 2,2 % hors énergie et alimentation (ABC Bourse). Dernier grand chiffre avant la BCE du 17 décembre."
-    },
-    {
-      "id": "nvidia-audition-2026-12-01",
-      "date": "2026-12-01",
-      "titre": "Nvidia : audition de Jensen Huang devant des commissions de la Chambre des représentants",
-      "detail": "Mardi, entretiens à huis clos avec des élus de la Chambre des représentants, puis audition publique par la commission bancaire du Sénat jeudi 3 décembre (Reuters, CNBC). Nvidia est la première ligne du Nasdaq-100 ; le dépôt de ses comptes trimestriels retardés est attendu au plus tard le 4 décembre."
-    },
-    {
-      "id": "ue-quotas-hybrides-2026-12-01",
-      "date": "2026-12-01",
-      "titre": "UE : entrée en vigueur des quotas d'importation de voitures hybrides",
-      "detail": "Mesure de sauvegarde provisoire de la Commission européenne, avec un quota d'environ 191 780 voitures pour la Chine ; le Maroc est aussi plafonné (MLQ, Ilboursa). Repère pour Stellantis et Renault."
-    },
-    {
-      "id": "us-ism-2026-11",
-      "date": "2026-12-01",
-      "titre": "États-Unis : indice ISM manufacturier de novembre et offres d'emploi JOLTS",
-      "detail": "16h00 heure de Paris (Admiral Markets), le même jour que l'inflation de la zone euro (11h00)."
-    },
     {
       "id": "us-adp-2026-12-02",
       "date": "2026-12-02",
@@ -2019,8 +2024,8 @@
     {
       "id": "fomc-2026-12",
       "date": "2026-12-09",
-      "titre": "Fed : décision sur les taux (hausse de 0,25 point attendue par les marchés)",
-      "detail": "Annonce à 20h00 heure de Paris, conférence de presse du président Kevin Warsh à 20h30. Une hausse de 0,25 point, vers 4 % à 4,25 %, est attendue (Boursorama) ; le « dot plot » dira combien de mouvements sont prévus en 2027."
+      "titre": "Fed : hausse de 0,25 point, taux directeur à 4 %-4,25 % (publié)",
+      "detail": "Vote unanime ; les projections prévoient au moins deux hausses supplémentaires en 2027 et une baisse en 2028, et le taux neutre de long terme passe de 3,2 % à 3,4 % (Yahoo Finance). Après l'annonce, Wall Street recule d'environ 0,5 %."
     },
     {
       "id": "nvidia-10q-delai-2026-12-09",
@@ -2031,8 +2036,8 @@
     {
       "id": "bdc-2026-12-09",
       "date": "2026-12-09",
-      "titre": "Banque du Canada : décision sur les taux (15h45 heure de Paris)",
-      "detail": "Quelques heures avant la Fed, dans une semaine chargée en banques centrales (ABC Bourse)."
+      "titre": "Banque du Canada : deuxième hausse de taux d'affilée (publié)",
+      "detail": "Annoncée quelques heures avant la Fed (Reuters via Boursorama)."
     },
     {
       "id": "avgo-adbe-2026-12-09",
@@ -2071,6 +2076,12 @@
       "detail": "L'AIE donnera sa lecture de l'offre de pétrole après les attaques répétées autour d'Ormuz (KuCoin, ABC Bourse)."
     },
     {
+      "id": "fr-censure-2026-12-11",
+      "date": "2026-12-11",
+      "titre": "France : débat des motions de censure après le 49.3 sur le budget de la Sécurité sociale",
+      "detail": "Motions déposées par La France insoumise et le Parti socialiste, débattues vendredi (Boursorama). Le gouvernement a aussi abaissé sa prévision de croissance 2026 à 0,2 %. Risque pour le taux français à 10 ans (4,49 %) et les banques."
+    },
+    {
       "id": "engie-be-2026-12-12",
       "date": "2026-12-12",
       "titre": "Engie : date butoir de l'accord sur le nucléaire belge",
@@ -2081,6 +2092,12 @@
       "date": "2026-12-14",
       "titre": "Sommet du G20 près de Miami (14 et 15 décembre)",
       "detail": "Les droits de douane américains, notamment avec le Canada, seront au cœur des discussions (Rio Times)."
+    },
+    {
+      "id": "stm-acompte-2026-12-14",
+      "date": "2026-12-14",
+      "titre": "STMicroelectronics : détachement d'un acompte sur dividende de 0,08 €",
+      "detail": "Le cours baisse mécaniquement du montant détaché ce jour-là."
     },
     {
       "id": "bce-2026-12",
@@ -2399,6 +2416,11 @@
     {
       "d": "2026-12-08",
       "valeur": 753.43,
+      "investi": 799.28
+    },
+    {
+      "d": "2026-12-09",
+      "valeur": 757.73,
       "investi": 799.28
     }
   ]

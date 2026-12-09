@@ -680,3 +680,13 @@ Une agence de notation comme Moody's, S&P ou Fitch attribue à une entreprise ou
 **Références**
 - [Test Achats Invest : lexique, la perspective de notation](https://www.test-achats.be/invest/lexicon/p/perspective-notation)
 - [Association of Corporate Treasurers : Negative outlook (en anglais)](https://wiki.treasurers.org/wiki/Negative_outlook)
+
+## Q: Qu'est-ce que le taux neutre ?
+
+_2026-12-09 21:10 CET_
+
+Le taux neutre est le niveau de taux d'intérêt qui ne freine ni n'accélère l'économie : à ce niveau, l'activité tourne à son rythme normal et l'inflation ne monte ni ne baisse. Une banque centrale qui fixe son taux au-dessus du taux neutre mène une politique restrictive, qui ralentit le crédit et la demande ; en dessous, sa politique est accommodante. Ce taux ne s'observe pas directement : il s'estime avec des modèles, et les estimations varient beaucoup d'une source à l'autre. Ce mercredi, la Fed a relevé son taux directeur à 4 %-4,25 % et ses membres ont remonté leur estimation du taux neutre de long terme de 3,2 % à 3,4 % (Yahoo Finance) : avec un taux bien au-dessus, la Fed affiche une politique nettement restrictive, et un taux neutre plus haut signifie aussi que les taux pourraient rester élevés plus longtemps.
+
+**Références**
+- [Banque de France : Taux d'intérêt naturel, estimations pour la zone euro](https://www.banque-france.fr/fr/publications-et-statistiques/publications/taux-dinteret-naturel-estimations-pour-la-zone-euro)
+- [Banque de France : Comment juger du niveau des taux d'intérêt ?](https://www.banque-france.fr/fr/publications-et-statistiques/publications/comment-juger-du-niveau-des-taux-dinteret)

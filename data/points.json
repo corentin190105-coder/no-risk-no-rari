@@ -1,6 +1,337 @@
 {
   "points": [
     {
+      "date": "2026-12-09",
+      "titre": "La Fed relève ses taux à 4 %-4,25 % et en prévoit deux de plus en 2027, après une hausse de 0,8 % à Paris",
+      "resume": "Le CAC 40 gagne 0,79 % à 8 375,78 points, porté par la défense et les banques, malgré la chute de 20,6 % de Nexans après un gros rachat financé par une augmentation de capital. Après la clôture européenne, la Fed a relevé son taux d'un quart de point à l'unanimité et ses membres prévoient au moins deux hausses en 2027 : Wall Street recule d'environ 0,5 %. Les puces ont pesé en Asie, avec un Nikkei en baisse de 1,1 %.",
+      "humeur": "hausse",
+      "indices": [
+        {
+          "nom": "CAC 40",
+          "valeur": "8 375,78 pts",
+          "variation": 0.79
+        },
+        {
+          "nom": "Euro Stoxx 50",
+          "valeur": "6 210,30 pts",
+          "variation": 0.59
+        },
+        {
+          "nom": "S&P 500 (provisoire, après la Fed)",
+          "valeur": "≈ 7 220 pts",
+          "variation": -0.5
+        },
+        {
+          "nom": "Nasdaq Composite (provisoire, après la Fed)",
+          "valeur": "≈ 23 900 pts",
+          "variation": -0.5
+        },
+        {
+          "nom": "Nikkei 225",
+          "valeur": "59 313,58 pts",
+          "variation": -1.1
+        },
+        {
+          "nom": "Hang Seng",
+          "valeur": "22 381,52 pts",
+          "variation": -0.8
+        },
+        {
+          "nom": "Brent (matinée)",
+          "valeur": "≈ 90,6 $",
+          "variation": 0.7
+        },
+        {
+          "nom": "Or (matinée)",
+          "valeur": "≈ 3 755 $",
+          "variation": -0.6
+        },
+        {
+          "nom": "Euro/dollar (clôture européenne)",
+          "valeur": "≈ 1,0877 $",
+          "variation": 0.06
+        }
+      ],
+      "macro": [
+        {
+          "titre": "Fed : hausse de taux et deux autres prévues en 2027",
+          "texte": "La Fed relève son taux directeur de 0,25 point, à 4 %-4,25 %, à l'unanimité, et ses membres prévoient au moins deux hausses de plus en 2027 avant une baisse en 2028 (Yahoo Finance). Elle relève sa croissance attendue pour 2026 à 2,9 % et son taux neutre de long terme à 3,4 %. Le taux américain à 10 ans recule à 4,95 % et le dollar se raffermit."
+        },
+        {
+          "titre": "France : 49.3 et croissance revue à la baisse",
+          "texte": "Le Premier ministre a utilisé le 49.3 pour faire adopter le budget de la Sécurité sociale, et des motions de censure seront débattues vendredi (Boursorama). Le gouvernement abaisse sa prévision de croissance 2026 à 0,2 %, et le taux français à 10 ans monte vers 4,49 %."
+        },
+        {
+          "titre": "Banques centrales : le Canada monte, la BCE attendue",
+          "texte": "La Banque du Canada a relevé ses taux pour la deuxième fois d'affilée quelques heures avant la Fed, et la BCE devrait faire de même le 17 décembre (Reuters via Boursorama). L'inflation américaine de novembre, demain à 14h30, dira si la Fed devra aller plus loin."
+        },
+        {
+          "titre": "Pétrole et Asie : les puces sous pression",
+          "texte": "Le Brent reste vers 90 à 91 dollars, soutenu par les risques autour du détroit d'Ormuz (Boursorama, AP). En Asie, Tokyo Electron, SK Hynix et Samsung ont reculé, sur fond de doutes sur la rentabilité de l'IA et de la saga du rapport retardé de Nvidia (AP)."
+        }
+      ],
+      "portefeuille": {
+        "valeur": 757.73,
+        "pv": -41.55,
+        "texte": "Ton portefeuille vaut 757,73 € pour 799,28 € investis, soit -41,55 €, contre -45,85 € hier soir. Les 4,30 € regagnés viennent surtout de l'ETF Nasdaq-100 (+1,46 €), de l'ETF CAC 40 (+1,36 €) et de STMicroelectronics (+1,08 €), alors qu'Air Liquide cède 0,90 €."
+      },
+      "valeurs": [
+        {
+          "nom": "STMicroelectronics",
+          "texte": "Rebond de 1,4 % à 37,82 € après un plus bas à 36,67 €, sans repasser ton niveau de sortie de 38,61 €. Un acompte de 0,08 € par action sera détaché lundi 14 décembre ; Broadcom publie ce soir et les ventes de TSMC tombent demain."
+        },
+        {
+          "nom": "Stellantis",
+          "texte": "Nouveau plancher à 2,92 € puis clôture à 2,99 € (+1 %), sur 12,4 millions de titres échangés, le plus gros volume de la semaine (Yahoo Finance). Ta ligne reste très loin sous ton niveau de sortie de 3,75 €."
+        },
+        {
+          "nom": "Amundi PEA Nasdaq-100",
+          "texte": "L'ETF gagne 1,1 % à 6,484 €, mais Wall Street a reculé d'environ 0,5 % après la Fed : l'ouverture de jeudi pourrait effacer ce gain. Nvidia devait déposer ce mercredi son rapport trimestriel retardé, un dépôt non confirmé à l'heure de ce point."
+        },
+        {
+          "nom": "Air Liquide",
+          "texte": "Léger repli de 0,5 % à 192,96 €, sans nouvelle propre : la ligne reste en gain d'environ 10,90 € et loin de son niveau de sortie de 171 €."
+        }
+      ],
+      "idees": [
+        {
+          "nom": "BNP Paribas",
+          "isin": "FR0000131104",
+          "risque": "Modéré",
+          "prix": "≈ 94,80 € la part",
+          "texte": "Les banques ont été le deuxième meilleur secteur européen ce mercredi (environ +1,5 %, Reuters), et Deutsche Bank a relevé BNP Paribas à l'achat. Des taux plus hauts, à la Fed ce soir puis attendus à la BCE le 17 décembre, améliorent la marge d'intérêt des banques. Le titre finit vers 94,80 €, au-dessus de ses moyennes 20 et 50 jours (Yahoo Finance). Le principal risque est français : récession, motions de censure vendredi et taux à 10 ans à 4,49 %, qui pèsent d'abord sur les banques du pays."
+        },
+        {
+          "nom": "Renk Group",
+          "isin": "DE000RENK730",
+          "risque": "Élevé",
+          "prix": "≈ 37,25 € la part",
+          "texte": "La défense a été le meilleur secteur européen ce mercredi (+2,7 %, Reuters). Renk, fabricant allemand de boîtes de vitesses pour chars et navires, gagne 5,5 % à 37,25 € après avoir confirmé ses objectifs 2030 et visé plus de 4 milliards d'euros de chiffre d'affaires en 2035, dont jusqu'à 2 milliards dans les pièces et le service (Aktiencheck). Deutsche Bank reste à l'achat avec un objectif de 67 €, mais JPMorgan est passé à neutre le 7 décembre avec un objectif de 43 €. Le titre reste presque deux fois sous son plus haut annuel de 66,88 € et bute sur 37,44 € : une négociation de paix en Ukraine le ferait rechuter. Cotée à Francfort en euros, éligible au PEA : vérifie sa disponibilité chez Trade Republic."
+        },
+        {
+          "nom": "Forvia",
+          "isin": "FR0000121147",
+          "risque": "Très élevé",
+          "prix": "≈ 8,90 € la part",
+          "texte": "Une part abordable sur un thème en difficulté : l'équipementier automobile a été relevé à l'achat par Deutsche Bank ce mercredi et gagne 2,1 % à 8,90 € (Reuters via Boursorama), au-dessus de ses moyennes 20 et 50 jours (Yahoo Finance). Le pari est celui d'un redressement après des années de désendettement, alors que les valeurs automobiles européennes sont au plus bas. Le risque est très élevé : dette importante, volume faible ce mercredi, et un secteur où Stellantis vient de toucher un plancher historique."
+        }
+      ],
+      "idee": {
+        "nom": "BNP Paribas",
+        "isin": "FR0000131104",
+        "risque": "Modéré",
+        "prix": "≈ 94,80 € la part",
+        "texte": "Les banques ont été le deuxième meilleur secteur européen ce mercredi (environ +1,5 %, Reuters), et Deutsche Bank a relevé BNP Paribas à l'achat. Des taux plus hauts, à la Fed ce soir puis attendus à la BCE le 17 décembre, améliorent la marge d'intérêt des banques. Le titre finit vers 94,80 €, au-dessus de ses moyennes 20 et 50 jours (Yahoo Finance). Le principal risque est français : récession, motions de censure vendredi et taux à 10 ans à 4,49 %, qui pèsent d'abord sur les banques du pays."
+      },
+      "concept": {
+        "terme": "Le taux neutre",
+        "texte": "Le taux neutre est le niveau de taux d'intérêt qui ne freine ni n'accélère l'économie : à ce niveau, l'activité tourne à son rythme normal et l'inflation ne monte ni ne baisse. Une banque centrale qui fixe son taux au-dessus du taux neutre mène une politique restrictive, qui ralentit le crédit et la demande ; en dessous, sa politique est accommodante. Ce taux ne s'observe pas directement : il s'estime avec des modèles, et les estimations varient beaucoup d'une source à l'autre. Ce mercredi, la Fed a relevé son taux directeur à 4 %-4,25 % et ses membres ont remonté leur estimation du taux neutre de long terme de 3,2 % à 3,4 % (Yahoo Finance) : avec un taux bien au-dessus, la Fed affiche une politique nettement restrictive, et un taux neutre plus haut signifie aussi que les taux pourraient rester élevés plus longtemps.",
+        "references": [
+          {
+            "titre": "Banque de France : Taux d'intérêt naturel, estimations pour la zone euro",
+            "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/taux-dinteret-naturel-estimations-pour-la-zone-euro"
+          },
+          {
+            "titre": "Banque de France : Comment juger du niveau des taux d'intérêt ?",
+            "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/comment-juger-du-niveau-des-taux-dinteret"
+          }
+        ]
+      },
+      "courtTerme": {
+        "contexte": "Le marché n'est pas porteur ce soir pour ouvrir une position : Paris a monté de 0,79 % avant la Fed, mais celle-ci a ensuite relevé ses taux et prévu au moins deux hausses en 2027, Wall Street a reculé d'environ 0,5 % après l'annonce, et Broadcom publie ce soir. Demain tombent l'inflation américaine à 14h30, vendredi les motions de censure à Paris, puis la BCE le 17 décembre. Le fichier de cours automatique n'a pas été mis à jour aujourd'hui (dernière mise à jour hier 20h28) : les cours du soir viennent de Yahoo Finance, interrogé directement. Le journal compte 4 idées closes, toutes Spéculatif : une gagnante (Société Générale, +5,61 %) et trois perdantes, soit -3,88 % net en moyenne ; l'échantillon est trop petit (moins de 10) pour juger la méthode, mais il impose de rester sélectif. Sur tes lignes, STMicroelectronics (37,82 €) et Stellantis (2,99 €) rebondissent légèrement mais restent sous leurs niveaux de sortie de 38,61 € et 3,75 €.",
+        "retro": "Bilan à 5 jours (avis du 2 décembre) : l'idée Spéculatif sur Société Générale a atteint son objectif de 71,50 € le 8 décembre, soit +5,61 % net. TotalEnergies (Attendre) n'a jamais validé son entrée : le repli vers 81,20 € n'a pas tenu en clôture (80,92 € le 3 décembre), et le titre finit à 80,89 €, sous l'entrée et loin de l'objectif de 84,40 € : l'avis a évité une petite perte. Bilan définitif à 10 jours (avis du 25 novembre) : Renault a bien clôturé au-dessus de 28 € le 26 novembre (28,94 €), monté jusqu'à 29,56 € sans toucher l'objectif de 30 €, puis cassé l'invalidation de 27 € le 4 décembre, soit environ -4,6 % net : une perte, et le titre finit à 26,04 €. Air France-KLM a tenu les 14 € en clôture le 1er décembre (14,10 €) et finit à 14,61 €, environ +3,4 % net si la condition sur le Brent était remplie, ce qui reste discutable avec un baril autour de 90 dollars. Leçon : une entrée sur cassure peut se retourner vite quand le secteur ne suit pas, d'où l'intérêt d'une invalidation fixée à l'avance.",
+        "opportunites": [
+          {
+            "nom": "Derichebourg",
+            "isin": "FR0000053381",
+            "compte": "PEA",
+            "avis": "Spéculatif",
+            "horizon": "idée ouverte le 4 décembre, échéance 18 décembre",
+            "catalyseur": "Résultats annuels du 4 décembre supérieurs aux objectifs, dividende doublé et prévisions relevées",
+            "cours": "8,145 €",
+            "entree": "8,20 €, touchée mardi (plus bas à 8,19 € selon Yahoo Finance)",
+            "invalidation": "7,78 €",
+            "objectif": "9,05 €",
+            "ratio": "2,0",
+            "frais": "48 actions pour environ 393,60 € ; perte maximale environ 22,20 € et gain visé environ 38,80 €, nets de 2 € de frais ; à 8,145 €, la position perd environ 2,60 € avant frais",
+            "these": "Derichebourg recycle des métaux et fournit des services aux entreprises. Ce qui a changé : le titre recule de 1,1 % à 8,145 €, avec un plus bas à 8,06 € et environ 366 000 titres échangés, plus du double de sa moyenne sur 20 jours (Yahoo Finance) : des vendeurs sont présents sous l'entrée. Il reste au-dessus de ses moyennes 20 et 50 jours (7,82 € et 7,86 € au 8 décembre, fichier de cours), et l'invalidation de 7,78 € est encore à environ 1 ATR (0,33 €). Le catalyseur reste celui du 4 décembre : un EBE courant en hausse de 27,1 % et un dividende doublé. Ce qui contredit l'idée : le titre a rendu presque toute sa hausse post-résultats, la dette nette est d'environ 1 milliard d'euros, et la Fed restrictive puis la BCE du 17 décembre pèsent sur les valeurs cycliques. Probabilité d'échec estimée autour de 60 %, en légère hausse depuis hier.",
+            "risque": "Ne déplace pas l'invalidation : une clôture sous 7,78 € ferme l'idée. Pas de renforcement en dessous de l'entrée."
+          },
+          {
+            "nom": "BNP Paribas",
+            "isin": "FR0000131104",
+            "compte": "PEA",
+            "avis": "Attendre",
+            "horizon": "2 à 7 jours après le vote de censure de vendredi (échéance 18 décembre)",
+            "catalyseur": "Passage à l'achat de Deutsche Bank le 9 décembre ; décision de la BCE le 17 décembre, une hausse de taux étant attendue",
+            "cours": "94,79 €",
+            "entree": "96,60 €, seulement sur une clôture au-dessus, après le vote des motions de censure vendredi",
+            "invalidation": "94,30 €",
+            "objectif": "101,30 €",
+            "ratio": "2,0",
+            "frais": "Si l'entrée est validée : 4 actions pour environ 386,40 € (plafond de 400 €) ; perte maximale environ 11,20 € et gain visé environ 16,80 €, nets de 2 € de frais",
+            "these": "BNP Paribas est la première banque de la zone euro, active dans la banque de détail, la banque d'investissement et l'assurance. Le fait nouveau est daté : Deutsche Bank l'a relevée à l'achat ce mercredi (Reuters via Boursorama), et le secteur bancaire européen a gagné environ 1,5 % (Reuters). Des taux plus hauts, à la Fed ce soir puis attendus à la BCE le 17 décembre, améliorent la marge que les banques gagnent entre leurs crédits et leurs dépôts. Le titre finit à 94,79 € (+1 %), au-dessus de ses moyennes 20 et 50 jours (92,75 € et 90,82 €), avec un ATR de 2,22 € (Yahoo Finance, recoupé par le fichier de cours à 2,20 €), mais il bute sous 96,60 €, son plus haut de mardi. Ce qui contredit l'idée : le volume reste dans la moyenne (2,0 millions de titres contre 2,2 millions), la France est en récession et le gouvernement a abaissé sa prévision de croissance à 0,2 %, et le vote des motions de censure vendredi peut faire bondir le taux français à 10 ans (déjà 4,49 %), ce qui pénalise d'abord les banques françaises. Je n'ai pas vérifié ce soir les positions courtes ni les achats de dirigeants : c'est une raison de plus de ne pas agir avant vendredi.",
+            "risque": "Un vote de censure réussi ou une tension sur la dette française ferait chuter le secteur ; sans clôture au-dessus de 96,60 €, aucun achat."
+          },
+          {
+            "nom": "Forvia",
+            "isin": "FR0000121147",
+            "compte": "PEA",
+            "avis": "Attendre",
+            "horizon": "à définir après ajout au fichier de suivi",
+            "catalyseur": "Passage à l'achat de Deutsche Bank le 9 décembre",
+            "cours": "8,90 €",
+            "entree": "à définir",
+            "invalidation": "à définir",
+            "objectif": "à définir",
+            "ratio": "non calculé",
+            "frais": "Pas de plan tant que la valeur n'est pas dans le fichier de suivi",
+            "these": "Forvia fabrique des sièges, des intérieurs, de l'électronique et des éclairages pour l'automobile. Deutsche Bank l'a relevée à l'achat ce mercredi (Reuters via Boursorama) et le titre gagne 2,1 % à 8,90 €, au-dessus de ses moyennes 20 et 50 jours (8,52 € et 8,63 €, Yahoo Finance), avec un ATR d'environ 0,45 €. Mais le volume est faible, environ 0,68 million de titres contre 0,96 million en moyenne, la part reste sous 9,44 €, son plus haut du 1er décembre, et le secteur automobile européen souffre, comme le montre Stellantis. La valeur est absente du fichier de suivi : je l'y ajoute (FRVIA.PA) pour disposer demain de ses indicateurs. Une recommandation d'analyste seule ne suffit pas comme catalyseur.",
+            "risque": "Dette élevée et secteur automobile en difficulté : un ralentissement des ventes de voitures pèserait vite sur le titre."
+          },
+          {
+            "nom": "Nexans",
+            "isin": "FR0000044448",
+            "compte": "PEA",
+            "avis": "Éviter",
+            "horizon": "sans objet",
+            "catalyseur": "Rachat de Viakable pour 4,4 milliards de dollars et augmentation de capital d'environ 2,1 milliards d'euros",
+            "cours": "98,60 €",
+            "entree": "aucune",
+            "invalidation": "sans objet",
+            "objectif": "sans objet",
+            "ratio": "sans objet",
+            "frais": "Pas d'achat",
+            "these": "Nexans fabrique des câbles pour les réseaux électriques et le bâtiment. Le titre chute de 20,6 % à 98,60 € après l'annonce du rachat du mexicain Viakable pour 4,4 milliards de dollars, financé en partie par une augmentation de capital d'environ 2,1 milliards d'euros (AFP, ABC Bourse), malgré un objectif d'EBE annuel relevé. Une baisse aussi forte attire, mais l'augmentation de capital n'a pas encore eu lieu : tant que son prix et son calendrier ne sont pas connus, de nouveaux titres viendront s'ajouter et pèseront sur le cours. Rien ne permet de fixer une invalidation fiable, et la part dépasse le budget prévu pour une perte de 25 €.",
+            "risque": "Attraper un couteau qui tombe : la baisse peut continuer jusqu'à l'opération."
+          }
+        ]
+      },
+      "lecon": {
+        "titre": "Valorisation : la dilution, ce qu'une augmentation de capital fait à ton action",
+        "niveau": "Intermédiaire",
+        "texte": "Une entreprise cotée peut lever de l'argent en créant de nouvelles actions qu'elle vend : c'est une augmentation de capital. Le bénéfice et la valeur de l'entreprise se partagent alors entre plus d'actions, si bien que chaque action existante représente une part plus petite : c'est la dilution. Le bon indicateur à suivre est le bénéfice par action (BPA), c'est-à-dire le bénéfice net divisé par le nombre d'actions : si l'argent levé ne rapporte pas assez, le BPA baisse même si le bénéfice total monte. Pour limiter ce problème, les actionnaires reçoivent souvent des droits préférentiels de souscription, qui leur permettent d'acheter les nouvelles actions en priorité ou de revendre ces droits. Les nouvelles actions sont en général vendues avec une décote sur le cours, ce qui explique que le titre baisse souvent à l'annonce, puis jusqu'à l'opération. Une augmentation de capital n'est pas forcément mauvaise : tout dépend du rendement du projet financé. Avant d'acheter une action qui vient d'annoncer une telle opération, regarde donc sa taille par rapport à la valeur en Bourse, son prix et sa date.",
+        "exemple": "Une société vaut 1 000 € en Bourse avec 100 actions à 10 € et gagne 100 €, soit un BPA de 1 €. Elle crée 50 actions vendues 8 € pour lever 400 € : il y a maintenant 150 actions. Si l'argent levé rapporte 30 € de bénéfice en plus, le BPA passe à 130 / 150 = 0,87 €, soit 13 % de moins par action. C'est ce que redoute le marché avec Nexans : environ 2,1 milliards d'euros à lever, une somme proche de la moitié de sa valeur en Bourse après sa chute de 20,6 % ce mercredi.",
+        "references": [
+          {
+            "titre": "AMF : Augmentations de capital, l'essentiel à savoir",
+            "url": "https://www.amf-france.org/fr/espace-epargnants/savoir-bien-investir/etre-un-actionnaire-individuel/participer-une-augmentation-de-capital"
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Une société a 100 actions et gagne 100 €. Elle crée 50 actions nouvelles et son bénéfice passe à 120 €. Que devient son bénéfice par action ?",
+          "choix": [
+            "Il monte de 1 € à 1,20 €",
+            "Il reste à 1 €",
+            "Il baisse de 1 € à 0,80 €",
+            "Il baisse de 1 € à 0,50 €"
+          ],
+          "bonne": 2,
+          "explication": "Le bénéfice augmente de 20 %, mais le nombre d'actions de 50 % : 120 / 150 = 0,80 € par action. C'est la dilution."
+        },
+        {
+          "question": "La Fed fixe son taux directeur nettement au-dessus de son estimation du taux neutre. Que cherche-t-elle à faire ?",
+          "choix": [
+            "Relancer le crédit et la croissance",
+            "Freiner l'économie pour faire baisser l'inflation",
+            "Faire monter le prix des actions de croissance",
+            "Rien, le taux neutre n'a aucun lien avec sa politique"
+          ],
+          "bonne": 1,
+          "explication": "Au-dessus du taux neutre, la politique est restrictive : le crédit coûte plus cher, la demande ralentit et l'inflation doit reculer."
+        },
+        {
+          "question": "Révision : à quoi sert l'ATR (Average True Range) pour placer une invalidation ?",
+          "choix": [
+            "À connaître le bénéfice futur de l'entreprise",
+            "À mesurer l'amplitude habituelle des variations, pour ne pas placer une sortie dans le simple bruit du marché",
+            "À prévoir la date des prochains résultats",
+            "À calculer le dividende annuel"
+          ],
+          "bonne": 1,
+          "explication": "L'ATR mesure l'écart moyen entre plus haut et plus bas sur 14 séances : une invalidation à moins de 1 ATR risque d'être touchée par une variation ordinaire."
+        }
+      ],
+      "rendezvous": [
+        {
+          "date": "2026-12-10",
+          "titre": "États-Unis : inflation de novembre à 14h30 ; ventes de novembre de TSMC ; Banque nationale suisse ; audition de Jensen Huang (Nvidia)"
+        },
+        {
+          "date": "2026-12-11",
+          "titre": "France : inflation définitive de novembre et débat des motions de censure ; rapport pétrolier de l'AIE ; fin du budget provisoire américain"
+        },
+        {
+          "date": "2026-12-14",
+          "titre": "STMicroelectronics : détachement d'un acompte de 0,08 € ; sommet du G20 près de Miami (14 et 15 décembre)"
+        },
+        {
+          "date": "2026-12-17",
+          "titre": "BCE : décision sur les taux, hausse attendue"
+        },
+        {
+          "date": "2026-12-18",
+          "titre": "Échéance de l'idée Spéculatif sur Derichebourg"
+        }
+      ],
+      "sources": [
+        {
+          "titre": "Yahoo Finance (AFP) : la Bourse de Paris termine en hausse avant la Fed",
+          "url": "https://fr.finance.yahoo.com/actualites/bourse-paris-termine-hausse-avant-180003294.html"
+        },
+        {
+          "titre": "ABC Bourse : le CAC 40 clôture dans le vert, Nexans plonge",
+          "url": "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-cloture-dans-le-vert-nexans-plonge_707374"
+        },
+        {
+          "titre": "Boursorama : l'Europe et les projecteurs braqués sur la Fed",
+          "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-les-projecteurs-braques-sur-la-fed-8c2c826f577297a3a29f14fcabaee23e"
+        },
+        {
+          "titre": "Boursorama (Reuters) : les valeurs à suivre à Paris et en Europe",
+          "url": "https://www.boursorama.com/bourse/actualites/les-valeurs-a-suivre-a-paris-et-en-europe-actualise-6c9dfb5db22ca00ed4fe738fb670d6bd"
+        },
+        {
+          "titre": "MarketScreener (Reuters) : les actions européennes portées par la défense",
+          "url": "https://www.marketscreener.com/news/european-shares-end-higher-on-defence-boost-ahead-of-fed-rate-decision-ce7850dbdb80f627"
+        },
+        {
+          "titre": "Ad-hoc-news : clôture de l'Euro Stoxx 50",
+          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/euro-stoxx-50-schliesst-am-mittwoch-vor-fed-entscheid-fester/70660909"
+        },
+        {
+          "titre": "Yahoo Finance : la Fed relève ses taux et prévoit plusieurs hausses en 2027",
+          "url": "https://finance.yahoo.com/news/fed-raises-rates-quarter-percentage-190348138.html"
+        },
+        {
+          "titre": "Yahoo Finance : réaction des marchés à la décision de la Fed",
+          "url": "https://finance.yahoo.com/economy/policy/articles/instant-view-fed-unanimously-raises-191427709.html"
+        },
+        {
+          "titre": "AP (WSLS) : les Bourses asiatiques reculent sur les puces",
+          "url": "https://www.wsls.com/business/2026/12/09/asian-stocks-fall-despite-a-rebound-in-technology-shares-on-wall-street/"
+        },
+        {
+          "titre": "NordFX : point de marché du 9 décembre (Brent, or, euro/dollar en matinée)",
+          "url": "https://nordfx.com/market-news/market-pulse-december-09-2026"
+        },
+        {
+          "titre": "Aktiencheck : Renk gagne 5,5 % à 37,25 €",
+          "url": "https://aktiencheck.de/artikel/renk-aktie-mdax-gewinner-des-tages-2026-12-09"
+        },
+        {
+          "titre": "Yahoo Finance : Nvidia et le rapport trimestriel retardé",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-board-members-reportedly-consider-114710249.html"
+        },
+        {
+          "titre": "Yahoo Finance : historique de cours de STMicroelectronics",
+          "url": "https://finance.yahoo.com/quote/STMPA.PA/history/"
+        }
+      ]
+    },
+    {
       "date": "2026-12-08",
       "titre": "Stellantis s'effondre sous 3 € sur un avertissement de Moody's, Paris recule avant la Fed",
       "resume": "Le CAC 40 cède 0,43 % à 8 310,46 points, sa troisième baisse d'affilée, dans l'attente de la Fed mercredi soir. Stellantis plonge de 6 % à 2,96 €, au plus bas depuis la fusion de 2021, après le passage de sa perspective à négative chez Moody's, tandis que Dassault Aviation gagne 2,7 % sur un relèvement de JPMorgan. Wall Street rebondit timidement et le pétrole reste à son plus bas de deux semaines.",
@@ -9247,301 +9578,6 @@
         {
           "titre": "Yahoo Finance via Firecrawl : cours de clôture du 10 novembre (source non officielle)",
           "url": "https://finance.yahoo.com/quote/STLAP.PA/history/"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-09",
-      "titre": "Le CAC 40 rebondit de 1,16 % avec la chute du pétrole, les puces repartent malgré la chute de Nvidia",
-      "resume": "La Bourse de Paris a effacé une partie des ventes de la semaine passée : le CAC 40 gagne 1,16 % à 8 233,30 points, porté par un pétrole en net recul sur des signes d'assouplissement de l'Iran et par le retour des achats sur les puces, STMicroelectronics en tête. À Wall Street, la hausse se poursuit malgré la chute d'environ 6 % de Nvidia, visée par une enquête interne sur son PDG. Demain concentre les risques de la semaine, avec les résultats d'Infineon et l'inflation américaine.",
-      "humeur": "hausse",
-      "indices": [
-        {
-          "nom": "CAC 40",
-          "valeur": "8 233,30 pts",
-          "variation": 1.16
-        },
-        {
-          "nom": "Euro Stoxx 50",
-          "valeur": "6 290,45 pts",
-          "variation": 1.94
-        },
-        {
-          "nom": "S&P 500 (provisoire, vers 18h)",
-          "valeur": "≈ 7 531 pts",
-          "variation": 2.09
-        },
-        {
-          "nom": "Nasdaq (provisoire, vers 18h)",
-          "valeur": "≈ 25 182 pts",
-          "variation": 2.45
-        },
-        {
-          "nom": "Nikkei 225",
-          "valeur": "58 775,50 pts",
-          "variation": 2.33
-        },
-        {
-          "nom": "Hang Seng",
-          "valeur": "24 448,95 pts",
-          "variation": -0.13
-        },
-        {
-          "nom": "Brent (Boursorama, soirée)",
-          "valeur": "91,59 $",
-          "variation": -7.78
-        },
-        {
-          "nom": "Or (en séance américaine)",
-          "valeur": "≈ 4 118 $",
-          "variation": 1.18
-        },
-        {
-          "nom": "Euro/dollar (soirée)",
-          "valeur": "1,1224 $",
-          "variation": 0.77
-        }
-      ],
-      "macro": [
-        {
-          "titre": "Pétrole : l'Iran assouplit sa position",
-          "texte": "Le Brent est passé d'environ 98 dollars vendredi à moins de 94 dollars, et même autour de 91,60 dollars en soirée selon Boursorama, après des informations selon lesquelles l'Iran renoncerait à contrôler le détroit d'Ormuz et à y percevoir des droits de passage, selon BFM Bourse. Donald Trump a jugé une reprise des frappes « très improbable » si les négociations avancent, même si Marco Rubio qualifie certaines demandes iraniennes d'« outrancières ». Un baril moins cher soulage l'inflation européenne, les compagnies aériennes et l'industrie."
-        },
-        {
-          "titre": "Fed : tout se joue demain à 14h30",
-          "texte": "L'inflation américaine d'octobre, publiée mardi à 14h30, dira si la Fed doit relever ses taux lors de sa réunion des 8 et 9 décembre, après un emploi d'octobre très fort. Le taux à dix ans américain reste vers 4,87 %, loin de son pic au-dessus de 5,30 % du mois dernier, selon l'AP. Le recul récent du pétrole aidera les prochains mois, mais le chiffre d'octobre reflète encore un baril élevé."
-        },
-        {
-          "titre": "BCE : deux candidats pour succéder à Christine Lagarde",
-          "texte": "Les ministres des Finances de la zone euro ont examiné lundi les deux candidatures, celles du Néerlandais Klaas Knot et de l'Espagnol Pablo Hernández de Cos, et transmis le dossier aux chefs d'État et de gouvernement, qui visent un accord en décembre, selon Quartz. Christine Lagarde quittera ses fonctions au plus tard le 7 février 2027. Le profil retenu comptera pour les taux européens, alors que l'inflation de la zone euro atteint 4,0 %."
-        },
-        {
-          "titre": "IA : rebond des puces, choc de gouvernance chez Nvidia",
-          "texte": "Les valeurs liées à l'IA sont reparties à la hausse, AMD gagnant près de 11 % et CoreWeave 5 %, alors que les marchés craignaient la semaine passée un frein politique aux centres de données. Nvidia a pourtant perdu environ 6 % : son conseil enquête sur une relation de son PDG Jensen Huang avec une dirigeante que le renseignement américain soupçonne d'espionnage pour la Chine, selon CNN. Le conseil dit n'avoir aucune raison de croire que des secrets aient été compromis."
-        }
-      ],
-      "portefeuille": {
-        "valeur": 767.96,
-        "pv": -31.32,
-        "texte": "Ton portefeuille gagne environ 10,44 € sur la journée et vaut 767,96 € pour 799,28 € investis, soit une moins-value réduite à 31,32 €. STMicroelectronics (+5,3 %) et l'ETF Nasdaq-100 (+1,5 %) portent la hausse, tandis que Stellantis recule de 1,2 % à 3,97 €."
-      },
-      "valeurs": [
-        {
-          "nom": "STMicroelectronics",
-          "texte": "Meilleure hausse du CAC 40 avec +5,3 % à 39,63 €, au-dessus de ton niveau de sortie de 38,61 €. Le test vient demain à 8h00 avec les résultats d'Infineon, le principal concurrent européen."
-        },
-        {
-          "nom": "Amundi PEA Nasdaq-100",
-          "texte": "L'ETF reprend 1,5 % à 6,52 € avec le rebond de la tech américaine, malgré la chute de Nvidia, l'un de ses plus gros poids. Il reste sous ses moyennes 20 et 50 jours (6,84 € et 6,89 €)."
-        },
-        {
-          "nom": "Air Liquide",
-          "texte": "Le titre gagne 0,9 % à 189,46 €, tout près de son plus haut de six mois à 190,90 €, sans nouvelle propre à la société : c'est ta meilleure ligne, avec environ 7 € de gain."
-        }
-      ],
-      "idees": [
-        {
-          "nom": "Crédit Agricole",
-          "isin": "FR0000045072",
-          "risque": "Modéré",
-          "prix": "≈ 15,80 € la part",
-          "texte": "Le groupe a proposé lundi de fusionner sa filiale italienne avec Banco BPM, troisième banque d'Italie, en échange d'une montée à 45 % de son capital contre 29,6 % aujourd'hui, selon BFM Bourse. Banco BPM a bondi de plus de 10 % à Milan, mais l'action Crédit Agricole a fini quasi stable à 15,79 €, ce qui laisse le marché juger la suite sans prime déjà payée. C'est une façon abordable de s'exposer aux banques, un secteur absent de ton portefeuille, et une part coûte moins de 16 €. Le principal risque : une opération de cette taille peut coûter cher en capital ou se heurter aux autorités italiennes, et le marché pénalise souvent l'acheteur au départ."
-        },
-        {
-          "nom": "Airbus",
-          "isin": "NL0000235190",
-          "risque": "Élevé",
-          "prix": "≈ 206 € la part",
-          "texte": "Airbus a gagné 4,9 % à 206 €, porté par la chute du pétrole : le Brent a perdu plusieurs dollars sur des signes d'assouplissement de l'Iran, ce qui soulage les compagnies aériennes, ses clients, comme l'a montré la hausse de 6,6 % d'United Airlines à New York selon l'AP. Le titre reste sous son plus haut de six mois de 217 €, après des résultats sur neuf mois mal accueillis fin octobre. C'est un pari sur une détente durable au Moyen-Orient et sur le trafic aérien. Le principal risque : la diplomatie avec l'Iran reste fragile, et une reprise des frappes ferait remonter le baril aussi vite qu'il a baissé ; une part dépasse aussi 200 €, lourd pour un petit budget."
-        },
-        {
-          "nom": "Soitec",
-          "isin": "FR0013227113",
-          "risque": "Très élevé",
-          "prix": "≈ 100 € la part",
-          "texte": "Le spécialiste grenoblois des plaquettes de silicium pour les puces a rebondi de 5,9 % à 99,88 €, avec STMicroelectronics, quand les valeurs de l'IA sont revenues en grâce, AMD gagnant près de 11 % à Wall Street. Le titre reste deux fois moins cher qu'à son plus haut de six mois (200,50 €) et sous ses moyennes 20 et 50 jours (120,53 € et 135,10 €) : la tendance de fond reste baissière. Ses résultats semestriels sont attendus autour du 18 novembre, date à confirmer, et Infineon publie dès mardi. Le principal risque est une volatilité extrême : sa variation moyenne est d'environ 10 € par jour, et une déception sur les résultats peut effacer le rebond en une séance."
-        }
-      ],
-      "idee": {
-        "nom": "Crédit Agricole",
-        "isin": "FR0000045072",
-        "risque": "Modéré",
-        "prix": "≈ 15,80 € la part",
-        "texte": "Le groupe a proposé lundi de fusionner sa filiale italienne avec Banco BPM, troisième banque d'Italie, en échange d'une montée à 45 % de son capital contre 29,6 % aujourd'hui, selon BFM Bourse. Banco BPM a bondi de plus de 10 % à Milan, mais l'action Crédit Agricole a fini quasi stable à 15,79 €, ce qui laisse le marché juger la suite sans prime déjà payée. C'est une façon abordable de s'exposer aux banques, un secteur absent de ton portefeuille, et une part coûte moins de 16 €. Le principal risque : une opération de cette taille peut coûter cher en capital ou se heurter aux autorités italiennes, et le marché pénalise souvent l'acheteur au départ."
-      },
-      "concept": {
-        "terme": "La gouvernance d'entreprise",
-        "texte": "La gouvernance d'entreprise désigne l'ensemble des règles qui organisent la manière dont une société est dirigée et contrôlée : qui décide, qui surveille les dirigeants, et comment les actionnaires sont informés. En France, elle repose sur le conseil d'administration, des administrateurs indépendants, des comités d'audit et de rémunération, et des codes de place comme le code Afep-Medef. Pour un investisseur, une bonne gouvernance réduit le risque qu'un dirigeant prenne des décisions dans son propre intérêt ou cache une information importante. Quand elle est mise en doute, le cours peut chuter même si l'activité va bien : lundi, Nvidia a perdu environ 6 % après l'ouverture par son conseil d'une enquête sur une relation de son PDG avec une personne soupçonnée d'espionnage, alors que ses ventes ne sont pas en cause. Cette notion est présentée à titre éducatif et ne constitue pas un conseil.",
-        "references": [
-          {
-            "titre": "La finance pour tous : Gouvernement (ou gouvernance) d'entreprise",
-            "url": "https://www.lafinancepourtous.com/decryptages/entreprise/bourse-et-actionnaires/gouvernement-ou-gouvernance-d-entreprise/"
-          },
-          {
-            "titre": "Investopedia : Corporate Governance ⚠️",
-            "url": "https://www.investopedia.com/terms/c/corporategovernance.asp"
-          }
-        ]
-      },
-      "courtTerme": {
-        "contexte": "Le marché redevient porteur après une semaine de fortes ventes : le CAC 40 gagne 1,16 %, l'Euro Stoxx 50 1,94 %, et le pétrole recule nettement. Mais rien ne justifie d'agir avant demain, car mardi concentre les résultats d'Infineon à 8h00 et l'inflation américaine à 14h30, qui dira si la Fed relève ses taux en décembre. Le journal ne compte encore aucune idée close : l'échantillon est trop petit pour juger la méthode. Sur tes lignes, STMicroelectronics clôture à 39,63 €, au-dessus de ton niveau de sortie de 38,61 € pour la première fois depuis trois séances, Stellantis finit à 3,97 € loin de 3,75 €, et Air Liquide à 189,46 € s'approche de son plus haut de six mois (190,90 €).",
-        "opportunites": [
-          {
-            "nom": "Infineon Technologies",
-            "isin": "DE0006231004",
-            "compte": "PEA",
-            "avis": "Attendre",
-            "horizon": "2 à 10 jours",
-            "catalyseur": "Résultats annuels le 10 novembre à 8h00, pendant le salon electronica de Munich",
-            "cours": "48,63 €",
-            "entree": "48,60 €, seulement après la publication",
-            "invalidation": "45,60 €",
-            "objectif": "54,60 €",
-            "ratio": "2,0",
-            "frais": "2 € soit 1,0 % sur 4 actions",
-            "these": "Le titre a repris 6,3 % à 48,63 € avec le rebond des puces, sur un volume 1,2 fois supérieur à sa moyenne, et repasse donc déjà le seuil de 48 € fixé hier. Mais ce rebond intervient la veille des résultats : acheter ce soir reviendrait à parier sur la publication, ce que le plan exclut. La tendance reste baissière, sous les moyennes 20 et 50 jours (51,41 € et 55,39 €), avec un titre divisé presque par deux en six mois. Si les résultats et les perspectives rassurent et que le cours tient au-dessus de 48 € en clôture, l'entrée à 48,60 € avec une invalidation à 45,60 €, soit environ 1 ATR (2,96 €) et 6,2 % plus bas, donne un ratio de 2. Je n'ai vérifié ni les dirigeants, ni les positions courtes, ni le consensus ce soir.",
-            "risque": "Une prévision prudente pour 2027 ferait rechuter tout le secteur, et l'inflation américaine tombe le même jour. Sur 4 actions, la perte à l'invalidation serait d'environ 14 € frais compris, soit 1,8 % de ton portefeuille."
-          },
-          {
-            "nom": "STMicroelectronics",
-            "isin": "NL0000226223",
-            "compte": "PEA",
-            "avis": "Attendre",
-            "horizon": "2 à 10 jours",
-            "catalyseur": "Résultats d'Infineon le 10 novembre à 8h00",
-            "cours": "39,63 €",
-            "entree": "aucune, position déjà détenue",
-            "invalidation": "38,61 €, en clôture",
-            "objectif": "aucun",
-            "ratio": "sans objet",
-            "frais": "1 € à la vente, soit 1,3 % sur 2 actions",
-            "these": "Position détenue. Le titre mène le CAC 40 avec +5,3 % à 39,63 € et clôture au-dessus de 38,61 €, ce qui annule le signal de vente de la semaine dernière. Le volume (2,77 millions de titres) dépasse à peine sa moyenne de 20 séances, et le cours reste sous ses moyennes 20 et 50 jours (41,40 € et 43,94 €) : c'est un rebond, pas encore un retournement. Infineon dira demain si la demande des puces pour l'automobile et l'industrie se redresse.",
-            "risque": "Une nouvelle clôture sous 38,61 € déclencherait la vente sans exception cette fois. Je ne relève pas ce niveau."
-          }
-        ],
-        "retro": ""
-      },
-      "lecon": {
-        "titre": "Les moyennes mobiles : lire la tendance d'un cours",
-        "niveau": "Intermédiaire",
-        "texte": "Après la valorisation, place à l'analyse technique, qui étudie le graphique des cours plutôt que les comptes. Son outil de base est la moyenne mobile : la moyenne des cours de clôture des N dernières séances, recalculée chaque jour. La moyenne 20 jours résume la tendance d'environ un mois, la moyenne 50 jours celle d'environ un trimestre. Un cours au-dessus de ses moyennes, elles-mêmes orientées à la hausse, signale une tendance haussière ; un cours en dessous signale une tendance baissière. Quand la moyenne courte passe au-dessus de la longue, beaucoup d'investisseurs y voient un signal d'achat, et l'inverse un signal de vente. Mais une moyenne mobile suit le cours avec retard : elle confirme une tendance, elle ne la prédit pas. Le test historique du site montre d'ailleurs qu'un signal technique seul ne bat pas le hasard après frais : il aide à situer une valeur, pas à décider seul.",
-        "exemple": "Ce soir, STMicroelectronics finit à 39,63 €, sous sa moyenne 20 jours (41,40 €) et sa moyenne 50 jours (43,94 €), avec la 20 jours sous la 50 jours : malgré +5,3 % sur la séance, la tendance reste baissière. À l'inverse, le CAC 40 à 8 233 points est au-dessus de ses moyennes 20 et 50 jours (7 960 et 8 025 points) : sa tendance de fond est redevenue haussière.",
-        "references": [
-          {
-            "titre": "ABC Bourse : Analyse technique, leçon 2, les moyennes mobiles",
-            "url": "https://www.abcbourse.com/apprendre/11_lecon2.html"
-          },
-          {
-            "titre": "Investopedia : Moving Average ⚠️",
-            "url": "https://www.investopedia.com/terms/m/movingaverage.asp"
-          }
-        ]
-      },
-      "quiz": [
-        {
-          "question": "Une action cote 40 €. Sa moyenne 20 jours vaut 42 € et sa moyenne 50 jours 44 €. Que peut-on dire de sa tendance ?",
-          "choix": [
-            "Elle est haussière, car le cours est proche des moyennes",
-            "Rien, les moyennes ne servent qu'aux indices",
-            "Elle est baissière, car le cours est sous ses deux moyennes et la courte sous la longue",
-            "Elle va forcément remonter vers 44 €"
-          ],
-          "bonne": 2,
-          "explication": "Un cours sous ses moyennes, avec la moyenne courte sous la longue, décrit une tendance baissière. Cela ne prédit pas la suite : la moyenne confirme, elle ne prévoit pas."
-        },
-        {
-          "question": "Le conseil d'administration d'une entreprise ouvre une enquête sur son PDG, sans que les ventes soient en cause. Pourquoi l'action peut-elle quand même baisser ?",
-          "choix": [
-            "Parce que le marché craint un problème de gouvernance : décisions, contrôle ou information des actionnaires",
-            "Parce que l'enquête annule automatiquement les dividendes",
-            "Parce que la loi interdit d'acheter l'action pendant l'enquête",
-            "Parce que le chiffre d'affaires est recalculé"
-          ],
-          "bonne": 0,
-          "explication": "La gouvernance conditionne la confiance dans la direction et dans l'information publiée. Un doute à ce sujet ajoute du risque, même si l'activité va bien."
-        },
-        {
-          "question": "Révision : tu veux acheter une action à 20 € au maximum. Quel ordre utiliser ?",
-          "choix": [
-            "Un ordre au marché",
-            "Un ordre à seuil de déclenchement à 20 €",
-            "Un ordre à la meilleure limite",
-            "Un ordre à cours limité à 20 €"
-          ],
-          "bonne": 3,
-          "explication": "L'ordre à cours limité fixe le prix maximum payé à l'achat. L'ordre au marché, lui, s'exécute au prix disponible, quel qu'il soit."
-        }
-      ],
-      "rendezvous": [
-        {
-          "date": "2026-11-10",
-          "titre": "Infineon : résultats annuels (8h00)"
-        },
-        {
-          "date": "2026-11-10",
-          "titre": "États-Unis : inflation d'octobre (CPI, 14h30) ; Chine : commerce extérieur"
-        },
-        {
-          "date": "2026-11-11",
-          "titre": "Siemens Energy et Vestas : résultats ; OPEP : rapport mensuel"
-        },
-        {
-          "date": "2026-11-12",
-          "titre": "Siemens, Allianz : résultats ; Nebius, CoreWeave, Applied Materials, Cisco"
-        },
-        {
-          "date": "2026-11-13",
-          "titre": "États-Unis : prix à la production (14h30) ; zone euro : PIB du 3e trimestre (11h00)"
-        },
-        {
-          "date": "2026-11-17",
-          "titre": "États-Unis : ventes au détail d'octobre (date à confirmer)"
-        },
-        {
-          "date": "2026-11-18",
-          "titre": "Soitec : résultats semestriels ; Fed : compte rendu de la réunion d'octobre (dates à confirmer)"
-        }
-      ],
-      "sources": [
-        {
-          "titre": "AFP via Boursorama : la Bourse de Paris termine en hausse avec la baisse du brut (9 novembre)",
-          "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-avec-la-baisse-des-prix-du-brut-23611a6b7793fc822f18e2d6449e06c3"
-        },
-        {
-          "titre": "BFM Bourse : le CAC 40 gagne 1,2 % porté par le repli du pétrole (9 novembre)",
-          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-alors-que-nvidia-chute-de-6-a-wall-street-sur-fond-de-liaison-extraconjugale-le-cac-40-gagne-12-porte-par-le-repli-du-petrole-1173430.html"
-        },
-        {
-          "titre": "AP via BNN Bloomberg : Wall Street rebondit avec la baisse du pétrole (9 novembre)",
-          "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/11/09/world-markets-bounce-back-after-a-recovery-for-ai-stocks-on-wall-street/"
-        },
-        {
-          "titre": "CNN : Nvidia recule après l'enquête visant son PDG (9 novembre)",
-          "url": "https://cnn.com/2026/11/09/investing/nvidia-stock-huang-investigation"
-        },
-        {
-          "titre": "Quartz : les ministres de l'UE visent un accord en décembre pour la BCE (9 novembre)",
-          "url": "https://qz.com/eu-ministers-december-deal-ecb-president-110926"
-        },
-        {
-          "titre": "USAGOLD : l'or remonte à 4 118 dollars (9 novembre)",
-          "url": "https://www.usagold.com/daily-precious-metals-market-report-november-9-2026/"
-        },
-        {
-          "titre": "Boursorama : changements de recommandations à Paris (9 novembre)",
-          "url": "https://www.boursorama.com/bourse/actualites/le-point-sur-les-changements-de-recommandations-a-paris-actualise-3977c3d4b862dbf8b00ad2f492da819f"
-        },
-        {
-          "titre": "Idéal Investisseur : Airbus parmi les plus fortes baisses du CAC 40 après ses résultats sur neuf mois",
-          "url": "https://www.ideal-investisseur.fr/actions-b/laction-airbus-parmi-les-plus-fortes-baisses-du-cac-40-apres-ses-resultats-des-9-premiers-mois-de-2026/28513.html"
-        },
-        {
-          "titre": "Twelve Data : cotation euro/dollar (9 novembre, soirée)",
-          "url": "https://twelvedata.com/markets/forex/eur-usd"
-        },
-        {
-          "titre": "data/cours.json : cours Yahoo Finance de 17h58 (source non officielle)",
-          "url": "https://corentin190105-coder.github.io/no-risk-no-rari/data/cours.json"
         }
       ]
     }
