@@ -1,6 +1,11 @@
 {
   "alertes": [
     {
+      "date": "2026-12-09T14:15:00+01:00",
+      "titre": "Avant Wall Street : Paris tient +0,4 % mais les contrats américains reculent avant la Fed et le rapport de Nvidia, Stellantis touche un nouveau plancher à 2,92 €",
+      "texte": "Ce qui a changé depuis 11h : le CAC 40 reste stable vers 8 345 points (+0,4 %, Yahoo, cours différé), mais les contrats à terme américains se sont retournés à la baisse, environ -0,3 % sur le S&P 500 et -0,6 % sur le Nasdaq 100 (Yahoo, WSJ), car Wall Street attend à la fois la Fed à 20h, avec une hausse d'un quart de point jugée quasi certaine par le marché (environ 95 %), et le rapport trimestriel retardé de Nvidia attendu aujourd'hui ; aucune statistique américaine majeure n'est prévue avant l'ouverture de 15h30. Stellantis a inscrit un nouveau plus bas à 2,92 € avant de revenir vers 2,95 € (-0,5 %), toujours très loin sous son niveau de sortie de 3,75 €, et STMicroelectronics recule d'environ 1,1 % vers 36,86 €, sous son seuil de 38,61 €, alors qu'Air Liquide est stable vers 193,90 €. Derichebourg glisse vers 8,09 € (-1,8 %, plus bas à 8,06 € selon Boursorama), désormais à environ 1,4 % sous l'entrée de 8,20 € mais encore à près d'un ATR de l'invalidation de 7,78 €. Aucune nouvelle idée ne passe les critères avant la Fed, et le fichier de cours automatique reste figé depuis hier soir 20h28."
+    },
+    {
       "date": "2026-12-09T11:15:00+01:00",
       "titre": "Matinée : Paris garde une hausse modeste avant la Fed, Nexans s'enfonce de plus de 20 %, Stellantis efface son rebond",
       "texte": "Ce qui a changé depuis l'ouverture : le CAC 40 a rendu une petite partie de son avance et gagne environ 0,45 % vers 8 349 points à 11h12 (Boursorama, AFP vers 8 346 points à 9h45), une hausse prudente sans conviction avant la décision de la Fed à 20h, où une hausse d'un quart de point est attendue, tandis que le taux français à 10 ans remonte légèrement à 4,47 % au lendemain du premier 49.3 sur le budget de la Sécurité sociale. Les semi-conducteurs restent le secteur faible : STMicroelectronics accentue sa baisse à environ 36,83 € (-1,2 %), toujours sous son niveau de sortie de 38,61 €, et Soitec recule aussi, dans l'attente des comptes de Nvidia. Nexans aggrave sa chute vers 96 € (environ -22 %) après le rachat de Viakable, et Stellantis a effacé son rebond d'ouverture pour revenir vers 2,94 € (environ -0,9 %), nouveau plus bas proche, loin sous 3,75 €, alors qu'Air Liquide tient vers 194,20 €. Derichebourg repasse sous l'entrée de 8,20 € vers 8,16 €, en perte légère mais encore loin de l'invalidation de 7,78 € ; aucune nouvelle idée ne passe les critères avant la Fed, et le fichier de cours automatique reste figé depuis hier 20h28."
@@ -494,11 +499,6 @@
       "date": "2026-11-04T14:18:38+01:00",
       "titre": "Avant Wall Street : le CAC 40 accélère à +1,8 %, mais STMicroelectronics repasse dans le rouge",
       "texte": "Le CAC 40 amplifie sa hausse et gagne environ 1,8 % vers 8 165 points, alors que les contrats américains se sont retournés à la hausse : environ +1,4 % sur le Dow Jones, +1 % sur le S&P 500 et le Nasdaq. BNP Paribas prend 5 % et Air France-KLM près de 6 %, le mouvement dépassant désormais les seules banques. L'emploi privé ADP ressort à 86 000 postes contre 69 000 attendus, un chiffre correct qui ne change pas le tableau, et la prochaine vraie échéance est l'ISM des services à 16h00, avant l'emploi officiel de vendredi. Le changement négatif de la matinée vient de STMicroelectronics : après un nouvel échec sous 44,05 €, le titre recule d'environ 1,5 % vers 42,40 € à contre-courant du marché, sans nouvelle propre à la société trouvée. Aucune nouvelle idée ne passe les critères : les hausses du jour sont déjà faites et les opportunités suivies n'ont pas de catalyseur proche."
-    },
-    {
-      "date": "2026-11-04T11:14:10+01:00",
-      "titre": "Matinée : la hausse se confirme, les banques mènent et l'inflation monte à 4 %",
-      "texte": "Le CAC 40 accélère et gagne environ 1,2 % vers 8 115 points, contre 0,3 % juste après l'ouverture, porté par la détente des taux après la victoire démocrate au Congrès américain. Les banques mènent la hausse, alors que la défense recule nettement avec Thales autour de -4,5 %. L'inflation de la zone euro monte à 4,0 % en octobre selon Eurostat, sous l'effet de l'énergie, mais l'inflation sous-jacente reste stable à 2,5 %. STMicroelectronics gagne 0,7 % à 43,40 € après avoir buté sur 44,05 €, une zone déjà rejetée lundi : la reprise n'est pas confirmée tant que le titre ne clôture pas au-dessus. Aucune nouvelle idée ne remplit tous les critères ce matin, car les mouvements du jour sont déjà faits ou reposent sur des catalyseurs anciens."
     }
   ]
 }
