@@ -1,7 +1,7 @@
 {
   "meta": {
-    "date": "2026-12-09T21:30:00+01:00",
-    "resume": "Mercredi 9 décembre 2026 : le CAC 40 gagne 0,79 % à 8 375,78 points avant la Fed, qui relève ensuite ses taux à 4 %-4,25 % et prévoit au moins deux hausses en 2027. Ton portefeuille vaut 757,73 € pour 799,28 € investis, soit -41,55 €. STMicroelectronics (37,82 €) et Stellantis (2,99 €) rebondissent un peu mais restent sous leurs niveaux de sortie."
+    "date": "2026-12-10T21:05:00+01:00",
+    "resume": "Jeudi 10 décembre 2026 : le CAC 40 perd 1,37 % à 8 260,81 points et Wall Street plus de 2 %, après la hausse de taux de la Fed et une inflation américaine toujours à 3,7 %. Ton portefeuille vaut 745,83 € pour 799,28 € investis, soit -53,45 €. STMicroelectronics (37,46 €) et Stellantis (2,99 €) restent sous leurs niveaux de sortie."
   },
   "actifs": [
     {
@@ -151,6 +151,11 @@
       "activite": "Leader mondial des gaz industriels, avec environ 600 sites de production d'hydrogène. L'hydrogène est une activité parmi d'autres.",
       "actus": [
         {
+          "date": "2026-12-10",
+          "titre": "Air Liquide parmi les plus fortes baisses du CAC 40 (-3,3 % à 186,62 €), sans nouvelle propre à la société",
+          "url": "https://www.ideal-investisseur.fr/bourse-cryptos/le-cac-40-recule-legerement-a-la-mi-journee-la-tech-parisienne-en-premiere-ligne-34232.html"
+        },
+        {
           "date": "2026-12-01",
           "titre": "Air Liquide finalise le rachat du brésilien Lumiar Healthcare, dans le cadre de son plan BEYOND ; le titre recule de 0,12 %",
           "url": "https://www.ideal-investisseur.fr/bourse-cryptos/le-cac-40-commence-decembre-en-force-a-8-217-points-porte-par-la-vague-ia-et-les-puces-34135.html"
@@ -174,11 +179,6 @@
           "date": "2026-11-17",
           "titre": "Santander abaisse sa recommandation à neutre (objectif 207,50 €) après le record de lundi ; repli de 1,2 % à 190,94 €",
           "url": "https://www.zonebourse.com/actualite-bourse/avis-d-analystes-du-jour-stellantis-essilorluxottica-et-air-liquide-se-font-degrader-ce785edfd189fe21"
-        },
-        {
-          "date": "2026-11-13",
-          "titre": "Air Liquide touche un nouveau plus haut à 194,60 € avant de finir à 193,32 €",
-          "url": "https://finance.yahoo.com/quote/AI.PA/"
         }
       ],
       "isin": "FR0000120073",
@@ -308,11 +308,15 @@
         {
           "d": "2026-12-09",
           "p": 192.96
+        },
+        {
+          "d": "2026-12-10",
+          "p": 186.62
         }
       ],
-      "prix": 192.96,
-      "prixDate": "2026-12-09",
-      "variationJour": -0.46
+      "prix": 186.62,
+      "prixDate": "2026-12-10",
+      "variationJour": -3.29
     },
     {
       "activite": "Groupe français de défense, aéronautique, spatial et cybersécurité. Il développe aussi des capteurs quantiques et de la cryptographie post-quantique.",
@@ -1047,6 +1051,11 @@
       "activite": "Un seul produit qui achète environ 1 400 grandes entreprises de 23 pays développés, pondérées selon leur taille. Les États-Unis pèsent environ 70 % et la tech environ 25 %.",
       "actus": [
         {
+          "date": "2026-12-10",
+          "titre": "Le MSCI World recule avec Wall Street, qui perd plus de 2 % au lendemain de la hausse de taux de la Fed et d'une inflation américaine toujours à 3,7 %",
+          "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-nette-baisse-wall-street-souffre-apres-la-fed-3b4303084761ae3b7e67843046f8c6c4"
+        },
+        {
           "date": "2026-12-09",
           "titre": "La Fed relève ses taux à 4 %-4,25 % à l'unanimité ; le dollar se raffermit et Wall Street recule d'environ 0,5 % après l'annonce",
           "url": "https://finance.yahoo.com/economy/policy/articles/instant-view-fed-unanimously-raises-191427709.html"
@@ -1070,11 +1079,6 @@
           "date": "2026-11-25",
           "titre": "Washington propose de nouveaux droits de douane contre 14 partenaires, dont l'Union européenne et la Chine",
           "url": "https://in.investing.com/news/stock-market-news/wall-st-futures-fall-after-sp-500-nasdaq-end-lower-inflation-data-eyed-5724641"
-        },
-        {
-          "date": "2026-11-23",
-          "titre": "Wall Street s'envole : le S&P 500 vise sa meilleure séance depuis avril 2025 après le retour de Jensen Huang",
-          "url": "https://www.benzinga.com/markets/equities/26/11/63551516/stock-market-today-nvidia-jensen-huang-return-nasdaq-100-anthropic-crowdstrike"
         }
       ],
       "isin": "FR001400U5Q4",
@@ -1208,15 +1212,24 @@
         {
           "d": "2026-12-09",
           "p": 6.225
+        },
+        {
+          "d": "2026-12-10",
+          "p": 6.16
         }
       ],
-      "prix": 6.225,
-      "prixDate": "2026-12-09",
-      "variationJour": 0.61
+      "prix": 6.16,
+      "prixDate": "2026-12-10",
+      "variationJour": -1.04
     },
     {
       "activite": "Les 100 plus grosses entreprises non financières du Nasdaq : Nvidia, Microsoft, Apple, Amazon, Alphabet, Meta, Broadcom. Même indice et mêmes frais que PUST, avec une part autour de 5 € pensée pour investir chaque mois.",
       "actus": [
+        {
+          "date": "2026-12-10",
+          "titre": "Le Nasdaq chute de près de 3 % : Nvidia touche son plus bas depuis novembre et la tech américaine perd plus de 1 500 milliards de dollars de valeur en une séance",
+          "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
+        },
         {
           "date": "2026-12-09",
           "titre": "La Fed relève ses taux de 0,25 point à 4 %-4,25 % et prévoit au moins deux hausses en 2027 : le Nasdaq recule d'environ 0,5 % après l'annonce",
@@ -1241,11 +1254,6 @@
           "date": "2026-12-04",
           "titre": "Nvidia confirme le report de son rapport trimestriel et signale des faiblesses de contrôle interne ; le Nasdaq finit à -2,37 %",
           "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal"
-        },
-        {
-          "date": "2026-12-04",
-          "titre": "Le Nasdaq chute d'environ 2,3 % : Nvidia perd 7,5 % sur un possible report de son rapport trimestriel, Oracle près de 10 %",
-          "url": "https://www.boursorama.com/bourse/actualites/wall-street-s-effondre-alors-que-nvidia-attise-de-nouvelles-inquietudes-liees-a-l-ia-c629cce347f289829371f3913d0c936f"
         }
       ],
       "isin": "FR001400ZGR7",
@@ -1379,11 +1387,15 @@
         {
           "d": "2026-12-09",
           "p": 6.484
+        },
+        {
+          "d": "2026-12-10",
+          "p": 6.438
         }
       ],
-      "prix": 6.484,
-      "prixDate": "2026-12-09",
-      "variationJour": 1.14
+      "prix": 6.438,
+      "prixDate": "2026-12-10",
+      "variationJour": -0.71
     },
     {
       "activite": "Même indice que DCAM (MSCI World, environ 1 400 entreprises de 23 pays développés), géré par BlackRock. Exception à retenir : il est irlandais mais bien éligible au PEA grâce à sa réplication par swap.",
@@ -1457,6 +1469,11 @@
       "activite": "Géant franco-italien (environ 49 000 salariés) qui conçoit et fabrique ses propres puces : microcontrôleurs, capteurs, puces de puissance pour voitures électriques, et photonique sur silicium à Crolles.",
       "actus": [
         {
+          "date": "2026-12-10",
+          "titre": "STMicroelectronics finit à 37,46 € (-1 %) après un plus haut à 38,52 € : les puces américaines (Intel, AMD, Nvidia) chutent de 4 à 5 % en fin de journée",
+          "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-nette-baisse-wall-street-souffre-apres-la-fed-3b4303084761ae3b7e67843046f8c6c4"
+        },
+        {
           "date": "2026-12-09",
           "titre": "STMicroelectronics remonte de 1,4 % à 37,82 € après un plus bas à 36,67 €, sans repasser son seuil de 38,61 € ; acompte sur dividende de 0,08 € détaché lundi 14 décembre",
           "url": "https://finance.yahoo.com/quote/STMPA.PA/history/"
@@ -1480,11 +1497,6 @@
           "date": "2026-12-04",
           "titre": "L'indice américain des semi-conducteurs chute de 6,4 % après la clôture de Paris, un signal négatif pour lundi",
           "url": "https://www.boursorama.com/bourse/actualites/wall-street-recule-et-cloture-une-semaine-mouvementee-la-ou-elle-avait-commence-d6f295fc75efbb4b30627e4b98588bb7"
-        },
-        {
-          "date": "2026-12-04",
-          "titre": "STMicroelectronics recule de 3,6 % : les doutes sur les revenus d'OpenAI pèsent de nouveau sur les fabricants de puces",
-          "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-legere-baisse-e08bd1ce9089881da28592e24aa9ee31"
         }
       ],
       "isin": "NL0000226223",
@@ -1655,11 +1667,15 @@
         {
           "d": "2026-12-09",
           "p": 37.815
+        },
+        {
+          "d": "2026-12-10",
+          "p": 37.455
         }
       ],
-      "prix": 37.815,
-      "prixDate": "2026-12-09",
-      "variationJour": 1.45
+      "prix": 37.455,
+      "prixDate": "2026-12-10",
+      "variationJour": -0.95
     },
     {
       "isin": "NL00150001Q9",
@@ -1675,6 +1691,11 @@
       "risques": "Moody's a maintenu la note Baa3, dernier cran de la catégorie investissement, mais avec une perspective négative le 8 décembre : une dégradation ferait basculer la dette en catégorie spéculative et renchérirait le financement du groupe. Le titre reste en tendance baissière, très loin de ses moyennes, avec une marge opérationnelle de 1,1 % sur neuf mois. Un cours bas ne suffit jamais à faire une bonne affaire.",
       "rendezvous": [],
       "actus": [
+        {
+          "date": "2026-12-10",
+          "titre": "Stellantis relance Maserati avec des partenaires chinois ; le titre touche un plus bas de cinq ans à 2,90 € avant de finir stable vers 2,99 €",
+          "url": "https://www.7sur7.be/tech/stellantis-relance-maserati-en-partenariat-avec-des-groupes-chinois~a23aa1c2c/"
+        },
         {
           "date": "2026-12-09",
           "titre": "Stellantis inscrit un nouveau plancher à 2,92 € puis finit à 2,99 € (+1 %), sur un volume de 12,4 millions de titres, le plus fort de la semaine",
@@ -1699,16 +1720,11 @@
           "date": "2026-12-02",
           "titre": "Stellantis limite sa baisse à 0,9 % à 3,41 € après avoir cédé jusqu'à 3,7 % en séance",
           "url": "https://www.zonebourse.com/actualite-bourse/l-europe-prolonge-son-rebond-le-cac-40-en-tete-ce7851dcde8aff25"
-        },
-        {
-          "date": "2026-11-30",
-          "titre": "HSBC garde son avis « alléger » et abaisse son objectif de 3,50 € à 3 € : Stellantis, plus forte baisse du CAC 40 (-4,3 %)",
-          "url": "https://www.zonebourse.com/actualite-bourse/stellantis-hsbc-reste-a-alleger-avec-un-objectif-de-cours-reduit-de-3-50-a-3-eur-ce7851dedb8dfe20"
         }
       ],
-      "prix": 2.994,
-      "prixDate": "2026-12-09",
-      "variationJour": 1.01,
+      "prix": 2.9935,
+      "prixDate": "2026-12-10",
+      "variationJour": -0.02,
       "historique": [
         {
           "d": "2026-11-04",
@@ -1813,6 +1829,10 @@
         {
           "d": "2026-12-09",
           "p": 2.994
+        },
+        {
+          "d": "2026-12-10",
+          "p": 2.9935
         }
       ]
     },
@@ -1830,6 +1850,11 @@
       "risques": "Il dépend d'un seul pays et de quelques secteurs, avec un poids important du luxe. Il recoupe en partie l'ETF Monde pour ce qui concerne les grandes valeurs françaises.",
       "rendezvous": [],
       "actus": [
+        {
+          "date": "2026-12-10",
+          "titre": "Le CAC 40 perd 1,37 % à 8 260,81 points, sa plus forte baisse depuis plusieurs semaines, après la Fed et l'inflation américaine",
+          "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-nette-baisse-wall-street-souffre-apres-la-fed-3b4303084761ae3b7e67843046f8c6c4"
+        },
         {
           "date": "2026-12-09",
           "titre": "Le CAC 40 gagne 0,79 % à 8 375,78 points avant la Fed, porté par la défense et les banques ; Nexans chute de 20,6 % après le rachat de Viakable",
@@ -1854,16 +1879,11 @@
           "date": "2026-12-01",
           "titre": "Le CAC 40 gagne 0,83 % à 8 217,69 points, porté par la technologie, les banques et l'énergie",
           "url": "https://www.boursorama.com/bourse/actualites/l-europe-clot-dans-le-vert-les-rendements-obligataires-se-tendent-1ece9e86782f44886d873af1f07a33a0"
-        },
-        {
-          "date": "2026-11-30",
-          "titre": "Le CAC 40 finit quasi stable (-0,07 %) pour son premier test après la perspective négative de S&P sur la France",
-          "url": "https://www.abcbourse.com/marches/l-europe-en-panne-pour-la-derniere-seance-de-novembre_706864"
         }
       ],
-      "prix": 42.785,
-      "prixDate": "2026-12-09",
-      "variationJour": 0.8,
+      "prix": 42.195,
+      "prixDate": "2026-12-10",
+      "variationJour": -1.38,
       "historique": [
         {
           "d": "2026-11-04",
@@ -1968,17 +1988,15 @@
         {
           "d": "2026-12-09",
           "p": 42.785
+        },
+        {
+          "d": "2026-12-10",
+          "p": 42.195
         }
       ]
     }
   ],
   "agenda": [
-    {
-      "id": "us-adp-2026-12-02",
-      "date": "2026-12-02",
-      "titre": "États-Unis : enquête ADP sur l'emploi privé de novembre",
-      "detail": "Publié : 76 000 créations de postes, à peine sous les 80 000 attendus, et octobre révisé à 67 000 (Motley Fool, MoneyVox). Un chiffre neutre avant le rapport officiel de vendredi."
-    },
     {
       "id": "nvidia-senat-2026-12-03",
       "date": "2026-12-03",
@@ -2046,22 +2064,22 @@
       "detail": "Broadcom est attendu vers 3,89 dollars de bénéfice par action pour environ 35,6 milliards de dollars de chiffre d'affaires (PreMarket Daily). Test majeur pour les semi-conducteurs, donc pour STMicroelectronics et ton ETF Nasdaq-100."
     },
     {
-      "id": "us-cpi-2026-11",
-      "date": "2026-12-10",
-      "titre": "États-Unis : inflation de novembre (CPI)",
-      "detail": "Publication le 10 décembre à 14h30 heure de Paris, le lendemain de la décision de la Fed."
-    },
-    {
-      "id": "bns-tsmc-2026-12-10",
-      "date": "2026-12-10",
-      "titre": "Banque nationale suisse (9h30) et chiffre d'affaires de novembre de TSMC",
-      "detail": "TSMC publie ses ventes mensuelles, un baromètre suivi de la demande en puces pour l'IA (KuCoin, ABC Bourse)."
-    },
-    {
       "id": "nvidia-huang-2026-12-10",
       "date": "2026-12-10",
-      "titre": "Nvidia : nouvelle audition de Jensen Huang par des parlementaires américains",
+      "titre": "Nvidia : nouvelle audition de Jensen Huang par des parlementaires américains (publié)",
       "detail": "Annoncée pour jeudi (MoneyVox), au lendemain de la date limite du rapport trimestriel. Repère pour ton ETF Nasdaq-100 et STMicroelectronics."
+    },
+    {
+      "id": "cpi-us-2026-12-10",
+      "date": "2026-12-10",
+      "titre": "États-Unis : inflation de novembre à 3,7 % sur un an, sous-jacente à 2,9 % (publié)",
+      "detail": "Chiffre conforme aux attentes, mais toujours loin de l'objectif de 2 % de la Fed : Wall Street a perdu plus de 2 %."
+    },
+    {
+      "id": "bns-2026-12-10",
+      "date": "2026-12-10",
+      "titre": "Banque nationale suisse : taux directeur maintenu à 0 % (publié)",
+      "detail": "Décision attendue, l'inflation suisse s'étant stabilisée."
     },
     {
       "id": "us-budget-2026-12-11",
@@ -2421,6 +2439,11 @@
     {
       "d": "2026-12-09",
       "valeur": 757.73,
+      "investi": 799.28
+    },
+    {
+      "d": "2026-12-10",
+      "valeur": 745.83,
       "investi": 799.28
     }
   ]

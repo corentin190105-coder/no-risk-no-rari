@@ -1,6 +1,333 @@
 {
   "points": [
     {
+      "date": "2026-12-10",
+      "titre": "Wall Street chute de plus de 2 % et entraîne Paris (-1,37 %) : la Fed et l'inflation à 3,7 % font fuir la tech",
+      "resume": "Le CAC 40 perd 1,37 % à 8 260,81 points et l'Euro Stoxx 50 1,44 %, les investisseurs comprenant que la Fed continuera de monter ses taux en 2027, alors que l'inflation américaine de novembre reste à 3,7 % sur un an. À Wall Street, le S&P 500 et le Nasdaq perdent près de 3 % en séance (provisoire), emportés par Nvidia et les valeurs de l'IA. À Paris, Ubisoft s'envole de 16,6 % grâce à Tencent et TF1 gagne 1,7 % avec son projet de rachat de M6.",
+      "humeur": "baisse",
+      "indices": [
+        {
+          "nom": "CAC 40",
+          "valeur": "8 260,81 pts",
+          "variation": -1.37
+        },
+        {
+          "nom": "Euro Stoxx 50",
+          "valeur": "6 120,96 pts",
+          "variation": -1.44
+        },
+        {
+          "nom": "S&P 500 (provisoire)",
+          "valeur": "≈ 7 063 pts",
+          "variation": -2.68
+        },
+        {
+          "nom": "Nasdaq Composite (provisoire)",
+          "valeur": "≈ 23 385 pts",
+          "variation": -2.82
+        },
+        {
+          "nom": "Nikkei 225",
+          "valeur": "59 874,40 pts",
+          "variation": 0.88
+        },
+        {
+          "nom": "Hang Seng",
+          "valeur": "22 439,60 pts",
+          "variation": -0.02
+        },
+        {
+          "nom": "Brent (provisoire)",
+          "valeur": "≈ 89,9 $",
+          "variation": 0.17
+        },
+        {
+          "nom": "Or (provisoire)",
+          "valeur": "≈ 3 724 $",
+          "variation": -2.04
+        },
+        {
+          "nom": "Euro/dollar (provisoire)",
+          "valeur": "≈ 1,0765 $",
+          "variation": -0.93
+        }
+      ],
+      "macro": [
+        {
+          "titre": "Inflation américaine : conforme, mais toujours trop haute",
+          "texte": "Les prix américains ont baissé de 0,1 % en novembre grâce à l'essence, mais l'inflation reste à 3,7 % sur un an et l'inflation sous-jacente à 2,9 % (CBS News, Yahoo Finance). Ce chiffre attendu confirme que la Fed n'a pas fini de monter ses taux, et les inscriptions au chômage ont augmenté plus que prévu (Reuters)."
+        },
+        {
+          "titre": "Fed : le marché digère la hausse de mercredi",
+          "texte": "Au lendemain de la hausse à 4 %-4,25 %, les investisseurs ont abandonné l'espoir d'une Fed plus souple : selon Reuters, ce n'est pas la décision mais l'absence de surprise favorable qui fait chuter les marchés. Donald Trump a de nouveau critiqué le président de la Fed, Kevin Warsh, une prise de position politique qui ne change pas la décision."
+        },
+        {
+          "titre": "Semaine prochaine : BCE, Banque d'Angleterre et Banque du Japon",
+          "texte": "Les trois banques centrales annoncent leurs décisions la semaine prochaine, la BCE le 17 décembre, et Reuters juge de nouvelles hausses de taux très probables. La Banque nationale suisse a, elle, gardé son taux à 0 % ce jeudi. L'euro recule vers 1,077 dollar face à un dollar soutenu par la Fed."
+        },
+        {
+          "titre": "États-Unis : risque de fermeture de l'État fédéral",
+          "texte": "Le Sénat américain n'a pas réussi à voter une loi de finances et le budget provisoire expire le 11 décembre (Reuters) : une fermeture partielle des administrations ajouterait de l'incertitude. Le Brent reste stable vers 90 dollars, alors que l'or perd environ 2 %."
+        }
+      ],
+      "portefeuille": {
+        "valeur": 745.83,
+        "pv": -53.45,
+        "texte": "Ton portefeuille vaut 745,83 € pour 799,28 € investis, soit -53,45 €, contre -41,55 € hier soir. Les 11,90 € perdus viennent surtout d'Air Liquide (-6,34 €), de l'ETF CAC 40 (-2,36 €) et de l'ETF Monde (-1,56 €), alors que Stellantis est restée stable."
+      },
+      "valeurs": [
+        {
+          "nom": "Air Liquide",
+          "texte": "Parmi les plus fortes baisses du CAC 40, à 186,62 € (-3,3 %), sans nouvelle propre identifiée : la ligne reste en gain d'environ 4,50 € et à bonne distance de ton niveau de sortie de 171 €."
+        },
+        {
+          "nom": "STMicroelectronics",
+          "texte": "Le titre a touché 38,52 € en matinée, juste sous ton niveau de sortie de 38,61 €, avant de finir à 37,46 € (-1 %) quand les puces américaines ont chuté de 4 à 5 % (Reuters). L'acompte de 0,08 € est détaché lundi."
+        },
+        {
+          "nom": "Stellantis",
+          "texte": "Nouveau plus bas de cinq ans à 2,90 € avant une clôture stable vers 2,99 € ; le groupe a annoncé une relance de Maserati avec des partenaires chinois (7sur7). La ligne reste très loin sous ton niveau de sortie de 3,75 €."
+        },
+        {
+          "nom": "Amundi PEA Nasdaq-100",
+          "texte": "L'ETF ne perd que 0,7 % à 6,438 € car Paris a fermé avant le gros de la baisse américaine : avec un Nasdaq en recul de près de 3 % (provisoire), il devrait encore baisser à l'ouverture vendredi."
+        }
+      ],
+      "idees": [
+        {
+          "nom": "TF1",
+          "isin": "FR0000054900",
+          "risque": "Élevé",
+          "prix": "≈ 6,58 € la part",
+          "texte": "TF1 est entré mercredi soir en négociations exclusives avec RTL Group pour racheter M6, avec Bouygues à ses côtés (Les Échos) : réunir les deux premières chaînes privées doit peser face aux plateformes de streaming et sur le marché publicitaire. Le titre a touché 6,875 € avant de finir à 6,58 € (+1,7 %), sur un volume double de la veille (Yahoo Finance), alors que le CAC 40 perdait 1,37 %. La part est très abordable pour un petit budget. Le principal risque est réglementaire : un premier projet avait échoué en 2022 devant l'Autorité de la concurrence, et la finalisation n'est pas attendue avant 2028 (Le Point)."
+        },
+        {
+          "nom": "SCOR",
+          "isin": "FR0010411983",
+          "risque": "Modéré",
+          "prix": "≈ 37,36 € la part",
+          "texte": "Le réassureur a présenté le 3 décembre un plan 2027-2029 qui relève son objectif de rentabilité des capitaux propres à plus de 14 % par an, contre plus de 12 % (Boursorama), et Berenberg a confirmé son conseil d'achat avec un objectif de 46 € (Boursorama, 4 décembre). Dans un monde où les banques centrales montent leurs taux, un assureur place ses réserves à de meilleurs rendements, ce qui soutient ses revenus financiers. Le titre recule de 1,4 % à 37,36 € avec le marché, mais reste au-dessus de ses moyennes 20 et 50 jours (radar du 9 décembre). Le principal risque est une grosse catastrophe naturelle ou une mauvaise surprise sur les provisions, qui coûterait cher à un réassureur."
+        },
+        {
+          "nom": "Ubisoft",
+          "isin": "FR0000054470",
+          "risque": "Très élevé",
+          "prix": "≈ 3,52 € la part",
+          "texte": "L'éditeur d'Assassin's Creed bondit de 16,6 % à 3,52 € après avoir signé un financement de 448 millions d'euros avec Tencent, son grand actionnaire, en actions et en obligations convertibles (Reuters, ABC Bourse). L'argent doit surtout rembourser des dettes à venir : la dette nette atteignait 775 millions d'euros fin septembre et le groupe visait une perte opérationnelle d'environ 1 milliard d'euros sur l'exercice (Dealroom). C'est un pari sur un redressement, avec une part à petit prix, à suivre plutôt qu'à acheter après un tel bond. Le risque est très élevé : dilution future par la conversion des obligations, jeux qui pourraient décevoir, et une seconde étape de refinancement encore à venir."
+        }
+      ],
+      "idee": {
+        "nom": "TF1",
+        "isin": "FR0000054900",
+        "risque": "Élevé",
+        "prix": "≈ 6,58 € la part",
+        "texte": "TF1 est entré mercredi soir en négociations exclusives avec RTL Group pour racheter M6, avec Bouygues à ses côtés (Les Échos) : réunir les deux premières chaînes privées doit peser face aux plateformes de streaming et sur le marché publicitaire. Le titre a touché 6,875 € avant de finir à 6,58 € (+1,7 %), sur un volume double de la veille (Yahoo Finance), alors que le CAC 40 perdait 1,37 %. La part est très abordable pour un petit budget. Le principal risque est réglementaire : un premier projet avait échoué en 2022 devant l'Autorité de la concurrence, et la finalisation n'est pas attendue avant 2028 (Le Point)."
+      },
+      "concept": {
+        "terme": "L'obligation convertible",
+        "texte": "Une obligation convertible est un prêt accordé à une entreprise qui peut, à certaines conditions, être transformé en actions de cette entreprise au lieu d'être remboursé en argent. Comme une obligation classique, elle verse en général un intérêt, souvent plus faible, car le prêteur reçoit en échange la possibilité de profiter d'une hausse future de l'action. Pour l'entreprise, c'est un moyen d'emprunter moins cher ou de trouver de l'argent quand les prêteurs hésitent ; pour les actionnaires existants, c'est une dilution possible, puisque de nouvelles actions peuvent être créées lors de la conversion. Ce jeudi, Ubisoft a annoncé un financement de 448 millions d'euros de Tencent, dont 98 millions d'euros d'obligations convertibles en actions Ubisoft et 175 millions d'euros d'obligations convertibles dans sa filiale Vantage Studios (Dealroom, Reuters) : le titre a bondi de 16,6 % car la dette devient plus soutenable, mais une partie du gain pourra être diluée plus tard. Avant d'acheter une action, regarde donc si des convertibles existent, à quel prix elles se convertissent et pour combien de titres.",
+        "references": [
+          {
+            "titre": "AMF : Comprendre les obligations avant d'investir",
+            "url": "https://www.amf-france.org/fr/espace-epargnants/comprendre-les-produits-financiers/actions-obligations/obligations/comprendre-les-obligations-avant-dinvestir"
+          },
+          {
+            "titre": "Investor.gov (SEC) : Convertible bonds (en anglais)",
+            "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/convertible-bonds"
+          }
+        ]
+      },
+      "courtTerme": {
+        "contexte": "Le marché n'est pas porteur ce soir : le CAC 40 perd 1,37 % à 8 260,81 points, l'Euro Stoxx 50 1,44 %, et Wall Street plus de 2 % en séance (variations provisoires), car la Fed a confirmé d'autres hausses de taux et l'inflation américaine reste à 3,7 % ; la tech et l'IA sont vendues en bloc. Demain tombent le vote des motions de censure à Paris et la fin du budget provisoire américain, puis la BCE le 17 décembre : ce n'est pas le moment d'ouvrir une position de quelques jours. Le plan sur BNP Paribas est annulé avant même son déclenchement : le titre finit à 92,97 €, sous l'invalidation prévue de 94,30 €. Le fichier de cours automatique n'a pas été mis à jour aujourd'hui (dernière mise à jour hier 23h20) : les cours viennent de Yahoo Finance, interrogé directement, et du CAC 40 recoupé par Reuters et Boursier.com. Le journal compte 4 idées closes, toutes Spéculatif : une gagnante et trois perdantes, soit -3,88 % net en moyenne ; l'échantillon est trop petit (moins de 10) pour juger la méthode, mais il impose de rester sélectif. Sur tes lignes, STMicroelectronics (37,46 €) et Stellantis (2,99 €) restent sous leurs niveaux de sortie de 38,61 € et 3,75 €, et Air Liquide recule de 3,3 % à 186,62 €, encore loin de 171 €.",
+        "retro": "Bilan à 5 jours (avis du 3 décembre) : STMicroelectronics (Attendre) demandait une clôture au-dessus de sa moyenne 50 jours avant d'entrer à 42,40 € ; ce signal n'est jamais venu et le titre finit à 37,46 €, environ 9 % sous le cours de ce soir-là (41,23 €) : l'avis a évité une perte nette d'environ 10 % sur 200 €. Société Générale (Spéculatif) a déjà atteint son objectif le 8 décembre (+5,61 % net). Bilan définitif à 10 jours (avis du 26 novembre) : Renault (Attendre) visait une entrée sur repli à 28,20 € avec une invalidation à 27,20 € ; le titre a ensuite cassé 27 € le 4 décembre et finissait à 26,04 € mardi, donc si l'entrée a été touchée, la perte nette aurait été d'environ 4,5 %. ArcelorMittal (Attendre, sans niveau d'entrée) n'a donné lieu à aucun plan chiffré. Leçon : les avis Attendre ont surtout servi à éviter des pertes ce mois-ci, dans un marché qui a baissé.",
+        "opportunites": [
+          {
+            "nom": "Derichebourg",
+            "isin": "FR0000053381",
+            "compte": "PEA",
+            "avis": "Spéculatif",
+            "horizon": "idée ouverte le 4 décembre, échéance 18 décembre",
+            "catalyseur": "Résultats annuels du 4 décembre supérieurs aux objectifs, dividende doublé et prévisions relevées",
+            "cours": "8,115 €",
+            "entree": "8,20 €, touchée le 8 décembre",
+            "invalidation": "7,78 €",
+            "objectif": "9,05 €",
+            "ratio": "2,0",
+            "frais": "48 actions pour environ 393,60 € ; perte maximale environ 22,20 € et gain visé environ 38,80 €, nets de 2 € de frais ; à 8,115 €, la position perd environ 4,10 € avant frais",
+            "these": "Derichebourg recycle des métaux et fournit des services aux entreprises. Ce qui a changé : le titre résiste mieux que le marché (-0,4 % à 8,115 € quand le CAC 40 perd 1,37 %), avec un plus bas à 8,02 €, toujours à environ 0,24 € de l'invalidation, et un volume faible d'environ 113 000 titres (Yahoo Finance) : la pression vendeuse de mardi et mercredi s'est calmée. Le catalyseur reste celui du 4 décembre : un EBE courant en hausse de 27,1 % et un dividende doublé. Ce qui contredit l'idée : le titre reste sous l'entrée et a rendu presque toute sa hausse post-résultats, la dette nette est d'environ 1 milliard d'euros, et un marché qui recule de plus de 1 % pèse sur les valeurs cycliques. Probabilité d'échec estimée autour de 60 %, inchangée.",
+            "risque": "Ne déplace pas l'invalidation : une clôture sous 7,78 € ferme l'idée. Pas de renforcement en dessous de l'entrée."
+          },
+          {
+            "nom": "SCOR",
+            "isin": "FR0010411983",
+            "compte": "PEA",
+            "avis": "Attendre",
+            "horizon": "2 à 10 jours, après la BCE du 17 décembre",
+            "catalyseur": "Plan stratégique 2027-2029 du 3 décembre (rentabilité visée relevée à plus de 14 %) et conseil d'achat de Berenberg (objectif 46 €)",
+            "cours": "37,36 €",
+            "entree": "38,40 €, seulement sur une clôture au-dessus de ce niveau",
+            "invalidation": "37,40 €",
+            "objectif": "40,40 €",
+            "ratio": "2,0",
+            "frais": "Si l'entrée est validée : 10 actions pour environ 384 € (plafond de 400 €) ; perte maximale environ 12 € et gain visé environ 18 €, nets de 2 € de frais",
+            "these": "SCOR est le premier réassureur français : il assure les assureurs contre les gros sinistres. Le 3 décembre, il a relevé son objectif de rentabilité des capitaux propres à plus de 14 % par an pour 2027-2029, et Berenberg a confirmé son conseil d'achat avec un objectif de 46 € le 4 décembre (Boursorama). Des taux plus hauts augmentent ce que rapportent ses placements. Le titre est en tendance haussière, au-dessus de ses moyennes 20 et 50 jours (35,87 € et 34,30 € au radar du 9 décembre), avec un ATR d'environ 0,66 €, mais il recule ce jeudi de 1,4 % à 37,36 € et bute sous 38,32 €, son plus haut de mercredi (Yahoo Finance). Ce qui manque pour un avis Favorable : le catalyseur est déjà passé d'une semaine, le RSI était à 75 (zone d'excès) et la valeur n'est pas dans le fichier de suivi ; je l'y ajoute (SCR.PA). Positions courtes et dirigeants non vérifiés ce soir.",
+            "risque": "Une catastrophe naturelle majeure ou un repli général du marché ferait vite tomber le titre sous 37,40 €."
+          },
+          {
+            "nom": "TF1",
+            "isin": "FR0000054900",
+            "compte": "PEA",
+            "avis": "Attendre",
+            "horizon": "à définir après ajout au fichier de suivi",
+            "catalyseur": "Négociations exclusives pour racheter M6, annoncées le 9 décembre au soir",
+            "cours": "6,58 €",
+            "entree": "à définir",
+            "invalidation": "à définir",
+            "objectif": "à définir",
+            "ratio": "non calculé",
+            "frais": "Pas de plan tant que la valeur n'est pas dans le fichier de suivi",
+            "these": "TF1 est le premier groupe de télévision privé en France. Il est entré en négociations exclusives avec RTL Group et Bouygues pour racheter M6 (Les Échos, Le Point), un projet qui créerait un acteur bien plus puissant dans la publicité et le streaming. Le titre a bondi jusqu'à 6,875 € avant de finir à 6,58 € (+1,7 %), sur un volume double de la veille (Yahoo Finance) : le marché a déjà repris une bonne partie de l'enthousiasme du matin. La finalisation n'est prévue qu'en 2028 et devra passer l'Autorité de la concurrence, qui avait bloqué un projet proche en 2022 : il n'y a pas de catalyseur daté dans les 10 prochains jours. Je l'ajoute au fichier de suivi (TFI.PA) pour disposer de son ATR et de ses moyennes.",
+            "risque": "Un avis défavorable du régulateur ou des conditions trop lourdes feraient retomber le titre sous son niveau d'avant l'annonce (6,47 €)."
+          },
+          {
+            "nom": "Ubisoft",
+            "isin": "FR0000054470",
+            "compte": "PEA",
+            "avis": "Éviter",
+            "horizon": "sans objet",
+            "catalyseur": "Investissement de 448 millions d'euros de Tencent annoncé le 9 décembre",
+            "cours": "3,52 €",
+            "entree": "aucune",
+            "invalidation": "sans objet",
+            "objectif": "sans objet",
+            "ratio": "sans objet",
+            "frais": "Pas d'achat",
+            "these": "Ubisoft édite des jeux vidéo comme Assassin's Creed et Rainbow Six. Le titre bondit de 16,6 % à 3,52 €, sur environ 3,9 millions de titres échangés, cinq fois plus que la veille (Yahoo Finance), après l'accord avec Tencent qui renforce sa trésorerie. Mais le mouvement dépasse largement 2 ATR en une séance, l'argent sert surtout à rembourser la dette (775 millions d'euros de dette nette fin septembre) et une partie prend la forme d'obligations convertibles, donc d'une dilution possible (Dealroom). Acheter après un tel saut, c'est payer l'essentiel de la bonne nouvelle.",
+            "risque": "Les hausses de ce type sur une société en perte se reprennent souvent en partie dans les jours suivants."
+          }
+        ]
+      },
+      "lecon": {
+        "titre": "Valorisation : le PER, combien tu paies pour 1 € de bénéfice",
+        "niveau": "Intermédiaire",
+        "texte": "Le PER (price earnings ratio) divise le cours d'une action par son bénéfice par action (BPA) sur un an : un PER de 15 signifie que tu paies 15 € pour 1 € de bénéfice annuel. Son inverse, le rendement bénéficiaire, vaut ici 1 / 15, soit environ 6,7 % : c'est ce que l'entreprise gagne chaque année pour chaque euro investi dans son action. Un PER élevé montre que le marché attend une forte croissance des bénéfices ; si cette croissance déçoit, le cours peut chuter fortement, même avec des bénéfices en hausse. Un PER bas peut signaler une affaire, mais aussi une entreprise en difficulté dont les bénéfices vont baisser : c'est le piège de la valeur. Compare toujours un PER avec celui des concurrents du même secteur et avec son propre historique, jamais entre une banque et une entreprise de logiciels. Distingue le PER calculé sur les bénéfices passés de celui calculé sur les bénéfices attendus, qui dépend de prévisions incertaines. Enfin, le PER n'a pas de sens quand l'entreprise perd de l'argent, et il baisse souvent quand les taux montent, car les obligations deviennent une alternative plus attractive.",
+        "exemple": "Une action vaut 40 € et gagne 2 € par action : son PER est de 20 et son rendement bénéficiaire de 5 %. Si les taux montent et que les investisseurs exigent désormais 6 %, le PER retombe à environ 16,7 et le cours à 33,33 €, soit -17 % sans que le bénéfice change. C'est ce mécanisme qui a pesé sur les valeurs de croissance ce jeudi, avec un Nasdaq en baisse de près de 3 % après la Fed. À l'inverse, Ubisoft, qui visait une perte opérationnelle d'environ 1 milliard d'euros sur l'exercice (Dealroom), n'a pas de PER utilisable.",
+        "references": [
+          {
+            "titre": "Investor.gov (SEC) : Price-earnings ratio (P/E ratio) (en anglais)",
+            "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/price-earnings-ratio-p-e-ratio"
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Une action vaut 50 € et son bénéfice par action annuel est de 2,50 €. Quel est son PER ?",
+          "choix": [
+            "12,5",
+            "20",
+            "25",
+            "2,5"
+          ],
+          "bonne": 1,
+          "explication": "PER = cours / BPA = 50 / 2,50 = 20 : tu paies 20 € pour 1 € de bénéfice annuel."
+        },
+        {
+          "question": "Pourquoi l'émission d'obligations convertibles peut-elle peser sur le cours d'une action existante ?",
+          "choix": [
+            "Parce qu'elle oblige la société à verser un dividende plus élevé",
+            "Parce qu'elle interdit à la société d'emprunter ailleurs",
+            "Parce qu'elle supprime le droit de vote des actionnaires",
+            "Parce que leur conversion peut créer de nouvelles actions et diluer les actionnaires actuels"
+          ],
+          "bonne": 3,
+          "explication": "Si les porteurs convertissent, de nouvelles actions apparaissent : le bénéfice se partage entre plus de titres."
+        },
+        {
+          "question": "Révision : une action a un bêta de 1,5 et le marché perd 2 % dans la journée. À quoi peux-tu t'attendre en moyenne ?",
+          "choix": [
+            "Une baisse d'environ 3 %",
+            "Une baisse d'environ 1,3 %",
+            "Une hausse d'environ 1,5 %",
+            "Une baisse d'exactement 2 %"
+          ],
+          "bonne": 0,
+          "explication": "Le bêta mesure la sensibilité au marché : 1,5 × 2 % = environ 3 % de baisse en moyenne, sans garantie pour une journée précise."
+        }
+      ],
+      "rendezvous": [
+        {
+          "date": "2026-12-11",
+          "titre": "France : inflation définitive de novembre et débat des motions de censure ; États-Unis : fin du budget provisoire, risque de fermeture de l'État fédéral"
+        },
+        {
+          "date": "2026-12-14",
+          "titre": "STMicroelectronics : détachement d'un acompte de 0,08 € ; sommet du G20 près de Miami (14 et 15 décembre)"
+        },
+        {
+          "date": "2026-12-17",
+          "titre": "BCE : décision sur les taux, hausse attendue ; Banque d'Angleterre et Banque du Japon dans la même semaine"
+        },
+        {
+          "date": "2026-12-18",
+          "titre": "Échéance de l'idée Spéculatif sur Derichebourg"
+        }
+      ],
+      "sources": [
+        {
+          "titre": "Boursorama (Reuters) : l'Europe finit en nette baisse, Wall Street souffre après la Fed",
+          "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-nette-baisse-wall-street-souffre-apres-la-fed-3b4303084761ae3b7e67843046f8c6c4"
+        },
+        {
+          "titre": "Boursier.com : le CAC 40 sous pression après la Fed",
+          "url": "https://www.boursier.com/indices/actualites/news/cloture-paris-le-cac-40-sous-pression-apres-la-fed-1000027.html"
+        },
+        {
+          "titre": "Yahoo Finance : la vente massive efface 1 500 milliards de dollars à Wall Street",
+          "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
+        },
+        {
+          "titre": "CBS News : les actions chutent après l'inflation de novembre",
+          "url": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/"
+        },
+        {
+          "titre": "ABC News (AP) : les Bourses asiatiques montent après la Fed",
+          "url": "https://abcnews.com/US/wireStory/asian-stocks-climb-us-futures-fall-after-fed-138806687"
+        },
+        {
+          "titre": "Les Échos : TF1 en négociations exclusives pour racheter M6",
+          "url": "https://www.lesechos.fr/tech-medias/medias/le-groupe-tf1-en-negociations-exclusives-pour-racheter-m6-2267151"
+        },
+        {
+          "titre": "Le Point : Bouygues et TF1 repartent à l'assaut de M6",
+          "url": "https://www.lepoint.fr/economie/bouygues-et-tf1-repartent-a-lassaut-de-m6-XXDIYNMIIVGPNHWEJ2V77OADFM/"
+        },
+        {
+          "titre": "ABC Bourse : Ubisoft bondit après un nouvel investissement de Tencent",
+          "url": "https://www.abcbourse.com/marches/ubisoft-bondit-apres-l-annonce-d-un-nouvel-investissement-de-tencent_707422"
+        },
+        {
+          "titre": "Dealroom : Tencent apporte 448 millions d'euros à Ubisoft",
+          "url": "https://dealroom.co/news/180450-tencent-backs-ubisoft-with-448m-to-refinance-debt/"
+        },
+        {
+          "titre": "Boursorama : Berenberg salue le plan stratégique de SCOR",
+          "url": "https://www.boursorama.com/bourse/actualites/berenberg-salue-le-plan-strategique-de-scor-eb19f47ba065c4bb274ae4432df86606"
+        },
+        {
+          "titre": "7sur7 : Stellantis relance Maserati avec des groupes chinois",
+          "url": "https://www.7sur7.be/tech/stellantis-relance-maserati-en-partenariat-avec-des-groupes-chinois~a23aa1c2c/"
+        },
+        {
+          "titre": "Idéal Investisseur : le CAC 40 à la mi-journée, Air Liquide en forte baisse",
+          "url": "https://www.ideal-investisseur.fr/bourse-cryptos/le-cac-40-recule-legerement-a-la-mi-journee-la-tech-parisienne-en-premiere-ligne-34232.html"
+        },
+        {
+          "titre": "Yahoo Finance : historiques de cours (CAC 40, Euro Stoxx 50, S&P 500, Nasdaq, Brent, or, euro/dollar, positions)",
+          "url": "https://finance.yahoo.com/quote/%5EFCHI/history/"
+        }
+      ]
+    },
+    {
       "date": "2026-12-09",
       "titre": "La Fed relève ses taux à 4 %-4,25 % et en prévoit deux de plus en 2027, après une hausse de 0,8 % à Paris",
       "resume": "Le CAC 40 gagne 0,79 % à 8 375,78 points, porté par la défense et les banques, malgré la chute de 20,6 % de Nexans après un gros rachat financé par une augmentation de capital. Après la clôture européenne, la Fed a relevé son taux d'un quart de point à l'unanimité et ses membres prévoient au moins deux hausses en 2027 : Wall Street recule d'environ 0,5 %. Les puces ont pesé en Asie, avec un Nikkei en baisse de 1,1 %.",
@@ -9282,301 +9609,6 @@
         },
         {
           "titre": "Yahoo Finance via data/cours.json : cours de clôture du 11 novembre (source non officielle)",
-          "url": "https://finance.yahoo.com/quote/STLAP.PA/history/"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-10",
-      "titre": "L'inflation américaine freine le CAC 40 (+0,55 %) et rend quasi certaine une hausse des taux de la Fed",
-      "resume": "Le CAC 40 gagne 0,55 % à 8 278,59 points, son plus haut depuis début septembre, porté par le pétrole au plus bas depuis près de deux mois, mais il a perdu la moitié de sa hausse après l'inflation américaine d'octobre, plus forte que prévu. Wall Street recule, le Nasdaq en tête, et le dollar signe sa meilleure séance depuis septembre. Infineon rassure avec ses résultats, mais les valeurs de puces rendent une partie de leurs gains en fin de journée.",
-      "humeur": "hausse",
-      "indices": [
-        {
-          "nom": "CAC 40",
-          "valeur": "8 278,59 pts",
-          "variation": 0.55
-        },
-        {
-          "nom": "Euro Stoxx 50",
-          "valeur": "≈ 6 337 pts",
-          "variation": 0.74
-        },
-        {
-          "nom": "S&P 500 (provisoire, vers 18h30)",
-          "valeur": "≈ 7 484 pts",
-          "variation": -0.87
-        },
-        {
-          "nom": "Nasdaq (provisoire, vers 18h30)",
-          "valeur": "≈ 24 922 pts",
-          "variation": -1.31
-        },
-        {
-          "nom": "Nikkei 225",
-          "valeur": "60 459,58 pts",
-          "variation": 2.87
-        },
-        {
-          "nom": "Hang Seng",
-          "valeur": "24 557,04 pts",
-          "variation": 0.44
-        },
-        {
-          "nom": "Brent (clôture européenne)",
-          "valeur": "92,00 $",
-          "variation": -0.62
-        },
-        {
-          "nom": "Or",
-          "valeur": "≈ 4 053 $",
-          "variation": -2.1
-        },
-        {
-          "nom": "Euro/dollar",
-          "valeur": "1,1150 $",
-          "variation": -0.65
-        }
-      ],
-      "macro": [
-        {
-          "titre": "Inflation américaine : troisième mois au-dessus des attentes",
-          "texte": "Les prix à la consommation ont augmenté de 0,4 % en octobre contre 0,3 % attendu, et de 0,3 % hors énergie et alimentation contre 0,2 %. Fait inédit depuis 1941, aucun taux sur un an n'a pu être calculé, faute de données d'octobre 2025 à cause du « shutdown ». Selon l'outil FedWatch cité par BFM Bourse, une hausse des taux de la Fed le 9 décembre est désormais quasi certaine, et la présidente de la Fed de Dallas plaide même pour au moins un demi-point."
-        },
-        {
-          "titre": "Taux et dollar : forte tension",
-          "texte": "Le rendement à dix ans américain a bondi d'environ 15 points de base à 5,01 %, et le deux ans de 21 points à 4,76 %, selon Reuters. Le dollar signe sa meilleure séance depuis septembre et l'euro recule de 0,65 % à 1,115 dollar. En France, l'OAT à dix ans finit vers 4,80 %."
-        },
-        {
-          "titre": "Pétrole : au plus bas depuis près de deux mois",
-          "texte": "Le Brent termine vers 92 dollars (-0,6 %), après être passé brièvement sous 90 dollars, une première depuis août selon Les Echos cité par Quartz. Marco Rubio a affirmé que les sanctions et le blocus naval rendaient inutiles de grandes opérations de combat en Iran, après la suspension des frappes annoncée par Donald Trump. Les analystes restent prudents : rien de concret ne montre encore qu'un accord de paix est proche."
-        },
-        {
-          "titre": "IA : Anthropic fixe les conditions de son entrée en Bourse",
-          "texte": "Anthropic prévoit de vendre 825 millions d'actions entre 70 et 78 dollars, pour une valorisation pouvant atteindre environ 1 400 milliards de dollars, sous la fourchette évoquée jusqu'ici par la presse américaine. Le prix doit être fixé le 18 novembre, pour une cotation au Nasdaq le lendemain. Ce sera un test de l'appétit des investisseurs pour l'IA, alors que Nvidia reste fragilisée par l'enquête visant son PDG."
-        }
-      ],
-      "portefeuille": {
-        "valeur": 769.51,
-        "pv": -29.77,
-        "texte": "Ton portefeuille vaut 769,51 € pour 799,28 € investis, soit -29,77 €, en hausse d'environ 1,55 € sur la journée. Air Liquide (+0,5 %, plus haut de clôture à 190,34 €), STMicroelectronics (+1,2 %) et l'ETF CAC 40 (+0,5 %) compensent la baisse de 3,45 % de Stellantis, tandis que la hausse du dollar a protégé l'ETF Nasdaq-100 de la baisse de Wall Street."
-      },
-      "valeurs": [
-        {
-          "nom": "Stellantis",
-          "texte": "Le titre recule de 3,45 % à 3,83 € et finit au plus bas du jour, sans nouvelle propre trouvée, dans un secteur automobile en repli (Forvia -2,9 %). Il n'est plus qu'à 2,2 % de ton niveau de sortie de 3,75 € ; le groupe a par ailleurs confirmé la vente de son usine canadienne de Brampton."
-        },
-        {
-          "nom": "STMicroelectronics",
-          "texte": "Porté par les résultats d'Infineon, le titre a touché 41,08 € avant de rendre l'essentiel de sa hausse après l'inflation américaine, pour finir à 40,11 € (+1,2 %). Il reste au-dessus de ton niveau de sortie de 38,61 €, mais sous sa moyenne 20 jours (41,24 €)."
-        },
-        {
-          "nom": "Air Liquide",
-          "texte": "Le titre gagne 0,5 % à 190,34 €, son plus haut cours de clôture depuis au moins six mois, sans annonce propre au groupe. C'est ta meilleure ligne, avec un gain d'environ 8 €."
-        },
-        {
-          "nom": "Amundi PEA Nasdaq-100",
-          "texte": "L'ETF finit quasi stable à 6,53 € (+0,1 %) alors que le Nasdaq reculait d'environ 1,3 % à la clôture de Paris : la hausse du dollar face à l'euro a amorti la baisse. C'est le risque de change, expliqué dans le concept du jour."
-        }
-      ],
-      "idees": [
-        {
-          "nom": "Saint-Gobain",
-          "isin": "FR0000125007",
-          "risque": "Modéré",
-          "prix": "≈ 76 € la part",
-          "texte": "Saint-Gobain gagne 1,87 % à 76,34 €, parmi les meilleures hausses du CAC 40 selon l'AFP, porté par un Brent revenu vers 92 dollars, son plus bas depuis près de deux mois. Ce fabricant de matériaux de construction (verre, isolation, plâtre) consomme beaucoup d'énergie : un pétrole et un gaz moins chers soulagent directement ses marges, et la rénovation énergétique soutient sa demande. Le titre a déjà pris environ 9 % en cinq séances, ce qui invite à ne pas courir après le mouvement. Le principal risque : une reprise des tensions avec l'Iran ferait remonter l'énergie, et des taux plus élevés freinent le bâtiment."
-        },
-        {
-          "nom": "Edenred",
-          "isin": "FR0010908533",
-          "risque": "Élevé",
-          "prix": "≈ 26 € la part",
-          "texte": "Edenred bondit de 6,37 % à 25,89 €, en tête du SBF 120, après qu'un tribunal fédéral brésilien a suspendu une partie de la réforme des titres-restaurant, notamment le plafonnement des commissions, selon ABC Bourse. Le Brésil est le premier marché mondial de ces titres, et cette réforme expliquait une bonne part de la baisse d'environ 13 % du titre sur les 20 séances précédentes. Une part coûte environ 26 €, ce qui reste accessible avec un petit budget. Le principal risque : la décision est provisoire et peut être annulée en appel, ce qui effacerait le rebond aussi vite."
-        },
-        {
-          "nom": "Infineon Technologies",
-          "isin": "DE0006231004",
-          "risque": "Très élevé",
-          "prix": "≈ 49 € la part",
-          "texte": "Infineon a publié des résultats annuels solides : 16,35 milliards d'euros de chiffre d'affaires (+12 %), un quatrième trimestre record à 4,71 milliards, et un objectif d'environ 20 milliards en 2027, avec des ventes aux centres de données d'IA relevées vers 4 milliards. Le titre a bondi jusqu'à 52,06 € avant de rendre presque tout son gain après l'inflation américaine, pour finir à 49,05 € (+0,9 %). C'est une façon européenne, éligible au PEA, de s'exposer à l'électrification des centres de données. Le principal risque : la tendance reste baissière, sous sa moyenne 50 jours vers 55 €, après une chute de près de moitié en six mois, et des taux américains à 5 % pénalisent la tech."
-        }
-      ],
-      "idee": {
-        "nom": "Saint-Gobain",
-        "isin": "FR0000125007",
-        "risque": "Modéré",
-        "prix": "≈ 76 € la part",
-        "texte": "Saint-Gobain gagne 1,87 % à 76,34 €, parmi les meilleures hausses du CAC 40 selon l'AFP, porté par un Brent revenu vers 92 dollars, son plus bas depuis près de deux mois. Ce fabricant de matériaux de construction (verre, isolation, plâtre) consomme beaucoup d'énergie : un pétrole et un gaz moins chers soulagent directement ses marges, et la rénovation énergétique soutient sa demande. Le titre a déjà pris environ 9 % en cinq séances, ce qui invite à ne pas courir après le mouvement. Le principal risque : une reprise des tensions avec l'Iran ferait remonter l'énergie, et des taux plus élevés freinent le bâtiment."
-      },
-      "concept": {
-        "terme": "Le risque de change",
-        "texte": "Le risque de change est le risque que la valeur d'un placement, mesurée en euros, varie à cause du taux de change entre l'euro et une autre devise, et pas seulement à cause du placement lui-même. Un ETF coté en euros qui détient des actions américaines sans couverture de change suit en réalité deux mouvements : celui des actions en dollars et celui du dollar face à l'euro. Quand le dollar monte, la valeur en euros de ces actions monte d'autant, et l'inverse quand il baisse. Mardi, l'euro a perdu environ 0,65 % à 1,115 dollar après l'inflation américaine, si bien que l'ETF PEA Nasdaq-100 a fini quasi stable à Paris alors que le Nasdaq reculait d'environ 1,3 % à la même heure. Cette notion est présentée à titre éducatif et ne constitue pas un conseil.",
-        "references": [
-          {
-            "titre": "AMF : Ce qu'il faut savoir sur les ETF avant d'investir (risque de change)",
-            "url": "https://www.amf-france.org/fr/espace-epargnants/comprendre-les-produits-financiers/placements-collectifs/trackers-etf"
-          },
-          {
-            "titre": "AMF : Connaissez-vous vraiment les risques des différents placements financiers ?",
-            "url": "https://www.amf-france.org/fr/espace-epargnants/savoir-bien-investir/cadrer-son-projet/risques-et-rendements-des-placements/connaissez-vous-vraiment-les-risques-des-differents-placements-financiers"
-          },
-          {
-            "titre": "Investopedia : Exchange Rate Risk ⚠️",
-            "url": "https://www.investopedia.com/terms/e/exchangeraterisk.asp"
-          }
-        ]
-      },
-      "courtTerme": {
-        "contexte": "Le marché européen reste porteur grâce au pétrole, mais le cadre se durcit : l'inflation américaine dépasse les attentes, une hausse des taux de la Fed le 9 décembre est quasi certaine, le taux à dix ans américain repasse au-dessus de 5 % et le Nasdaq recule d'environ 1,3 %. Dans ce contexte, les valeurs technologiques qui montent le matin peuvent rendre leurs gains l'après-midi, comme Infineon et Soitec aujourd'hui : aucune idée ne passe tous les critères ce soir. Le journal ne compte encore aucune idée close, l'échantillon est trop petit pour juger la méthode. Sur tes lignes, Stellantis finit au plus bas du jour à 3,83 € (-3,45 %), à seulement 2,2 % de ton niveau de sortie de 3,75 € : c'est la position à surveiller demain ; STMicroelectronics (40,11 €) reste au-dessus de 38,61 € et Air Liquide signe un plus haut de clôture à 190,34 €.",
-        "opportunites": [
-          {
-            "nom": "Infineon Technologies",
-            "isin": "DE0006231004",
-            "compte": "PEA",
-            "avis": "Attendre",
-            "horizon": "2 à 10 jours",
-            "catalyseur": "Résultats annuels du 10 novembre et objectif 2027 relevé pour les centres de données",
-            "cours": "49,05 €",
-            "entree": "50,50 €, seulement sur une clôture au-dessus",
-            "invalidation": "47,40 €",
-            "objectif": "56,80 €",
-            "ratio": "2,0",
-            "frais": "2 € soit 1,3 % sur 3 actions",
-            "these": "Les chiffres sont bons et le catalyseur est réel : chiffre d'affaires annuel de 16,35 milliards d'euros (+12 %), dividende relevé à 0,38 €, et environ 4 milliards de ventes visées dans les centres de données en 2027. Mais le marché n'a pas tenu le mouvement : ouverture à 50,88 €, plus haut à 52,06 €, clôture à 49,05 €, soit un gain réduit à 0,9 % sur un volume proche de sa moyenne. Le titre reste sous ses moyennes 20 et 50 jours (51,12 € et 55,28 €), donc en tendance baissière. Une clôture au-dessus de 50,50 € montrerait que les acheteurs reprennent la main ; l'invalidation à 47,40 € est à environ 1 ATR (3,06 €) et 6,1 % sous l'entrée. Je n'ai vérifié ni les dirigeants, ni les positions courtes, ni le consensus ce soir.",
-            "risque": "Des taux américains à 5 % et une Fed plus dure pèsent d'abord sur la tech. Sur 3 actions, la perte à l'invalidation serait d'environ 11 € frais compris, soit 1,5 % de ton portefeuille."
-          },
-          {
-            "nom": "Edenred",
-            "isin": "FR0010908533",
-            "compte": "PEA",
-            "avis": "Attendre",
-            "horizon": "2 à 10 jours",
-            "catalyseur": "Suspension partielle de la réforme brésilienne des titres-restaurant par la justice, le 10 novembre",
-            "cours": "25,89 €",
-            "entree": "25,00 €, sur un repli qui tient en clôture",
-            "invalidation": "23,90 €",
-            "objectif": "27,60 €",
-            "ratio": "2,4",
-            "frais": "2 € soit 1,0 % sur 8 actions",
-            "these": "Le fait nouveau est daté et important, car le Brésil est le premier marché mondial des titres-restaurant. Mais le titre a déjà pris 6,37 % sur un volume environ 1,6 fois supérieur à celui de la veille, soit environ 1,5 ATR (1,05 € selon le radar) : acheter ce soir reviendrait à courir après le mouvement. Edenred n'est pas encore dans la liste suivie par le site, donc son ATR n'est pas dans le fichier de cours : je l'y ajoute ce soir. Un repli vers 25 € qui tient permettrait une entrée avec une invalidation à 23,90 €, environ 1 ATR et 4,4 % plus bas, et un objectif vers sa moyenne 50 jours (27,62 €).",
-            "risque": "La décision brésilienne est provisoire et peut être annulée en appel. Sur 8 actions, la perte à l'invalidation serait d'environ 11 € frais compris, soit 1,4 % de ton portefeuille."
-          }
-        ],
-        "retro": ""
-      },
-      "lecon": {
-        "titre": "Gérer le risque : fixer un niveau de sortie et choisir la taille de sa position",
-        "niveau": "Intermédiaire",
-        "texte": "Après l'analyse technique, place à la règle qui protège le plus un petit portefeuille : décider combien on accepte de perdre avant d'acheter. Le niveau de sortie, ou invalidation, est le cours auquel ton idée est jugée fausse ; on le place sous un support ou à au moins 1 ATR de l'entrée, pour ne pas être sorti par une simple variation normale. La perte possible par action est alors l'écart entre l'entrée et la sortie. On en déduit la taille de la position : nombre d'actions = perte maximale acceptée divisée par cet écart, en retirant les frais. Beaucoup d'investisseurs limitent cette perte à 1 à 2 % du portefeuille par idée ; le site fixe un plafond de 3 %. Un ordre stop peut exécuter la sortie automatiquement, mais il ne garantit pas le prix : en cas de chute brutale, il s'exécute au premier cours disponible. Enfin, un niveau de sortie ne se déplace jamais vers le bas pour éviter de vendre.",
-        "exemple": "Ta ligne Stellantis compte 13 actions achetées 4,04 €, avec une sortie à 3,75 €. Si elle est touchée, la perte serait de 13 × 0,29 € = 3,77 €, plus 2 € de frais d'achat et de vente, soit environ 5,77 €, c'est-à-dire 0,75 % de ton portefeuille de 769,51 €. Ce soir, le titre finit à 3,83 € : il ne reste qu'environ 1 € de baisse possible avant ce seuil.",
-        "references": [
-          {
-            "titre": "AMF : De l'achat à la vente de votre titre coté en bourse (ordre stop)",
-            "url": "https://www.amf-france.org/fr/espace-epargnants/comprendre-les-marches-financiers/les-ordres-de-bourse/acheter-et-vendre-un-titre-cote-en-bourse"
-          },
-          {
-            "titre": "AMF, médiateur : un ordre à seuil de déclenchement ne permet pas de maîtriser le prix d'exécution",
-            "url": "https://www.amf-france.org/fr/le-mediateur/journal-de-bord-du-mediateur/dossiers-du-mois/un-ordre-seuil-de-declenchement-ne-permet-pas-de-maitriser-le-prix-dexecution"
-          },
-          {
-            "titre": "ABC Bourse : Comment utiliser les ordres stop en bourse ?",
-            "url": "https://www.abcbourse.com/apprendre/2_comment_utiliser_les_ordres_stop.html"
-          }
-        ]
-      },
-      "quiz": [
-        {
-          "question": "Tu acceptes de perdre au maximum 12 € sur une idée, frais mis à part. Entrée prévue à 30 €, sortie à 28 €. Combien d'actions peux-tu acheter au maximum ?",
-          "choix": [
-            "4 actions",
-            "6 actions",
-            "12 actions",
-            "15 actions"
-          ],
-          "bonne": 1,
-          "explication": "La perte par action est de 30 - 28 = 2 €. Avec 12 € de perte maximale, cela fait 12 / 2 = 6 actions."
-        },
-        {
-          "question": "Tu détiens un ETF coté en euros, sans couverture de change, qui suit des actions américaines. L'indice ne bouge pas en dollars, mais le dollar monte de 2 % face à l'euro. Que devient la valeur de ton ETF en euros ?",
-          "choix": [
-            "Elle baisse d'environ 2 %",
-            "Elle ne bouge pas, puisque l'ETF est coté en euros",
-            "Elle monte d'environ 2 %",
-            "Elle varie seulement si la BCE change ses taux"
-          ],
-          "bonne": 2,
-          "explication": "Les actions sont valorisées en dollars : quand le dollar gagne 2 % face à l'euro, leur valeur en euros monte d'autant. La cotation en euros ne supprime pas le risque de change."
-        },
-        {
-          "question": "Révision : l'action A a un PER de 8, l'action B un PER de 25. Que peut-on en conclure ?",
-          "choix": [
-            "A est forcément une meilleure affaire",
-            "B va forcément baisser",
-            "Le PER ne sert que pour les banques",
-            "Le marché paie B bien plus cher par euro de bénéfice, souvent parce qu'il attend plus de croissance ; il faut comprendre pourquoi A est si peu chère"
-          ],
-          "bonne": 3,
-          "explication": "Le PER compare le prix au bénéfice. Un PER bas peut cacher un problème, un PER élevé refléter une croissance attendue : il se lit toujours avec le contexte."
-        }
-      ],
-      "rendezvous": [
-        {
-          "date": "2026-11-11",
-          "titre": "Siemens Energy et Vestas : résultats ; OPEP : rapport mensuel sur le pétrole"
-        },
-        {
-          "date": "2026-11-12",
-          "titre": "Siemens et Allianz : résultats ; aux États-Unis, Applied Materials et Cisco"
-        },
-        {
-          "date": "2026-11-13",
-          "titre": "États-Unis : prix à la production (14h30) ; zone euro : PIB du 3e trimestre (11h00)"
-        },
-        {
-          "date": "2026-11-17",
-          "titre": "États-Unis : ventes au détail d'octobre (date à confirmer)"
-        },
-        {
-          "date": "2026-11-18",
-          "titre": "Anthropic : prix de l'introduction en Bourse ; Soitec : résultats semestriels (à confirmer) ; Fed : compte rendu de la réunion d'octobre (20h00)"
-        },
-        {
-          "date": "2026-11-19",
-          "titre": "Anthropic : premier jour de cotation au Nasdaq (prévu)"
-        }
-      ],
-      "sources": [
-        {
-          "titre": "BFM Bourse : freiné par l'inflation américaine, le CAC 40 échoue aux portes des 8 300 points (10 novembre)",
-          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-freine-par-l-inflation-americaine-le-cac-40-echoue-aux-portes-des-8300-points-1173544.html"
-        },
-        {
-          "titre": "Reuters via Boursorama : l'Europe finit en hausse, tumulte à Wall Street après l'inflation (10 novembre)",
-          "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-hausse-tumulte-a-wall-street-apres-l-inflation-91fe46dc5a4dc37def19f7796cd825f2"
-        },
-        {
-          "titre": "Quartz : le CAC 40 termine en hausse de 0,55 % avec la baisse du pétrole (10 novembre)",
-          "url": "https://fr.qz.com/cac-40-hausse-petrole-inflation-americaine-bourse-111026"
-        },
-        {
-          "titre": "Boursorama : une publication annuelle rassurante galvanise Infineon (10 novembre)",
-          "url": "https://www.boursorama.com/bourse/actualites-amp/une-publication-annuelle-rassurante-galvanise-infineon-4b81c2d9bb307ce5d4b6818305d66dc1"
-        },
-        {
-          "titre": "ABC Bourse : Edenred et Pluxee montent, la réforme des titres-restaurant suspendue au Brésil (10 novembre)",
-          "url": "https://www.abcbourse.com/marches/edenred-et-pluxee-montent-en-bourse-la-reforme-des-titres-restaurant-suspendue_705916"
-        },
-        {
-          "titre": "USAGOLD : l'or recule de 2,1 % après l'inflation américaine (10 novembre)",
-          "url": "https://www.usagold.com/daily-precious-metals-market-report-november-10-2026/"
-        },
-        {
-          "titre": "Stock Titan : Stellantis vend l'usine de Brampton à Roshel",
-          "url": "https://www.stocktitan.net/sec-filings/STLA/6-k-stellantis-n-v-current-report-foreign-issuer-621980e3f65e.html"
-        },
-        {
-          "titre": "Yahoo Finance via Firecrawl : cours de clôture du 10 novembre (source non officielle)",
           "url": "https://finance.yahoo.com/quote/STLAP.PA/history/"
         }
       ]

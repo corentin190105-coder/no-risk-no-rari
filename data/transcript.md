@@ -690,3 +690,13 @@ Le taux neutre est le niveau de taux d'intérêt qui ne freine ni n'accélère l
 **Références**
 - [Banque de France : Taux d'intérêt naturel, estimations pour la zone euro](https://www.banque-france.fr/fr/publications-et-statistiques/publications/taux-dinteret-naturel-estimations-pour-la-zone-euro)
 - [Banque de France : Comment juger du niveau des taux d'intérêt ?](https://www.banque-france.fr/fr/publications-et-statistiques/publications/comment-juger-du-niveau-des-taux-dinteret)
+
+## Q: Qu'est-ce que l'obligation convertible ?
+
+_2026-12-10 21:07 CET_
+
+Une obligation convertible est un prêt accordé à une entreprise qui peut, à certaines conditions, être transformé en actions de cette entreprise au lieu d'être remboursé en argent. Comme une obligation classique, elle verse en général un intérêt, souvent plus faible, car le prêteur reçoit en échange la possibilité de profiter d'une hausse future de l'action. Pour l'entreprise, c'est un moyen d'emprunter moins cher ou de trouver de l'argent quand les prêteurs hésitent ; pour les actionnaires existants, c'est une dilution possible, puisque de nouvelles actions peuvent être créées lors de la conversion. Ce jeudi, Ubisoft a annoncé un financement de 448 millions d'euros de Tencent, dont 98 millions d'euros d'obligations convertibles en actions Ubisoft et 175 millions d'euros d'obligations convertibles dans sa filiale Vantage Studios (Dealroom, Reuters) : le titre a bondi de 16,6 % car la dette devient plus soutenable, mais une partie du gain pourra être diluée plus tard. Avant d'acheter une action, regarde donc si des convertibles existent, à quel prix elles se convertissent et pour combien de titres.
+
+**Références**
+- [AMF : Comprendre les obligations avant d'investir](https://www.amf-france.org/fr/espace-epargnants/comprendre-les-produits-financiers/actions-obligations/obligations/comprendre-les-obligations-avant-dinvestir)
+- [Investor.gov (SEC) : Convertible bonds (en anglais)](https://www.investor.gov/introduction-investing/investing-basics/glossary/convertible-bonds)

@@ -37,7 +37,9 @@
     "DBG.PA",
     "ENGI.PA",
     "ALLIX.PA",
-    "FRVIA.PA"
+    "FRVIA.PA",
+    "SCR.PA",
+    "TFI.PA"
   ],
   "indices": [
     "^FCHI",
