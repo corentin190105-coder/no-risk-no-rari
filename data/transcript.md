@@ -700,3 +700,13 @@ Une obligation convertible est un prêt accordé à une entreprise qui peut, à 
 **Références**
 - [AMF : Comprendre les obligations avant d'investir](https://www.amf-france.org/fr/espace-epargnants/comprendre-les-produits-financiers/actions-obligations/obligations/comprendre-les-obligations-avant-dinvestir)
 - [Investor.gov (SEC) : Convertible bonds (en anglais)](https://www.investor.gov/introduction-investing/investing-basics/glossary/convertible-bonds)
+
+## Q: Qu'est-ce que le coupe-circuit boursier (réservation de cotation) ?
+
+_2026-12-11 21:03 CET_
+
+Un coupe-circuit est une pause automatique de la cotation quand un cours ou un indice bouge trop vite, pour laisser aux acheteurs et aux vendeurs le temps de réfléchir au lieu de vendre dans la panique. Sur Euronext, chaque action a des seuils fixés chaque jour : si un ordre ferait bouger le cours au-delà, la valeur est « réservée » au moins 3 minutes, puis la cotation reprend par un fixing ; pour les valeurs du CAC 40, la pause se déclenche dès 3 % d'écart avec le dernier cours ou 8 % avec le cours de référence (Euronext). Pendant cette pause, ton ordre peut s'exécuter à un prix très différent de celui affiché juste avant, surtout si c'est un ordre au marché. Ce vendredi, la Bourse de Séoul a déclenché un mécanisme de ce type sur les ventes par programmes informatiques, le Kospi chutant de 5,4 % avec les puces (Al Jazeera). Retiens qu'en séance agitée, un ordre à cours limité te protège mieux qu'un ordre au marché.
+
+**Références**
+- [AMF, médiateur : ordre de bourse, quand la réservation de cotation réserve des surprises](https://www.amf-france.org/fr/le-mediateur/journal-de-bord-du-mediateur/dossiers-du-mois/ordre-de-bourse-quand-la-reservation-de-cotation-reserve-des-surprises)
+- [Euronext : les mécanismes de protection de ses marchés (en anglais)](https://euronext.com/en/news/trading-safeguards-euronext-markets)
