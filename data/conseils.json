@@ -1,8 +1,8 @@
 {
-  "maj": "2026-12-11T21:05:00+01:00",
+  "maj": "2026-12-12T21:10:00+01:00",
   "verdict": {
-    "titre": "STMicroelectronics et Stellantis rebondissent mais restent sous leurs niveaux de sortie : la vente reste l'action la plus importante",
-    "texte": "Ton portefeuille vaut 746,37 €, soit -52,91 €, presque stable sur la journée. STMicroelectronics (38,17 €) a fini à 0,44 € de son niveau de sortie de 38,61 € après un plus bas à 35,79 €, et Stellantis (3,10 €) reste très loin sous 3,75 € : si tu ne les as pas encore vendues, place lundi des ordres à cours limité proches du cours, puis saisis les ventes dans ton journal. Côté achats, rien ne passe les critères avant la BCE du 17 décembre : Air France-KLM a un vrai catalyseur mais a déjà trop monté, l'idée Derichebourg reste ouverte avec son invalidation à 7,78 €, et le socle ETF Monde reste le seul achat sans condition de marché."
+    "titre": "Week-end sans séance : la vente de STMicroelectronics et de Stellantis reste l'action la plus importante lundi",
+    "texte": "Ton portefeuille vaut 746,37 €, soit -52,91 €, aux cours de vendredi. STMicroelectronics (38,17 €) et Stellantis (3,10 €) restent sous leurs niveaux de sortie de 38,61 € et 3,75 € : si tu ne les as pas encore vendues, place lundi des ordres à cours limité proches du cours ; l'acompte de 0,08 € de STMicroelectronics détaché lundi te reste acquis. Côté achats, rien ne passe les critères avant la BCE de jeudi et les résultats de Micron : Soitec est un plan Attendre pour vendredi seulement, l'idée Derichebourg reste ouverte jusqu'au 18 décembre, et le socle ETF Monde reste le seul achat sans condition de marché."
   },
   "lecture": "J'ai testé 5 ans d'historique sur environ 95 actions françaises. Résultat : aucun des trois signaux techniques ne bat des entrées au hasard, et tous perdent environ 0,7 à 0,9 % par opération après 2 € de frais sur 200 €. Un signal technique seul n'est donc pas une raison d'acheter. Il aide à trouver des valeurs à étudier, pas à décider. Les frais pèsent lourd sur de petits montants : mieux vaut peu d'ordres, bien choisis. J'ai aussi testé des méthodes plus longues, revues chaque mois : momentum et actions calmes font moins bien qu'un panier égal de toutes les actions. Ce panier est flatté car il exclut les sociétés disparues, mais aucune règle simple de sélection ne le bat.",
   "positions": [
@@ -203,14 +203,14 @@
       "faux": "Une dévaluation dans un pays clé, une instabilité politique locale ou une baisse des marges de distribution pèseraient sur le titre. Les données de tendance viennent d'une seule source."
     },
     {
-      "nom": "Aixtron",
-      "isin": "DE000A0WMPJ6",
-      "symbole": "AIXA.DE",
-      "theme": "Puces de puissance et lasers pour centres de données",
+      "nom": "Eutelsat",
+      "isin": "FR0010221234",
+      "symbole": "ETL.PA",
+      "theme": "Les satellites et la souveraineté des communications européennes",
       "risque": "Très élevé",
-      "pourquoi": "Tu n'as aucun fabricant d'équipements de semi-conducteurs. Aixtron, allemand et éligible au PEA, a vu ses commandes du troisième trimestre plus que doubler sur un an et rachète jusqu'à 100 millions d'euros de ses actions jusqu'au 26 février 2027 (Börsen-Zeitung, 2 décembre). Le 11 décembre, il finit en hausse à 29,19 € malgré le krach des puces en Asie (Yahoo Finance).",
-      "aBorder": "À étudier : date des résultats annuels, part des commandes liées aux centres de données, disponibilité de la cotation Xetra chez Trade Republic.",
-      "faux": "Le cours est extrêmement volatil (environ 20 € en janvier, plus de 60 € en juin, 25 € fin novembre) et une obligation convertible de 450 millions d'euros pourrait diluer les actionnaires si le cours dépasse environ 51 €."
+      "pourquoi": "Tu n'as aucune valeur spatiale. Eutelsat, opérateur français de satellites, a lancé le 7 décembre 32 satellites OneWeb construits par Airbus à Toulouse, premier pas du renouvellement de sa constellation en orbite basse, la seule alternative européenne à Starlink ; le titre a fini vers 1,70 € vendredi (Idéal Investisseur).",
+      "aBorder": "À étudier : dette, besoins d'investissement de la nouvelle constellation, rôle des États actionnaires et disponibilité chez Trade Republic. Prochains résultats le 12 février 2027.",
+      "faux": "La société perd de l'argent, le titre reste loin sous sa moyenne 200 jours (environ 2,21 €) et une augmentation de capital ou un retard de lancement ferait rechuter le cours."
     }
   ]
 }

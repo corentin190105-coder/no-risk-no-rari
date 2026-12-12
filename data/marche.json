@@ -1,7 +1,7 @@
 {
   "meta": {
-    "date": "2026-12-11T21:05:00+01:00",
-    "resume": "Vendredi 11 décembre 2026 : le CAC 40 limite sa baisse à -0,37 % (8 230,29 points) et perd 1,6 % sur la semaine, après un krach des puces en Asie le matin et un rebond de l'après-midi porté par la chute de 6 % du pétrole. Ton portefeuille vaut 746,37 € pour 799,28 € investis, soit -52,91 €. STMicroelectronics (38,17 €) et Stellantis (3,10 €) remontent mais restent sous leurs niveaux de sortie."
+    "date": "2026-12-12T21:10:00+01:00",
+    "resume": "Samedi 12 décembre 2026, marchés fermés : les cours sont ceux de vendredi, où le CAC 40 a fini à 8 230,29 points (-0,37 %, -1,6 % sur la semaine). Ton portefeuille vaut 746,37 € pour 799,28 € investis, soit -52,91 €. Washington a évité la paralysie budgétaire jusqu'au 19 mars ; la semaine prochaine, BCE, Banque d'Angleterre et Banque du Japon décident de leurs taux."
   },
   "actifs": [
     {
@@ -2050,24 +2050,6 @@
   ],
   "agenda": [
     {
-      "id": "us-jobs-2026-11",
-      "date": "2026-12-04",
-      "titre": "États-Unis : rapport sur l'emploi de novembre (publié)",
-      "detail": "6 000 postes perdus contre 80 000 à 86 000 créations attendues, chômage revenu à 4 % (Boursorama, BFM Bourse). Les taux longs reculent : 4,53 % pour l'OAT française à 10 ans contre 4,61 %."
-    },
-    {
-      "id": "gle-rachat-2026-12-04",
-      "date": "2026-12-04",
-      "titre": "Société Générale : début possible du rachat d'actions exceptionnel de 1,25 milliard d'euros",
-      "detail": "Annoncé le 2 décembre après la clôture, pour annulation des titres, avec un impact d'environ -30 points de base sur le ratio CET1 (communiqué de Société Générale)."
-    },
-    {
-      "id": "nvidia-10q-2026-12",
-      "date": "2026-12-04",
-      "titre": "Nvidia : rapport trimestriel (10-Q) non déposé dans les délais",
-      "detail": "Nvidia a déposé un avis de retard (formulaire 12b-25) et signale des faiblesses importantes de contrôle interne, liées à une enquête interne et à des livraisons à Taïwan ; elle compte publier dans le délai supplémentaire de cinq jours. L'action perd 7,8 % et l'indice des semi-conducteurs 6,4 % (Boursorama, CASRAI)."
-    },
-    {
       "id": "sentix-ez-pib-2026-12-07",
       "date": "2026-12-07",
       "titre": "Zone euro : PIB du 3e trimestre confirmé (publié)",
@@ -2122,12 +2104,6 @@
       "detail": "Décision attendue, l'inflation suisse s'étant stabilisée."
     },
     {
-      "id": "us-budget-2026-12-11",
-      "date": "2026-12-11",
-      "titre": "États-Unis : fin du budget provisoire, risque de fermeture partielle de l'administration",
-      "detail": "Le financement provisoire expire après le vendredi 11 décembre ; les négociations portent notamment sur les dépenses militaires liées à l'Iran (Rio Times). Donald Trump menace de réduire la présence militaire américaine en Europe si le Congrès n'évite pas le blocage budgétaire (MoneyVox, 8 décembre)."
-    },
-    {
       "id": "fr-ipc-def-2026-11",
       "date": "2026-12-11",
       "titre": "France : inflation définitive de novembre (8h45) ; rapport mensuel de l'AIE sur le pétrole",
@@ -2146,6 +2122,12 @@
       "detail": "Discussions avec l'État belge, avec des divergences sur la valorisation (ABC Bourse, 5 novembre)."
     },
     {
+      "id": "us-budget-2026-12-12",
+      "date": "2026-12-12",
+      "titre": "États-Unis : budget provisoire signé, pas de fermeture de l'État fédéral (publié)",
+      "detail": "Le Sénat a voté vendredi le texte de la Chambre et Donald Trump l'a signé samedi : la plupart des administrations sont financées jusqu'au 19 mars (Seeking Alpha, NPR). Le risque de blocage revient au printemps."
+    },
+    {
       "id": "g20-2026-12-14",
       "date": "2026-12-14",
       "titre": "Sommet du G20 près de Miami (14 et 15 décembre)",
@@ -2156,6 +2138,18 @@
       "date": "2026-12-14",
       "titre": "STMicroelectronics : détachement d'un acompte sur dividende de 0,08 €",
       "detail": "Le cours baisse mécaniquement du montant détaché ce jour-là."
+    },
+    {
+      "id": "chine-activite-2026-12-15",
+      "date": "2026-12-15",
+      "titre": "Chine : production industrielle et ventes au détail de novembre ; États-Unis : prix à la production (PPI)",
+      "detail": "Les chiffres chinois d'octobre avaient déçu ; ils comptent pour le luxe et les semi-conducteurs (Newsquawk)."
+    },
+    {
+      "id": "pmi-ventes-us-2026-12-16",
+      "date": "2026-12-16",
+      "titre": "Indices PMI flash de décembre (zone euro, États-Unis) et ventes au détail américaines de novembre",
+      "detail": "Un ralentissement de la consommation américaine soutiendrait les obligations ; des PMI faibles en zone euro relanceraient le débat sur les hausses de la BCE (Newsquawk)."
     },
     {
       "id": "bce-2026-12",
@@ -2170,10 +2164,28 @@
       "detail": "Troisième hausse de l'année attendue ; 38 économistes sur 73 voient une autre hausse en mars. Dernière réunion de décembre pour Christine Lagarde, qui part en février."
     },
     {
+      "id": "boe-2026-12-17",
+      "date": "2026-12-17",
+      "titre": "Banque d'Angleterre : décision sur les taux, le même jour que la BCE",
+      "detail": "Les membres sont partagés entre une hausse à 4,25 % et un statu quo à 4 % (Newsquawk)."
+    },
+    {
+      "id": "micron-2026-12-17",
+      "date": "2026-12-17",
+      "titre": "Micron : résultats trimestriels après la clôture de Wall Street",
+      "detail": "Premier grand test de la demande de puces mémoire pour l'IA depuis la chute du secteur ; réaction attendue le 18 décembre sur STMicroelectronics, Soitec et ton ETF Nasdaq-100 (communiqué de Micron)."
+    },
+    {
       "id": "dbg-idee-2026-12-18",
       "date": "2026-12-18",
       "titre": "Échéance de l'idée Spéculatif sur Derichebourg",
       "detail": "Idée ouverte le 4 décembre après des résultats annuels supérieurs aux attentes."
+    },
+    {
+      "id": "boj-2026-12-18",
+      "date": "2026-12-18",
+      "titre": "Banque du Japon : hausse à 1,50 % attendue ; échéance trimestrielle des produits dérivés (« quatre sorcières »)",
+      "detail": "Les 70 économistes interrogés par Reuters attendent la hausse ; l'échéance des contrats à terme et options peut gonfler les volumes et la volatilité en fin de séance (Newsquawk)."
     }
   ],
   "historique": [
@@ -2494,6 +2506,11 @@
     },
     {
       "d": "2026-12-11",
+      "valeur": 746.37,
+      "investi": 799.28
+    },
+    {
+      "d": "2026-12-12",
       "valeur": 746.37,
       "investi": 799.28
     }

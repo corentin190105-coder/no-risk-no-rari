@@ -710,3 +710,13 @@ Un coupe-circuit est une pause automatique de la cotation quand un cours ou un i
 **Références**
 - [AMF, médiateur : ordre de bourse, quand la réservation de cotation réserve des surprises](https://www.amf-france.org/fr/le-mediateur/journal-de-bord-du-mediateur/dossiers-du-mois/ordre-de-bourse-quand-la-reservation-de-cotation-reserve-des-surprises)
 - [Euronext : les mécanismes de protection de ses marchés (en anglais)](https://euronext.com/en/news/trading-safeguards-euronext-markets)
+
+## Q: Qu'est-ce que le shutdown américain (fermeture de l'administration fédérale) ?
+
+_2026-12-12 21:02 CET_
+
+Un shutdown est la fermeture partielle de l'administration fédérale américaine quand le Congrès n'a pas voté à temps les crédits qui lui permettent de dépenser. Les services jugés non essentiels s'arrêtent et des centaines de milliers de fonctionnaires sont mis au chômage technique ou travaillent sans être payés, alors que l'armée, la sécurité ou les retraites continuent. Pour l'éviter, le Congrès vote souvent un budget provisoire, appelé « continuing resolution », qui prolonge les dépenses au niveau actuel pendant quelques semaines ou quelques mois. Pour les marchés, le principal risque est la suspension des statistiques officielles, comme l'emploi ou l'inflation, qui prive la Fed et les investisseurs de repères, et un léger coup de frein à la croissance si la fermeture dure. Ce samedi, Donald Trump a signé le budget provisoire voté vendredi par le Sénat : la plupart des administrations sont financées jusqu'au 19 mars (Seeking Alpha), donc le même risque reviendra au printemps.
+
+**Références**
+- [La finance pour tous : Shutdown à Washington, quand l'État fédéral s'arrête](https://www.lafinancepourtous.com/2025/10/06/shutdown-a-washington-quand-letat-federal-sarrete/)
+- [Brookings : What is a government shutdown? (en anglais)](https://www.brookings.edu/articles/what-is-a-government-shutdown/)
