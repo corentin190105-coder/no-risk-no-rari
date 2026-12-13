@@ -1,6 +1,309 @@
 {
   "points": [
     {
+      "date": "2026-12-13",
+      "titre": "Dimanche sans cotation : le gouvernement Lecornu tient et Trump arrive au G20 avec une trêve chinoise à prolonger",
+      "resume": "Les marchés sont fermés et les cours sont ceux de vendredi : le CAC 40 a fini à 8 230,29 points (-0,37 %) et perd 1,6 % sur la semaine. Le week-end n'apporte pas de choc : le gouvernement a survécu vendredi aux motions de censure, et Donald Trump doit retrouver Xi Jinping au G20 de Miami lundi et mardi. La semaine sera décisive avec Oracle lundi soir, la BCE et Micron jeudi, puis la Banque du Japon et les quatre sorcières vendredi.",
+      "humeur": "stable",
+      "indices": [
+        {
+          "nom": "CAC 40 (vendredi)",
+          "valeur": "8 230,29 pts",
+          "variation": -0.37
+        },
+        {
+          "nom": "Euro Stoxx 50 (vendredi)",
+          "valeur": "6 075,43 pts",
+          "variation": -0.74
+        },
+        {
+          "nom": "S&P 500 (clôture de vendredi)",
+          "valeur": "7 066,17 pts",
+          "variation": 0.28
+        },
+        {
+          "nom": "Nasdaq Composite (clôture de vendredi)",
+          "valeur": "23 587,96 pts",
+          "variation": 1.09
+        },
+        {
+          "nom": "Nikkei 225 (vendredi)",
+          "valeur": "57 564,61 pts",
+          "variation": -3.76
+        },
+        {
+          "nom": "Hang Seng (vendredi)",
+          "valeur": "22 227,41 pts",
+          "variation": -0.88
+        },
+        {
+          "nom": "Brent (clôture de vendredi)",
+          "valeur": "≈ 84,8 $",
+          "variation": -6.0
+        },
+        {
+          "nom": "Or (vendredi soir)",
+          "valeur": "≈ 3 753 $",
+          "variation": 0.2
+        },
+        {
+          "nom": "Euro/dollar (vendredi soir, non recoupé)",
+          "valeur": "≈ 1,079 $",
+          "variation": 0.19
+        }
+      ],
+      "macro": [
+        {
+          "titre": "G20 de Miami : la trêve avec la Chine au menu",
+          "texte": "Le sommet du G20 se tient lundi et mardi près de Miami. Donald Trump a dit vouloir prolonger la trêve commerciale avec la Chine au-delà du 10 janvier, sans en donner la durée, avant de rencontrer Xi Jinping (South China Morning Post), et le Brésil pourrait refuser une déclaration commune qui soutiendrait les droits de douane américains. Une prolongation claire soutiendrait le luxe et les valeurs exposées à la Chine."
+        },
+        {
+          "titre": "BCE jeudi : une hausse de 0,25 point attendue",
+          "texte": "La BCE annonce sa décision jeudi à 14h15, suivie de la conférence de Christine Lagarde à 14h45 ; le marché attend une hausse de 0,25 point et un économiste d'AllianzGI voit le taux directeur à 3 % en mars (ABC Bourse). La Fed a déjà relevé ses taux à 4 %-4,25 % le 9 décembre : la hausse des taux des deux côtés de l'Atlantique pèse sur les valeurs de croissance."
+        },
+        {
+          "titre": "Ormuz : l'Iran durcit ses règles au 1er janvier",
+          "texte": "L'Iran a annoncé que les navires ayant fait escale dans un port israélien à partir du 1er janvier seront interdits de passage dans le détroit d'Ormuz jusqu'à 24 mois (Al Jazeera). Le trafic y reste très inférieur à la normale, ce qui rend la baisse du Brent à 84,8 $ vendredi fragile."
+        },
+        {
+          "titre": "France : le gouvernement survit, le budget avance",
+          "texte": "Les deux motions de censure de la gauche ont obtenu 125 et 172 voix, loin des 288 nécessaires, le Rassemblement national ayant refusé de les voter après le renoncement à désindexer la plupart des retraites (Toute l'Europe). Le gouvernement vise toujours un déficit de 5 % du PIB en 2027 : un risque de moins pour le taux français à 10 ans et les banques, mais de nouvelles motions sont déposées."
+        }
+      ],
+      "portefeuille": {
+        "valeur": 746.37,
+        "pv": -52.91,
+        "texte": "Marchés fermés : ton portefeuille vaut toujours 746,37 € pour 799,28 € investis, soit -52,91 €, aux cours de clôture de vendredi. Lundi, STMicroelectronics détache son acompte de 0,08 € par action, et la vente prévue de STMicroelectronics et de Stellantis reste l'action la plus importante du plan."
+      },
+      "valeurs": [
+        {
+          "nom": "STMicroelectronics",
+          "texte": "Détachement lundi de l'acompte de 0,08 € par action ; le titre (38,17 €) reste sous ton niveau de sortie de 38,61 €. Oracle lundi soir puis Micron jeudi soir donneront le ton aux puces."
+        },
+        {
+          "nom": "Amundi PEA Nasdaq-100",
+          "texte": "Oracle publie lundi après la clôture de Wall Street : c'est le premier test de la semaine pour les grandes valeurs de l'IA qui pèsent lourd dans cet ETF."
+        },
+        {
+          "nom": "Derichebourg",
+          "texte": "Idée Spéculatif toujours ouverte à 8,06 €, entre l'invalidation de 7,78 € et l'objectif de 9,05 €, échéance vendredi 18 décembre."
+        }
+      ],
+      "idees": [
+        {
+          "nom": "LVMH",
+          "isin": "FR0000121014",
+          "risque": "Modéré",
+          "prix": "≈ 388 € la part",
+          "texte": "Le luxe est le secteur européen le plus exposé à la relation entre Washington et Pékin, et Donald Trump a dit vouloir prolonger la trêve commerciale avec la Chine au-delà du 10 janvier avant de rencontrer Xi Jinping au G20 de Miami (South China Morning Post). Les ventes au détail chinoises de novembre, publiées mardi, donneront un second repère. LVMH a fini vendredi vers 388 €, environ 36 % sous son niveau d'il y a un an et sous sa moyenne 200 jours (environ 443 €), alors que l'objectif médian des analystes est de 472,50 € (Idéal Investisseur, 9 décembre). Le principal risque : la demande chinoise reste faible, et une rencontre sans résultat concret laisserait le titre sous son support d'environ 382 €. Une part dépasse la moitié d'un ordre de 400 € : c'est une idée à étudier, pas un achat court terme."
+        },
+        {
+          "nom": "Capgemini",
+          "isin": "FR0000125338",
+          "risque": "Élevé",
+          "prix": "≈ 125 € la part",
+          "texte": "Oracle publie lundi soir et Micron jeudi soir : ce seront les deux grands tests de la semaine pour les dépenses liées à l'IA, dont les sociétés de services informatiques comme Capgemini profitent quand leurs clients lancent des projets. Le titre a fini vendredi à 124,95 € (-0,5 %), bien au-dessus de sa moyenne 200 jours et juste sous une résistance à 130,50 € ; l'objectif médian des analystes est de 151,80 € et les résultats annuels ne tombent que le 16 février (Idéal Investisseur). Le principal risque : une déception d'Oracle relancerait les doutes sur le financement de l'IA, et le titre a déjà gagné environ 23 % en trois mois. Capgemini n'est pas encore dans ta liste suivie : il faudrait l'y ajouter avant d'en faire une idée court terme."
+        },
+        {
+          "nom": "Vallourec",
+          "isin": "FR0013506730",
+          "risque": "Élevé",
+          "prix": "≈ 15,25 € la part",
+          "texte": "Vallourec fabrique les tubes en acier utilisés pour les puits de pétrole et de gaz, et le titre a payé la chute du Brent : il a fini vendredi à 15,25 € (-4,7 %), environ 20 % sous son niveau d'il y a un mois et sous ses moyennes 20, 50 et 200 jours (Idéal Investisseur, données Yahoo). Le marché pétrolier reste pourtant tendu : l'Iran interdira à partir du 1er janvier le détroit d'Ormuz aux navires ayant fait escale en Israël (Al Jazeera), et BP tient mardi une journée investisseurs sur ses projets. Une part abordable, autour de 15 €, permet une petite ligne. Le principal risque : la tendance reste baissière, le prochain support cité est 14,55 €, et une vraie détente avec l'Iran ferait encore baisser le pétrole."
+        }
+      ],
+      "idee": {
+        "nom": "LVMH",
+        "isin": "FR0000121014",
+        "risque": "Modéré",
+        "prix": "≈ 388 € la part",
+        "texte": "Le luxe est le secteur européen le plus exposé à la relation entre Washington et Pékin, et Donald Trump a dit vouloir prolonger la trêve commerciale avec la Chine au-delà du 10 janvier avant de rencontrer Xi Jinping au G20 de Miami (South China Morning Post). Les ventes au détail chinoises de novembre, publiées mardi, donneront un second repère. LVMH a fini vendredi vers 388 €, environ 36 % sous son niveau d'il y a un an et sous sa moyenne 200 jours (environ 443 €), alors que l'objectif médian des analystes est de 472,50 € (Idéal Investisseur, 9 décembre). Le principal risque : la demande chinoise reste faible, et une rencontre sans résultat concret laisserait le titre sous son support d'environ 382 €. Une part dépasse la moitié d'un ordre de 400 € : c'est une idée à étudier, pas un achat court terme."
+      },
+      "concept": {
+        "terme": "Le jour des « quatre sorcières » (échéance trimestrielle des produits dérivés)",
+        "texte": "Le jour des « quatre sorcières » est le troisième vendredi de mars, juin, septembre et décembre, quand expirent en même temps quatre familles de produits dérivés : les contrats à terme et les options sur indices, et les contrats à terme et les options sur actions. Les investisseurs qui détiennent ces contrats doivent les solder, les prolonger sur l'échéance suivante ou livrer les titres, ce qui gonfle fortement les volumes, surtout en fin de séance, et peut provoquer des mouvements brusques. Ces mouvements sont surtout techniques : ils ne disent rien de la santé des entreprises et s'effacent souvent dans les jours qui suivent. Cette semaine, la séance des quatre sorcières tombe vendredi 18 décembre, le lendemain de la BCE et des résultats de Micron, et le jour de la Banque du Japon. Pour un petit investisseur, la règle pratique est d'éviter les ordres au marché en fin de séance ce jour-là et de ne pas lire un mouvement de dernière minute comme un signal.",
+        "references": [
+          {
+            "titre": "ABC Bourse : les journées des 3 ou des 4 sorcières en Bourse",
+            "url": "https://www.abcbourse.com/apprendre/1_les_journees_des_3_ou_des_4_sorcieres_en_bourse.html"
+          },
+          {
+            "titre": "Test Achats Invest : lexique, Triple Witching Day",
+            "url": "https://www.test-achats.be/invest/lexicon/t/triple-witching-day-fr"
+          }
+        ]
+      },
+      "courtTerme": {
+        "contexte": "Dimanche sans séance, et rien de nouveau ce week-end ne rend le marché plus porteur : le CAC 40 a perdu 1,6 % sur la semaine et reste à peine au-dessus de sa moyenne 20 jours (environ 8 208 points), tandis que le S&P 500 et le Nasdaq restent sous leurs moyennes 20 et 50 jours (données Yahoo). Ce qui change depuis hier : le gouvernement Lecornu a survécu aux deux motions de censure (125 et 172 voix sur 288 nécessaires), ce qui retire un risque pour les banques françaises, et le G20 s'ouvre lundi avec une rencontre Trump-Xi. Les vrais catalyseurs restent datés plus tard : Oracle lundi soir, BCE jeudi 14h15, Micron jeudi soir, Banque du Japon et quatre sorcières vendredi. Aucune idée ne passe les critères Favorable ou Spéculatif ce soir. Le journal compte 4 idées closes, toutes Spéculatif, pour une gagnante (Société Générale) : l'échantillon, sous 10 idées, est trop petit pour juger la méthode, mais il justifie de rester sélectif. Sur tes lignes, STMicroelectronics (38,17 €, acompte de 0,08 € détaché lundi) et Stellantis (3,10 €) restent sous leurs niveaux de sortie de 38,61 € et 3,75 €.",
+        "retro": "",
+        "opportunites": [
+          {
+            "nom": "Derichebourg",
+            "isin": "FR0000053381",
+            "compte": "PEA",
+            "avis": "Spéculatif",
+            "horizon": "idée ouverte le 4 décembre, échéance 18 décembre",
+            "catalyseur": "Résultats annuels du 4 décembre supérieurs aux objectifs, dividende doublé et prévisions relevées",
+            "cours": "8,06 €",
+            "entree": "8,20 €, touchée le 8 décembre",
+            "invalidation": "7,78 €",
+            "objectif": "9,05 €",
+            "ratio": "2,0",
+            "frais": "48 actions pour environ 393,60 € ; perte maximale environ 22,20 € et gain visé environ 38,80 €, nets de 2 € de frais ; à 8,06 €, la position perd environ 6,70 € avant frais",
+            "these": "Derichebourg recycle des métaux et fournit des services aux entreprises. Aucun fait nouveau ce week-end : le titre reste à 8,06 €, entre l'invalidation de 7,78 € et l'entrée de 8,20 €, au-dessus de ses moyennes 20 et 50 jours (environ 7,81 € et 7,86 €). Le catalyseur de départ reste solide (EBE courant +27,1 %, dividende doublé à 0,26 €), mais le titre n'a pas confirmé depuis. Il reste cinq séances avant l'échéance du 18 décembre, avec la BCE jeudi et les quatre sorcières vendredi, qui peuvent secouer les cours en fin de séance. Probabilité d'échec estimée autour de 65 %. Garde l'invalidation et l'échéance sans les déplacer.",
+            "risque": "Une clôture sous 7,78 € clôt l'idée en perte ; l'ATR (environ 0,32 €) montre que l'écart avec l'invalidation tient en une seule mauvaise séance."
+          },
+          {
+            "nom": "Soitec",
+            "isin": "FR0013227113",
+            "compte": "PEA",
+            "avis": "Attendre",
+            "horizon": "2 à 6 jours après le 17 décembre",
+            "catalyseur": "Résultats de Micron le 17 décembre après la clôture de Wall Street, précédés par ceux d'Oracle lundi soir",
+            "cours": "107,25 €",
+            "entree": "108,00 €, seulement le 18 décembre après des résultats de Micron bien accueillis",
+            "invalidation": "100,50 €",
+            "objectif": "123,00 €",
+            "ratio": "2,0",
+            "frais": "3 actions pour environ 324 € ; perte maximale environ 24,50 € et gain visé environ 43 €, nets de 2 € de frais",
+            "these": "Soitec fabrique des plaques de silicium spéciales pour les smartphones, l'automobile et la photonique des centres de données. Le plan ne change pas depuis hier ; la seule nouveauté est qu'Oracle publie lundi soir, un premier signal sur les dépenses d'IA avant Micron. Le titre est au-dessus de sa moyenne 20 jours (environ 100,7 €) mais sous sa moyenne 50 jours (environ 117,3 €), avec un ATR de 7,04 € (données Yahoo). Ce qui contredit l'idée : tendance de fond baissière, valorisation très élevée et catalyseur porté par une autre société ; le 18 décembre est aussi le jour des quatre sorcières, où les mouvements de fin de séance sont peu fiables. Il passerait à Favorable seulement si Micron surprend positivement et que Soitec ouvre au-dessus de 108 € avec des volumes supérieurs à sa moyenne.",
+            "risque": "Une déception de Micron ou d'Oracle peut faire perdre 8 à 10 % à Soitec en une séance ; 3 actions limitent la perte à environ 24,50 €."
+          },
+          {
+            "nom": "Air France-KLM",
+            "isin": "FR001400J770",
+            "compte": "PEA",
+            "avis": "Éviter",
+            "horizon": "aucun achat avant un repli",
+            "catalyseur": "Chute du Brent d'environ 6 % vendredi, le carburant étant l'un des premiers coûts d'une compagnie aérienne",
+            "cours": "16,25 €",
+            "entree": "pas d'achat au-dessus de 15,40 €",
+            "invalidation": "14,60 €",
+            "objectif": "17,00 €",
+            "ratio": "2,0 sur repli",
+            "frais": "sur repli à 15,40 € : 25 parts pour environ 385 € ; perte maximale environ 22 € et gain visé environ 38 €, nets de 2 € de frais",
+            "these": "Air France-KLM a gagné 7,2 % vendredi à 16,25 €, au-dessus de son plus haut sur six mois (15,31 €), avec un volume plus de deux fois supérieur à la moyenne. Mais la hausse représente environ 2,6 fois son ATR (0,43 €) en une séance : acheter maintenant serait courir après le mouvement, ce que la méthode interdit. Le catalyseur n'est pas daté : c'est une baisse du pétrole, qui peut s'inverser vite avec la nouvelle interdiction iranienne sur Ormuz au 1er janvier. Il ne redeviendrait jouable qu'après un repli vers 15,40 €, et la probabilité que ce niveau ne soit pas atteint est élevée.",
+            "risque": "Une remontée du Brent effacerait vite la hausse de vendredi."
+          }
+        ]
+      },
+      "lecon": {
+        "titre": "Analyse technique : les moyennes mobiles 20, 50 et 200 jours, lire la tendance d'un coup d'œil",
+        "niveau": "Intermédiaire",
+        "texte": "Une moyenne mobile est la moyenne des cours de clôture des N dernières séances, recalculée chaque jour : la moyenne 20 jours résume environ un mois de Bourse, la 50 jours un trimestre, la 200 jours une année. Elle lisse le bruit quotidien et montre la direction de fond. Quand le cours est au-dessus de ses moyennes et que la 20 jours est au-dessus de la 50 jours, la tendance est haussière ; l'ordre inverse signale une tendance baissière. La 200 jours sert de repère de long terme : beaucoup d'investisseurs institutionnels la surveillent, ce qui en fait souvent une zone de support ou de résistance. Une moyenne est toujours en retard sur le cours, car elle est calculée sur le passé : elle confirme une tendance, elle ne la prédit pas. Le croisement de deux moyennes donne des signaux tardifs et souvent faux dans un marché sans direction ; le test sur 5 ans du site montre d'ailleurs qu'aucun signal technique seul ne bat le hasard. Utilise-les donc pour éviter d'acheter contre la tendance et pour placer un niveau de sortie logique, pas comme une raison suffisante d'acheter.",
+        "exemple": "Stellantis a fini vendredi à 3,10 €, sous sa moyenne 20 jours (3,26 €), elle-même sous la 50 jours (3,67 €) : les trois éléments sont dans l'ordre baissier, c'est pourquoi le plan conseille la vente. Air Liquide, à 184,84 €, est sous sa 20 jours (191,27 €) mais au-dessus de sa 50 jours (182,80 €) : la tendance de court terme faiblit sans que la tendance de fond soit cassée, d'où un niveau de sortie placé sous la 50 jours, vers 171 €.",
+        "references": [
+          {
+            "titre": "BFM Bourse (Tradingsat), guide boursier : les moyennes mobiles",
+            "url": "https://www.tradingsat.com/guide-boursier/analyse-technique-13/les-indicateurs-2/les-moyennes-mobiles-0-5/"
+          },
+          {
+            "titre": "IG, glossaire : moyenne mobile, définition",
+            "url": "https://www.ig.com/fr/glossaire-trading/moyenne-mobile-definition"
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Le cours d'une action est à 50 €, sa moyenne 20 jours à 52 € et sa moyenne 50 jours à 55 €. Que montre cette configuration ?",
+          "choix": [
+            "Une tendance haussière confirmée",
+            "Un signal d'achat immédiat",
+            "Une tendance baissière : cours sous la 20 jours, elle-même sous la 50 jours",
+            "Rien, les moyennes mobiles ne servent qu'aux ETF"
+          ],
+          "bonne": 2,
+          "explication": "Cours, moyenne 20 jours et moyenne 50 jours sont dans l'ordre baissier ; cela confirme une tendance, sans prédire la suite."
+        },
+        {
+          "question": "Quand a lieu le jour des « quatre sorcières » ?",
+          "choix": [
+            "Le troisième vendredi de mars, juin, septembre et décembre",
+            "Le premier lundi de chaque mois",
+            "Le jour de chaque décision de la BCE",
+            "Le dernier jour de bourse de l'année uniquement"
+          ],
+          "bonne": 0,
+          "explication": "Contrats à terme et options sur indices et sur actions expirent ensemble ces jours-là ; en décembre 2026, c'est le vendredi 18."
+        },
+        {
+          "question": "Révision : une action a un ATR(14) de 2 €. Que t'apprend ce chiffre ?",
+          "choix": [
+            "Elle versera 2 € de dividende",
+            "Son objectif de cours est 2 € plus haut",
+            "Elle a perdu 2 € sur 14 jours",
+            "Elle bouge en moyenne d'environ 2 € par séance, ce qui aide à placer un stop assez loin du bruit"
+          ],
+          "bonne": 3,
+          "explication": "L'ATR mesure l'amplitude moyenne d'une séance ; un stop placé à moins d'un ATR risque d'être touché par un simple mouvement normal."
+        }
+      ],
+      "rendezvous": [
+        {
+          "date": "2026-12-14",
+          "titre": "Sommet du G20 près de Miami (14 et 15 décembre) ; STMicroelectronics détache 0,08 € ; Oracle et Abivax publient après Wall Street"
+        },
+        {
+          "date": "2026-12-15",
+          "titre": "ZEW allemand ; Chine : production industrielle et ventes au détail ; États-Unis : prix à la production ; journée investisseurs de BP"
+        },
+        {
+          "date": "2026-12-16",
+          "titre": "PMI flash de décembre ; ventes au détail américaines ; note de conjoncture de l'Insee"
+        },
+        {
+          "date": "2026-12-17",
+          "titre": "BCE (14h15, hausse de 0,25 point attendue) et Banque d'Angleterre ; Micron et Nike après Wall Street"
+        },
+        {
+          "date": "2026-12-18",
+          "titre": "Banque du Japon ; quatre sorcières ; échéance de l'idée Derichebourg"
+        },
+        {
+          "date": "2026-12-25",
+          "titre": "Noël : Bourses fermées, séance écourtée la veille à Paris (horaires à confirmer)"
+        }
+      ],
+      "sources": [
+        {
+          "titre": "ABC Bourse : agenda du 14 au 18 décembre, après la Fed, au tour de la BCE",
+          "url": "https://www.abcbourse.com/marches/agenda-du-14-au-18-decembre-apres-la-fed-c-est-au-tour-de-la-bce-de-monter-sur_707526"
+        },
+        {
+          "titre": "Toute l'Europe : budget 2027 de la Sécurité sociale, deux motions de censure rejetées",
+          "url": "https://www.touteleurope.eu/economie-et-social/budget-2027-de-la-securite-sociale-un-49-3-declenche-sur-la-partie-recettes-apres-le-rejet-de-deux-motions-de-censure-des-partis-de-gauche-qui-retentent-le-coup/"
+        },
+        {
+          "titre": "South China Morning Post : Trump prolongera la trêve commerciale avec la Chine avant le G20",
+          "url": "https://www.scmp.com/news/us/economy-trade-business/article/3377639/trump-says-us-will-extend-china-trade-truce-ahead-g20-meeting-xi-miami"
+        },
+        {
+          "titre": "NewKerala : le Brésil pourrait bloquer la déclaration du G20 de Miami",
+          "url": "https://www.newkerala.com/news/a/brazil-may-block-miami-g20-declaration-report-348.htm"
+        },
+        {
+          "titre": "Al Jazeera : l'interdiction d'Ormuz de 24 mois pour les navires passés par Israël",
+          "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know"
+        },
+        {
+          "titre": "Idéal Investisseur : LVMH revient au contact des 400 €",
+          "url": "https://www.ideal-investisseur.fr/actions-b/laction-lvmh-revient-au-contact-des-400-et-efface-son-repli-de-la-veille/31345.html"
+        },
+        {
+          "titre": "Idéal Investisseur : Capgemini signe la plus forte hausse du CAC 40",
+          "url": "https://www.ideal-investisseur.fr/actions-b/laction-capgemini-signe-la-plus-forte-hausse-du-cac-40-accenture-aussi-en-vue/31283.html"
+        },
+        {
+          "titre": "Idéal Investisseur : Vallourec perd 20 % en un mois avec les pétrolières (en anglais)",
+          "url": "https://www.ideal-investisseur.fr/en/stock-news/vallourec-shares-fall-3-and-drop-20-over-one-month-alongside-paris-oil-stocks/31533.html"
+        },
+        {
+          "titre": "MarketPro : point sur les marchés mondiaux du 13 décembre (en anglais)",
+          "url": "https://www.marketpro.live/global-markets-daily-brief-december-13-2026.html"
+        }
+      ]
+    },
+    {
       "date": "2026-12-12",
       "titre": "Samedi sans cotation : Washington évite la paralysie budgétaire avant une semaine de banques centrales",
       "resume": "Les marchés sont fermés et ce point reprend les clôtures de vendredi : le CAC 40 a fini à 8 230,29 points (-0,37 %) et perd 1,6 % sur la semaine, alors que Wall Street a fini en ordre dispersé (S&P 500 +0,3 %, Nasdaq +1,1 %, Dow Jones -0,3 %) grâce à la chute de 6 % du pétrole. Donald Trump a signé samedi un budget provisoire qui finance l'État fédéral jusqu'au 19 mars. La semaine prochaine, BCE, Banque d'Angleterre et Banque du Japon décident de leurs taux, et Micron publie ses résultats.",
@@ -9287,293 +9590,6 @@
         {
           "titre": "AMF : diversifier ses placements",
           "url": "https://www.amf-france.org/fr/espace-epargnants/savoir-bien-investir/conseils-pratiques/diversifier-ses-placements"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-13",
-      "titre": "Paris finit la semaine à plat mais signe +2,8 %, la tech américaine plie encore sous le scandale Nvidia",
-      "resume": "Le CAC 40 termine quasi stable (+0,09 % à 8 368,91 points) mais gagne 2,82 % sur la semaine, sa meilleure depuis avril, porté vendredi par TotalEnergies (+1,9 %) et freiné par le luxe après les résultats de Richemont. Les prix à la production américains ont un peu moins progressé que prévu sur un mois, mais restent à 6,5 % sur un an, ce qui maintient l'idée d'une hausse des taux de la Fed en décembre. À Wall Street, les semi-conducteurs reculent nettement avec l'extension du scandale Nvidia.",
-      "humeur": "stable",
-      "indices": [
-        {
-          "nom": "CAC 40",
-          "valeur": "8 368,91 pts",
-          "variation": 0.09
-        },
-        {
-          "nom": "Euro Stoxx 50",
-          "valeur": "6 386,86 pts",
-          "variation": -0.19
-        },
-        {
-          "nom": "S&P 500 (provisoire, vers 21h)",
-          "valeur": "≈ 7 558 pts",
-          "variation": -0.45
-        },
-        {
-          "nom": "Nasdaq (provisoire, vers 21h)",
-          "valeur": "≈ 25 150 pts",
-          "variation": -0.85
-        },
-        {
-          "nom": "Nikkei 225",
-          "valeur": "61 142,35 pts",
-          "variation": 0.5
-        },
-        {
-          "nom": "Hang Seng",
-          "valeur": "23 637,60 pts",
-          "variation": -1.6
-        },
-        {
-          "nom": "Brent (provisoire)",
-          "valeur": "≈ 96 $",
-          "variation": 0.1
-        },
-        {
-          "nom": "Or (provisoire)",
-          "valeur": "≈ 3 878 $",
-          "variation": -0.18
-        },
-        {
-          "nom": "Euro/dollar",
-          "valeur": "1,1033 $",
-          "variation": -0.21
-        }
-      ],
-      "macro": [
-        {
-          "titre": "États-Unis : l'inflation à la production reste au plus haut depuis 2022",
-          "texte": "Les prix à la production ont augmenté de 0,3 % en octobre, un peu moins que les 0,4 % attendus, mais de 6,5 % sur un an, leur plus forte hausse depuis novembre 2022, et septembre a été révisé en hausse (Zonebourse, AFP). Les paris sur une hausse d'un demi-point des taux de la Fed ont reculé, mais une hausse d'au moins un quart de point le 9 décembre reste attendue. Des taux plus élevés pèsent d'abord sur les valeurs technologiques chères."
-        },
-        {
-          "titre": "Pétrole : l'AIE annonce un marché excédentaire, le Brent tient vers 96 dollars",
-          "texte": "Pour la première fois depuis le début de la guerre avec l'Iran fin février, l'Agence internationale de l'énergie prévoit une offre supérieure à la demande au 4e trimestre, grâce à davantage de pétroliers passant par le détroit d'Ormuz. Le Brent est pourtant resté vers 96 dollars, soutenu par l'annonce, non confirmée, d'une frappe iranienne contre un radar américain à Bahreïn (Zonebourse)."
-        },
-        {
-          "titre": "Nvidia : le scandale gagne Washington",
-          "texte": "Le secrétaire au Trésor Scott Bessent a reproché au ministère du Commerce de ne pas avoir bloqué Megaspeed, une société de Singapour soupçonnée d'avoir revendu des puces Nvidia en Chine (AFP). Le marché craint un durcissement des contrôles à l'exportation : l'indice des semi-conducteurs de Philadelphie perdait près de 6 % à la mi-séance. Nvidia publie ses résultats mardi soir."
-        },
-        {
-          "titre": "Europe : croissance conforme, taux en hausse, Microsoft en panne",
-          "texte": "Le PIB de la zone euro du 3e trimestre est sorti conforme à la première estimation, et les rendements obligataires ont continué de monter. Une panne mondiale d'Outlook, Teams et Copilot chez Microsoft a gêné banques et salles de marché, y compris Euronext, selon Moneyvox. La BCE décidera de ses taux le 17 décembre."
-        }
-      ],
-      "portefeuille": {
-        "valeur": 777.84,
-        "pv": -21.44,
-        "texte": "Ton portefeuille vaut 777,84 € pour 799,28 € investis, soit -21,44 €, en baisse d'environ 4,70 € sur la journée : l'ETF Nasdaq-100 (-2,0 %) et l'ETF Monde (-0,8 %) subissent le repli de la tech américaine, que seuls Air Liquide (+0,25 %, nouveau record en séance) et l'ETF CAC 40 (stable) compensent un peu. Stellantis perd encore 1,1 % à 3,51 € et reste sous ton niveau de sortie de 3,75 €."
-      },
-      "valeurs": [
-        {
-          "nom": "Stellantis",
-          "texte": "-1,1 % à 3,51 €, nouveau plus bas de six mois à 3,50 € en séance. Le Canada menace de poursuivre le groupe pour récupérer des aides publiques après le transfert de la production de l'usine de Brampton vers les États-Unis (CNBC), tandis que le directeur général confirme la coopération avec le chinois Leapmotor en Italie. Ligne sous ton niveau de sortie : voir le plan d'action."
-        },
-        {
-          "nom": "Amundi PEA Nasdaq-100",
-          "texte": "-2,0 % à 6,632 €, sous ses moyennes 20 et 50 jours : le scandale Nvidia s'étend à Washington et la baisse du Nasdaq se poursuivait vendredi soir. Les résultats de Nvidia mardi soir seront le prochain test."
-        },
-        {
-          "nom": "STMicroelectronics",
-          "texte": "-0,9 % à 41,95 € après un passage à 41,41 €, dans une journée noire pour les semi-conducteurs américains. Ton niveau de sortie de 38,61 € reste à environ 3,30 €."
-        },
-        {
-          "nom": "Air Liquide",
-          "texte": "+0,25 % à 193,32 € après un nouveau record à 194,60 € en séance : ta seule action en gain net, environ +11 €."
-        },
-        {
-          "nom": "Soitec",
-          "texte": "Valeur suivie : -2,9 % à 102,80 €, sous l'entrée de 105 € de l'idée spéculative mais à plus de 8 € de l'invalidation à 94,50 €, avant les résultats semestriels de mercredi soir."
-        }
-      ],
-      "idees": [
-        {
-          "nom": "OVHcloud",
-          "isin": "FR0014005HJ9",
-          "risque": "Élevé",
-          "prix": "≈ 14,90 € la part",
-          "texte": "OVHcloud, hébergeur et fournisseur de cloud basé à Roubaix, n'a pas de maison mère américaine et échappe donc au Cloud Act. La panne mondiale d'Outlook, Teams et Copilot chez Microsoft, qui a gêné banques et salles de marché dans des dizaines de pays selon Moneyvox, remet en lumière la dépendance de l'Europe à quelques géants américains, l'argument central du cloud souverain. Le titre gagne 1,2 % à 14,92 € (Yahoo Finance), sans emballement : la panne n'est pas encore un catalyseur visible. Le principal risque : une dette très lourde au regard de ses fonds propres, une rentabilité nette encore faible et des concurrents américains bien plus puissants."
-        },
-        {
-          "nom": "AXA",
-          "isin": "FR0000120628",
-          "risque": "Modéré",
-          "prix": "≈ 47 € la part",
-          "texte": "AXA, premier assureur français, gagne 1,1 % vers 47,10 € (Zonebourse) dans une séance où les taux longs remontent. Un assureur place les primes de ses clients surtout en obligations : des taux plus élevés améliorent, avec le temps, le rendement de ces placements. L'italien Generali a publié vendredi un bénéfice ajusté en hausse de 12 %, 3 % au-dessus du consensus, même si son action a reculé de 1,1 % (Zonebourse) : le secteur reste solide, mais les bonnes nouvelles ne suffisent pas toujours. Le principal risque : une hausse brutale des taux fait baisser la valeur des obligations déjà détenues, et une grande catastrophe naturelle peut peser sur un trimestre."
-        },
-        {
-          "nom": "Poujoulat",
-          "isin": "FR0000066441",
-          "risque": "Très élevé",
-          "prix": "≈ 6,30 € la part",
-          "texte": "Poujoulat fabrique des conduits de cheminée et produit du bois de chauffage ; l'action bondit de 8,6 % à 6,30 € après un chiffre d'affaires semestriel en hausse de 6,4 % à 164,6 millions d'euros, tiré par le bois énergie (+16,9 %), selon Moneyvox. La cherté du gaz, du fioul et de l'électricité, entretenue par un Brent proche de 96 dollars, pousse les ménages vers le chauffage au bois. Avec une part autour de 6 €, c'est une idée accessible à un petit budget, éligible au PEA. Le principal risque : une capitalisation d'environ 50 millions d'euros avec très peu d'échanges (moins de 10 000 titres vendredi), donc des écarts de prix importants, et une activité historique pénalisée par l'immobilier."
-        }
-      ],
-      "idee": {
-        "nom": "OVHcloud",
-        "isin": "FR0014005HJ9",
-        "risque": "Élevé",
-        "prix": "≈ 14,90 € la part",
-        "texte": "OVHcloud, hébergeur et fournisseur de cloud basé à Roubaix, n'a pas de maison mère américaine et échappe donc au Cloud Act. La panne mondiale d'Outlook, Teams et Copilot chez Microsoft, qui a gêné banques et salles de marché dans des dizaines de pays selon Moneyvox, remet en lumière la dépendance de l'Europe à quelques géants américains, l'argument central du cloud souverain. Le titre gagne 1,2 % à 14,92 € (Yahoo Finance), sans emballement : la panne n'est pas encore un catalyseur visible. Le principal risque : une dette très lourde au regard de ses fonds propres, une rentabilité nette encore faible et des concurrents américains bien plus puissants."
-      },
-      "concept": {
-        "terme": "Le droit préférentiel de souscription (DPS)",
-        "texte": "Lors d'une augmentation de capital, une entreprise crée de nouvelles actions pour lever de l'argent ; le droit préférentiel de souscription (DPS) donne aux actionnaires existants la priorité pour les acheter, en proportion des actions qu'ils détiennent déjà. Il sert à les protéger de la dilution, c'est-à-dire de la baisse de leur part dans l'entreprise. Le DPS se négocie en Bourse pendant une période limitée : on peut l'exercer, le vendre pour compenser une partie de la perte de valeur, ou ne rien faire, auquel cas il devient caduc et perd toute valeur à la clôture de la souscription, rappelle l'AMF. Vendredi, Eramet a fixé son augmentation de capital d'environ 500 millions d'euros à 6 actions nouvelles pour 5 anciennes, au prix de 14,49 €, soit 62 % sous le cours de référence du 11 novembre, et l'action a chuté de 10,6 % à 32,92 € (Moneyvox, Zonebourse). Une forte décote n'est donc pas un cadeau : elle se paie par la baisse mécanique du cours, compensée seulement pour ceux qui exercent ou vendent leurs droits. Notion présentée à titre éducatif, sans conseil.",
-        "references": [
-          {
-            "titre": "AMF : Bien comprendre les droits préférentiels de souscription (DPS)",
-            "url": "https://www.amf-france.org/fr/espace-epargnants/savoir-bien-investir/etre-un-actionnaire-individuel/bien-comprendre-les-droits-preferentiels-de-souscription"
-          },
-          {
-            "titre": "AMF : Augmentations de capital, l'essentiel à savoir",
-            "url": "https://www.amf-france.org/fr/espace-epargnants/savoir-bien-investir/etre-un-actionnaire-individuel/participer-une-augmentation-de-capital"
-          },
-          {
-            "titre": "AMF : lexique, droit préférentiel de souscription",
-            "url": "https://www.amf-france.org/fr/lexique/droit-preferentiel-de-souscription-ou-dps-actions"
-          }
-        ]
-      },
-      "courtTerme": {
-        "contexte": "Le marché parisien reste porteur sur la semaine (+2,8 %, plus haut depuis fin août selon Zonebourse), mais la séance de vendredi a été plate (+0,09 %) et le décor se durcit : prix à la production américains à 6,5 % sur un an, Fed attendue en hausse de taux en décembre, semi-conducteurs américains en forte baisse et résultats de Nvidia mardi soir. C'est un marché sélectif pour le court terme : l'énergie profite du pétrole, la tech est sous pression. Aucune idée ne passe tous les critères Favorable ce soir et je n'ajoute pas d'idée Spéculatif. Le journal compte une seule idée, toujours ouverte (Soitec : entrée de 105 € touchée le 12 novembre, clôture à 102,80 €, invalidation à 94,50 € intacte, résultats mercredi soir) et aucune idée close : l'échantillon est beaucoup trop petit pour juger la méthode. Sur tes lignes, Stellantis (3,51 €) reste sous ton niveau de sortie de 3,75 € pour la troisième séance : la vente reste la décision du plan ; STMicroelectronics (41,95 €) est à environ 1,4 ATR de son niveau de sortie de 38,61 € à l'approche des résultats de Nvidia.",
-        "opportunites": [
-          {
-            "nom": "TotalEnergies",
-            "isin": "FR0000120271",
-            "compte": "PEA",
-            "avis": "Attendre",
-            "horizon": "2 à 10 jours",
-            "catalyseur": "Brent vers 96 dollars depuis la déclaration de Donald Trump du 12 novembre sur l'Iran (AP) et l'annonce, non confirmée, d'une frappe iranienne à Bahreïn ; aucun rendez-vous daté avant l'échéance",
-            "cours": "82,17 €",
-            "entree": "80,90 €, sur repli seulement",
-            "invalidation": "78,80 €",
-            "objectif": "85,90 €",
-            "ratio": "2,4",
-            "frais": "4 actions : environ 323,60 € (plafond de 400 €), perte maximale d'environ 10,40 € frais compris, gain visé d'environ 18 € net de 2 € de frais",
-            "these": "TotalEnergies produit et raffine du pétrole et du gaz, et développe l'électricité. Le titre a gagné 1,9 % à 82,17 € vendredi, meilleure hausse du CAC 40 (Zonebourse), porté par un Brent proche de 96 dollars après la déclaration de Donald Trump jeudi et la revendication iranienne d'une frappe à Bahreïn, que ni Washington ni Bahreïn n'ont confirmée. La condition posée jeudi, une clôture au-dessus de 81,60 €, est remplie. Les résultats du 3e trimestre sont publiés depuis le 29 octobre et le titre se paie environ 8 fois les bénéfices attendus selon Yahoo Finance, une valorisation modeste. Il est au-dessus de ses moyennes 20 et 50 jours (81,62 € et 79,70 € selon le fichier de cours), mais avec un volume inférieur à sa moyenne de trois mois (environ 3,0 millions de titres contre 3,8 millions, Yahoo Finance). Le consensus de 22 analystes vise environ 91 € selon Yahoo Finance, un chiffre que je n'ai pas recoupé ce soir. Ce qui contredit l'idée : le titre a déjà monté d'environ 2,80 €, soit 1,4 ATR, depuis la déclaration de Donald Trump, au-delà du seuil de 1 ATR de la méthode, l'AIE prévoit une offre de pétrole supérieure à la demande au 4e trimestre, et aucun catalyseur daté n'arrive. D'où un achat seulement sur repli vers 80,90 €, près de la moyenne 20 jours.",
-            "risque": "Un espoir de détente avec l'Iran peut faire reculer le Brent et le titre de 2 à 3 € en une séance ; le plus haut de six mois à 85,94 € limite l'objectif."
-          }
-        ],
-        "retro": "Bilan intermédiaire à 5 jours des idées du 6 novembre. Air France-KLM (Attendre, entrée sur repli à 13,00 €, invalidation 12,20 €, objectif 15,00 €) : le repli n'est jamais venu, le plus bas étant resté vers 13,30 € le 9 novembre, et le titre finit à 14,35 €, environ +6 % depuis le 6 novembre ; l'exigence d'un repli a fait manquer la hausse, sans perte. STMicroelectronics (Éviter à 37,64 €) finit à 41,95 €, environ +11 % : l'avis a fait rater un rebond, qui n'avait pas de catalyseur identifié à l'époque. Bilan du vendredi sur les 3 idées du 30 octobre, 10 séances plus tard : Sanofi passe de 79,74 € à 87,60 € (+9,9 %) et Orange d'environ 14 € à 15,62 € (environ +11,6 %, cours de départ arrondi), quand le CAC 40 progresse d'environ 5,0 % (7 969 à 8 369 points) : les deux battent nettement le marché. L'ETF défense de BNP Paribas n'est pas mesuré, faute de cours fiable relevé ce soir. Deux valeurs défensives gagnantes pendant une rotation hors de la tech ne prouvent pas que la méthode fonctionne."
-      },
-      "lecon": {
-        "titre": "ETF et allocation : réplication physique ou synthétique, et comment un ETF Monde entre dans un PEA",
-        "niveau": "Intermédiaire",
-        "texte": "On ouvre le dernier chapitre du parcours, les ETF et l'allocation, en commençant par la mécanique. Un ETF cherche à reproduire un indice, et il peut le faire de deux façons. En réplication physique, il achète réellement les actions de l'indice ; en réplication synthétique, il détient un autre panier de titres et passe avec une banque un contrat d'échange, le swap, qui lui verse la performance de l'indice, explique l'AMF. Ce montage explique pourquoi on trouve dans un PEA des ETF MSCI World ou Nasdaq-100 : le fonds détient surtout des actions européennes, éligibles, et reçoit la performance mondiale grâce au swap. Le risque propre au synthétique est le risque de contrepartie, si la banque fait défaut ; la réglementation européenne des fonds UCITS limite cette exposition à 10 % de l'actif et impose des garanties. Les autres critères de choix sont les frais annuels, l'écart de suivi avec l'indice et la taille du fonds. Pour un petit portefeuille, le mode de réplication compte beaucoup moins que l'allocation : la part d'actions mondiales, européennes ou technologiques que l'on détient.",
-        "exemple": "Tes ETF Monde et Nasdaq-100 du PEA sont forcément synthétiques : un fonds qui détiendrait vraiment des actions américaines ne serait pas éligible. Vendredi, l'ETF Nasdaq-100 a perdu 2,0 % à 6,632 € pendant que l'ETF Monde ne cédait que 0,8 % à 6,332 € (Yahoo Finance). Tes 20 parts Nasdaq-100 valent 132,64 € et tes 24 parts Monde 151,97 € : l'écart de mouvement vient de l'indice suivi, très concentré sur la tech, pas du swap. C'est l'allocation qui fait la différence.",
-        "references": [
-          {
-            "titre": "AMF : Ce qu'il faut savoir sur les ETF avant d'investir",
-            "url": "https://www.amf-france.org/fr/espace-epargnants/comprendre-les-produits-financiers/placements-collectifs/trackers-etf"
-          },
-          {
-            "titre": "AMF : Les ETF, caractéristiques, état des lieux et analyse des risques (PDF)",
-            "url": "https://www.amf-france.org/sites/institutionnel/files/contenu_simple/lettre_ou_cahier/risques_tendances/Les%20ETF%20%20caracteristiques%2C%20etat%20des%20lieux%20et%20analyse%20des%20risques%20-%20Le%20cas%20du%20marche%20francais.pdf"
-          }
-        ]
-      },
-      "quiz": [
-        {
-          "question": "Comment un ETF MSCI World éligible au PEA obtient-il la performance des grandes actions américaines ?",
-          "choix": [
-            "Il achète directement les actions américaines de l'indice",
-            "Il passe un contrat d'échange (swap) avec une banque qui lui verse la performance de l'indice",
-            "Il investit dans des obligations d'État américaines",
-            "Il ne suit que les entreprises européennes de l'indice"
-          ],
-          "bonne": 1,
-          "explication": "C'est la réplication synthétique : le fonds détient des actions éligibles et reçoit, via le swap, la performance de l'indice mondial."
-        },
-        {
-          "question": "Un actionnaire d'Eramet ne fait rien de ses DPS pendant toute la période de souscription. Que se passe-t-il ?",
-          "choix": [
-            "Ils sont automatiquement convertis en actions nouvelles",
-            "Ils lui sont remboursés à leur valeur théorique",
-            "Ils deviennent caducs et perdent toute valeur, et sa part du capital est diluée",
-            "Ils restent valables jusqu'à l'assemblée générale suivante"
-          ],
-          "bonne": 2,
-          "explication": "Selon l'AMF, un DPS ni exercé ni vendu disparaît à la clôture de la souscription : l'actionnaire perd sa valeur et voit sa part diminuer."
-        },
-        {
-          "question": "TotalEnergies clôture à 82,17 € avec une moyenne 20 jours vers 81,6 € et une moyenne 50 jours vers 79,7 €. Que dit cette configuration ?",
-          "choix": [
-            "Le cours est au-dessus de ses deux moyennes : la tendance de court terme est plutôt haussière",
-            "La tendance est baissière confirmée",
-            "Le titre est forcément suracheté et va baisser",
-            "Les moyennes mobiles annoncent le cours de lundi"
-          ],
-          "bonne": 0,
-          "explication": "Un cours au-dessus de moyennes elles-mêmes orientées à la hausse décrit une tendance haussière ; cela ne prédit pas la séance suivante."
-        }
-      ],
-      "rendezvous": [
-        {
-          "date": "2026-11-17",
-          "titre": "Nvidia : résultats trimestriels mardi soir (heure américaine) ; États-Unis : ventes au détail d'octobre"
-        },
-        {
-          "date": "2026-11-18",
-          "titre": "Soitec : résultats semestriels après la clôture ; zone euro : inflation d'octobre (estimation finale) ; Fed : compte rendu de la réunion d'octobre (20h00) ; Anthropic : prix de l'introduction en Bourse"
-        },
-        {
-          "date": "2026-11-19",
-          "titre": "Walmart et Alibaba : résultats ; Anthropic : premier jour de cotation prévu au Nasdaq"
-        },
-        {
-          "date": "2026-11-20",
-          "titre": "Soitec : échéance de l'idée spéculative"
-        },
-        {
-          "date": "2026-11-26",
-          "titre": "États-Unis : Thanksgiving, Wall Street fermée"
-        }
-      ],
-      "sources": [
-        {
-          "titre": "Zonebourse : Cinq sur cinq pour le CAC 40 sur la semaine",
-          "url": "https://www.zonebourse.com/actualite-bourse/cinq-sur-cinq-pour-le-cac-40-sur-la-semaine-ce785ed9d08df327"
-        },
-        {
-          "titre": "Moneyvox : le journal de la Bourse du vendredi 13 novembre 2026",
-          "url": "https://www.moneyvox.fr/bourse/actualites/111240/le-cac-40-totalenergies-en-forme-le-journal-de-la-bourse-du-vendredi-13-novembre-2026"
-        },
-        {
-          "titre": "AFP : Stocks fail to turn page on Nvidia scandal",
-          "url": "https://www.afp.com/en/stocks-fail-turn-page-nvidia-scandal"
-        },
-        {
-          "titre": "CNBC : Canada threatens Stellantis",
-          "url": "https://www.cnbc.com/2026/11/13/canada-stellantis-auto-trump-tariffs-jeep.html"
-        },
-        {
-          "titre": "Automotive News : Stellantis warns on rising costs, confirms Leapmotor cooperation",
-          "url": "https://www.autonews.com/stellantis/ane-stellantis-costs-leapmotor-jv-e-cars-1113/"
-        },
-        {
-          "titre": "Yahoo Finance : TotalEnergies (TTE.PA)",
-          "url": "https://finance.yahoo.com/quote/TTE.PA/"
-        },
-        {
-          "titre": "Yahoo Finance : OVHcloud (OVH.PA)",
-          "url": "https://finance.yahoo.com/quote/OVH.PA/"
-        },
-        {
-          "titre": "Yahoo Finance : Poujoulat (ALPJT.PA)",
-          "url": "https://finance.yahoo.com/quote/ALPJT.PA/"
-        },
-        {
-          "titre": "Yahoo Finance : Amundi PEA Nasdaq-100 (PNAS.PA)",
-          "url": "https://finance.yahoo.com/quote/PNAS.PA/"
-        },
-        {
-          "titre": "AMF : droits préférentiels de souscription",
-          "url": "https://www.amf-france.org/fr/espace-epargnants/savoir-bien-investir/etre-un-actionnaire-individuel/bien-comprendre-les-droits-preferentiels-de-souscription"
-        },
-        {
-          "titre": "AMF : ETF",
-          "url": "https://www.amf-france.org/fr/espace-epargnants/comprendre-les-produits-financiers/placements-collectifs/trackers-etf"
         }
       ]
     }

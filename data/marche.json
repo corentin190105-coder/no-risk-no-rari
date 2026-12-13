@@ -1,7 +1,7 @@
 {
   "meta": {
-    "date": "2026-12-12T21:10:00+01:00",
-    "resume": "Samedi 12 décembre 2026, marchés fermés : les cours sont ceux de vendredi, où le CAC 40 a fini à 8 230,29 points (-0,37 %, -1,6 % sur la semaine). Ton portefeuille vaut 746,37 € pour 799,28 € investis, soit -52,91 €. Washington a évité la paralysie budgétaire jusqu'au 19 mars ; la semaine prochaine, BCE, Banque d'Angleterre et Banque du Japon décident de leurs taux."
+    "date": "2026-12-13T21:15:00+01:00",
+    "resume": "Dimanche 13 décembre 2026, marchés fermés : les cours sont ceux de vendredi, où le CAC 40 a fini à 8 230,29 points (-0,37 %). Ton portefeuille vaut 746,37 € pour 799,28 € investis, soit -52,91 €. Le gouvernement Lecornu a survécu aux motions de censure vendredi ; le G20 de Miami s'ouvre lundi avec une rencontre Trump-Xi attendue, avant la BCE jeudi."
   },
   "actifs": [
     {
@@ -677,7 +677,16 @@
       "nom": "Amundi PEA Nasdaq-100",
       "pea": true,
       "potentiel": "Croissance des géants technologiques américains sur le long terme.",
-      "rendezvous": [],
+      "rendezvous": [
+        {
+          "date": "2026-12-14",
+          "titre": "Oracle : résultats trimestriels après la clôture de Wall Street"
+        },
+        {
+          "date": "2026-12-17",
+          "titre": "Micron : résultats trimestriels après la clôture de Wall Street"
+        }
+      ],
       "risque": "Modéré",
       "risques": "Concentration sur la tech US, sensibilité aux taux d'intérêt, corrections fortes possibles.",
       "secteur": "Tech US",
@@ -1293,7 +1302,16 @@
       "nom": "Amundi PEA Nasdaq-100 (part à petit prix)",
       "pea": true,
       "potentiel": "Capte la croissance des géants de l'IA et du cloud. C'est un satellite de croissance à côté du socle MSCI World.",
-      "rendezvous": [],
+      "rendezvous": [
+        {
+          "date": "2026-12-14",
+          "titre": "Oracle : résultats trimestriels après la clôture de Wall Street"
+        },
+        {
+          "date": "2026-12-17",
+          "titre": "Micron : résultats trimestriels après la clôture de Wall Street"
+        }
+      ],
       "risque": "Modéré",
       "risques": "Très sensible aux hausses de taux (le contexte actuel avec la BCE et la Fed) et concentré sur un pays et un secteur. Le Nasdaq-100 a perdu près de 33 % en 2022.",
       "secteur": "Tech US",
@@ -2140,16 +2158,34 @@
       "detail": "Le cours baisse mécaniquement du montant détaché ce jour-là."
     },
     {
+      "id": "oracle-abivax-2026-12-14",
+      "date": "2026-12-14",
+      "titre": "Oracle et Abivax : résultats après la clôture de Wall Street",
+      "detail": "Oracle est un baromètre des dépenses d'infrastructure pour l'IA : sa publication comptera pour ton ETF Nasdaq-100 et les valeurs de puces (agenda ABC Bourse)."
+    },
+    {
       "id": "chine-activite-2026-12-15",
       "date": "2026-12-15",
       "titre": "Chine : production industrielle et ventes au détail de novembre ; États-Unis : prix à la production (PPI)",
       "detail": "Les chiffres chinois d'octobre avaient déçu ; ils comptent pour le luxe et les semi-conducteurs (Newsquawk)."
     },
     {
+      "id": "zew-ppi-2026-12-15",
+      "date": "2026-12-15",
+      "titre": "Allemagne : indice ZEW de décembre (11h) ; États-Unis : prix à la production de novembre (14h30)",
+      "detail": "Deux repères d'inflation et de moral avant la BCE (agenda ABC Bourse)."
+    },
+    {
       "id": "pmi-ventes-us-2026-12-16",
       "date": "2026-12-16",
       "titre": "Indices PMI flash de décembre (zone euro, États-Unis) et ventes au détail américaines de novembre",
       "detail": "Un ralentissement de la consommation américaine soutiendrait les obligations ; des PMI faibles en zone euro relanceraient le débat sur les hausses de la BCE (Newsquawk)."
+    },
+    {
+      "id": "insee-2026-12-16",
+      "date": "2026-12-16",
+      "titre": "France : note de conjoncture de l'Insee (17h)",
+      "detail": "Le gouvernement a abaissé sa prévision de croissance 2026 à 0,2 % : l'Insee dira si elle juge ce chiffre réaliste."
     },
     {
       "id": "bce-2026-12",
@@ -2176,6 +2212,12 @@
       "detail": "Premier grand test de la demande de puces mémoire pour l'IA depuis la chute du secteur ; réaction attendue le 18 décembre sur STMicroelectronics, Soitec et ton ETF Nasdaq-100 (communiqué de Micron)."
     },
     {
+      "id": "nike-2026-12-17",
+      "date": "2026-12-17",
+      "titre": "Nike : résultats trimestriels après la clôture de Wall Street, le même soir que Micron",
+      "detail": "Repère pour la consommation et les droits de douane (agenda ABC Bourse)."
+    },
+    {
       "id": "dbg-idee-2026-12-18",
       "date": "2026-12-18",
       "titre": "Échéance de l'idée Spéculatif sur Derichebourg",
@@ -2186,6 +2228,24 @@
       "date": "2026-12-18",
       "titre": "Banque du Japon : hausse à 1,50 % attendue ; échéance trimestrielle des produits dérivés (« quatre sorcières »)",
       "detail": "Les 70 économistes interrogés par Reuters attendent la hausse ; l'échéance des contrats à terme et options peut gonfler les volumes et la volatilité en fin de séance (Newsquawk)."
+    },
+    {
+      "id": "noel-2026-12-25",
+      "date": "2026-12-25",
+      "titre": "Noël : Bourses européennes et américaines fermées",
+      "detail": "Séance écourtée prévue la veille à Paris ; horaires à confirmer auprès d'Euronext."
+    },
+    {
+      "id": "ormuz-ban-2027-01-01",
+      "date": "2027-01-01",
+      "titre": "Iran : interdiction d'Ormuz pour les navires ayant fait escale en Israël",
+      "detail": "Annoncée le 11 décembre, pour une durée pouvant aller jusqu'à 24 mois (Al Jazeera). Risque de hausse des coûts de transport et du pétrole, donc pour l'inflation."
+    },
+    {
+      "id": "treve-chine-2027-01-10",
+      "date": "2027-01-10",
+      "titre": "États-Unis et Chine : échéance de la trêve commerciale",
+      "detail": "Donald Trump a dit vouloir la prolonger, sans préciser la durée (South China Morning Post) : la rencontre avec Xi Jinping au G20 doit le confirmer."
     }
   ],
   "historique": [
@@ -2511,6 +2571,11 @@
     },
     {
       "d": "2026-12-12",
+      "valeur": 746.37,
+      "investi": 799.28
+    },
+    {
+      "d": "2026-12-13",
       "valeur": 746.37,
       "investi": 799.28
     }

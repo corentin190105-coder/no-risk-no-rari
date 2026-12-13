@@ -720,3 +720,13 @@ Un shutdown est la fermeture partielle de l'administration fédérale américain
 **Références**
 - [La finance pour tous : Shutdown à Washington, quand l'État fédéral s'arrête](https://www.lafinancepourtous.com/2025/10/06/shutdown-a-washington-quand-letat-federal-sarrete/)
 - [Brookings : What is a government shutdown? (en anglais)](https://www.brookings.edu/articles/what-is-a-government-shutdown/)
+
+## Q: Qu'est-ce que le jour des « quatre sorcières » (échéance trimestrielle des produits dérivés) ?
+
+_2026-12-13 21:07 CET_
+
+Le jour des « quatre sorcières » est le troisième vendredi de mars, juin, septembre et décembre, quand expirent en même temps quatre familles de produits dérivés : les contrats à terme et les options sur indices, et les contrats à terme et les options sur actions. Les investisseurs qui détiennent ces contrats doivent les solder, les prolonger sur l'échéance suivante ou livrer les titres, ce qui gonfle fortement les volumes, surtout en fin de séance, et peut provoquer des mouvements brusques. Ces mouvements sont surtout techniques : ils ne disent rien de la santé des entreprises et s'effacent souvent dans les jours qui suivent. Cette semaine, la séance des quatre sorcières tombe vendredi 18 décembre, le lendemain de la BCE et des résultats de Micron, et le jour de la Banque du Japon. Pour un petit investisseur, la règle pratique est d'éviter les ordres au marché en fin de séance ce jour-là et de ne pas lire un mouvement de dernière minute comme un signal.
+
+**Références**
+- [ABC Bourse : les journées des 3 ou des 4 sorcières en Bourse](https://www.abcbourse.com/apprendre/1_les_journees_des_3_ou_des_4_sorcieres_en_bourse.html)
+- [Test Achats Invest : lexique, Triple Witching Day](https://www.test-achats.be/invest/lexicon/t/triple-witching-day-fr)

@@ -1,8 +1,8 @@
 {
-  "maj": "2026-12-12T21:10:00+01:00",
+  "maj": "2026-12-13T21:15:00+01:00",
   "verdict": {
-    "titre": "Week-end sans séance : la vente de STMicroelectronics et de Stellantis reste l'action la plus importante lundi",
-    "texte": "Ton portefeuille vaut 746,37 €, soit -52,91 €, aux cours de vendredi. STMicroelectronics (38,17 €) et Stellantis (3,10 €) restent sous leurs niveaux de sortie de 38,61 € et 3,75 € : si tu ne les as pas encore vendues, place lundi des ordres à cours limité proches du cours ; l'acompte de 0,08 € de STMicroelectronics détaché lundi te reste acquis. Côté achats, rien ne passe les critères avant la BCE de jeudi et les résultats de Micron : Soitec est un plan Attendre pour vendredi seulement, l'idée Derichebourg reste ouverte jusqu'au 18 décembre, et le socle ETF Monde reste le seul achat sans condition de marché."
+    "titre": "Dimanche sans séance : vendre STMicroelectronics et Stellantis reste l'action la plus importante lundi",
+    "texte": "Ton portefeuille vaut 746,37 €, soit -52,91 €, aux cours de vendredi. STMicroelectronics (38,17 €) et Stellantis (3,10 €) restent sous leurs niveaux de sortie de 38,61 € et 3,75 € : si tu ne les as pas encore vendues, place lundi des ordres à cours limité proches du cours ; l'acompte de 0,08 € de STMicroelectronics détaché lundi te reste acquis. Côté achats, rien ne passe les critères avant Oracle lundi soir, la BCE et Micron jeudi : Soitec reste un plan Attendre pour vendredi seulement, Air France-KLM ne s'achète que sur repli, l'idée Derichebourg reste ouverte jusqu'au 18 décembre, et le socle ETF Monde reste le seul achat sans condition de marché."
   },
   "lecture": "J'ai testé 5 ans d'historique sur environ 95 actions françaises. Résultat : aucun des trois signaux techniques ne bat des entrées au hasard, et tous perdent environ 0,7 à 0,9 % par opération après 2 € de frais sur 200 €. Un signal technique seul n'est donc pas une raison d'acheter. Il aide à trouver des valeurs à étudier, pas à décider. Les frais pèsent lourd sur de petits montants : mieux vaut peu d'ordres, bien choisis. J'ai aussi testé des méthodes plus longues, revues chaque mois : momentum et actions calmes font moins bien qu'un panier égal de toutes les actions. Ce panier est flatté car il exclut les sociétés disparues, mais aucune règle simple de sélection ne le bat.",
   "positions": [
@@ -59,7 +59,7 @@
       "symbole": "STMPA.PA",
       "action": "Vendre",
       "sortie": 38.61,
-      "pourquoi": "Le titre a plongé à 35,79 € le matin avec le krach des puces en Asie, puis a fini à 38,17 € (+1,9 %), juste sous ton niveau de sortie de 38,61 € et sous ses moyennes 20 et 50 jours (environ 38,9 € et 41,5 €). Un acompte de 0,08 € est détaché lundi 14 décembre, ce qui fera baisser le cours d'autant à l'ouverture.",
+      "pourquoi": "Le titre a fini vendredi à 38,17 € (+1,9 %), juste sous ton niveau de sortie de 38,61 € et sous ses moyennes 20 et 50 jours (environ 38,65 € et 41,37 €). Un acompte de 0,08 € est détaché lundi 14 décembre, ce qui fera baisser le cours d'autant à l'ouverture ; Oracle lundi soir et Micron jeudi soir peuvent ajouter de la volatilité.",
       "vendreSi": "la condition est remplie : vends les 2 actions avec un ordre à cours limité légèrement sous le cours affiché. Vers 38,17 €, la perte totale serait d'environ 25,80 €, frais d'achat et de vente compris. Une clôture au-dessus de 38,61 € avant ta vente serait un fait nouveau à réexaminer, pas une raison de relever le seuil.",
       "renforcerSi": "non : un rachat ne serait à étudier qu'après une clôture au-dessus de sa moyenne 50 jours (environ 42,10 €)."
     }
@@ -163,16 +163,6 @@
   ],
   "decouvertes": [
     {
-      "nom": "Renk Group",
-      "isin": "DE000RENK730",
-      "symbole": "R3NK.DE",
-      "theme": "La défense terrestre et navale : les boîtes de vitesses des chars et des navires",
-      "risque": "Élevé",
-      "pourquoi": "Tu n'as aucune valeur de défense. Renk, société allemande cotée en euros à Francfort, fournit les transmissions de nombreux chars européens et de navires. Mardi 8 décembre, elle a confirmé ses objectifs 2030 et visé plus de 4 milliards d'euros de chiffre d'affaires en 2035, dont jusqu'à 2 milliards dans les pièces et le service, une activité récurrente ; le titre a gagné 5,5 % à 37,25 € mercredi 9 décembre (Aktiencheck).",
-      "aBorder": "À étudier : poids du service dans les marges, dépendance aux commandes de chars, et disponibilité chez Trade Republic. Une part vaut environ 37 €, presque deux fois moins que son plus haut annuel de 66,88 €.",
-      "faux": "Un accord de paix en Ukraine ou un ralentissement des budgets militaires ferait rechuter le secteur ; les analystes sont partagés (Deutsche Bank à l'achat, JPMorgan neutre depuis le 7 décembre)."
-    },
-    {
       "nom": "Amundi PEA Émergents",
       "isin": "FR0013412020",
       "symbole": "PAEEM.PA",
@@ -211,6 +201,16 @@
       "pourquoi": "Tu n'as aucune valeur spatiale. Eutelsat, opérateur français de satellites, a lancé le 7 décembre 32 satellites OneWeb construits par Airbus à Toulouse, premier pas du renouvellement de sa constellation en orbite basse, la seule alternative européenne à Starlink ; le titre a fini vers 1,70 € vendredi (Idéal Investisseur).",
       "aBorder": "À étudier : dette, besoins d'investissement de la nouvelle constellation, rôle des États actionnaires et disponibilité chez Trade Republic. Prochains résultats le 12 février 2027.",
       "faux": "La société perd de l'argent, le titre reste loin sous sa moyenne 200 jours (environ 2,21 €) et une augmentation de capital ou un retard de lancement ferait rechuter le cours."
+    },
+    {
+      "nom": "Getlink",
+      "isin": "FR0010533075",
+      "symbole": "GET.PA",
+      "theme": "Les infrastructures de transport : le tunnel sous la Manche et l'interconnexion électrique avec le Royaume-Uni",
+      "risque": "Modéré",
+      "pourquoi": "Tu n'as aucune valeur d'infrastructure. Getlink exploite le tunnel sous la Manche, encaisse des péages sur les navettes et les trains qui l'empruntent, et possède ElecLink, un câble électrique entre la France et le Royaume-Uni. Au 10 décembre, le titre était à 20,58 € en tendance haussière, au-dessus de ses moyennes 20, 50 et 200 jours (radar, données Yahoo).",
+      "aBorder": "À étudier pour le long terme : stabilité des péages, poids de la dette, revenus d'ElecLink selon les prix de l'électricité, et rendement du dividende. Une part vaut environ 21 €.",
+      "faux": "Un recul du trafic transmanche, une baisse des prix de l'électricité ou un incident d'exploitation pèseraient sur les revenus. Les données de tendance viennent d'une seule source et datent de jeudi."
     }
   ]
 }
