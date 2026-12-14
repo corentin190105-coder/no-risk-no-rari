@@ -1,7 +1,7 @@
 {
   "meta": {
-    "date": "2026-12-13T21:15:00+01:00",
-    "resume": "Dimanche 13 décembre 2026, marchés fermés : les cours sont ceux de vendredi, où le CAC 40 a fini à 8 230,29 points (-0,37 %). Ton portefeuille vaut 746,37 € pour 799,28 € investis, soit -52,91 €. Le gouvernement Lecornu a survécu aux motions de censure vendredi ; le G20 de Miami s'ouvre lundi avec une rencontre Trump-Xi attendue, avant la BCE jeudi."
+    "date": "2026-12-14T21:30:00+01:00",
+    "resume": "Lundi 14 décembre 2026 : le CAC 40 finit à 8 216,08 points (-0,17 %), plombé par Stellantis (-5,8 %) qui va réduire sa production dans neuf usines nord-américaines début 2027. Ton portefeuille vaut 743,24 € pour 799,28 € investis, soit -56,04 €. Oracle publie ce soir, Donald Trump dîne avec Xi Jinping mardi et la BCE devrait relever ses taux jeudi."
   },
   "actifs": [
     {
@@ -320,11 +320,15 @@
         {
           "d": "2026-12-11",
           "p": 184.84
+        },
+        {
+          "d": "2026-12-14",
+          "p": 184.82
         }
       ],
-      "prix": 184.84,
-      "prixDate": "2026-12-11",
-      "variationJour": -0.95
+      "prix": 184.82,
+      "prixDate": "2026-12-14",
+      "variationJour": -0.01
     },
     {
       "activite": "Groupe français de défense, aéronautique, spatial et cybersécurité. Il développe aussi des capteurs quantiques et de la cryptographie post-quantique.",
@@ -679,12 +683,8 @@
       "potentiel": "Croissance des géants technologiques américains sur le long terme.",
       "rendezvous": [
         {
-          "date": "2026-12-14",
-          "titre": "Oracle : résultats trimestriels après la clôture de Wall Street"
-        },
-        {
           "date": "2026-12-17",
-          "titre": "Micron : résultats trimestriels après la clôture de Wall Street"
+          "titre": "Micron publie ses résultats après la clôture de Wall Street"
         }
       ],
       "risque": "Modéré",
@@ -1011,11 +1011,15 @@
         {
           "d": "2026-12-11",
           "p": 107.25
+        },
+        {
+          "d": "2026-12-14",
+          "p": 106.75
         }
       ],
-      "prix": 107.25,
-      "prixDate": "2026-12-11",
-      "variationJour": 0.52
+      "prix": 106.75,
+      "prixDate": "2026-12-14",
+      "variationJour": -0.47
     },
     {
       "activite": "Seul moyen d'approcher le Bitcoin depuis un PEA. Attention, ce n'est pas du Bitcoin : l'ETF détient jusqu'à 30 entreprises liées au Bitcoin (MicroStrategy, mineurs comme Cleanspark ou Marathon, plateformes comme Coinbase).",
@@ -1257,11 +1261,15 @@
         {
           "d": "2026-12-11",
           "p": 6.143
+        },
+        {
+          "d": "2026-12-14",
+          "p": 6.122
         }
       ],
-      "prix": 6.143,
-      "prixDate": "2026-12-11",
-      "variationJour": -0.28
+      "prix": 6.122,
+      "prixDate": "2026-12-14",
+      "variationJour": -0.34
     },
     {
       "activite": "Les 100 plus grosses entreprises non financières du Nasdaq : Nvidia, Microsoft, Apple, Amazon, Alphabet, Meta, Broadcom. Même indice et mêmes frais que PUST, avec une part autour de 5 € pensée pour investir chaque mois.",
@@ -1304,12 +1312,8 @@
       "potentiel": "Capte la croissance des géants de l'IA et du cloud. C'est un satellite de croissance à côté du socle MSCI World.",
       "rendezvous": [
         {
-          "date": "2026-12-14",
-          "titre": "Oracle : résultats trimestriels après la clôture de Wall Street"
-        },
-        {
           "date": "2026-12-17",
-          "titre": "Micron : résultats trimestriels après la clôture de Wall Street"
+          "titre": "Micron publie ses résultats après la clôture de Wall Street"
         }
       ],
       "risque": "Modéré",
@@ -1445,11 +1449,15 @@
         {
           "d": "2026-12-11",
           "p": 6.462
+        },
+        {
+          "d": "2026-12-14",
+          "p": 6.482
         }
       ],
-      "prix": 6.462,
-      "prixDate": "2026-12-11",
-      "variationJour": 0.37
+      "prix": 6.482,
+      "prixDate": "2026-12-14",
+      "variationJour": 0.31
     },
     {
       "activite": "Même indice que DCAM (MSCI World, environ 1 400 entreprises de 23 pays développés), géré par BlackRock. Exception à retenir : il est irlandais mais bien éligible au PEA grâce à sa réplication par swap.",
@@ -1527,6 +1535,11 @@
       "activite": "Géant franco-italien (environ 49 000 salariés) qui conçoit et fabrique ses propres puces : microcontrôleurs, capteurs, puces de puissance pour voitures électriques, et photonique sur silicium à Crolles.",
       "actus": [
         {
+          "date": "2026-12-14",
+          "titre": "Détachement de l'acompte trimestriel d'environ 0,08 € par action ; le titre finit à 37,96 €, toujours sous le seuil de sortie de 38,61 €",
+          "url": "https://finance.yahoo.com/quote/STMPA.PA/history/"
+        },
+        {
           "date": "2026-12-11",
           "titre": "STMicroelectronics finit à 38,17 € (+1,9 %) après un plus bas à 35,79 € dans le sillage du krach des puces en Asie",
           "url": "https://www.moneyvox.fr/bourse/actualites/111693/sale-fin-de-semaine-pour-le-cac-40-le-journal-de-la-bourse-du-vendredi-11-decembre-2026"
@@ -1550,11 +1563,6 @@
           "date": "2026-12-07",
           "titre": "STMicroelectronics finit lanterne rouge du CAC 40 (-4,9 %) avec les puces, après le report des comptes de Nvidia",
           "url": "https://www.boursorama.com/bourse/actualites/le-cac-40-finit-a-plat-la-fed-et-nvidia-donnent-le-la-eae1a4dbc7bcc04b48725e3f553556a1"
-        },
-        {
-          "date": "2026-12-06",
-          "titre": "Semaine test pour les puces : résultats de Broadcom mercredi soir et chiffre d'affaires de novembre de TSMC jeudi",
-          "url": "https://www.abcbourse.com/marches/newsContent/707177"
         }
       ],
       "isin": "NL0000226223",
@@ -1562,12 +1570,7 @@
       "nom": "STMicroelectronics",
       "pea": true,
       "potentiel": "Revenus data centers IA visés au-dessus de 1 milliard de dollars en 2026 et bien au-dessus de 2 milliards en 2027, dont environ 80 % viendront des puces de liaisons par fibre optique. Le cycle des semi-conducteurs repart (stocks des distributeurs bas) et la direction vise une marge brute de 44 à 46 %.",
-      "rendezvous": [
-        {
-          "date": "2026-12-14",
-          "titre": "Détachement d'un acompte sur dividende de 0,08 € par action"
-        }
-      ],
+      "rendezvous": [],
       "risque": "Élevé",
       "risques": "Dépendance à l'automobile. Le 23 juillet 2026, l'action a chuté de 15 % malgré de bons résultats car la prévision était légèrement sous les attentes : ce sont les prévisions qui font le cours. Sensible aux annonces sur l'IA (-6,6 % le 14 septembre).",
       "secteur": "Semi-conducteurs",
@@ -1733,11 +1736,15 @@
         {
           "d": "2026-12-11",
           "p": 38.17
+        },
+        {
+          "d": "2026-12-14",
+          "p": 37.96
         }
       ],
-      "prix": 38.17,
-      "prixDate": "2026-12-11",
-      "variationJour": 1.91
+      "prix": 37.96,
+      "prixDate": "2026-12-14",
+      "variationJour": -0.55
     },
     {
       "isin": "NL00150001Q9",
@@ -1753,6 +1760,11 @@
       "risques": "Moody's a maintenu la note Baa3, dernier cran de la catégorie investissement, mais avec une perspective négative le 8 décembre : une dégradation ferait basculer la dette en catégorie spéculative et renchérirait le financement du groupe. Le titre reste en tendance baissière, très loin de ses moyennes, avec une marge opérationnelle de 1,1 % sur neuf mois. Un cours bas ne suffit jamais à faire une bonne affaire.",
       "rendezvous": [],
       "actus": [
+        {
+          "date": "2026-12-14",
+          "titre": "Stellantis chute de 5,8 % à 2,92 € : arrêts de production prévus dans neuf usines nord-américaines début 2027 pour réduire les stocks, après une dégradation de RBC (objectif 2 €)",
+          "url": "https://www.moneyvox.fr/bourse/actualites/111714/cac-40-en-baisse-sortie-de-route-de-stellantis-le-journal-de-la-bourse-du-lundi-14-decembre-2026"
+        },
         {
           "date": "2026-12-11",
           "titre": "Stellantis rebondit de 3,6 % à 3,10 €, avec l'automobile soutenue par la chute du pétrole",
@@ -1777,16 +1789,11 @@
           "date": "2026-12-07",
           "titre": "Evercore abaisse son objectif de 4,50 € à 4,00 € ; Citi estime les ventes américaines de novembre en baisse d'environ 19 %",
           "url": "https://www.ideal-investisseur.fr/actions-b/laction-stellantis-chute-de-205-sur-un-mois-renault-limite-a-7/31165.html"
-        },
-        {
-          "date": "2026-12-03",
-          "titre": "UBS passe de « neutre » à « vendre » sur Stellantis et ramène son objectif de 4,50 € à 2,80 € : le titre chute de 6 % à 3,20 €",
-          "url": "https://www.moneyvox.fr/bourse/actualites/111556/crypto-krach-le-cac-40-en-equilibre-journal-de-la-bourse-du-jeudi-3-decembre-2026"
         }
       ],
-      "prix": 3.1015,
-      "prixDate": "2026-12-11",
-      "variationJour": 3.61,
+      "prix": 2.921,
+      "prixDate": "2026-12-14",
+      "variationJour": -5.82,
       "historique": [
         {
           "d": "2026-11-04",
@@ -1899,6 +1906,10 @@
         {
           "d": "2026-12-11",
           "p": 3.1015
+        },
+        {
+          "d": "2026-12-14",
+          "p": 2.921
         }
       ]
     },
@@ -1947,9 +1958,9 @@
           "url": "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-finit-en-nette-hausse-l-avionneur-airbus-s-est-disti_707022"
         }
       ],
-      "prix": 42.05,
-      "prixDate": "2026-12-11",
-      "variationJour": -0.34,
+      "prix": 41.99,
+      "prixDate": "2026-12-14",
+      "variationJour": -0.14,
       "historique": [
         {
           "d": "2026-11-04",
@@ -2062,6 +2073,10 @@
         {
           "d": "2026-12-11",
           "p": 42.05
+        },
+        {
+          "d": "2026-12-14",
+          "p": 41.99
         }
       ]
     }
@@ -2164,6 +2179,12 @@
       "detail": "Oracle est un baromètre des dépenses d'infrastructure pour l'IA : sa publication comptera pour ton ETF Nasdaq-100 et les valeurs de puces (agenda ABC Bourse)."
     },
     {
+      "id": "oracle-2026-12-14-pub",
+      "date": "2026-12-14",
+      "titre": "Oracle : résultats ce soir après la clôture de Wall Street",
+      "detail": "Le titre a pris environ 3 à 4 % en séance avant la publication ; le consensus vise environ 21,3 milliards de dollars de chiffre d'affaires et 1,89 dollar de bénéfice par action (Eastern Herald)."
+    },
+    {
       "id": "chine-activite-2026-12-15",
       "date": "2026-12-15",
       "titre": "Chine : production industrielle et ventes au détail de novembre ; États-Unis : prix à la production (PPI)",
@@ -2174,6 +2195,12 @@
       "date": "2026-12-15",
       "titre": "Allemagne : indice ZEW de décembre (11h) ; États-Unis : prix à la production de novembre (14h30)",
       "detail": "Deux repères d'inflation et de moral avant la BCE (agenda ABC Bourse)."
+    },
+    {
+      "id": "trump-xi-2026-12-15",
+      "date": "2026-12-15",
+      "titre": "Dîner Trump-Xi en marge du G20, après le sommet de Miami",
+      "detail": "Le marché attend une prolongation claire de la trêve commerciale au-delà du 10 janvier (Yahoo Finance) : repère pour le luxe, les puces et ton ETF Nasdaq-100."
     },
     {
       "id": "pmi-ventes-us-2026-12-16",
@@ -2216,6 +2243,12 @@
       "date": "2026-12-17",
       "titre": "Nike : résultats trimestriels après la clôture de Wall Street, le même soir que Micron",
       "detail": "Repère pour la consommation et les droits de douane (agenda ABC Bourse)."
+    },
+    {
+      "id": "lutnick-2026-12-17",
+      "date": "2026-12-17",
+      "titre": "Howard Lutnick auditionné au Sénat américain sur les contrôles à l’exportation de puces",
+      "detail": "Nvidia est soupçonné de détournements de puces vers la Chine (Yahoo Finance) : risque de volatilité pour les semi-conducteurs, donc pour STMicroelectronics et ton ETF Nasdaq-100."
     },
     {
       "id": "dbg-idee-2026-12-18",
@@ -2577,6 +2610,11 @@
     {
       "d": "2026-12-13",
       "valeur": 746.37,
+      "investi": 799.28
+    },
+    {
+      "d": "2026-12-14",
+      "valeur": 743.24,
       "investi": 799.28
     }
   ]

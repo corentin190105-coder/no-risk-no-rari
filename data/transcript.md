@@ -730,3 +730,14 @@ Le jour des « quatre sorcières » est le troisième vendredi de mars, juin, se
 **Références**
 - [ABC Bourse : les journées des 3 ou des 4 sorcières en Bourse](https://www.abcbourse.com/apprendre/1_les_journees_des_3_ou_des_4_sorcieres_en_bourse.html)
 - [Test Achats Invest : lexique, Triple Witching Day](https://www.test-achats.be/invest/lexicon/t/triple-witching-day-fr)
+
+## Q: Qu'est-ce que l'acompte sur dividende et la date de détachement ?
+
+_2026-12-14 21:08 CET_
+
+Un dividende est la part du bénéfice qu'une entreprise reverse à ses actionnaires ; un acompte sur dividende en est un versement anticipé, avant le vote du dividende définitif, et certaines sociétés comme STMicroelectronics paient ainsi chaque trimestre. La date de détachement est le premier jour où l'action s'échange sans le droit au prochain versement : pour le toucher, il faut détenir l'action à la clôture de la veille, compte tenu du délai de règlement de deux jours. Le jour du détachement, le cours de référence baisse mécaniquement du montant versé, sans que l'actionnaire s'appauvrisse : il garde la valeur, une partie arrive simplement en espèces quelques jours plus tard. Ce matin, STMicroelectronics a détaché environ 0,08 € par action, ce qui explique une partie de sa baisse apparente à 37,96 €. Attention aux ordres en attente : selon l'AMF, un ordre à cours limité peut être annulé ou réintroduit avec une limite abaissée du montant du dividende, et donc s'exécuter plus bas que prévu.
+
+**Références**
+- [AMF, médiateur : à quelle date s'apprécie la qualité d'actionnaire pour toucher le dividende](https://www.amf-france.org/fr/le-mediateur-de-lamf/journal-de-bord-du-mediateur/dossiers-du-mois/quelle-date-sapprecie-la-qualite-dactionnaire-permettant-de-beneficier-du-droit-au-dividende-qui-y)
+- [AMF, médiateur : le détachement d'un dividende peut avoir des conséquences sur vos ordres de bourse](https://www.amf-france.org/fr/le-mediateur-de-lamf/journal-de-bord-du-mediateur/dossiers-du-mois/le-detachement-dun-dividende-peut-avoir-des-consequences-sur-vos-ordres-de-bourse)
+- [Investor.gov (SEC), glossaire : la date ex-dividende (en anglais)](https://www.investor.gov/introduction-investing/investing-basics/glossary/ex-dividend-dates-when-are-you-entitled-stock-and)

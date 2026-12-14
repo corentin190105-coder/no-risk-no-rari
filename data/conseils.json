@@ -1,8 +1,8 @@
 {
-  "maj": "2026-12-13T21:15:00+01:00",
+  "maj": "2026-12-14T21:30:00+01:00",
   "verdict": {
-    "titre": "Dimanche sans séance : vendre STMicroelectronics et Stellantis reste l'action la plus importante lundi",
-    "texte": "Ton portefeuille vaut 746,37 €, soit -52,91 €, aux cours de vendredi. STMicroelectronics (38,17 €) et Stellantis (3,10 €) restent sous leurs niveaux de sortie de 38,61 € et 3,75 € : si tu ne les as pas encore vendues, place lundi des ordres à cours limité proches du cours ; l'acompte de 0,08 € de STMicroelectronics détaché lundi te reste acquis. Côté achats, rien ne passe les critères avant Oracle lundi soir, la BCE et Micron jeudi : Soitec reste un plan Attendre pour vendredi seulement, Air France-KLM ne s'achète que sur repli, l'idée Derichebourg reste ouverte jusqu'au 18 décembre, et le socle ETF Monde reste le seul achat sans condition de marché."
+    "titre": "Stellantis plonge à 2,92 € : vendre Stellantis et STMicroelectronics reste l'action la plus importante",
+    "texte": "Ton portefeuille vaut 743,24 €, soit -56,04 €. Stellantis a perdu 5,8 % sur des arrêts de production en Amérique du Nord et finit 22 % sous ton niveau de sortie de 3,75 € ; STMicroelectronics (37,96 €, acompte de 0,08 € détaché et acquis) reste sous 38,61 €. Si tu ne les as pas encore vendues, place mardi des ordres à cours limité proches du cours. Côté achats, rien ne passe les critères avant Oracle ce soir, le dîner Trump-Xi mardi et la BCE jeudi : le socle ETF Monde reste le seul achat sans condition de marché."
   },
   "lecture": "J'ai testé 5 ans d'historique sur environ 95 actions françaises. Résultat : aucun des trois signaux techniques ne bat des entrées au hasard, et tous perdent environ 0,7 à 0,9 % par opération après 2 € de frais sur 200 €. Un signal technique seul n'est donc pas une raison d'acheter. Il aide à trouver des valeurs à étudier, pas à décider. Les frais pèsent lourd sur de petits montants : mieux vaut peu d'ordres, bien choisis. J'ai aussi testé des méthodes plus longues, revues chaque mois : momentum et actions calmes font moins bien qu'un panier égal de toutes les actions. Ce panier est flatté car il exclut les sociétés disparues, mais aucune règle simple de sélection ne le bat.",
   "positions": [
@@ -11,16 +11,16 @@
       "isin": "FR001400U5Q4",
       "symbole": "DCAM.PA",
       "action": "Garder",
-      "pourquoi": "C'est ton socle. Il finit quasi stable à 6,143 € (-0,3 %) après un plus bas à 6,01 €, sous ses moyennes 20 et 50 jours (environ 6,20 € et 6,28 €). Une Fed et une BCE qui montent leurs taux peuvent secouer les marchés plusieurs semaines, sans changer un plan de long terme.",
+      "pourquoi": "C'est ton socle. Il recule de 0,3 % à 6,122 €, toujours sous ses moyennes 20 et 50 jours (environ 6,19 € et 6,28 € vendredi). Les hausses de taux de la Fed et de la BCE peuvent secouer les marchés plusieurs semaines, sans changer un plan de long terme.",
       "vendreSi": "pas de niveau de vente. Tu vends seulement si ton projet change ou si tu as besoin de cet argent.",
-      "renforcerSi": "tu as de l'épargne disponible : achats réguliers, sans chercher le meilleur moment. Avec 100 €, cela fait 16 parts à 6,14 €."
+      "renforcerSi": "tu as de l'épargne disponible : achats réguliers, sans chercher le meilleur moment. Avec 100 €, cela fait 16 parts à 6,12 €."
     },
     {
       "nom": "Amundi PEA Nasdaq-100",
       "isin": "FR001400ZGR7",
       "symbole": "PNAS.PA",
       "action": "Garder",
-      "pourquoi": "L'ETF remonte de 0,4 % à 6,462 € après un plus bas à 6,23 € le matin, avec le rebond du Nasdaq (environ +1 %, provisoire). Il reste sous sa moyenne 50 jours (environ 6,75 €) : le doute sur l'IA n'est pas levé, mais pour un placement de long terme le plan ne change pas.",
+      "pourquoi": "L'ETF gagne 0,3 % à 6,482 € grâce au rebond du matin, mais Wall Street a effacé ses gains en séance avant les résultats d'Oracle ce soir. Il reste sous sa moyenne 50 jours : le doute sur l'IA n'est pas levé, mais pour un placement de long terme le plan ne change pas.",
       "vendreSi": "pas de vente de panique. Revois la taille de la ligne si tu ne supportes pas ses variations.",
       "renforcerSi": "seulement après le Monde : cette ligne pèse déjà lourd dans ton portefeuille."
     },
@@ -29,7 +29,7 @@
       "isin": "FR0013380607",
       "symbole": "CACC.PA",
       "action": "Garder",
-      "pourquoi": "Le CAC 40 perd 0,37 % à 8 230,29 points et 1,6 % sur la semaine ; l'ETF finit à 42,05 €, encore au-dessus de ses moyennes 20 jours (environ 41,9 €) et 50 jours (environ 41,0 €). Pour une ligne de fond, rien ne change.",
+      "pourquoi": "Le CAC 40 cède 0,17 % à 8 216 points et l'ETF finit à 41,99 €, encore au-dessus de ses moyennes 20 et 50 jours (environ 41,9 € et 41,0 € vendredi). Pour une ligne de fond, rien ne change.",
       "vendreSi": "pas de niveau de vente, c'est un placement de fond.",
       "renforcerSi": "inutile à court terme : tu détiens déjà le Monde, plus diversifié."
     },
@@ -39,7 +39,7 @@
       "symbole": "AI.PA",
       "action": "Garder",
       "sortie": 171.03,
-      "pourquoi": "Le titre cède encore 1 % à 184,84 €, après un plus bas à 181,82 €, sans nouvelle propre. Il est sous sa moyenne 20 jours (environ 191 €) mais au-dessus de sa moyenne 50 jours (environ 182 €) et loin de ton niveau de sortie : la ligne reste en léger gain, environ 2,75 € frais d'achat compris.",
+      "pourquoi": "Le titre est stable à 184,82 €, entre un plus bas de 183,60 € et un plus haut de 185,68 €, sans nouvelle propre. Il reste sous sa moyenne 20 jours mais au-dessus de sa moyenne 50 jours et loin de ton niveau de sortie de 171 € : la ligne est en léger gain, environ 2,70 € frais d'achat compris.",
       "vendreSi": "clôture sous 171 €, sa moyenne 50 jours, ce qui casserait la tendance.",
       "renforcerSi": "pas maintenant : une part vaut environ 187 €, environ le quart de ton portefeuille, et la baisse du jour n'est pas un signal."
     },
@@ -49,8 +49,8 @@
       "symbole": "STLAP.PA",
       "action": "Vendre",
       "sortie": 3.75,
-      "pourquoi": "Le titre rebondit de 3,6 % à 3,10 € avec l'automobile et la chute du pétrole, mais reste sous ses moyennes 20 et 50 jours (environ 3,29 € et 3,68 €) et très loin sous le niveau de sortie de 3,75 €. Un rebond d'une séance ne change pas la tendance.",
-      "vendreSi": "c'est le cas : vends les 13 actions avec un ordre à cours limité proche du cours, puis saisis la vente dans ton journal. Vers 3,10 €, la perte totale serait d'environ 14,20 €, frais d'achat et de vente compris. Le prix d'achat ne doit pas guider la décision : seule compte la tendance.",
+      "pourquoi": "Le titre est passé d'environ +4 % à -5,8 % à 2,92 €, son plus bas du jour, après des informations sur des arrêts de production dans neuf usines nord-américaines début 2027 et une dégradation de RBC (objectif 2 €). Il reste sous ses moyennes 20 et 50 jours et 22 % sous le niveau de sortie de 3,75 € : la tendance se dégrade encore.",
+      "vendreSi": "c'est le cas : vends les 13 actions avec un ordre à cours limité proche du cours, puis saisis la vente dans ton journal. Vers 2,92 €, la perte totale serait d'environ 16,50 €, frais d'achat et de vente compris. Ton prix d'achat ne doit pas guider la décision : seule compte la tendance.",
       "renforcerSi": "non. Un rachat ne serait à étudier qu'après un fait nouveau et une clôture au-dessus de sa moyenne 50 jours (environ 3,76 €)."
     },
     {
@@ -59,8 +59,8 @@
       "symbole": "STMPA.PA",
       "action": "Vendre",
       "sortie": 38.61,
-      "pourquoi": "Le titre a fini vendredi à 38,17 € (+1,9 %), juste sous ton niveau de sortie de 38,61 € et sous ses moyennes 20 et 50 jours (environ 38,65 € et 41,37 €). Un acompte de 0,08 € est détaché lundi 14 décembre, ce qui fera baisser le cours d'autant à l'ouverture ; Oracle lundi soir et Micron jeudi soir peuvent ajouter de la volatilité.",
-      "vendreSi": "la condition est remplie : vends les 2 actions avec un ordre à cours limité légèrement sous le cours affiché. Vers 38,17 €, la perte totale serait d'environ 25,80 €, frais d'achat et de vente compris. Une clôture au-dessus de 38,61 € avant ta vente serait un fait nouveau à réexaminer, pas une raison de relever le seuil.",
+      "pourquoi": "Le titre finit à 37,96 € (-0,6 %, environ -0,3 % hors acompte de 0,08 € détaché ce matin) après un plus haut à 38,77 € : il est repassé au-dessus de 38,61 € en séance sans tenir en clôture, et reste sous ses moyennes 20 et 50 jours. Oracle ce soir et Micron jeudi soir peuvent ajouter de la volatilité.",
+      "vendreSi": "la condition est remplie : vends les 2 actions avec un ordre à cours limité légèrement sous le cours affiché. Vers 37,96 €, la perte totale serait d'environ 26 €, frais compris, avant l'acompte de 0,16 € qui te reste acquis. Une clôture au-dessus de 38,61 € avant ta vente serait un fait nouveau à réexaminer, pas une raison de relever le seuil.",
       "renforcerSi": "non : un rachat ne serait à étudier qu'après une clôture au-dessus de sa moyenne 50 jours (environ 42,10 €)."
     }
   ],
@@ -92,7 +92,7 @@
       "plan": [
         [
           "Situation",
-          "Entrée de 8,20 € touchée mardi"
+          "Entrée de 8,20 € touchée le 8 décembre, plus haut à 8,40 € ce lundi"
         ],
         [
           "Sortie",
@@ -121,7 +121,7 @@
       ],
       "quand": "Pas de nouvel achat. Si ton ordre a été exécuté mardi, garde l'invalidation à 7,78 € et l'objectif à 9,05 € jusqu'au 18 décembre, sans les déplacer. S'il ne l'a pas été, l'idée est abandonnée.",
       "pourquoi": "Résultats annuels du 4 décembre au-dessus des objectifs : EBE courant +27,1 % à 406,1 millions d'euros, dividende doublé à 0,26 €, prévisions 2026-2027 relevées ; le titre gagne 5,1 % avec près de cinq fois son volume habituel et repasse au-dessus de ses moyennes 20 et 50 jours (Idéal Investisseur, Yahoo Finance).",
-      "contre": "Le titre a touché 7,91 € vendredi, à 0,13 € de l'invalidation, avant de finir à 8,06 €, sous l'entrée. Dette nette d'environ 1 milliard d'euros, BCE avant l'échéance ; probabilité d'échec estimée autour de 65 %."
+      "contre": "Le titre est monté à 8,40 € lundi sans tenir, et finit vers 8,06 € selon Yahoo (chiffre non recoupé), sous l'entrée. Dette nette d'environ 1 milliard d'euros, BCE avant l'échéance ; probabilité d'échec estimée autour de 65 %."
     },
     {
       "nom": "Air France-KLM",
@@ -163,6 +163,16 @@
   ],
   "decouvertes": [
     {
+      "nom": "Sword Group",
+      "isin": "FR0004180578",
+      "symbole": "SWP.PA",
+      "theme": "Les services informatiques pour les institutions européennes",
+      "risque": "Élevé",
+      "pourquoi": "Tu n'as aucune valeur de services informatiques. Sword tire environ 30 % de son chiffre d'affaires des institutions européennes et vient d'entrer au Parlement européen dans un consortium mené par NTT Data (contrat-cadre plafonné à 115 millions d'euros sur 5 ans, annoncé le 14 décembre 2026). Sa croissance organique a atteint 17,1 % au troisième trimestre 2026 (BFM Bourse).",
+      "aBorder": "À étudier pour le long terme : part réelle de Sword dans le contrat, dépendance aux institutions européennes et liquidité du titre. Une part vaut environ 38,65 €.",
+      "faux": "Les volumes sont très faibles, la part du contrat n'est pas publiée, et la dépendance à un grand client est un risque si les budgets publics se resserrent."
+    },
+    {
       "nom": "Amundi PEA Émergents",
       "isin": "FR0013412020",
       "symbole": "PAEEM.PA",
@@ -201,16 +211,6 @@
       "pourquoi": "Tu n'as aucune valeur spatiale. Eutelsat, opérateur français de satellites, a lancé le 7 décembre 32 satellites OneWeb construits par Airbus à Toulouse, premier pas du renouvellement de sa constellation en orbite basse, la seule alternative européenne à Starlink ; le titre a fini vers 1,70 € vendredi (Idéal Investisseur).",
       "aBorder": "À étudier : dette, besoins d'investissement de la nouvelle constellation, rôle des États actionnaires et disponibilité chez Trade Republic. Prochains résultats le 12 février 2027.",
       "faux": "La société perd de l'argent, le titre reste loin sous sa moyenne 200 jours (environ 2,21 €) et une augmentation de capital ou un retard de lancement ferait rechuter le cours."
-    },
-    {
-      "nom": "Getlink",
-      "isin": "FR0010533075",
-      "symbole": "GET.PA",
-      "theme": "Les infrastructures de transport : le tunnel sous la Manche et l'interconnexion électrique avec le Royaume-Uni",
-      "risque": "Modéré",
-      "pourquoi": "Tu n'as aucune valeur d'infrastructure. Getlink exploite le tunnel sous la Manche, encaisse des péages sur les navettes et les trains qui l'empruntent, et possède ElecLink, un câble électrique entre la France et le Royaume-Uni. Au 10 décembre, le titre était à 20,58 € en tendance haussière, au-dessus de ses moyennes 20, 50 et 200 jours (radar, données Yahoo).",
-      "aBorder": "À étudier pour le long terme : stabilité des péages, poids de la dette, revenus d'ElecLink selon les prix de l'électricité, et rendement du dividende. Une part vaut environ 21 €.",
-      "faux": "Un recul du trafic transmanche, une baisse des prix de l'électricité ou un incident d'exploitation pèseraient sur les revenus. Les données de tendance viennent d'une seule source et datent de jeudi."
     }
   ]
 }

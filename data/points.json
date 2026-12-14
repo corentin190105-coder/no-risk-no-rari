@@ -1,6 +1,325 @@
 {
   "points": [
     {
+      "date": "2026-12-14",
+      "titre": "Stellantis décroche de 5,8 % sur des arrêts d'usines en Amérique du Nord, Paris attend Oracle, Xi et la BCE",
+      "resume": "Séance sans élan à Paris : le CAC 40 cède 0,17 % à 8 216,08 points alors que l'Euro Stoxx 50 gagne 0,22 %, les valeurs défensives (Orange, Engie, Veolia) compensant la chute de Stellantis. Wall Street hésite avant les résultats d'Oracle ce soir, et les marchés attendent le dîner Trump-Xi mardi puis une hausse de taux quasi certaine de la BCE jeudi.",
+      "humeur": "stable",
+      "indices": [
+        {
+          "nom": "CAC 40",
+          "valeur": "8 216,08 pts",
+          "variation": -0.17
+        },
+        {
+          "nom": "Euro Stoxx 50",
+          "valeur": "≈ 6 089 pts",
+          "variation": 0.22
+        },
+        {
+          "nom": "S&P 500 (provisoire, vers 18h)",
+          "valeur": "≈ 7 043 pts",
+          "variation": -0.32
+        },
+        {
+          "nom": "Nasdaq Composite (provisoire, vers 18h)",
+          "valeur": "≈ 23 566 pts",
+          "variation": -0.1
+        },
+        {
+          "nom": "Nikkei 225 (en séance, AP)",
+          "valeur": "≈ 58 772 pts",
+          "variation": 2.1
+        },
+        {
+          "nom": "Hang Seng (en séance, AP)",
+          "valeur": "≈ 22 312 pts",
+          "variation": 0.4
+        },
+        {
+          "nom": "Brent (février)",
+          "valeur": "≈ 85,3 $",
+          "variation": 0.6
+        },
+        {
+          "nom": "Or (provisoire)",
+          "valeur": "≈ 3 687 $",
+          "variation": -1.5
+        },
+        {
+          "nom": "Euro/dollar",
+          "valeur": "1,0746 $",
+          "variation": -0.33
+        }
+      ],
+      "macro": [
+        {
+          "titre": "BCE jeudi : une hausse presque certaine",
+          "texte": "Les marchés donnent 98 % de chances à une hausse de 0,25 point de la BCE jeudi, et autour de 80 % à des hausses de la Banque d'Angleterre jeudi et de la Banque du Japon vendredi (LSEG, via Reuters et Boursorama). La question n'est plus la hausse mais le message pour 2027 : une porte ouverte à une nouvelle hausse en mars pèserait sur les valeurs de croissance. L'euro recule de 0,33 % à 1,0746 dollar."
+        },
+        {
+          "titre": "G20 et dîner Trump-Xi mardi",
+          "texte": "Le sommet du G20 s'est ouvert en Floride, et Donald Trump doit recevoir Xi Jinping à dîner mardi soir (Yahoo Finance). Le marché attend la confirmation de la prolongation de la trêve commerciale au-delà du 10 janvier, que Donald Trump a annoncée sans en donner la durée. Une annonce claire soutiendrait le luxe et les semi-conducteurs."
+        },
+        {
+          "titre": "Ormuz : nouvelles mines selon l'Iran, le Brent se stabilise",
+          "texte": "Selon la marine iranienne, cinq pétroliers ont heurté des mines dans le détroit d'Ormuz, une affirmation que Washington a déjà contestée lors d'épisodes précédents (Reuters via Boursorama). Le Brent reprend environ 0,6 % vers 85 dollars après sa chute de 6 % vendredi : le risque d'un rebond brutal du pétrole, donc de l'inflation, reste réel."
+        },
+        {
+          "titre": "Taux longs toujours tendus",
+          "texte": "Le taux américain à 10 ans reste vers 4,87 %, le Bund allemand vers 3,10 % et l'OAT française vers 4,41 % (Reuters via Boursorama). Après la hausse de la Fed du 9 décembre, les prix à la production américains de mardi et les ventes au détail de mercredi diront si l'inflation ralentit vraiment."
+        }
+      ],
+      "portefeuille": {
+        "valeur": 743.24,
+        "pv": -56.04,
+        "texte": "Ton portefeuille recule à 743,24 € pour 799,28 € investis, soit -56,04 €, contre -52,91 € vendredi. La baisse vient surtout de Stellantis (-5,8 % à 2,92 €), tandis que l'ETF Nasdaq-100 gagne 0,3 % et que STMicroelectronics perd 0,6 %, dont environ 0,08 € de dividende détaché qui te sera versé."
+      },
+      "valeurs": [
+        {
+          "nom": "Stellantis",
+          "texte": "Le titre est passé d'environ +4 % à -5,8 % (2,92 €, plus bas du jour) après des informations de Bloomberg sur des arrêts de production dans neuf usines aux États-Unis, au Canada et au Mexique début 2027 pour écouler les stocks, alors que ses ventes américaines ont baissé de 19 % en novembre. RBC avait abaissé le titre ce matin avec un objectif de 2 € ; il est désormais 22 % sous ton niveau de sortie de 3,75 €."
+        },
+        {
+          "nom": "STMicroelectronics",
+          "texte": "Acompte d'environ 0,08 € détaché ce matin : le titre finit à 37,96 € (-0,6 %, environ -0,3 % hors dividende) après un plus haut à 38,77 €, et clôture encore sous ton seuil de 38,61 €. Oracle ce soir puis Micron jeudi donneront le ton aux puces."
+        },
+        {
+          "nom": "Amundi PEA Nasdaq-100",
+          "texte": "L'ETF gagne 0,3 % à 6,482 €, mais Wall Street a effacé ses gains en séance : les résultats d'Oracle ce soir, attendus vers 21,3 milliards de dollars de chiffre d'affaires, joueront sur l'ouverture de mardi."
+        },
+        {
+          "nom": "Derichebourg",
+          "texte": "L'idée Spéculatif a touché 8,40 € en séance avant de finir vers 8,06 € selon Yahoo (environ 8,13 € à 17h12 selon ABC Bourse, chiffre non recoupé), toujours entre l'invalidation de 7,78 € et l'objectif de 9,05 €."
+        }
+      ],
+      "idees": [
+        {
+          "nom": "Engie",
+          "isin": "FR0010208488",
+          "risque": "Modéré",
+          "prix": "≈ 26,20 € la part",
+          "texte": "Engie a annoncé ce matin la cession de 30 % de Storengy France, son activité de stockage de gaz, à la Caisse des dépôts, sur la base d'une valeur d'entreprise de 4,9 milliards d'euros : l'opération réduit sa dette nette d'environ 1,3 milliard d'euros (ABC Bourse). Le titre gagne environ 1 % à 26,21 € et reste au-dessus de sa zone de 26 € tenue depuis début décembre, dans un marché qui recherche les valeurs défensives avant la BCE. Le stockage de gaz prend aussi de la valeur avec les tensions autour d'Ormuz. Le principal risque : une hausse des taux longs pèse sur les valeurs de services aux collectivités, très endettées, et l'opération n'a pas de date de finalisation connue."
+        },
+        {
+          "nom": "Sword Group",
+          "isin": "FR0004180578",
+          "risque": "Élevé",
+          "prix": "≈ 38,65 € la part",
+          "texte": "Cette société de services informatiques a été retenue, au sein d'un consortium mené par NTT Data, pour un contrat-cadre de modernisation des systèmes du Parlement européen, d'une durée maximale de cinq ans et plafonné à 115 millions d'euros pour l'ensemble du consortium (BFM Bourse). Les institutions européennes pesaient 30 % de son chiffre d'affaires en 2025, et la croissance organique a atteint 17,1 % au troisième trimestre. Le titre gagne 2,9 % à 38,65 €, son plus haut du mois. Le principal risque : la part de Sword n'est pas chiffrée et TP ICAP Midcap juge l'impact non mesurable à ce stade ; les volumes sont faibles, ce qui peut amplifier les écarts de prix."
+        },
+        {
+          "nom": "Crédit Agricole",
+          "isin": "FR0000045072",
+          "risque": "Modéré",
+          "prix": "≈ 15,40 € la part",
+          "texte": "La BCE devrait relever ses taux jeudi pour la troisième fois de l'année (98 % de probabilité selon LSEG) : des taux plus élevés améliorent en général la marge d'intérêt des banques de détail. Crédit Agricole finit à 15,43 €, après quatre séances de baisse depuis 15,78 € le 8 décembre, et reste une part très abordable pour un petit budget. Il se payait environ 7 fois ses bénéfices attendus pour 2026 selon Idéal Investisseur, un niveau bas par rapport au marché. Le principal risque : la tension politique française et une OAT à 4,41 % pèsent sur les banques nationales, et une BCE trop dure ralentirait le crédit."
+        }
+      ],
+      "concept": {
+        "terme": "L'acompte sur dividende et la date de détachement",
+        "texte": "Un dividende est la part du bénéfice qu'une entreprise reverse à ses actionnaires ; un acompte sur dividende en est un versement anticipé, avant le vote du dividende définitif, et certaines sociétés comme STMicroelectronics paient ainsi chaque trimestre. La date de détachement est le premier jour où l'action s'échange sans le droit au prochain versement : pour le toucher, il faut détenir l'action à la clôture de la veille, compte tenu du délai de règlement de deux jours. Le jour du détachement, le cours de référence baisse mécaniquement du montant versé, sans que l'actionnaire s'appauvrisse : il garde la valeur, une partie arrive simplement en espèces quelques jours plus tard. Ce matin, STMicroelectronics a détaché environ 0,08 € par action, ce qui explique une partie de sa baisse apparente à 37,96 €. Attention aux ordres en attente : selon l'AMF, un ordre à cours limité peut être annulé ou réintroduit avec une limite abaissée du montant du dividende, et donc s'exécuter plus bas que prévu.",
+        "references": [
+          {
+            "titre": "AMF, médiateur : à quelle date s'apprécie la qualité d'actionnaire pour toucher le dividende",
+            "url": "https://www.amf-france.org/fr/le-mediateur-de-lamf/journal-de-bord-du-mediateur/dossiers-du-mois/quelle-date-sapprecie-la-qualite-dactionnaire-permettant-de-beneficier-du-droit-au-dividende-qui-y"
+          },
+          {
+            "titre": "AMF, médiateur : le détachement d'un dividende peut avoir des conséquences sur vos ordres de bourse",
+            "url": "https://www.amf-france.org/fr/le-mediateur-de-lamf/journal-de-bord-du-mediateur/dossiers-du-mois/le-detachement-dun-dividende-peut-avoir-des-consequences-sur-vos-ordres-de-bourse"
+          },
+          {
+            "titre": "Investor.gov (SEC), glossaire : la date ex-dividende (en anglais)",
+            "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/ex-dividend-dates-when-are-you-entitled-stock-and"
+          }
+        ]
+      },
+      "courtTerme": {
+        "contexte": "Le marché reste peu porteur pour agir à court terme : le CAC 40 (8 216 points, -0,17 %) piétine juste au-dessus de sa moyenne 20 jours, Wall Street a effacé un rebond de 0,7 % en séance, et trois rendez-vous majeurs arrivent d'ici jeudi (Oracle ce soir, dîner Trump-Xi mardi, BCE jeudi). Ce qui a changé depuis hier : Stellantis a basculé de +4 % à -5,8 % sur des arrêts d'usines, et le fichier de cours automatique n'a pas été mis à jour depuis vendredi, ce qui empêche de recalculer proprement les ATR. Aucune nouvelle idée ne passe les critères Favorable ou Spéculatif ce soir. Le journal compte toujours 4 idées closes, toutes Spéculatif, pour une gagnante (Société Générale) : sous 10 idées, l'échantillon est trop petit pour juger la méthode. Sur tes lignes, Stellantis (2,92 €) et STMicroelectronics (37,96 €) restent sous leurs niveaux de sortie de 3,75 € et 38,61 € : la vente prévue reste l'action prioritaire.",
+        "retro": "Bilan à 10 jours, définitif (avis du 30 novembre) : Sanofi (Attendre, entrée sur repli à 94 €) a touché exactement 94,00 € en séance le 8 décembre, puis finit ce soir à 98,24 € sans toucher l'invalidation de 91 € ni l'objectif de 100,50 €, soit environ +3,5 % net de frais sur 200 € pour un ordre déjà placé, un gain que le bilan du 7 décembre croyait manqué. Legrand (entrée à 131,20 € après une clôture au-dessus de la moyenne 20 jours, déclenchée le 3 décembre) finit à 132,25 €, sans objectif ni invalidation : environ -0,2 % net, quasi nul. Bilan à 5 jours (avis du 7 décembre) : Infineon n'a jamais clôturé au-dessus de 48,50 €, l'entrée n'a donc pas été déclenchée, et le titre finit à 44,90 €, sous l'invalidation prévue de 45,90 € ; Befesa, sans plan chiffré, recule de 40 € à 38,80 €. Les avis Attendre ont évité une perte sur Infineon, et l'entrée sur repli de Sanofi était bien placée : la prudence a payé cette fois, sans prouver encore la méthode.",
+        "opportunites": [
+          {
+            "nom": "Derichebourg",
+            "isin": "FR0000053381",
+            "compte": "PEA",
+            "avis": "Spéculatif",
+            "horizon": "idée ouverte le 4 décembre, échéance 18 décembre",
+            "catalyseur": "Résultats annuels du 4 décembre supérieurs aux objectifs, dividende doublé et prévisions relevées",
+            "cours": "≈ 8,06 €",
+            "entree": "8,20 €, touchée le 8 décembre",
+            "invalidation": "7,78 €",
+            "objectif": "9,05 €",
+            "ratio": "2,0",
+            "frais": "48 actions pour environ 393,60 € ; perte maximale environ 22,20 € et gain visé environ 38,80 €, nets de 2 € de frais ; vers 8,06 €, la position perd environ 6,70 € avant frais",
+            "these": "Derichebourg recycle des métaux et fournit des services aux entreprises. Ce qui a changé aujourd'hui : le titre est monté jusqu'à 8,40 € en séance, au-dessus de l'entrée, sans annonce nouvelle, avant de rendre ses gains pour finir vers 8,06 € selon Yahoo (8,13 € à 17h12 selon ABC Bourse, la barre Yahoo du jour étant incohérente). Il reste au-dessus de ses moyennes 20 et 50 jours (environ 7,81 € et 7,86 € vendredi). Le catalyseur de départ reste solide (EBE courant +27,1 %, dividende doublé à 0,26 €), mais l'échec à tenir 8,40 € montre que les acheteurs manquent. Il reste quatre séances, avec la BCE jeudi et les quatre sorcières vendredi. Probabilité d'échec estimée autour de 65 %. Garde l'invalidation et l'échéance sans les déplacer.",
+            "risque": "Une clôture sous 7,78 € clôt l'idée en perte ; l'ATR (environ 0,32 €) montre que l'écart tient en une seule mauvaise séance."
+          },
+          {
+            "nom": "Soitec",
+            "isin": "FR0013227113",
+            "compte": "PEA",
+            "avis": "Attendre",
+            "horizon": "2 à 6 jours après le 17 décembre",
+            "catalyseur": "Résultats de Micron le 17 décembre après la clôture de Wall Street, précédés par ceux d'Oracle ce soir",
+            "cours": "106,75 €",
+            "entree": "108,00 €, seulement le 18 décembre après des résultats de Micron bien accueillis",
+            "invalidation": "100,50 €",
+            "objectif": "123,00 €",
+            "ratio": "2,0",
+            "frais": "3 actions pour environ 324 € ; perte maximale environ 24,50 € et gain visé environ 43 €, nets de 2 € de frais",
+            "these": "Soitec fabrique des plaques de silicium spéciales pour les smartphones, l'automobile et la photonique des centres de données. Le titre a ouvert à 109,10 € puis fini à 106,75 € (-0,5 %), avec un volume faible (environ 131 000 titres contre plus de 200 000 les jours précédents, Yahoo). Le plan ne change pas : l'entrée n'a de sens qu'après une réaction positive à Micron le 18 décembre. La moyenne 20 jours (environ 100,7 € vendredi) sert de support, la moyenne 50 jours (environ 117 €) de résistance. Ce qui contredit l'idée : la volatilité est forte (ATR d'environ 7 €) et le secteur dépend d'un seul rendez-vous.",
+            "risque": "Une déception de Micron ou d'Oracle ferait retomber le titre vers 100 €."
+          },
+          {
+            "nom": "Sword Group",
+            "isin": "FR0004180578",
+            "compte": "PEA",
+            "avis": "Attendre",
+            "horizon": "2 à 8 jours, échéance 24 décembre",
+            "catalyseur": "Contrat-cadre avec le Parlement européen annoncé le 14 décembre (consortium mené par NTT Data, plafond 115 millions d'euros sur 5 ans)",
+            "cours": "38,65 €",
+            "entree": "37,60 € sur repli vers le bas du jour, pas au-dessus de 38,70 €",
+            "invalidation": "35,90 €",
+            "objectif": "41,50 €",
+            "ratio": "2,3",
+            "frais": "10 actions pour environ 376 € ; perte maximale environ 19 € et gain visé environ 37 €, nets de 2 € de frais",
+            "these": "Sword Group vend des services informatiques et des logiciels, avec les institutions européennes comme premier client (30 % du chiffre d'affaires 2025). Le catalyseur est daté d'aujourd'hui : l'entrée au Parlement européen renforce sa position auprès de ses meilleurs clients, et le titre gagne 2,93 % à 38,65 €, son plus haut du mois. La croissance organique est solide (+17,1 % au troisième trimestre, chiffre d'affaires de 100,2 millions d'euros) et les objectifs 2026 sont confirmés. La tendance est haussière depuis le plus bas de 33,15 € du 20 novembre. Mais TP ICAP Midcap et Allinvest jugent l'impact non chiffrable, la part de Sword n'étant pas publiée. Surtout, la valeur n'est pas dans ta liste suivie : sans ATR calculé, elle ne peut pas devenir Favorable, il faut d'abord l'ajouter au fichier de suivi. Les volumes sont très faibles (environ 12 000 titres par jour).",
+            "risque": "Avec si peu d'échanges, un ordre peut être exécuté loin du cours affiché ; utilise toujours un ordre à cours limité."
+          }
+        ]
+      },
+      "lecon": {
+        "titre": "Psychologie de l'investisseur : l'effet de disposition, garder ses perdantes et vendre ses gagnantes",
+        "niveau": "Intermédiaire",
+        "texte": "L'effet de disposition est la tendance à vendre trop vite les actions qui ont monté et à garder trop longtemps celles qui ont baissé. Il vient de l'aversion à la perte, que l'AMF cite parmi les principaux biais des épargnants : une perte fait plus mal qu'un gain du même montant ne fait plaisir. Vendre une perdante, c'est rendre la perte réelle, alors on préfère attendre qu'elle « revienne au prix d'achat ». Or le marché ne connaît pas ton prix d'achat : seule compte la question de savoir si tu achèterais ce titre aujourd'hui, à ce prix. Le biais coûte double : on coupe les tendances gagnantes trop tôt et on laisse les tendances perdantes s'aggraver. Le remède est de fixer avant l'achat un niveau de sortie chiffré et de le respecter, comme le niveau de sortie de chaque ligne du plan. Une règle simple aide : si le niveau est cassé, tu vends sans regarder ta plus-value ou ta moins-value.",
+        "exemple": "Tu as acheté 13 actions Stellantis à 4,04 € le 3 novembre ; ce soir elles valent 2,92 €, soit une perte d'environ 15,50 € frais compris. Pour simplement revenir au prix d'achat, le titre devrait remonter de 38 %, alors que RBC vise 2 € et que le groupe arrête des usines. Le niveau de sortie de 3,75 € est largement cassé : attendre « de se refaire » serait exactement l'effet de disposition.",
+        "references": [
+          {
+            "titre": "AMF : mieux connaître ses réactions pour mieux investir, comprendre les biais comportementaux",
+            "url": "https://www.amf-france.org/fr/espace-epargnants/actualites-mises-en-garde/mieux-connaitre-ses-reactions-pour-mieux-investir-comprendre-les-biais-comportementaux"
+          },
+          {
+            "titre": "BehavioralEconomics.com : l'effet de disposition (en anglais)",
+            "url": "https://behavioraleconomics.com/resources/mini-encyclopedia-of-be/disposition-effect"
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Tu as une action en perte de 25 % qui vient de casser ton niveau de sortie. Quelle attitude correspond à l'effet de disposition ?",
+          "choix": [
+            "Vendre comme prévu, puisque le niveau est cassé",
+            "Garder l'action en attendant qu'elle revienne à ton prix d'achat",
+            "Relire la thèse pour vérifier si un fait nouveau la contredit",
+            "Réduire la ligne de moitié pour limiter le risque"
+          ],
+          "bonne": 1,
+          "explication": "L'effet de disposition consiste à garder ses perdantes pour éviter de rendre la perte réelle ; ton prix d'achat n'a aucune influence sur l'évolution future du cours."
+        },
+        {
+          "question": "Une action détache un dividende de 1 € mardi matin. Que se passe-t-il ?",
+          "choix": [
+            "Seuls ceux qui achètent mardi toucheront le dividende",
+            "Le cours monte de 1 € à l'ouverture",
+            "Le cours de référence baisse d'environ 1 € et ceux qui détenaient l'action lundi soir touchent le dividende",
+            "Le dividende est versé uniquement aux actionnaires qui vendent mardi"
+          ],
+          "bonne": 2,
+          "explication": "Le jour du détachement, l'action s'échange sans le droit au dividende : le cours baisse mécaniquement du montant versé, et le dividende revient à ceux qui détenaient l'action à la clôture de la veille."
+        },
+        {
+          "question": "Révision : une action cote 60 € et son bénéfice par action attendu est de 5 €. Quel est son PER ?",
+          "choix": [
+            "5",
+            "12",
+            "60",
+            "0,08"
+          ],
+          "bonne": 1,
+          "explication": "Le PER est le cours divisé par le bénéfice par action : 60 / 5 = 12, tu paies 12 € pour 1 € de bénéfice annuel."
+        }
+      ],
+      "rendezvous": [
+        {
+          "date": "2026-12-15",
+          "titre": "Dîner Trump-Xi après le G20 ; ZEW allemand ; Chine : production industrielle et ventes au détail ; États-Unis : prix à la production"
+        },
+        {
+          "date": "2026-12-16",
+          "titre": "PMI flash de décembre ; ventes au détail américaines ; note de conjoncture de l'Insee"
+        },
+        {
+          "date": "2026-12-17",
+          "titre": "BCE (14h15, hausse de 0,25 point attendue) et Banque d'Angleterre ; audition de Howard Lutnick au Sénat ; Micron et Nike après Wall Street"
+        },
+        {
+          "date": "2026-12-18",
+          "titre": "Banque du Japon ; quatre sorcières ; échéance de l'idée Derichebourg"
+        },
+        {
+          "date": "2026-12-24",
+          "titre": "Veille de Noël : séance écourtée prévue à Paris (horaires à confirmer auprès d'Euronext)"
+        },
+        {
+          "date": "2026-12-25",
+          "titre": "Noël : Bourses européennes et américaines fermées"
+        }
+      ],
+      "sources": [
+        {
+          "titre": "Boursorama (Reuters) : l'Europe finit en ordre dispersé, attentisme face au G20 et à la politique monétaire",
+          "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-ordre-disperse-attentisme-face-au-g20-et-a-la-politique-monetaire-6e34de3c602d0f20acd52fa0ec5274ad"
+        },
+        {
+          "titre": "MoneyVox : CAC 40 en baisse, sortie de route de Stellantis, journal de la bourse du 14 décembre",
+          "url": "https://www.moneyvox.fr/bourse/actualites/111714/cac-40-en-baisse-sortie-de-route-de-stellantis-le-journal-de-la-bourse-du-lundi-14-decembre-2026"
+        },
+        {
+          "titre": "ABC Bourse : la Bourse de Paris entame la semaine avec prudence, la BCE en ligne de mire",
+          "url": "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-entame-la-semaine-avec-prudence-la-bce-en-ligne-de-m_707598"
+        },
+        {
+          "titre": "BFM Bourse via Shango : le CAC 40 commence la semaine par une légère baisse",
+          "url": "https://www.shango.media/bfm-bourse-cac-40-a-la-veille-de-la-rencontre-xi-trump-le-cac-40-commence-la-semaine-par-une-legere-baisse-12147503"
+        },
+        {
+          "titre": "Yahoo Finance : Wall Street avant les résultats d'Oracle, 14 décembre (en anglais)",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+        },
+        {
+          "titre": "Eastern Herald : le S&P 500 le 14 décembre 2026 (en anglais)",
+          "url": "https://easternherald.com/market/sp-500-today-december-14-2026/"
+        },
+        {
+          "titre": "AP via ClickOrlando : les Bourses d'Asie en hausse après l'enquête Tankan (en anglais)",
+          "url": "https://www.clickorlando.com/business/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off/"
+        },
+        {
+          "titre": "ABC Bourse : Engie cède 30 % de Storengy France à la Caisse des dépôts",
+          "url": "https://www.abcbourse.com/marches/engie-cede-30-de-storengy-france-a-la-caisse-des-depots-pour-reduire-sa-dette_707563"
+        },
+        {
+          "titre": "BFM Bourse : Sword fait son entrée au Parlement européen",
+          "url": "https://www.tradingsat.com/sword-group-FR0004180578/actualites/sword-group-en-faisant-son-entree-au-parlement-europeen-pour-assurer-la-mue-numerique-de-l-institution-sword-monte-en-bourse-1175565.html"
+        },
+        {
+          "titre": "Idéal Investisseur : Crédit Agricole se paie 7 fois ses bénéfices 2026",
+          "url": "https://www.ideal-investisseur.fr/actions-b/laction-credit-agricole-avance-de-05-et-se-paie-7-fois-ses-benefices-2026/31260.html"
+        },
+        {
+          "titre": "Yahoo Finance : historiques de cours (STMicroelectronics, Stellantis, Derichebourg, Soitec, Sanofi, Legrand, Infineon)",
+          "url": "https://finance.yahoo.com/quote/STMPA.PA/history/"
+        }
+      ],
+      "idee": {
+        "nom": "Engie",
+        "isin": "FR0010208488",
+        "risque": "Modéré",
+        "prix": "≈ 26,20 € la part",
+        "texte": "Engie a annoncé ce matin la cession de 30 % de Storengy France, son activité de stockage de gaz, à la Caisse des dépôts, sur la base d'une valeur d'entreprise de 4,9 milliards d'euros : l'opération réduit sa dette nette d'environ 1,3 milliard d'euros (ABC Bourse). Le titre gagne environ 1 % à 26,21 € et reste au-dessus de sa zone de 26 € tenue depuis début décembre, dans un marché qui recherche les valeurs défensives avant la BCE. Le stockage de gaz prend aussi de la valeur avec les tensions autour d'Ormuz. Le principal risque : une hausse des taux longs pèse sur les valeurs de services aux collectivités, très endettées, et l'opération n'a pas de date de finalisation connue."
+      }
+    },
+    {
       "date": "2026-12-13",
       "titre": "Dimanche sans cotation : le gouvernement Lecornu tient et Trump arrive au G20 avec une trêve chinoise à prolonger",
       "resume": "Les marchés sont fermés et les cours sont ceux de vendredi : le CAC 40 a fini à 8 230,29 points (-0,37 %) et perd 1,6 % sur la semaine. Le week-end n'apporte pas de choc : le gouvernement a survécu vendredi aux motions de censure, et Donald Trump doit retrouver Xi Jinping au G20 de Miami lundi et mardi. La semaine sera décisive avec Oracle lundi soir, la BCE et Micron jeudi, puis la Banque du Japon et les quatre sorcières vendredi.",
@@ -9283,313 +9602,6 @@
         {
           "titre": "La finance pour tous : Price earning ratio (PER)",
           "url": "https://www.lafinancepourtous.com/outils/dictionnaire/per/"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-14",
-      "titre": "Samedi sans cotation : Trump pourrait suspendre ses frappes contre l'Iran, la tech attend Nvidia et Anthropic",
-      "resume": "Les marchés sont fermés et ce point reprend les cours de clôture de vendredi : le CAC 40 a gagné 2,8 % sur la semaine, et Wall Street a aussi fini la semaine en hausse malgré le repli de vendredi (S&P 500 -0,4 %, Nasdaq -0,9 %) lié à Nvidia. Samedi, Reuters rapporte que Donald Trump pourrait renoncer à de nouvelles frappes contre l'Iran sans nouvelle provocation, alors que le détroit d'Ormuz reste perturbé. La semaine prochaine se jouera sur les résultats de Nvidia mardi et l'introduction en Bourse d'Anthropic.",
-      "humeur": "stable",
-      "indices": [
-        {
-          "nom": "CAC 40 (vendredi)",
-          "valeur": "8 368,91 pts",
-          "variation": 0.09
-        },
-        {
-          "nom": "Euro Stoxx 50 (vendredi)",
-          "valeur": "6 386,86 pts",
-          "variation": -0.19
-        },
-        {
-          "nom": "S&P 500 (clôture de vendredi)",
-          "valeur": "7 561,67 pts",
-          "variation": -0.4
-        },
-        {
-          "nom": "Nasdaq (clôture de vendredi)",
-          "valeur": "25 136,27 pts",
-          "variation": -0.91
-        },
-        {
-          "nom": "Nikkei 225 (vendredi)",
-          "valeur": "61 142,35 pts",
-          "variation": 0.53
-        },
-        {
-          "nom": "Hang Seng (vendredi)",
-          "valeur": "23 637,60 pts",
-          "variation": -1.55
-        },
-        {
-          "nom": "Brent (vendredi)",
-          "valeur": "95,84 $",
-          "variation": 0.02
-        },
-        {
-          "nom": "Or (vendredi)",
-          "valeur": "≈ 3 883 $",
-          "variation": 0.18
-        },
-        {
-          "nom": "Euro/dollar (vendredi soir)",
-          "valeur": "≈ 1,103 $",
-          "variation": -0.21
-        }
-      ],
-      "macro": [
-        {
-          "titre": "Iran : Trump pourrait suspendre les frappes, Ormuz reste sous tension",
-          "texte": "Selon trois sources citées par Reuters samedi, Donald Trump a dit à ses conseillers qu'il pourrait renoncer à attaquer de nouveau l'Iran si Téhéran et les Houthis ne commettent pas de nouvelle provocation. Le blocus américain reste en place et les frappes contre des pétroliers dans le détroit d'Ormuz continuent. Le Brent a fini vendredi à 95,84 dollars, en baisse pour la deuxième semaine de suite."
-        },
-        {
-          "titre": "Taux américains : le 10 ans à 5,15 %, la Fed attendue en hausse",
-          "texte": "Le rendement de l'emprunt d'État américain à 10 ans est monté à 5,15 % vendredi, contre 5,10 % la veille (AP). Malgré des prix à la production un peu moins forts que prévu, le marché attend toujours une hausse des taux de la Fed le 9 décembre, voire une autre en janvier. Des taux plus élevés pèsent d'abord sur les valeurs de croissance chères."
-        },
-        {
-          "titre": "Nvidia : pire semaine depuis avril 2025 avant ses résultats",
-          "texte": "Nvidia a fini vendredi à 162,85 dollars (-2 %) et perd 13 % sur la semaine après la démission de Jensen Huang, sa pire semaine depuis avril 2025 (Bloomberg). HSBC a abaissé sa recommandation à conserver en attendant un successeur permanent (CNBC). Les résultats de mardi soir seront le test de la semaine pour toute la tech, et pour ton ETF Nasdaq-100."
-        },
-        {
-          "titre": "Anthropic : l'introduction en Bourse de la semaine",
-          "texte": "Anthropic propose 825 millions d'actions entre 70 et 78 dollars, avec un prix fixé mercredi et une cotation prévue jeudi 19 novembre au Nasdaq, selon CNBC. Ce sera un test de l'appétit des investisseurs pour l'IA, après les doutes nés de l'affaire Nvidia. Le concept du jour explique comment fonctionne une introduction en Bourse."
-        }
-      ],
-      "portefeuille": {
-        "valeur": 777.84,
-        "pv": -21.44,
-        "texte": "Marchés fermés : ton portefeuille vaut toujours 777,84 € pour 799,28 € investis, soit -21,44 €, aux cours de clôture de vendredi. Mardi sera décisif pour tes ETF exposés à la tech (résultats de Nvidia), et lundi pour Stellantis, dont la vente reste prévue."
-      },
-      "valeurs": [
-        {
-          "nom": "Stellantis",
-          "texte": "Le groupe prévoit de vendre son usine canadienne de Brampton au fabricant de blindés Roshel ; la ministre canadienne de l'Industrie se dit prête à verser de nouvelles aides si le site reste ouvert (CTV News), et Mark Carney lie tout accord commercial avec Washington à l'avenir de l'automobile canadienne. Rien qui change ton plan : la ligne (3,51 €) reste sous ton niveau de sortie de 3,75 €."
-        },
-        {
-          "nom": "Amundi PEA Nasdaq-100",
-          "texte": "Nvidia, première ligne de l'indice, a signé sa pire semaine depuis avril 2025 (-13 %). Les résultats de mardi soir et l'introduction d'Anthropic diront si la tech repart ou continue de corriger."
-        }
-      ],
-      "idees": [
-        {
-          "nom": "Dassault Systèmes",
-          "isin": "FR0014003TT8",
-          "risque": "Élevé",
-          "prix": "≈ 26 € la part",
-          "texte": "Dassault Systèmes vend des logiciels de conception et de simulation 3D à l'industrie, et met de plus en plus d'IA dans ses outils. La semaine prochaine, l'introduction en Bourse d'Anthropic (prix fixé mercredi) et les résultats de Nvidia (mardi) vont tester l'appétit pour l'IA : une valeur européenne de logiciel peut en profiter sans dépendre des puces. Le titre a fini vendredi à 25,98 € (+1,1 %), en hausse d'environ 12 % en 20 séances et au-dessus de ses moyennes 20 et 50 jours (Yahoo Finance), après avoir relevé ses objectifs avec le rachat d'ArisGlobal (Boursorama). Le principal risque : un rejet de l'IA après les résultats de Nvidia emporterait aussi les valeurs de logiciel, et le mouvement récent est déjà fort."
-        },
-        {
-          "nom": "Rubis",
-          "isin": "FR0013269123",
-          "risque": "Modéré",
-          "prix": "≈ 37 € la part",
-          "texte": "Rubis distribue des carburants et du gaz en Afrique, aux Caraïbes et en Europe, et développe l'électricité solaire. Samedi, Reuters rapporte que Donald Trump pourrait suspendre les frappes contre l'Iran faute de nouvelle provocation, alors que le détroit d'Ormuz reste perturbé : un pétrole cher mais moins volatil convient mieux à un distributeur qu'à un producteur. Au 3e trimestre, ses volumes ont progressé de 7 % et la marge brute de la distribution de 10 % (Ideal Investisseur, 3 novembre) ; le titre finit à 37,00 € (+1,0 %), au-dessus de ses moyennes 20 et 50 jours. Le principal risque : une forte exposition à des pays émergents (change, politique) et une assemblée générale le 9 décembre qui peut réserver des surprises."
-        },
-        {
-          "nom": "Exosens",
-          "isin": "FR001400Q9V2",
-          "risque": "Très élevé",
-          "prix": "≈ 51 € la part",
-          "texte": "Exosens fabrique des tubes intensificateurs pour la vision nocturne et des détecteurs, vendus surtout aux armées européennes. Les frappes contre des pétroliers dans le détroit d'Ormuz se poursuivent et le réarmement européen reste un thème durable, mais le titre a perdu environ 14 % en 20 séances, à 50,90 € vendredi (-2,7 %, Yahoo Finance), malgré des ventes en hausse de 23,5 % au 3e trimestre et des objectifs 2026 confirmés (ABC Bourse, Le Revenu). La baisse vient du recul de la marge brute : c'est une valeur à surveiller pour un rebond, pas encore un signal. Le principal risque : la tendance reste baissière, sous des moyennes 20 et 50 jours vers 55 et 57 €, et une petite capitalisation de défense peut encore baisser fortement."
-        }
-      ],
-      "idee": {
-        "nom": "Dassault Systèmes",
-        "isin": "FR0014003TT8",
-        "risque": "Élevé",
-        "prix": "≈ 26 € la part",
-        "texte": "Dassault Systèmes vend des logiciels de conception et de simulation 3D à l'industrie, et met de plus en plus d'IA dans ses outils. La semaine prochaine, l'introduction en Bourse d'Anthropic (prix fixé mercredi) et les résultats de Nvidia (mardi) vont tester l'appétit pour l'IA : une valeur européenne de logiciel peut en profiter sans dépendre des puces. Le titre a fini vendredi à 25,98 € (+1,1 %), en hausse d'environ 12 % en 20 séances et au-dessus de ses moyennes 20 et 50 jours (Yahoo Finance), après avoir relevé ses objectifs avec le rachat d'ArisGlobal (Boursorama). Le principal risque : un rejet de l'IA après les résultats de Nvidia emporterait aussi les valeurs de logiciel, et le mouvement récent est déjà fort."
-      },
-      "concept": {
-        "terme": "L'introduction en Bourse (IPO)",
-        "texte": "Une introduction en Bourse, ou IPO, est l'opération par laquelle une entreprise met pour la première fois ses actions en vente sur un marché, pour lever de l'argent ou permettre à ses actionnaires historiques de vendre une partie de leurs titres, explique l'AMF. Avant la cotation, l'entreprise publie un prospectus et annonce une fourchette de prix ; les banques recueillent les ordres des investisseurs, puis le prix définitif est fixé selon la demande, souvent la veille du premier jour de cotation. Anthropic, qui développe l'IA Claude, propose 825 millions d'actions entre 70 et 78 dollars, avec une fixation du prix prévue mercredi 18 novembre et une cotation jeudi au Nasdaq sous le symbole ANT, selon CNBC. Le premier cours peut s'écarter fortement du prix d'introduction, dans un sens comme dans l'autre, et l'AMF recommande de lire le prospectus, notamment les facteurs de risque, avant de participer. Notion présentée à titre éducatif, sans conseil.",
-        "references": [
-          {
-            "titre": "AMF : Comment participer à une introduction en bourse ?",
-            "url": "https://www.amf-france.org/fr/espace-epargnants/savoir-bien-investir/etre-un-actionnaire-individuel/participer-une-introduction-en-bourse/comment-participer-une-introduction-en-bourse"
-          },
-          {
-            "titre": "AMF : Participer à une introduction en bourse, quelles précautions prendre ?",
-            "url": "https://www.amf-france.org/fr/espace-epargnants/savoir-bien-investir/etre-un-actionnaire-individuel/participer-une-introduction-en-bourse/participer-une-introduction-en-bourse-quelles-precautions-prendre"
-          }
-        ]
-      },
-      "courtTerme": {
-        "contexte": "Les marchés sont fermés ce week-end et rien ne presse pour lundi matin : la semaine s'ouvre sur des rendez-vous à risque, les résultats de Nvidia mardi soir, ceux de Soitec mercredi soir et la fixation du prix de l'introduction en Bourse d'Anthropic mercredi, avec un taux américain à 10 ans à 5,15 % (AP) et une Fed attendue en hausse de taux le 9 décembre. Dans ce décor, acheter avant les publications serait un pari sur un chiffre : aucune idée ne passe les critères Favorable ce soir et je n'ajoute pas d'idée Spéculatif. Le journal compte une seule idée, toujours ouverte (Soitec, entrée de 105 € touchée le 12 novembre, clôture à 102,80 €, invalidation à 94,50 € intacte) et aucune idée close : l'échantillon est beaucoup trop petit pour juger la méthode. Sur tes lignes, rien n'a changé depuis vendredi soir : Stellantis (3,51 €) reste sous ton niveau de sortie de 3,75 €, la vente est prévue lundi ; STMicroelectronics (41,95 €) reste à environ 1,4 ATR de son niveau de sortie de 38,61 €, et les résultats de Nvidia mardi soir peuvent faire bouger tout le secteur.",
-        "opportunites": [
-          {
-            "nom": "Alstom",
-            "isin": "FR0010220475",
-            "compte": "PEA",
-            "avis": "Attendre",
-            "horizon": "2 à 10 jours",
-            "catalyseur": "Résultats semestriels détaillés et plan de désendettement le mardi 17 novembre",
-            "cours": "10,16 €",
-            "entree": "10,90 €, seulement après les résultats et une clôture au-dessus de 10,80 €",
-            "invalidation": "10,10 €",
-            "objectif": "12,50 €",
-            "ratio": "2,0",
-            "frais": "28 actions : environ 305 €, perte maximale d'environ 24,40 € frais compris, gain visé d'environ 42,80 € net de 2 € de frais (environ +14,7 %)",
-            "these": "Alstom construit des trains, des métros et des systèmes de signalisation. Le 2 novembre, le groupe a lancé un sévère avertissement : il ne vise plus qu'une marge d'exploitation ajustée d'environ 1 % contre 6,5 % auparavant, à cause de dérapages de coûts sur certains programmes, et annonce un plan de désendettement d'environ 2 milliards d'euros (ABC Bourse). L'action a perdu 26 % ce jour-là et environ 37 % en 20 séances, pour finir vendredi à 10,16 €, près de son plus bas de deux ans à 10,21 € en séance (Ideal Investisseur). Les résultats détaillés de mardi sont le catalyseur daté : si le plan de désendettement rassure, un rebond technique vers 12 à 12,50 € est possible, car le titre est très survendu (RSI vers 2 à 15 selon les sources). JPMorgan a abaissé sa recommandation à neutre le 3 novembre, avec un objectif de 15,60 € (ABC Bourse). Ce qui contredit l'idée : la tendance est franchement baissière, très loin des moyennes 20 et 50 jours (13,39 € et 14,69 €), aucune valeur n'a encore arrêté la chute, et une augmentation de capital ne peut pas être exclue tant que la dette n'est pas clarifiée. Valeur absente de ton fichier de suivi : l'ATR de 0,74 € vient du radar. D'où un achat seulement après les résultats et une clôture au-dessus de 10,80 €.",
-            "risque": "Des comptes plus mauvais que prévu ou l'annonce d'une augmentation de capital feraient rechuter le titre sous 10 € ; même un bon chiffre peut ne déclencher qu'un rebond d'une séance."
-          },
-          {
-            "nom": "Vallourec",
-            "isin": "FR0013506730",
-            "compte": "PEA",
-            "avis": "Attendre",
-            "horizon": "2 à 10 jours",
-            "catalyseur": "Résultats du 3e trimestre le vendredi 20 novembre",
-            "cours": "19,27 €",
-            "entree": "19,80 €, seulement après les résultats et une clôture au-dessus de 19,70 €",
-            "invalidation": "19,05 €",
-            "objectif": "21,30 €",
-            "ratio": "2,0",
-            "frais": "20 actions : environ 396 € (plafond de 400 €), perte maximale d'environ 17 € frais compris, gain visé d'environ 28 € net de 2 € de frais",
-            "these": "Vallourec fabrique des tubes en acier sans soudure, surtout pour les puits de pétrole et de gaz. Ses résultats du 3e trimestre sont attendus vendredi 20 novembre (Le Revenu) : avec un Brent resté vers 96 dollars depuis la guerre avec l'Iran (AP), les compagnies pétrolières ont des raisons de maintenir leurs forages, ce qui soutient les commandes de tubes. Le titre finit à 19,27 € (-0,7 %), au-dessus de ses moyennes 20 et 50 jours (18,84 € et 18,69 €), avec un RSI vers 60, mais sur des volumes faibles (environ 0,76 fois la moyenne de 20 jours). Je n'ai pas vérifié ce soir le consensus des analystes ni les transactions des dirigeants. Ce qui contredit l'idée : un apaisement avec l'Iran ferait baisser le pétrole, la tendance n'est que neutre selon le radar, et la publication tombe en fin de semaine, ce qui laisse peu de temps avant l'échéance. D'où une entrée seulement si les résultats confirment, au-dessus de 19,70 €.",
-            "risque": "Une baisse du pétrole ou des prix des tubes aux États-Unis peut décevoir ; un trou de cours le jour des résultats peut dépasser l'invalidation."
-          }
-        ],
-        "retro": ""
-      },
-      "lecon": {
-        "titre": "ETF et allocation : la méthode cœur-satellite pour organiser son portefeuille",
-        "niveau": "Intermédiaire",
-        "texte": "Après la mécanique des ETF, voyons comment les ranger dans un portefeuille. La méthode cœur-satellite sépare deux poches : un cœur large et peu coûteux, fait d'ETF très diversifiés comme un MSCI World, qui porte l'essentiel du capital et vise le long terme ; et des satellites, plus petits, faits d'actions ou d'ETF thématiques, qui cherchent à faire mieux mais acceptent plus de risque. L'intérêt est de limiter les dégâts d'une erreur : si un satellite chute de 30 %, le cœur amortit le choc. Beaucoup d'investisseurs gardent 70 à 90 % dans le cœur, mais il n'existe pas de bon chiffre universel : tout dépend de l'horizon et de la tolérance aux pertes. L'AMF rappelle que diversifier, c'est répartir son argent sur des placements qui n'évoluent pas toujours dans le même sens. Un piège fréquent : croire qu'on est diversifié parce qu'on a plusieurs lignes, alors qu'elles dépendent du même moteur, par exemple la tech américaine. Enfin, la répartition dérive avec les cours : on la rééquilibre de temps en temps, de préférence avec les nouveaux apports pour limiter les frais.",
-        "exemple": "À la clôture de vendredi, ton portefeuille vaut 777,84 €. Le cœur, l'ETF Monde (151,97 €) et l'ETF CAC 40 (170,36 €), pèse 322,33 €, soit environ 41 % ; avec l'ETF Nasdaq-100 (132,64 €), les ETF montent à environ 58 %. Les actions, Air Liquide (193,32 €), STMicroelectronics (83,89 €) et Stellantis (45,66 €), pèsent 322,87 €, environ 42 %, et ce sont elles qui expliquent l'essentiel de tes écarts. Avec 100 € d'apport sur l'ETF Monde, le cœur passerait à environ 48 % sans aucun ordre de vente.",
-        "references": [
-          {
-            "titre": "AMF : Comment bien diversifier un investissement ?",
-            "url": "https://www.amf-france.org/fr/espace-epargnants/savoir-bien-investir/conseils-pratiques/diversifier-ses-placements"
-          },
-          {
-            "titre": "Investopedia : Core-Satellite Investing Strategy ⚠️",
-            "url": "https://www.investopedia.com/articles/financial-theory/08/core-satellite-investing.asp"
-          }
-        ]
-      },
-      "quiz": [
-        {
-          "question": "Dans une approche cœur-satellite, quel est le rôle principal du cœur ?",
-          "choix": [
-            "Chercher les plus fortes hausses à court terme",
-            "Porter l'essentiel du capital avec des placements larges, diversifiés et peu coûteux",
-            "Regrouper uniquement des actions françaises",
-            "Servir de réserve de liquidités pour acheter sur repli"
-          ],
-          "bonne": 1,
-          "explication": "Le cœur, souvent fait d'ETF très diversifiés, vise le long terme et amortit les erreurs des satellites, plus petits et plus risqués."
-        },
-        {
-          "question": "Anthropic annonce une fourchette de 70 à 78 dollars pour son introduction en Bourse. Que représente cette fourchette ?",
-          "choix": [
-            "Le prix garanti du premier cours en Bourse",
-            "Une indication de prix ; le prix définitif est fixé selon la demande des investisseurs, souvent la veille de la cotation",
-            "Le prix que les salariés ont payé leurs actions",
-            "Les plus haut et plus bas autorisés le premier jour"
-          ],
-          "bonne": 1,
-          "explication": "Le prix final dépend des ordres recueillis par les banques ; ensuite, le premier cours peut s'écarter fortement du prix d'introduction."
-        },
-        {
-          "question": "Révision (bilan) : une entreprise possède 500 millions d'euros d'actifs et doit 350 millions d'euros. Que valent ses capitaux propres ?",
-          "choix": [
-            "850 millions d'euros",
-            "350 millions d'euros",
-            "150 millions d'euros",
-            "500 millions d'euros"
-          ],
-          "bonne": 2,
-          "explication": "Les capitaux propres sont ce qui reste aux actionnaires : ce que l'entreprise possède moins ce qu'elle doit, soit 500 - 350 = 150 millions."
-        }
-      ],
-      "rendezvous": [
-        {
-          "date": "2026-11-17",
-          "titre": "Nvidia : résultats trimestriels mardi soir (heure américaine) ; Alstom : résultats semestriels ; États-Unis : ventes au détail d'octobre"
-        },
-        {
-          "date": "2026-11-18",
-          "titre": "Soitec : résultats semestriels après la clôture ; zone euro : inflation d'octobre (estimation finale) ; Fed : compte rendu de la réunion d'octobre (20h00) ; Anthropic : fixation du prix d'introduction"
-        },
-        {
-          "date": "2026-11-19",
-          "titre": "Anthropic : premier jour de cotation prévu au Nasdaq ; Ubisoft et Elior : résultats"
-        },
-        {
-          "date": "2026-11-20",
-          "titre": "Vallourec : résultats du 3e trimestre ; Soitec : échéance de l'idée spéculative"
-        },
-        {
-          "date": "2026-11-26",
-          "titre": "États-Unis : Thanksgiving, Wall Street fermée"
-        }
-      ],
-      "sources": [
-        {
-          "titre": "AP (The Canadian Press) : Stocks fall but Wall Street notches a winning week",
-          "url": "https://www.thecanadianpressnews.ca/business/stocks-fall-but-wall-street-notches-a-winning-week-after-several-turbulent-days/article_404c20e6-5d3d-5daf-870f-bbf050a60ce2.html"
-        },
-        {
-          "titre": "Reuters : Trump may hold off on Iran attacks barring new provocations",
-          "url": "https://www.reuters.com/world/middle-east/trump-tells-advisers-he-may-hold-off-iran-attacks-barring-new-provocations-2026-11-14/"
-        },
-        {
-          "titre": "Bloomberg : Nvidia has worst week since Trump tariff selloff",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-13/nvidia-eyes-worst-week-since-trump-tariff-selloff-as-huang-exits"
-        },
-        {
-          "titre": "CNBC : marchés du 13 novembre 2026 et dégradation de Nvidia par HSBC",
-          "url": "https://www.cnbc.com/2026/11/12/stock-market-today-live-updates.html"
-        },
-        {
-          "titre": "CNBC : Anthropic sets IPO price range of $70 to $78",
-          "url": "https://www.cnbc.com/2026/11/10/anthropic-sets-price-range-of-70-to-78-in-upcoming-ipo.html"
-        },
-        {
-          "titre": "Eurasia Business News : or et pétrole du 13 novembre",
-          "url": "https://eurasiabusinessnews.com/2026/11/14/stock-market-today-november-13-2026-tech-stocks-fall-as-nvidia-earnings-and-anthropic-ipo-loom/"
-        },
-        {
-          "titre": "CTV News : Stellantis et l'usine de Brampton",
-          "url": "https://www.ctvnews.ca/canada/article/joly-says-stellantis-could-get-more-government-money-if-it-promised-to-keep-brampton-plant-open/"
-        },
-        {
-          "titre": "Le Revenu : les actions à suivre du 16 au 20 novembre",
-          "url": "https://www.lerevenu.com/reussir-bourse/points-marches/valeurs-a-suivre-bourse-semaine-16-20-novembre-era/"
-        },
-        {
-          "titre": "ABC Bourse : Alstom chute après des résultats semestriels très décevants",
-          "url": "https://www.abcbourse.com/marches/alstom-chute-de-26-en-bourse-apres-des-resultats-semestriels-tres-decevants_705388"
-        },
-        {
-          "titre": "Ideal Investisseur : Alstom enfonce son plancher de 2 ans",
-          "url": "https://www.ideal-investisseur.fr/actions-b/laction-alstom-enfonce-son-plancher-de-2-ans-a-1021-rsi-a-15/29319.html"
-        },
-        {
-          "titre": "Ideal Investisseur : Rubis, volumes en hausse de 7 % au 3e trimestre",
-          "url": "https://www.ideal-investisseur.fr/actions-b/rubis-volumes-en-hausse-de-7-au-troisieme-trimestre-marge-brute-retail-marketing-en-hausse-de-10/28473.html"
-        },
-        {
-          "titre": "ABC Bourse : Exosens perd 6,5 % malgré des ventes en hausse de 23,5 %",
-          "url": "https://www.abcbourse.com/marches/exosens-perd-6-5-en-bourse-malgre-des-ventes-en-hausse-de-23-5-_704958"
-        },
-        {
-          "titre": "Boursorama : Dassault Systèmes (DSY)",
-          "url": "https://www.boursorama.com/cours/1rPDSY/"
-        },
-        {
-          "titre": "Yahoo Finance : cours de clôture du 13 novembre (fichiers cours et radar du site)",
-          "url": "https://finance.yahoo.com/quote/DSY.PA/"
-        },
-        {
-          "titre": "AMF : introduction en bourse",
-          "url": "https://www.amf-france.org/fr/espace-epargnants/savoir-bien-investir/etre-un-actionnaire-individuel/participer-une-introduction-en-bourse/comment-participer-une-introduction-en-bourse"
-        },
-        {
-          "titre": "AMF : diversifier ses placements",
-          "url": "https://www.amf-france.org/fr/espace-epargnants/savoir-bien-investir/conseils-pratiques/diversifier-ses-placements"
         }
       ]
     }
