@@ -741,3 +741,13 @@ Un dividende est la part du bénéfice qu'une entreprise reverse à ses actionna
 - [AMF, médiateur : à quelle date s'apprécie la qualité d'actionnaire pour toucher le dividende](https://www.amf-france.org/fr/le-mediateur-de-lamf/journal-de-bord-du-mediateur/dossiers-du-mois/quelle-date-sapprecie-la-qualite-dactionnaire-permettant-de-beneficier-du-droit-au-dividende-qui-y)
 - [AMF, médiateur : le détachement d'un dividende peut avoir des conséquences sur vos ordres de bourse](https://www.amf-france.org/fr/le-mediateur-de-lamf/journal-de-bord-du-mediateur/dossiers-du-mois/le-detachement-dun-dividende-peut-avoir-des-consequences-sur-vos-ordres-de-bourse)
 - [Investor.gov (SEC), glossaire : la date ex-dividende (en anglais)](https://www.investor.gov/introduction-investing/investing-basics/glossary/ex-dividend-dates-when-are-you-entitled-stock-and)
+
+## Q: Qu'est-ce que Le RPO (carnet de commandes contractuel) ?
+
+_2026-12-15 21:06 CET_
+
+Le RPO, pour « remaining performance obligations », est le montant des contrats déjà signés par une entreprise dont le chiffre d'affaires n'a pas encore été comptabilisé : c'est une sorte de carnet de commandes pour les sociétés de logiciels et de services. La norme comptable IFRS 15 (et son équivalent américain) oblige l'entreprise à publier ce montant et à indiquer quand elle pense le transformer en chiffre d'affaires. Un RPO qui grandit plus vite que le chiffre d'affaires annonce de la croissance future ; un RPO qui stagne ou recule peut signaler un ralentissement des signatures. Hier soir, Oracle a publié un chiffre d'affaires en hausse de 38 %, mais un carnet passé de 664 à 638 milliards de dollars en trois mois selon Boursorama : c'est ce recul qui a refroidi l'enthousiasme sur les valeurs de l'IA en Europe. Attention, un RPO élevé n'est pas de la trésorerie : un contrat peut être renégocié, étalé sur de nombreuses années, ou dépendre de clients fragiles.
+
+**Références**
+- [IFRS Foundation : norme IFRS 15 en français, paragraphes 120 et 121 sur les obligations de prestation restant à remplir](https://www.ifrs.org/content/dam/ifrs/publications/amendments/french/2014/ifrs-15-produits-des-activit-s-ordinaires-tir-s-de-contrats-conclus-avec-des-clients.pdf)
+- [The Motley Fool : qu'est-ce que le Remaining Performance Obligation (en anglais)](https://www.fool.com/terms/r/remaining-performance-obligation)
