@@ -76,9 +76,9 @@
       "invalidation": 7.78,
       "objectif": 9.05,
       "echeance": "2026-12-18",
-      "statut": "ouverte",
-      "dateCloture": null,
-      "perfPct": null
+      "statut": "invalidée",
+      "dateCloture": "2026-12-16",
+      "perfPct": -5.12
     }
   ]
 }
