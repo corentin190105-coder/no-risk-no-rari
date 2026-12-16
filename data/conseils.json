@@ -1,8 +1,8 @@
 {
-  "maj": "2026-12-15T21:30:00+01:00",
+  "maj": "2026-12-16T21:07:32+01:00",
   "verdict": {
-    "titre": "Quatrième baisse du CAC 40 : vendre Stellantis et STMicroelectronics reste l'action la plus importante",
-    "texte": "Ton portefeuille vaut 734,30 €, soit -64,98 €. Stellantis (2,832 €, -3 %) est environ 24 % sous ton niveau de sortie de 3,75 € et STMicroelectronics (37,375 €) reste sous 38,61 € : si tu ne les as pas encore vendues, place mercredi des ordres à cours limité proches du cours. Côté achats, rien ne passe les critères avant la BCE et Micron jeudi : le socle ETF Monde reste le seul achat sans condition de marché."
+    "titre": "Cinquième baisse du CAC 40 : vends Stellantis, et laisse STMicroelectronics sous surveillance après son rebond",
+    "texte": "Ton portefeuille vaut 729,90 €, soit -69,38 €. Stellantis (2,578 €, -9 %) reste loin sous ton niveau de sortie de 3,75 € : si tu ne l'as pas encore vendue, place jeudi un ordre à cours limité proche du cours. STMicroelectronics a clôturé à 39,71 €, au-dessus de 38,61 €, grâce à un contrat avec Amazon Web Services : le signal de vente est suspendu, avec le même seuil de 38,61 €. Côté achats, rien ne passe les critères avant la BCE et Micron jeudi ; le socle ETF Monde reste le seul achat sans condition de marché."
   },
   "lecture": "J'ai testé 5 ans d'historique sur environ 95 actions françaises. Résultat : aucun des trois signaux techniques ne bat des entrées au hasard, et tous perdent environ 0,7 à 0,9 % par opération après 2 € de frais sur 200 €. Un signal technique seul n'est donc pas une raison d'acheter. Il aide à trouver des valeurs à étudier, pas à décider. Les frais pèsent lourd sur de petits montants : mieux vaut peu d'ordres, bien choisis. J'ai aussi testé des méthodes plus longues, revues chaque mois : momentum et actions calmes font moins bien qu'un panier égal de toutes les actions. Ce panier est flatté car il exclut les sociétés disparues, mais aucune règle simple de sélection ne le bat.",
   "positions": [
@@ -11,16 +11,16 @@
       "isin": "FR001400U5Q4",
       "symbole": "DCAM.PA",
       "action": "Garder",
-      "pourquoi": "C'est ton socle. Il recule de 1,5 % à 6,029 €, sous ses moyennes 20 et 50 jours (environ 6,18 € et 6,27 € lundi), dans un repli mondial lié à l'inflation américaine et aux doutes sur l'IA. Cela ne change pas un plan de long terme.",
+      "pourquoi": "C'est ton socle. Il recule de 0,2 % à 6,015 €, sous ses moyennes 20 et 50 jours (environ 6,16 € et 6,25 €), dans un repli mondial lié aux craintes sur les taux. Cela ne change pas un plan de long terme.",
       "vendreSi": "pas de niveau de vente. Tu vends seulement si ton projet change ou si tu as besoin de cet argent.",
-      "renforcerSi": "tu as de l'épargne disponible : achats réguliers, sans chercher le meilleur moment. Avec 100 €, cela fait 16 parts à 6,03 €."
+      "renforcerSi": "tu as de l'épargne disponible : achats réguliers, sans chercher le meilleur moment. Avec 100 €, cela fait 16 parts à 6,02 €."
     },
     {
       "nom": "Amundi PEA Nasdaq-100",
       "isin": "FR001400ZGR7",
       "symbole": "PNAS.PA",
       "action": "Garder",
-      "pourquoi": "L'ETF perd 1,6 % à 6,378 €, reflet de la baisse de Wall Street lundi soir. Il reste sous sa moyenne 50 jours : le doute sur l'IA n'est pas levé malgré Oracle, mais pour un placement de long terme le plan ne change pas.",
+      "pourquoi": "L'ETF finit quasi stable à 6,369 € (-0,1 %), car il reflète la clôture de Wall Street de la veille. Il reste sous ses moyennes 20 et 50 jours (environ 6,43 € et 6,67 €) ; la technologie rebondit ce soir à New York, mais pour un placement de long terme le plan ne change pas.",
       "vendreSi": "pas de vente de panique. Revois la taille de la ligne si tu ne supportes pas ses variations.",
       "renforcerSi": "seulement après le Monde : cette ligne pèse déjà lourd dans ton portefeuille."
     },
@@ -29,7 +29,7 @@
       "isin": "FR0013380607",
       "symbole": "CACC.PA",
       "action": "Garder",
-      "pourquoi": "Le CAC 40 perd 1,12 % à 8 124 points et l'ETF finit à 41,475 €, repassé sous sa moyenne 20 jours (environ 41,8 € lundi) mais au-dessus de sa moyenne 50 jours (environ 41,1 €). Pour une ligne de fond, rien ne change.",
+      "pourquoi": "Le CAC 40 aligne une cinquième baisse (-1,37 % à 8 012,95 points) et l'ETF finit à 40,90 €, sous ses moyennes 20 et 50 jours (environ 41,77 € et 41,19 €). Pour une ligne de fond, rien ne change : c'est la conjoncture française qui pèse, pas un problème propre à l'ETF.",
       "vendreSi": "pas de niveau de vente, c'est un placement de fond.",
       "renforcerSi": "inutile à court terme : tu détiens déjà le Monde, plus diversifié."
     },
@@ -39,8 +39,8 @@
       "symbole": "AI.PA",
       "action": "Garder",
       "sortie": 171.03,
-      "pourquoi": "Le titre résiste à 184,58 € (-0,1 %) dans un marché en baisse, sans nouvelle propre. Il reste sous sa moyenne 20 jours mais au-dessus de sa moyenne 50 jours et loin de ton niveau de sortie de 171 € : la ligne est en léger gain, environ 2,50 € frais d'achat compris.",
-      "vendreSi": "clôture sous 171 €, sa moyenne 50 jours, ce qui casserait la tendance.",
+      "pourquoi": "Le titre recule de 1,6 % à 181,64 € sans nouvelle propre, dans un marché en baisse. Il repasse sous sa moyenne 50 jours (environ 183,9 €) mais reste à environ 10 € au-dessus de ton niveau de sortie de 171 € : la ligne est quasi à l'équilibre, environ -0,40 € frais d'achat compris.",
+      "vendreSi": "clôture sous 171 €, ce qui casserait nettement la tendance.",
       "renforcerSi": "pas maintenant : une part vaut environ 187 €, environ le quart de ton portefeuille, et la baisse du jour n'est pas un signal."
     },
     {
@@ -49,19 +49,19 @@
       "symbole": "STLAP.PA",
       "action": "Vendre",
       "sortie": 3.75,
-      "pourquoi": "Le titre recule encore de 3,05 % à 2,832 €, après un plus bas à 2,79 €, au lendemain des informations sur des arrêts de production en Amérique du Nord. Il reste sous ses moyennes 20 et 50 jours et environ 24 % sous le niveau de sortie de 3,75 € : la tendance continue de se dégrader.",
-      "vendreSi": "c'est le cas : vends les 13 actions avec un ordre à cours limité proche du cours, puis saisis la vente dans ton journal. Vers 2,83 €, la perte totale serait d'environ 17,70 €, frais d'achat et de vente compris. Ton prix d'achat ne doit pas guider la décision : seule compte la tendance.",
+      "pourquoi": "Le titre chute encore de 9 % à 2,578 €, plus bas historique et -16,9 % depuis lundi, après la baisse de l'objectif de HSBC à 2,70 € et des réductions de production en Amérique du Nord ; RBC vise 2 €. Il reste très loin sous ses moyennes 20 et 50 jours (environ 3,16 € et 3,57 €) et sous le niveau de sortie de 3,75 € : aucun fait nouveau ne renverse la tendance.",
+      "vendreSi": "c'est le cas : vends les 13 actions avec un ordre à cours limité proche du cours, puis saisis la vente dans ton journal. Vers 2,58 €, la perte totale serait d'environ 21 €, frais d'achat et de vente compris. Vendre après une forte chute est désagréable, mais ton prix d'achat ne doit pas guider la décision : seule compte la tendance.",
       "renforcerSi": "non. Un rachat ne serait à étudier qu'après un fait nouveau et une clôture au-dessus de sa moyenne 50 jours (environ 3,76 €)."
     },
     {
       "nom": "STMicroelectronics",
       "isin": "NL0000226223",
       "symbole": "STMPA.PA",
-      "action": "Vendre",
+      "action": "Garder",
       "sortie": 38.61,
-      "pourquoi": "Le titre cède 1,54 % à 37,375 € après un plus bas à 36,39 € : les bons résultats d'Oracle n'ont pas soutenu les puces européennes. Il reste sous 38,61 € et sous ses moyennes 20 et 50 jours, avec Micron jeudi soir comme prochain test.",
-      "vendreSi": "la condition est remplie : vends les 2 actions avec un ordre à cours limité légèrement sous le cours affiché. Vers 37,375 €, la perte totale serait d'environ 27 €, frais compris, avant l'acompte de 0,16 € qui te reste acquis. Une clôture au-dessus de 38,61 € avant ta vente serait un fait nouveau à réexaminer, pas une raison de relever le seuil.",
-      "renforcerSi": "non : un rachat ne serait à étudier qu'après une clôture au-dessus de sa moyenne 50 jours (environ 42,10 €)."
+      "pourquoi": "Fait nouveau : le 16 décembre, ST annonce un engagement pluriannuel de plusieurs milliards de dollars avec Amazon Web Services, et le titre bondit de 6,2 % à 39,71 € avec 1,6 fois son volume habituel. Il clôture au-dessus de ton niveau de sortie de 38,61 € et de sa moyenne 20 jours (38,14 €), mais bute sur sa moyenne 50 jours (40,38 €). Le signal de vente est donc suspendu, pas annulé : Micron jeudi soir sera le vrai test.",
+      "vendreSi": "clôture sous 38,61 €, le même seuil qu'avant : vends alors les 2 actions avec un ordre à cours limité. Le seuil n'est pas relevé ni abaissé à cause du rebond.",
+      "renforcerSi": "seulement selon le plan de l'école court terme : clôture au-dessus de 40,60 € le 18 décembre après Micron, en gardant à l'esprit que la ligne pèserait alors lourd dans ton portefeuille."
     }
   ],
   "achats": [
@@ -87,81 +87,54 @@
       "contre": "Les marchés peuvent baisser plusieurs années de suite. Cet achat n'a de sens que si tu peux laisser l'argent investi au moins 5 ans."
     },
     {
-      "nom": "Derichebourg",
-      "statut": "Attendre",
-      "plan": [
-        [
-          "Situation",
-          "Entrée de 8,20 € touchée le 8 décembre, plus haut à 8,245 € ce mardi, clôture à 8,05 €"
-        ],
-        [
-          "Sortie",
-          "7,78 € en clôture"
-        ],
-        [
-          "Objectif",
-          "9,05 €"
-        ],
-        [
-          "Exemple",
-          "48 actions, environ 393,60 €"
-        ],
-        [
-          "Perte max",
-          "environ 22,20 €, frais compris"
-        ],
-        [
-          "Gain visé",
-          "environ 38,80 €, net de 2 € de frais"
-        ],
-        [
-          "Échéance",
-          "18 décembre"
-        ]
-      ],
-      "quand": "Pas de nouvel achat. Si ton ordre a été exécuté mardi, garde l'invalidation à 7,78 € et l'objectif à 9,05 € jusqu'au 18 décembre, sans les déplacer. S'il ne l'a pas été, l'idée est abandonnée.",
-      "pourquoi": "Résultats annuels du 4 décembre au-dessus des objectifs : EBE courant +27,1 % à 406,1 millions d'euros, dividende doublé à 0,26 €, prévisions 2026-2027 relevées ; le titre gagne 5,1 % avec près de cinq fois son volume habituel et repasse au-dessus de ses moyennes 20 et 50 jours (Idéal Investisseur, Yahoo Finance).",
-      "contre": "Trois séances de suite, le titre a dépassé 8,20 € sans tenir, et finit à 8,05 €. Dette nette d'environ 1 milliard d'euros, BCE avant l'échéance ; probabilité d'échec estimée autour de 65 %."
-    },
-    {
-      "nom": "Air France-KLM",
+      "nom": "STMicroelectronics",
       "statut": "Attendre",
       "plan": [
         [
           "Déclencheur",
-          "Repli vers 15,40 €, pas d'achat au-dessus"
+          "Clôture au-dessus de 40,60 € le 18 décembre, après des résultats de Micron bien accueillis"
         ],
         [
           "Entrée",
-          "15,40 €"
+          "40,60 €"
         ],
         [
           "Sortie",
-          "14,60 € en clôture"
+          "38,80 € en clôture"
         ],
         [
           "Objectif",
-          "17,00 €"
+          "44,30 €"
         ],
         [
           "Exemple",
-          "25 parts, environ 385 €"
+          "9 actions, environ 365,40 €"
         ],
         [
           "Perte max",
-          "environ 22 €, frais compris"
+          "environ 18,20 €, frais compris"
         ],
         [
           "Gain visé",
-          "environ 38 €, net de 2 € de frais"
+          "environ 31,30 €, net de 2 € de frais"
         ]
       ],
-      "quand": "Seulement si le cours revient vers 15,40 € dans les prochains jours, sans que le pétrole ne remonte franchement ; sinon, rien.",
-      "pourquoi": "Le Brent a perdu environ 6 % le 11 décembre, sous 85 $, et le carburant est l'un des premiers coûts d'une compagnie aérienne ; le titre a gagné 7,2 % à 16,25 € avec un volume plus de deux fois supérieur à la moyenne.",
-      "contre": "Le titre finit à 16,015 € et a déjà pris environ 15 % depuis le 30 novembre : acheter maintenant serait courir après le mouvement. Le pétrole peut remonter vite avec les tensions autour d'Ormuz. Probabilité que l'entrée ne soit jamais atteinte : élevée."
+      "quand": "Pas avant les résultats de Micron du 17 décembre au soir. Sans clôture au-dessus de 40,60 € vendredi, rien.",
+      "pourquoi": "Contrat pluriannuel de plusieurs milliards de dollars avec Amazon Web Services annoncé le 16 décembre ; bond de 6,2 % avec 1,6 fois le volume habituel (Idéal Investisseur, Yahoo Finance).",
+      "contre": "Le titre bute sur sa moyenne 50 jours (40,38 €), reste environ 44 % sous son plus haut de six mois, et Micron peut décevoir. Tu détiens déjà 2 actions : la ligne pèserait environ 40 % du portefeuille."
     }
   ],
   "decouvertes": [
+    {
+      "nom": "Technip Energies",
+      "isin": "NL0014559478",
+      "symbole": "TE.PA",
+      "theme": "L'ingénierie de l'énergie : des usines de gaz liquéfié et de décarbonation",
+      "risque": "Modéré",
+      "pourquoi": "Tu n'as aucune valeur d'énergie. Technip Energies conçoit et construit des usines de gaz naturel liquéfié, de chimie et des projets de captage de carbone, payés sur plusieurs années. Le 16 décembre 2026, le titre gagne 1,3 % à 34,04 € dans un CAC 40 en baisse de 1,37 %, au-dessus de ses moyennes 20 et 50 jours (Yahoo Finance).",
+      "aBorder": "À étudier pour le long terme : carnet de commandes, part des projets de gaz liquéfié et marge des grands contrats. Une part vaut environ 34 €.",
+      "faux": "Un grand projet en retard ou annulé peut peser lourd sur les résultats, et le volume du jour est un peu sous la moyenne, donc la résistance du titre reste peu confirmée."
+    },
     {
       "nom": "Virbac",
       "isin": "FR0000031577",
@@ -191,16 +164,6 @@
       "pourquoi": "Tu es exposé aux États-Unis, à l'Europe et à la France, mais presque pas à l'Inde, à la Chine ou à Taïwan. Cet ETF ajoute une vraie diversification géographique.",
       "aBorder": "Pour le long terme, par achats réguliers et en petite part du portefeuille. La baisse récente d'environ 9 % en 20 séances n'est pas en soi une raison d'acheter.",
       "faux": "La tech asiatique pèse lourd dedans : ce n'est pas une protection totale si les puces continuent de baisser. Le risque de change existe aussi."
-    },
-    {
-      "nom": "Euronext",
-      "isin": "NL0006294274",
-      "symbole": "ENX.PA",
-      "theme": "L'infrastructure des marchés : gagner sur l'activité boursière elle-même",
-      "risque": "Modéré",
-      "pourquoi": "Tu n'as aucune valeur financière. Euronext exploite les Bourses de Paris, Amsterdam, Milan et d'autres places : ses revenus viennent des échanges, des introductions en Bourse, de la compensation et des données. Lundi 30 novembre, Citi a réitéré son conseil d'achat avec un objectif relevé à 210 €, et le titre a gagné 1,69 % à 174,80 € (Idéal Investisseur).",
-      "aBorder": "À étudier pour le long terme : part des revenus récurrents (données, technologie) par rapport aux volumes, et valorisation par rapport aux autres opérateurs boursiers. Une part vaut environ 175 €.",
-      "faux": "Des marchés calmes réduisent les volumes, donc les revenus ; la concurrence des plateformes alternatives et la régulation européenne pèsent aussi. La recommandation de Citi n'est recoupée que par une source."
     },
     {
       "nom": "Eutelsat",

@@ -751,3 +751,13 @@ Le RPO, pour « remaining performance obligations », est le montant des contrat
 **Références**
 - [IFRS Foundation : norme IFRS 15 en français, paragraphes 120 et 121 sur les obligations de prestation restant à remplir](https://www.ifrs.org/content/dam/ifrs/publications/amendments/french/2014/ifrs-15-produits-des-activit-s-ordinaires-tir-s-de-contrats-conclus-avec-des-clients.pdf)
 - [The Motley Fool : qu'est-ce que le Remaining Performance Obligation (en anglais)](https://www.fool.com/terms/r/remaining-performance-obligation)
+
+## Q: Qu'est-ce que le bon de souscription d'actions (warrant) accordé à un client ?
+
+_2026-12-16 21:07 CET_
+
+Un bon de souscription d'actions, appelé warrant en anglais, donne à son détenteur le droit, sans obligation, d'acheter des actions nouvelles de la société à un prix fixé à l'avance et pendant une durée donnée, souvent plusieurs années. Contrairement à une option classique, il est émis par l'entreprise elle-même : s'il est exercé, la société crée des actions et encaisse de l'argent. Certaines entreprises en accordent à un grand client, comme STMicroelectronics avec Amazon Web Services : les bons ne deviennent exerçables qu'au fil des achats du client, ce qui l'incite à commander davantage et l'associe à la hausse du cours. Pour l'actionnaire, c'est un signe d'engagement commercial fort, mais aussi une dilution future : sa part du capital diminue un peu quand les bons sont exercés.
+
+**Références**
+- [Nasdaq : What Are Stock Warrants?](https://www.nasdaq.com/articles/what-are-stock-warrants)
+- [AMF : attribution de bons de souscription d'actions (BSA), l'AMF attire l'attention des émetteurs](https://www.amf-france.org/fr/actualites-publications/actualites/attribution-de-bons-de-souscription-dactions-bsa-aux-administrateurs-lamf-attire-lattention-des)

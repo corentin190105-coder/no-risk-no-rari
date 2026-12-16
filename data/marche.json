@@ -1,7 +1,7 @@
 {
   "meta": {
-    "date": "2026-12-15T21:30:00+01:00",
-    "resume": "Mardi 15 décembre 2026 : le CAC 40 recule de 1,12 % à 8 124,02 points, quatrième baisse d'affilée, plombé par le luxe, TotalEnergies et les puces malgré les bons résultats d'Oracle. Ton portefeuille vaut 734,30 € pour 799,28 € investis, soit -64,98 €. Dîner Trump-Xi ce soir, BCE jeudi et Micron jeudi soir."
+    "date": "2026-12-16T21:06:00+01:00",
+    "resume": "Mercredi 16 décembre 2026 : le CAC 40 recule de 1,37 % à 8 012,95 points, cinquième baisse d'affilée, après des PMI de décembre décevants et avant la BCE de jeudi. STMicroelectronics bondit de 6,2 % sur un contrat avec Amazon Web Services, Stellantis chute de 9 %. Ton portefeuille vaut 729,90 € pour 799,28 € investis, soit -69,38 €."
   },
   "actifs": [
     {
@@ -23,7 +23,12 @@
       "nom": "Riber",
       "pea": true,
       "potentiel": "Sa machine Rosie vise la photonique sur silicium (et les matériaux quantiques), avec 2 à 3 livraisons par an prévues dès 2026-2027. Une seule commande pèse 5 à 10 % de l'activité annuelle.",
-      "rendezvous": [],
+      "rendezvous": [
+        {
+          "date": "2026-12-17",
+          "titre": "Résultats trimestriels de Micron après la clôture de Wall Street, test pour les puces"
+        }
+      ],
       "risque": "Très élevé",
       "risques": "Très petite capitalisation : mouvements violents (+176 % depuis janvier mais -26 % sur un mois à un moment de 2026). Revenus irréguliers selon les commandes, pas d'objectif chiffré pour 2026.",
       "secteur": "Équipements semi-conducteurs",
@@ -145,11 +150,15 @@
         {
           "d": "2026-12-11",
           "p": 7.05
+        },
+        {
+          "d": "2026-12-16",
+          "p": 7.52
         }
       ],
-      "prix": 7.05,
-      "prixDate": "2026-12-11",
-      "variationJour": -1.67
+      "prix": 7.52,
+      "prixDate": "2026-12-16",
+      "variationJour": 5.77
     },
     {
       "activite": "Leader mondial des gaz industriels, avec environ 600 sites de production d'hydrogène. L'hydrogène est une activité parmi d'autres.",
@@ -328,11 +337,15 @@
         {
           "d": "2026-12-15",
           "p": 184.58
+        },
+        {
+          "d": "2026-12-16",
+          "p": 181.64
         }
       ],
-      "prix": 184.58,
-      "prixDate": "2026-12-15",
-      "variationJour": -0.13
+      "prix": 181.64,
+      "prixDate": "2026-12-16",
+      "variationJour": -1.59
     },
     {
       "activite": "Groupe français de défense, aéronautique, spatial et cybersécurité. Il développe aussi des capteurs quantiques et de la cryptographie post-quantique.",
@@ -499,11 +512,15 @@
         {
           "d": "2026-12-11",
           "p": 273.5
+        },
+        {
+          "d": "2026-12-16",
+          "p": 265.9
         }
       ],
-      "prix": 273.5,
-      "prixDate": "2026-12-11",
-      "variationJour": 0.55
+      "prix": 265.9,
+      "prixDate": "2026-12-16",
+      "variationJour": -2.06
     },
     {
       "activite": "Premier gestionnaire d'actifs européen (filiale du Crédit Agricole) et leader européen des ETF. Il touche un pourcentage des sommes qu'il gère, dont les frais de tes ETF Amundi.",
@@ -640,15 +657,24 @@
         {
           "d": "2026-12-11",
           "p": 94.95
+        },
+        {
+          "d": "2026-12-16",
+          "p": 94.1
         }
       ],
-      "prix": 94.95,
-      "prixDate": "2026-12-11",
-      "variationJour": -3.21
+      "prix": 94.1,
+      "prixDate": "2026-12-16",
+      "variationJour": -0.26
     },
     {
       "activite": "Version historique (depuis 2012) de l'ETF Nasdaq-100 éligible PEA. Même indice et mêmes frais (0,30 %) que PNAS, mais une part autour de 80 €.",
       "actus": [
+        {
+          "date": "2026-12-16",
+          "titre": "Après leur dîner du 15 décembre, Donald Trump et Xi Jinping disent vouloir coopérer sur les puces, selon l'agence chinoise Xinhua et Bloomberg",
+          "url": "https://brusselssignal.eu/2026/12/trump-and-xi-agree-to-cooperate-on-chips-after-g20-summit-in-florida/"
+        },
         {
           "date": "2026-12-11",
           "titre": "Le Nasdaq reprend plus de 1 % après une chute de 3 % jeudi ; l'Asie des puces a plongé (Kospi -5,4 %, Taïwan -5,3 %)",
@@ -673,11 +699,6 @@
           "date": "2026-12-06",
           "titre": "Nvidia doit déposer son rapport trimestriel d'ici mercredi : l'enquête interne visant Jensen Huang s'est élargie",
           "url": "https://fool.com/investing/2026/12/06/nvidia-s-q-10-report-is-late-here-s-what-you-need-to-know"
-        },
-        {
-          "date": "2026-12-04",
-          "titre": "Nvidia confirme le report de son rapport trimestriel et signale des faiblesses de contrôle interne ; le Nasdaq finit à -2,37 %",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal"
         }
       ],
       "isin": "FR0011871110",
@@ -812,11 +833,15 @@
         {
           "d": "2026-12-11",
           "p": 98.52
+        },
+        {
+          "d": "2026-12-16",
+          "p": 97.22
         }
       ],
-      "prix": 98.52,
-      "prixDate": "2026-12-11",
-      "variationJour": 0.38
+      "prix": 97.22,
+      "prixDate": "2026-12-16",
+      "variationJour": 0.09
     },
     {
       "activite": "Entreprise iséroise (Bernin, environ 2 300 salariés) qui fabrique les plaques de silicium spéciales sur lesquelles d'autres gravent les puces. Elle ne fabrique pas de puces : elle vend le matériau de départ.",
@@ -857,7 +882,12 @@
       "nom": "Soitec",
       "pea": true,
       "potentiel": "Début septembre 2026, Soitec a relevé sa prévision de croissance trimestrielle à environ 50 % et vise des ventes Photonics-SOI multipliées par 2,5 à 3 sur l'exercice, avec des contrats pluriannuels de réservation de capacités.",
-      "rendezvous": [],
+      "rendezvous": [
+        {
+          "date": "2026-12-17",
+          "titre": "Résultats trimestriels de Micron après la clôture de Wall Street, test pour les puces"
+        }
+      ],
       "risque": "Très élevé",
       "risques": "Encore en perte (220 millions d'euros sur le dernier exercice). Volatilité extrême : chute d'environ 73 % en 2025, puis cours multiplié par près de 4 au printemps 2026, puis -27 % en un mois en août. Le mobile et l'auto freinent encore.",
       "secteur": "Semi-conducteurs",
@@ -1023,11 +1053,15 @@
         {
           "d": "2026-12-15",
           "p": 101.5
+        },
+        {
+          "d": "2026-12-16",
+          "p": 103.6
         }
       ],
-      "prix": 101.5,
-      "prixDate": "2026-12-15",
-      "variationJour": -4.92
+      "prix": 103.6,
+      "prixDate": "2026-12-16",
+      "variationJour": 2.07
     },
     {
       "activite": "Seul moyen d'approcher le Bitcoin depuis un PEA. Attention, ce n'est pas du Bitcoin : l'ETF détient jusqu'à 30 entreprises liées au Bitcoin (MicroStrategy, mineurs comme Cleanspark ou Marathon, plateformes comme Coinbase).",
@@ -1277,15 +1311,24 @@
         {
           "d": "2026-12-15",
           "p": 6.029
+        },
+        {
+          "d": "2026-12-16",
+          "p": 6.015
         }
       ],
-      "prix": 6.029,
-      "prixDate": "2026-12-15",
-      "variationJour": -1.52
+      "prix": 6.015,
+      "prixDate": "2026-12-16",
+      "variationJour": -0.23
     },
     {
       "activite": "Les 100 plus grosses entreprises non financières du Nasdaq : Nvidia, Microsoft, Apple, Amazon, Alphabet, Meta, Broadcom. Même indice et mêmes frais que PUST, avec une part autour de 5 € pensée pour investir chaque mois.",
       "actus": [
+        {
+          "date": "2026-12-16",
+          "titre": "Après leur dîner du 15 décembre, Donald Trump et Xi Jinping disent vouloir coopérer sur les puces, selon l'agence chinoise Xinhua et Bloomberg",
+          "url": "https://brusselssignal.eu/2026/12/trump-and-xi-agree-to-cooperate-on-chips-after-g20-summit-in-florida/"
+        },
         {
           "date": "2026-12-15",
           "titre": "Oracle bondit d'environ 10 % après ses résultats, mais le Nasdaq reste stable : le marché doute toujours du financement des investissements dans l'IA",
@@ -1310,11 +1353,6 @@
           "date": "2026-12-08",
           "titre": "Nvidia recule encore de 0,8 % après plus de 16 % de baisse en quatre séances ; son rapport trimestriel est attendu d'ici mercredi soir",
           "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-prudence-a-la-veille-de-la-fed-d249df8fa7989a523a6f611543f7858c"
-        },
-        {
-          "date": "2026-12-07",
-          "titre": "Nvidia recule encore d'environ 6 % après le report de son rapport trimestriel, Tesla chute d'environ 10 % après l'abandon de la fusion avec SpaceX",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout/"
         }
       ],
       "isin": "FR001400ZGR7",
@@ -1469,11 +1507,15 @@
         {
           "d": "2026-12-15",
           "p": 6.378
+        },
+        {
+          "d": "2026-12-16",
+          "p": 6.369
         }
       ],
-      "prix": 6.378,
-      "prixDate": "2026-12-15",
-      "variationJour": -1.6
+      "prix": 6.369,
+      "prixDate": "2026-12-16",
+      "variationJour": -0.14
     },
     {
       "activite": "Même indice que DCAM (MSCI World, environ 1 400 entreprises de 23 pays développés), géré par BlackRock. Exception à retenir : il est irlandais mais bien éligible au PEA grâce à sa réplication par swap.",
@@ -1551,6 +1593,11 @@
       "activite": "Géant franco-italien (environ 49 000 salariés) qui conçoit et fabrique ses propres puces : microcontrôleurs, capteurs, puces de puissance pour voitures électriques, et photonique sur silicium à Crolles.",
       "actus": [
         {
+          "date": "2026-12-16",
+          "titre": "Nouvel engagement pluriannuel de plusieurs milliards de dollars avec Amazon Web Services, assorti de bons de souscription : le titre bondit de 6,2 %",
+          "url": "https://www.marketscreener.com/news/stmicroelectronics-shares-climb-after-multibillion-dollar-chip-deal-with-amazon-ce7e5adedf88f127"
+        },
+        {
           "date": "2026-12-15",
           "titre": "Les puces européennes ne profitent pas des bons résultats d'Oracle : STMicroelectronics cède 1,5 % et Soitec 4,9 %, après la suspension de livraisons de puces Nvidia vers la Chine",
           "url": "https://www.boursorama.com/bourse/actualites/le-cac-40-aligne-quatre-baisses-la-bce-concentre-les-regards-d230fb3f996e4b588175036000cb5fa5"
@@ -1574,11 +1621,6 @@
           "date": "2026-12-09",
           "titre": "STMicroelectronics remonte de 1,4 % à 37,82 € après un plus bas à 36,67 €, sans repasser son seuil de 38,61 € ; acompte sur dividende de 0,08 € détaché lundi 14 décembre",
           "url": "https://finance.yahoo.com/quote/STMPA.PA/history/"
-        },
-        {
-          "date": "2026-12-08",
-          "titre": "Les puces restent sous pression avec Nvidia (Intel -2,2 %, AMD -2,7 %) : STMicroelectronics finit vers 37,28 €",
-          "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-prudence-a-la-veille-de-la-fed-d249df8fa7989a523a6f611543f7858c"
         }
       ],
       "isin": "NL0000226223",
@@ -1586,7 +1628,12 @@
       "nom": "STMicroelectronics",
       "pea": true,
       "potentiel": "Revenus data centers IA visés au-dessus de 1 milliard de dollars en 2026 et bien au-dessus de 2 milliards en 2027, dont environ 80 % viendront des puces de liaisons par fibre optique. Le cycle des semi-conducteurs repart (stocks des distributeurs bas) et la direction vise une marge brute de 44 à 46 %.",
-      "rendezvous": [],
+      "rendezvous": [
+        {
+          "date": "2026-12-17",
+          "titre": "Résultats trimestriels de Micron après la clôture de Wall Street, test pour les puces"
+        }
+      ],
       "risque": "Élevé",
       "risques": "Dépendance à l'automobile. Le 23 juillet 2026, l'action a chuté de 15 % malgré de bons résultats car la prévision était légèrement sous les attentes : ce sont les prévisions qui font le cours. Sensible aux annonces sur l'IA (-6,6 % le 14 septembre).",
       "secteur": "Semi-conducteurs",
@@ -1760,11 +1807,15 @@
         {
           "d": "2026-12-15",
           "p": 37.375
+        },
+        {
+          "d": "2026-12-16",
+          "p": 39.705
         }
       ],
-      "prix": 37.375,
-      "prixDate": "2026-12-15",
-      "variationJour": -1.54
+      "prix": 39.705,
+      "prixDate": "2026-12-16",
+      "variationJour": 6.23
     },
     {
       "isin": "NL00150001Q9",
@@ -1780,6 +1831,11 @@
       "risques": "Moody's a maintenu la note Baa3, dernier cran de la catégorie investissement, mais avec une perspective négative le 8 décembre : une dégradation ferait basculer la dette en catégorie spéculative et renchérirait le financement du groupe. Le titre reste en tendance baissière, très loin de ses moyennes, avec une marge opérationnelle de 1,1 % sur neuf mois. Un cours bas ne suffit jamais à faire une bonne affaire.",
       "rendezvous": [],
       "actus": [
+        {
+          "date": "2026-12-16",
+          "titre": "Nouvelle chute de 9 % à 2,58 €, plus bas historique, après la baisse de l'objectif de HSBC à 2,70 € et les réductions de production en Amérique du Nord",
+          "url": "https://www.ideal-investisseur.fr/bourse-cryptos/le-cac-40-saffaisse-en-cloture-le-luxe-et-lautomobile-plombent-la-seance-malgre-le-sursaut-de-stmicroelectronics-34270.html"
+        },
         {
           "date": "2026-12-15",
           "titre": "Stellantis recule encore de 3 %, à 2,83 €, au lendemain des informations sur des arrêts de production en Amérique du Nord",
@@ -1804,16 +1860,11 @@
           "date": "2026-12-09",
           "titre": "Stellantis inscrit un nouveau plancher à 2,92 € puis finit à 2,99 € (+1 %), sur un volume de 12,4 millions de titres, le plus fort de la semaine",
           "url": "https://finance.yahoo.com/quote/STLAP.PA/history/"
-        },
-        {
-          "date": "2026-12-08",
-          "titre": "Moody's passe la perspective de la note Baa3 à négative : le titre chute de 6 % à 2,96 €, plus bas depuis la fusion de 2021",
-          "url": "https://www.moneyvox.fr/bourse/actualites/111620/cac-40-a-8-310-points-fed-dot-plot-le-journal-de-la-bourse-du-mardi-8-decembre-2026"
         }
       ],
-      "prix": 2.832,
-      "prixDate": "2026-12-15",
-      "variationJour": -3.05,
+      "prix": 2.578,
+      "prixDate": "2026-12-16",
+      "variationJour": -8.97,
       "historique": [
         {
           "d": "2026-11-04",
@@ -1934,6 +1985,10 @@
         {
           "d": "2026-12-15",
           "p": 2.832
+        },
+        {
+          "d": "2026-12-16",
+          "p": 2.578
         }
       ]
     },
@@ -1951,6 +2006,11 @@
       "risques": "Il dépend d'un seul pays et de quelques secteurs, avec un poids important du luxe. Il recoupe en partie l'ETF Monde pour ce qui concerne les grandes valeurs françaises.",
       "rendezvous": [],
       "actus": [
+        {
+          "date": "2026-12-16",
+          "titre": "Cinquième baisse d'affilée : le CAC 40 cède 1,37 % à 8 012,95 points après des PMI de décembre décevants",
+          "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-recule-nettement-entre-ralentissement-economique-et-bce-413847429fcce6e28d643112e274838d"
+        },
         {
           "date": "2026-12-15",
           "titre": "Le CAC 40 perd 1,12 % à 8 124 points, quatrième baisse d'affilée, plombé par le luxe et TotalEnergies avant la BCE",
@@ -1975,16 +2035,11 @@
           "date": "2026-12-08",
           "titre": "Le CAC 40 cède 0,43 % à 8 310 points, troisième baisse d'affilée à la veille de la Fed",
           "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-prudence-a-la-veille-de-la-fed-d249df8fa7989a523a6f611543f7858c"
-        },
-        {
-          "date": "2026-12-04",
-          "titre": "Le CAC 40 cède 0,22 % à 8 347,40 points mais gagne 2,35 % sur la semaine, Capgemini en tête",
-          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-vendredi-sans-relief-pour-le-cac-40-qui-s-adjuge-neanmoins-235-sur-l-ensemble-de-la-semaine-1175021.html"
         }
       ],
-      "prix": 41.475,
-      "prixDate": "2026-12-15",
-      "variationJour": -1.23,
+      "prix": 40.9,
+      "prixDate": "2026-12-16",
+      "variationJour": -1.39,
       "historique": [
         {
           "d": "2026-11-04",
@@ -2105,17 +2160,15 @@
         {
           "d": "2026-12-15",
           "p": 41.475
+        },
+        {
+          "d": "2026-12-16",
+          "p": 40.9
         }
       ]
     }
   ],
   "agenda": [
-    {
-      "id": "dbg-ordre-2026-12-08",
-      "date": "2026-12-08",
-      "titre": "Derichebourg : entrée de l'idée Spéculatif à 8,20 € touchée le dernier jour de l'ordre",
-      "detail": "Plus bas de séance à 8,20 € selon ABC Bourse (8,21 € selon Yahoo Finance), clôture vers 8,24 € : vérifie sur ton relevé si l'ordre a été exécuté. Invalidation 7,78 €, objectif 9,05 €, échéance 18 décembre."
-    },
     {
       "id": "fomc-2026-12",
       "date": "2026-12-09",
@@ -2273,10 +2326,10 @@
       "detail": "Nvidia est soupçonné de détournements de puces vers la Chine (Yahoo Finance) : risque de volatilité pour les semi-conducteurs, donc pour STMicroelectronics et ton ETF Nasdaq-100."
     },
     {
-      "id": "dbg-idee-2026-12-18",
-      "date": "2026-12-18",
-      "titre": "Échéance de l'idée Spéculatif sur Derichebourg",
-      "detail": "Idée ouverte le 4 décembre après des résultats annuels supérieurs aux attentes."
+      "id": "bce-conf-2026-12-17",
+      "date": "2026-12-17",
+      "titre": "BCE : décision à 14h15, conférence de Christine Lagarde à 14h45",
+      "detail": "Hausse de 0,25 point du taux de dépôt attendue à 2,75 % ; le marché regardera surtout le message pour 2027 (Moneyvox, Boursorama)."
     },
     {
       "id": "boj-2026-12-18",
@@ -2642,6 +2695,11 @@
     {
       "d": "2026-12-15",
       "valeur": 734.3,
+      "investi": 799.28
+    },
+    {
+      "d": "2026-12-16",
+      "valeur": 729.9,
       "investi": 799.28
     }
   ]
