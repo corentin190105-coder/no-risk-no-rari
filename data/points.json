@@ -1,6 +1,309 @@
 {
   "points": [
     {
+      "date": "2026-12-17",
+      "titre": "Le CAC 40 casse sa série de baisses malgré la hausse de taux de la BCE, porté par le rebond des puces",
+      "resume": "Paris gagne 0,77 % à 8 074,45 points après cinq baisses, tiré par les semi-conducteurs (Soitec +11,3 %, STMicroelectronics +7,9 %) dans le sillage d'un Nasdaq en forte hausse. La BCE a relevé ses taux de 0,25 point comme prévu et revu en hausse sa prévision d'inflation, sans freiner le rebond. Stellantis dément toute augmentation de capital et finit en hausse de 2 % après un nouveau plus bas.",
+      "humeur": "hausse",
+      "indices": [
+        {
+          "nom": "CAC 40",
+          "valeur": "8 074,45 pts",
+          "variation": 0.77
+        },
+        {
+          "nom": "Euro Stoxx 50",
+          "valeur": "≈ 6 051 pts",
+          "variation": 1.72
+        },
+        {
+          "nom": "S&P 500 (provisoire, vers 20h15)",
+          "valeur": "≈ 7 174 pts",
+          "variation": 2.87
+        },
+        {
+          "nom": "Nasdaq Composite (provisoire, vers 20h15)",
+          "valeur": "≈ 24 348 pts",
+          "variation": 3.84
+        },
+        {
+          "nom": "Nikkei 225 (clôture)",
+          "valeur": "≈ 59 766 pts",
+          "variation": 2.99
+        },
+        {
+          "nom": "Hang Seng (clôture)",
+          "valeur": "≈ 21 873 pts",
+          "variation": -0.38
+        },
+        {
+          "nom": "Brent",
+          "valeur": "≈ 89,45 $",
+          "variation": 3.8
+        },
+        {
+          "nom": "Or (provisoire)",
+          "valeur": "≈ 3 706 $",
+          "variation": 1.85
+        },
+        {
+          "nom": "Euro/dollar",
+          "valeur": "≈ 1,071 $",
+          "variation": 0.4
+        }
+      ],
+      "macro": [
+        {
+          "titre": "La BCE relève ses taux pour la troisième fois de l'année",
+          "texte": "La BCE monte ses taux de 0,25 point, le taux de dépôt passant à 2,75 %, et relève sa prévision d'inflation à 3,1 % pour 2027 (contre 2,5 % en septembre) et 2,3 % pour 2028 (Boursorama). Le taux français à 10 ans grimpe à 4,53 %, contre 4,46 % la veille. Aberdeen anticipe une nouvelle hausse en mars, Covéa Finance plutôt une pause au premier semestre (BFM Bourse)."
+        },
+        {
+          "titre": "La Banque d'Angleterre surprend en maintenant son taux",
+          "texte": "La Banque d'Angleterre laisse son taux à 4 %, par 5 voix contre 4, alors qu'une partie du marché attendait une hausse (Banque d'Angleterre). La Banque du Japon décide vendredi, avec une hausse à 1,50 % largement attendue (Saxo)."
+        },
+        {
+          "titre": "Le pétrole repart sur fond d'attaques contre des pétroliers",
+          "texte": "Le Brent gagne environ 3,8 % à 89,45 dollars, après de nouvelles attaques iraniennes contre des pétroliers qui ravivent les craintes sur l'offre (BFM Bourse, Saxo). L'OPEP balaie l'idée d'un excès de production en 2027, ce qui soutient aussi les cours."
+        },
+        {
+          "titre": "Les puces repartent, Micron publie ce soir",
+          "texte": "Le Nasdaq bondit d'environ 3,8 % en séance, Nvidia prenant près de 10 %, sur des informations selon lesquelles Washington serait ouvert à plus d'exportations de puces vers la Chine, et après l'annonce d'investissements de Samsung aux États-Unis (Yahoo Finance, Saxo). Les inscriptions au chômage américaines tombent à 181 000, et Micron publie ses résultats après la clôture de Wall Street."
+        }
+      ],
+      "portefeuille": {
+        "valeur": 748.55,
+        "pv": -50.73,
+        "texte": "Ton portefeuille vaut 748,55 € pour 799,28 € investis, soit -50,73 €, contre -69,38 € hier : il regagne 18,65 € en une séance. STMicroelectronics (+7,9 % à 42,85 €), l'ETF Nasdaq-100 (+4,9 %) et l'ETF Monde (+2,9 %) font l'essentiel du rebond, Stellantis (+2 % à 2,629 €) et Air Liquide (-0,1 % à 181,44 €) bougent peu."
+      },
+      "valeurs": [
+        {
+          "nom": "STMicroelectronics",
+          "texte": "Nouvelle hausse de 7,9 % à 42,85 €, avec le rebond mondial des puces, après +6,2 % hier sur le contrat Amazon Web Services : le titre est désormais au-dessus de ses moyennes 20 et 50 jours et à plus de 4 € de ton seuil de sortie de 38,61 €. Les résultats de Micron ce soir donneront le ton demain."
+        },
+        {
+          "nom": "Stellantis",
+          "texte": "Nouveau plus bas à 2,44 € en séance, puis remontée à 2,63 € (+2 %) après un démenti formel de toute augmentation de capital ; le groupe ne répond pas aux informations de Bloomberg sur des paiements à des fournisseurs reportés à 2027 (Option Finance)."
+        },
+        {
+          "nom": "Soitec",
+          "texte": "Meilleure hausse du SBF 120 à 115,25 € (+11,25 %), portée par l'élan des puces et de l'IA (Boursorama)."
+        },
+        {
+          "nom": "Air Liquide",
+          "texte": "Stable à 181,44 € (-0,1 %), sans nouvelle propre, toujours à plus de 10 € au-dessus de ton niveau de sortie de 171 €."
+        }
+      ],
+      "idees": [
+        {
+          "nom": "Schneider Electric",
+          "isin": "FR0000121972",
+          "risque": "Modéré",
+          "prix": "≈ 230 € la part",
+          "texte": "Le spécialiste français de la gestion de l'électricité, très présent dans les centres de données, rebondit de 3,9 % à 229,65 € avec le retour de l'appétit pour l'IA (Boursorama), deux jours après une dégradation de Barclays. Les annonces du jour, comme les investissements de Samsung aux États-Unis et les besoins en puces des acteurs de l'IA, rappellent que ces centres consomment énormément d'énergie. Le principal risque : le titre reste sous ses moyennes 50 et 200 jours selon le radar, et la part coûte près du tiers de ton portefeuille, ce qui en fait une valeur à étudier plutôt qu'à acheter maintenant."
+        },
+        {
+          "nom": "GTT (Gaztransport & Technigaz)",
+          "isin": "FR0011726835",
+          "risque": "Élevé",
+          "prix": "≈ 199 € la part",
+          "texte": "GTT conçoit les cuves des méthaniers qui transportent le gaz naturel liquéfié, et vit des commandes des chantiers coréens et chinois. Avec un Brent qui grimpe de 3,8 % à 89,45 dollars après des attaques iraniennes contre des pétroliers (BFM Bourse, Saxo), la sécurité des approvisionnements en gaz revient au premier plan. Le titre gagne 1,4 % à 198,80 € et repasse au-dessus de ses moyennes 20 et 50 jours (environ 193,6 € et 194 €). Le principal risque : le prix du gaz n'est pas son métier direct, ses commandes dépendent du rythme des chantiers, et la part reste chère pour ton budget."
+        },
+        {
+          "nom": "OVH Groupe",
+          "isin": "FR0014005HJ9",
+          "risque": "Très élevé",
+          "prix": "≈ 17,40 € la part",
+          "texte": "OVHcloud, hébergeur et fournisseur de cloud européen, bondit d'environ 8,4 % à 17,43 € avec deux fois son volume habituel (Yahoo Finance, à recouper), dans la vague de rachats des valeurs liées à l'IA et aux infrastructures informatiques. Sa part abordable permet d'en suivre le parcours avec un petit montant. Le principal risque : aucune annonce propre à la société aujourd'hui, un titre déjà très monté depuis une semaine, et une volatilité qui peut lui faire perdre 10 % en quelques séances."
+        }
+      ],
+      "idee": {
+        "nom": "Schneider Electric",
+        "isin": "FR0000121972",
+        "risque": "Modéré",
+        "prix": "≈ 230 € la part",
+        "texte": "Le spécialiste français de la gestion de l'électricité, très présent dans les centres de données, rebondit de 3,9 % à 229,65 € avec le retour de l'appétit pour l'IA (Boursorama), deux jours après une dégradation de Barclays. Les annonces du jour, comme les investissements de Samsung aux États-Unis et les besoins en puces des acteurs de l'IA, rappellent que ces centres consomment énormément d'énergie. Le principal risque : le titre reste sous ses moyennes 50 et 200 jours selon le radar, et la part coûte près du tiers de ton portefeuille, ce qui en fait une valeur à étudier plutôt qu'à acheter maintenant."
+      },
+      "concept": {
+        "terme": "Le taux de dépôt de la BCE",
+        "texte": "Le taux de dépôt, ou taux de la facilité de dépôt, est l'intérêt que la Banque centrale européenne verse aux banques qui lui confient leurs liquidités pour une nuit. C'est l'un des trois taux directeurs de la BCE, et aujourd'hui celui qui guide le plus les taux du marché interbancaire, car les banques disposent de beaucoup de liquidités : aucune ne prête à une autre en dessous de ce qu'elle peut obtenir sans risque auprès de la BCE. Quand la BCE le relève, comme ce 17 décembre de 0,25 point à 2,75 %, le coût de l'argent augmente peu à peu dans toute l'économie : crédits immobiliers, emprunts des entreprises, rendement des livrets et des obligations. L'objectif est de freiner la demande pour ramener l'inflation vers 2 %. Pour un investisseur en actions, une hausse rend les placements sans risque plus attractifs et pèse surtout sur les valeurs de croissance, dont les bénéfices lointains valent moins quand les taux montent.",
+        "references": [
+          {
+            "titre": "BCE : qu'est-ce que le taux de la facilité de dépôt ?",
+            "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/what-is-the-deposit-facility-rate.fr.html"
+          },
+          {
+            "titre": "Banque de France : les taux directeurs",
+            "url": "https://banque-france.fr/fr/publications-et-statistiques/publications/les-taux-directeurs"
+          }
+        ]
+      },
+      "courtTerme": {
+        "contexte": "Le marché a rebondi (CAC 40 +0,77 %, Euro Stoxx 50 +1,72 %, Nasdaq environ +3,8 % en séance) grâce aux puces, mais le décor reste exigeant pour agir à court terme : la BCE a relevé ses taux et sa prévision d'inflation 2027 à 3,1 %, le taux français à 10 ans monte à 4,53 % et les résultats de Micron tombent ce soir après la clôture, ce qui peut retourner les semi-conducteurs dès demain, jour des quatre sorcières. Ce qui a changé depuis hier : la série de cinq baisses est cassée et STMicroelectronics a pris 7,9 % de plus, mais les valeurs qui montent le plus ont déjà fait plus de 2 ATR depuis leur catalyseur. Aucune idée ne passe ce soir les critères Favorable ou Spéculatif. Le journal compte 5 idées closes, toutes Spéculatif, pour une seule gagnante (Société Générale, +5,6 %) : sous 10 idées l'échantillon est trop petit pour juger, mais il pousse à la prudence. Sur tes lignes : Stellantis reste à vendre sous 3,75 € malgré le démenti, et STMicroelectronics finit nettement au-dessus de ton seuil de 38,61 €.",
+        "retro": "Bilan à 5 jours, intermédiaire (avis du 10 décembre) : SCOR (Attendre, entrée à 38,40 € sur clôture) n'a jamais été déclenchée et finit à 37,42 €, quasi au même cours qu'alors (37,36 €) : ni gain raté ni perte évitée ; TF1 (Attendre, sans niveaux) passe de 6,58 € à 6,37 €, ne pas acheter a évité environ -3 %. Bilan à 10 jours, définitif (avis du 3 décembre) : STMicroelectronics (Attendre, entrée à 42,40 € sur clôture au-dessus de la moyenne 50 jours) n'a pas été déclenchée dans la fenêtre ; l'attente a évité la chute vers 36,70 € du 15 décembre, qui aurait touché l'invalidation de 40 € (environ -4 % net), mais le titre finit aujourd'hui à 42,85 €. Les avis Attendre ont encore surtout protégé.",
+        "opportunites": [
+          {
+            "nom": "STMicroelectronics",
+            "isin": "NL0000226223",
+            "compte": "PEA",
+            "avis": "Attendre",
+            "horizon": "2 à 7 jours après le 18 décembre",
+            "catalyseur": "Contrat pluriannuel avec Amazon Web Services (16 décembre) et résultats de Micron le 17 décembre au soir",
+            "cours": "42,85 €",
+            "entree": "41,00 €, seulement sur un repli après les résultats de Micron, pas au cours actuel",
+            "invalidation": "39,10 €",
+            "objectif": "45,00 €",
+            "ratio": "2,1",
+            "frais": "9 actions pour environ 369 € (plafond de 400 €) ; perte maximale environ 19,10 € et gain visé environ 34 €, nets de 2 € de frais. Avec tes 2 actions, la ligne pèserait environ 60 % de ton portefeuille : trop concentré, c'est une raison de plus de ne rien forcer",
+            "these": "STMicroelectronics fabrique des puces pour l'automobile, l'industrie et désormais les centres de données. Le catalyseur est le contrat pluriannuel de plusieurs milliards de dollars avec Amazon Web Services annoncé le 16 décembre, prolongé aujourd'hui par le rebond mondial des puces : Washington se dirait ouvert à plus d'exportations vers la Chine, Nvidia gagne environ 10 % et Samsung relève à plus de 130 milliards de dollars ses investissements aux États-Unis (Saxo, Boursorama). Le titre a pris 7,9 % à 42,85 € avec 1,2 fois son volume moyen (Yahoo Finance) et repasse au-dessus de ses moyennes 20 et 50 jours (environ 38,22 € et 40,27 €). Ce qui contredit l'idée : le cours a déjà monté d'environ 5,5 € depuis la clôture du 15 décembre, soit près de 3 ATR (1,85 €), au-delà de la limite de 2 ATR de la méthode, et les résultats de Micron ce soir peuvent faire baisser tout le secteur. Une entrée sur repli vers 41 €, au-dessus de la moyenne 50 jours, offrirait un meilleur ratio ; elle risque de ne pas être atteinte.",
+            "risque": "Une déception de Micron ou une prise de bénéfices le jour des quatre sorcières peut effacer en une séance une partie des deux jours de hausse."
+          },
+          {
+            "nom": "OVH Groupe",
+            "isin": "FR0014005HJ9",
+            "compte": "PEA",
+            "avis": "Attendre",
+            "horizon": "à définir",
+            "catalyseur": "Aucun fait propre à la société identifié ce soir ; hausse liée au regain d'appétit pour l'IA et le cloud",
+            "cours": "17,43 €",
+            "entree": "à définir",
+            "invalidation": "à définir",
+            "objectif": "à définir",
+            "ratio": "sans objet",
+            "frais": "sans objet tant qu'aucun plan n'est défini",
+            "these": "OVHcloud loue des serveurs et du stockage informatique, avec un positionnement européen dit souverain. Le titre gagne environ 8,4 % à 17,43 € avec environ deux fois son volume des jours précédents (Yahoo Finance, chiffre non recoupé), et a progressé chaque jour depuis le 11 décembre (14,70 €). Il profite du climat favorable aux infrastructures d'IA, comme la levée de fonds évoquée par Anthropic pour acheter des puces Nvidia (BFM Bourse). Mais aucun catalyseur daté propre à la société n'est identifié, le RSI était déjà proche de 80 hier sur le radar, et le titre n'est pas dans le fichier de suivi, donc sans ATR : il ne peut pas devenir une idée Favorable. À ajouter au suivi avant tout plan.",
+            "risque": "Titre très volatil et déjà très étiré à court terme : un repli de 10 % en quelques séances serait banal."
+          },
+          {
+            "nom": "Stellantis",
+            "isin": "NL00150001Q9",
+            "compte": "PEA",
+            "avis": "Éviter",
+            "horizon": "sans objet",
+            "catalyseur": "Démenti d'augmentation de capital le 17 décembre ; informations de Bloomberg sur des paiements à des fournisseurs reportés à 2027",
+            "cours": "2,629 €",
+            "entree": "aucune",
+            "invalidation": "sans objet",
+            "objectif": "sans objet",
+            "ratio": "sans objet",
+            "frais": "sans objet",
+            "these": "Stellantis a touché un nouveau plus bas à 2,44 € avant de finir à 2,63 € (+2 %) avec environ trois fois son volume moyen, après avoir démenti formellement toute augmentation de capital (Option Finance). Le démenti ne répond pas à l'information de Bloomberg sur des paiements de fin d'année reportés chez au moins quatre fournisseurs, et RBC garde un objectif de 2 €. Le titre reste très loin sous ses moyennes 20 et 50 jours (environ 3,13 € et 3,55 €). Un rebond après un démenti n'est pas un retournement de tendance. Pour toi, c'est une ligne détenue : le plan de vente reste valable.",
+            "risque": "Un rebond technique violent est possible après une telle chute, mais rien ne le rend prévisible."
+          }
+        ]
+      },
+      "lecon": {
+        "titre": "Lire les comptes : le besoin en fonds de roulement, ou pourquoi payer ses fournisseurs plus tard gonfle la trésorerie",
+        "niveau": "Intermédiaire",
+        "texte": "Une entreprise ne touche pas l'argent de ses ventes le jour où elle produit : elle achète des matières, les stocke, fabrique, livre, puis attend que ses clients paient. Le besoin en fonds de roulement (BFR) mesure l'argent immobilisé dans ce cycle : stocks plus créances clients, moins dettes fournisseurs. Plus il est élevé, plus l'entreprise doit financer son activité avec sa trésorerie ou de la dette. À l'inverse, payer ses fournisseurs plus tard réduit le BFR et fait apparaître de la trésorerie, sans que l'entreprise ait gagné un euro de plus. C'est pourquoi les analystes regardent la variation du BFR dans le tableau des flux de trésorerie : une trésorerie qui s'améliore uniquement parce que les fournisseurs attendent est fragile, car il faudra les payer un jour. En France, la loi encadre ces délais, en général 60 jours après la facture. Retiens qu'un flux de trésorerie solide vient des bénéfices, pas d'un report de factures.",
+        "exemple": "Le 17 décembre 2026, Stellantis dément toute augmentation de capital, mais ne conteste pas l'information de Bloomberg selon laquelle des paiements de fin d'année dus à au moins quatre fournisseurs seraient reportés à 2027 (Option Finance). Imagine une entreprise qui achète 1 milliard d'euros par mois à ses fournisseurs : repousser ses paiements de 30 jours fait apparaître environ 1 milliard d'euros de trésorerie au 31 décembre, sans aucun bénéfice supplémentaire. C'est ce type de mouvement qui inquiète le marché, et qui explique pourquoi le titre a touché 2,44 € dans la journée avant de finir à 2,63 €.",
+        "references": [
+          {
+            "titre": "Bpifrance Création : le besoin en fonds de roulement (BFR)",
+            "url": "https://bpifrance-creation.fr/encyclopedie/previsions-financieres-business-plan/previsions-financieres/besoin-fonds-roulement-bfr"
+          },
+          {
+            "titre": "La finance pour tous : financement du besoin en fonds de roulement et de la trésorerie",
+            "url": "https://www.lafinancepourtous.com/pratique/vie-pro/creer-son-entreprise/obtenir-un-financement/financement-du-besoin-en-fonds-de-roulement-et-de-la-tresorerie/"
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Une entreprise repousse de 30 jours le paiement de ses fournisseurs. Que se passe-t-il ?",
+          "choix": [
+            "Son bénéfice augmente du montant des factures reportées",
+            "Sa trésorerie augmente temporairement, sans gain réel de rentabilité",
+            "Son chiffre d'affaires augmente",
+            "Sa dette financière disparaît"
+          ],
+          "bonne": 1,
+          "explication": "Le BFR baisse et la trésorerie monte, mais l'argent reste dû : ce n'est qu'un décalage dans le temps, pas un bénéfice."
+        },
+        {
+          "question": "La BCE relève son taux de dépôt de 2,50 % à 2,75 %. Quel effet est le plus probable ?",
+          "choix": [
+            "Les crédits et les rendements obligataires ont tendance à monter",
+            "Les livrets rapportent forcément moins",
+            "Les actions de croissance profitent le plus de la hausse",
+            "L'inflation baisse dès le lendemain"
+          ],
+          "bonne": 0,
+          "explication": "Le taux de dépôt guide le coût de l'argent : une hausse se diffuse peu à peu aux crédits et aux obligations, et son effet sur l'inflation prend des mois."
+        },
+        {
+          "question": "Révision (leçon du 1er décembre) : une action cote 40 € et son ATR(14) vaut 2 €. Où placer une invalidation à au moins 1 ATR sous une entrée à 40 € ?",
+          "choix": [
+            "39,50 €",
+            "39 €",
+            "38 € ou plus bas",
+            "40,50 €"
+          ],
+          "bonne": 2,
+          "explication": "1 ATR sous 40 € donne 38 € : un stop plus serré serait touché par les variations normales du titre."
+        }
+      ],
+      "rendezvous": [
+        {
+          "date": "2026-12-18",
+          "titre": "Banque du Japon (hausse à 1,50 % attendue) ; réaction aux résultats de Micron ; échéance trimestrielle des produits dérivés (quatre sorcières)"
+        },
+        {
+          "date": "2026-12-24",
+          "titre": "Veille de Noël : séance écourtée prévue à Paris, horaires à confirmer auprès d'Euronext"
+        },
+        {
+          "date": "2026-12-25",
+          "titre": "Noël : Bourses européennes et américaines fermées"
+        },
+        {
+          "date": "2026-12-31",
+          "titre": "Saint-Sylvestre : séance écourtée prévue à Paris, horaires à confirmer auprès d'Euronext"
+        },
+        {
+          "date": "2027-01-01",
+          "titre": "Nouvel An : Bourses fermées ; entrée en vigueur annoncée par l'Iran d'une interdiction d'Ormuz pour les navires ayant fait escale en Israël"
+        }
+      ],
+      "sources": [
+        {
+          "titre": "Boursorama : la Bourse de Paris finit en hausse, entre IA et BCE (17/12/2026)",
+          "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-finit-en-hausse-entre-ia-et-bce-7b59269c9ee0fe7a47c1c1afa2fb6e22"
+        },
+        {
+          "titre": "BFM Bourse : relancé par l'euphorie à Wall Street, le CAC 40 brise sa spirale baissière",
+          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-relance-par-l-euphorie-a-wall-street-le-cac-40-brise-sa-spirale-baissiere-1175894.html"
+        },
+        {
+          "titre": "Option Finance : Stellantis dément formellement toute rumeur d'augmentation de capital",
+          "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-17-stellantis-dement-formellement-toute-rumeur-daugmentation-de-capital.html"
+        },
+        {
+          "titre": "Yahoo Finance : Wall Street en direct le 17 décembre 2026",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+        },
+        {
+          "titre": "Saxo : les fabricants de puces mènent le rebond, le pétrole remonte (17/12/2026)",
+          "url": "https://www.home.saxo/content/articles/macro/market-quick-take---chipmakers-lead-wall-street-rebound-while-oil-climbs-again---17-december-2026-17122026"
+        },
+        {
+          "titre": "Banque d'Angleterre : Bank Rate maintained at 4%, décembre 2026",
+          "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+        },
+        {
+          "titre": "Option Finance : Schneider Electric pénalisé par une dégradation de Barclays (15/12/2026)",
+          "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-15-schneider-electric-penalise-par-une-degradation-de-barclays.html"
+        },
+        {
+          "titre": "Yahoo Finance : historique de cours d'OVH Groupe",
+          "url": "https://finance.yahoo.com/quote/OVH.PA/history/"
+        },
+        {
+          "titre": "Cours, moyennes et ATR : data/cours.json (Yahoo Finance, source non officielle)",
+          "url": "https://corentin190105-coder.github.io/no-risk-no-rari/data/cours.json"
+        }
+      ]
+    },
+    {
       "date": "2026-12-16",
       "titre": "Cinquième baisse du CAC 40 sous 8 020 points, STMicroelectronics s'envole avec Amazon et Stellantis s'effondre",
       "resume": "Paris recule de 1,37 % à 8 012,95 points, sa cinquième baisse d'affilée, après des indices PMI de décembre décevants en zone euro et en France, et dans la crainte de nouvelles hausses de taux de la BCE jeudi puis de la Fed en janvier. Le luxe (Kering -6,2 %, LVMH -3,4 %) et l'automobile (Stellantis -9 %, Forvia -11,3 %) plombent la cote, tandis que STMicroelectronics bondit de 6,2 % sur un contrat avec Amazon Web Services. Wall Street progresse en séance, portée par la technologie et Micron.",
@@ -9206,317 +9509,6 @@
           "url": "https://corentin190105-coder.github.io/no-risk-no-rari/data/cours.json"
         }
       ]
-    },
-    {
-      "date": "2026-11-17",
-      "titre": "Paris chute de 1,6 % avant Nvidia, emportée par la tech et le luxe",
-      "resume": "Le CAC 40 a perdu 1,62 % à 8 216,78 points et l'Euro Stoxx 50 2,15 %, dans un net mouvement de prudence avant les résultats de Nvidia publiés ce soir après la clôture de Wall Street. Le compartiment technologique européen a cédé environ 3 %, Hermès 5,1 % et Dassault Systèmes 4,9 %, tandis que seul TotalEnergies a fini stable dans le CAC 40. À New York, le Nasdaq a touché un plus bas de huit mois et la volatilité attendue a bondi.",
-      "humeur": "baisse",
-      "indices": [
-        {
-          "nom": "CAC 40",
-          "valeur": "8 217 pts",
-          "variation": -1.62
-        },
-        {
-          "nom": "Euro Stoxx 50",
-          "valeur": "6 212 pts",
-          "variation": -2.15
-        },
-        {
-          "nom": "S&P 500 (provisoire, vers 20h50)",
-          "valeur": "≈ 7 308 pts",
-          "variation": -1.47
-        },
-        {
-          "nom": "Nasdaq (provisoire, vers 20h50)",
-          "valeur": "≈ 24 180 pts",
-          "variation": -1.35
-        },
-        {
-          "nom": "Nikkei 225",
-          "valeur": "58 860 pts",
-          "variation": -1.34
-        },
-        {
-          "nom": "Hang Seng",
-          "valeur": "23 508 pts",
-          "variation": -1.03
-        },
-        {
-          "nom": "Brent",
-          "valeur": "93,15 $",
-          "variation": 0.78
-        },
-        {
-          "nom": "Or (en matinée)",
-          "valeur": "≈ 3 869 $",
-          "variation": 0.0
-        },
-        {
-          "nom": "Euro/dollar",
-          "valeur": "1,1016 $",
-          "variation": 0.17
-        }
-      ],
-      "macro": [
-        {
-          "titre": "IA : la tech mondiale vendue avant Nvidia",
-          "texte": "Le secteur technologique européen a perdu environ 3 % et le Nasdaq a touché un plus bas de huit mois, entre les nouvelles restrictions américaines sur l'export de puces d'IA vers la Chine et les doutes sur la rentabilité des dépenses en IA (Reuters). Jensen Huang, parti la semaine dernière, s'est dit prêt à reprendre la direction de Nvidia, ce que le conseil a refusé. Le consensus attend environ 109 milliards de dollars de chiffre d'affaires ce soir (XTB via BFM Bourse)."
-        },
-        {
-          "titre": "États-Unis : la consommation tient, la Fed reste attendue en hausse",
-          "texte": "Les ventes au détail d'octobre ont progressé de 0,2 % sur un mois, un peu mieux que les 0,1 % attendus, mais la production industrielle a reculé de 0,4 % (Reuters, Yahoo Finance). Pour CPRAM, cette consommation solide reste un argument pour une hausse des taux de la Fed le 9 décembre ; le taux américain à 10 ans se tient vers 5,1 %."
-        },
-        {
-          "titre": "Europe : la France à la traîne des prévisions de Bruxelles",
-          "texte": "La Commission européenne prévoit 1,2 % de croissance dans la zone euro en 2026 et 2027, mais seulement 0,4 % puis 0,6 % pour la France, avec un chômage qui monterait à 9,2 % l'an prochain (BFM Bourse). En Allemagne, l'indice ZEW du moral des investisseurs remonte nettement, à 35,6 points contre 28,1."
-        },
-        {
-          "titre": "Géopolitique et pétrole : nouvelles tensions avant Shenzhen",
-          "texte": "L'Ukraine a sévèrement endommagé le pont de Crimée dans la nuit, deux jours avant la rencontre Trump, Xi, Poutine en Chine (AFP). De nouvelles attaques contre des pétroliers au Moyen-Orient ont fait remonter le Brent de 0,8 % à 93,15 dollars, alors que l'or reste près de son plus bas de plus d'un an vers 3 869 dollars (Reuters, CNBC)."
-        }
-      ],
-      "portefeuille": {
-        "valeur": 757.61,
-        "pv": -41.67,
-        "texte": "Ton portefeuille vaut 757,61 € pour 799,28 € investis, soit -41,67 €, en recul d'environ 14,70 € sur la journée : toutes tes lignes baissent, surtout l'ETF Monde (-2,1 %), l'ETF Nasdaq-100 (-2,3 %) et STMicroelectronics (-3,1 %). STMicroelectronics n'est plus qu'à 1,20 € de ton niveau de sortie de 38,61 €, et Stellantis reste sous le sien, sans vente saisie dans ton journal."
-      },
-      "valeurs": [
-        {
-          "nom": "STMicroelectronics",
-          "texte": "Ce qui a changé : Morgan Stanley reste à l'achat mais réduit son objectif de 65 à 55 € (Boursorama), et le titre perd 3,1 % à 39,81 €, à environ un demi-ATR de ton niveau de sortie de 38,61 €. Les résultats de Nvidia ce soir peuvent décider de la suite."
-        },
-        {
-          "nom": "Stellantis",
-          "texte": "Deux dégradations dans la matinée : Oddo BHF à sous-performance avec un objectif de 3 € et LBBW à conserver avec 3,50 € (Boursorama). Le titre recule encore de 1,9 % à 3,32 €, toujours sous ton niveau de sortie de 3,75 €."
-        },
-        {
-          "nom": "Air Liquide",
-          "texte": "Santander abaisse sa recommandation à neutre avec un objectif de 207,50 € (Zonebourse), au lendemain du record en séance. Le titre cède 1,2 % à 190,94 €, toujours très au-dessus de ton niveau de sortie de 171 €."
-        },
-        {
-          "nom": "Soitec",
-          "texte": "Baisse de 3,5 % à 95,94 € avec la tech, après un plus bas de séance vers 94,64 € (ABC Bourse), à quelques centimes de l'invalidation de l'idée spéculative (94,50 €), non touchée. Résultats semestriels demain soir."
-        },
-        {
-          "nom": "Vusion",
-          "texte": "Vusion lance une offre d'achat en numéraire sur son concurrent suédois Pricer (Option Finance), qui s'envole de 21,8 %, mais le titre Vusion perd 4 % à 151,80 € (Reuters) : l'entrée de l'idée spéculative à 154 € a été touchée, l'invalidation de 147 € tient avant la journée investisseurs de demain."
-        },
-        {
-          "nom": "Alstom",
-          "texte": "Résultats publiés après la clôture : perte nette de 954 millions d'euros sur le semestre, marge visée d'environ 1 % et plan de désendettement d'environ 2 milliards d'euros d'ici septembre 2027 (Boursorama). Le titre avait fini en hausse de 1,6 % à 10,02 € ; la réaction viendra demain."
-        }
-      ],
-      "idees": [
-        {
-          "nom": "TotalEnergies",
-          "isin": "FR0000120271",
-          "risque": "Modéré",
-          "prix": "≈ 82 € la part",
-          "texte": "TotalEnergies produit, raffine et vend du pétrole, du gaz et de l'électricité. Dans une séance où toute la cote a reculé, c'est la seule valeur du CAC 40 à finir stable (+0,02 % à 81,98 €), soutenue par la remontée du Brent de 0,8 % à 93,15 dollars après de nouvelles attaques contre des pétroliers au Moyen-Orient (Reuters). Elle sert de valeur refuge relative quand la tech est vendue, et reste au-dessus de ses moyennes 20 et 50 jours. Le principal risque : une détente au sommet de Shenzhen jeudi ferait baisser le pétrole et le titre."
-        },
-        {
-          "nom": "Nokia",
-          "isin": "FI0009000681",
-          "risque": "Élevé",
-          "prix": "≈ 6,90 € la part",
-          "texte": "Nokia fabrique des équipements de réseaux mobiles et optiques, de plus en plus vendus aux centres de données de l'IA. Le titre a perdu 3,83 % à 6,93 € à Helsinki après la révélation que Nvidia a réduit de plus de moitié sa participation au troisième trimestre (Reuters) : une baisse liée à un vendeur, pas à l'activité. C'est une façon peu chère, en euros et éligible au PEA, de suivre le thème des réseaux pour l'IA, avec une part très abordable. Le principal risque : si Nvidia déçoit ce soir, toute la chaîne de l'IA peut encore baisser, et Nvidia pourrait continuer à vendre."
-        },
-        {
-          "nom": "Alstom",
-          "isin": "FR0010220475",
-          "risque": "Très élevé",
-          "prix": "≈ 10 € la part",
-          "texte": "Alstom construit des trains, des métros et des systèmes de signalisation. Après l'avertissement du 2 novembre, le groupe a publié ce soir une perte nette de 954 millions d'euros et présenté un plan de désendettement d'environ 2 milliards d'euros d'ici septembre 2027 (Boursorama), alors que le titre avait déjà perdu plus d'un tiers en un mois. Si le marché juge le plan crédible, un rebond technique est possible depuis un plus bas de deux ans, avec une part à environ 10 €. Le principal risque : une augmentation de capital ou un cash-flow libre attendu à -1,5 milliard d'euros cette année peuvent faire encore baisser le titre."
-        }
-      ],
-      "concept": {
-        "terme": "L'indice de volatilité (VIX)",
-        "texte": "La volatilité mesure l'ampleur des hausses et des baisses du prix d'un placement, rappelle l'AMF : plus elle est forte, plus le prix peut s'écarter vite de sa valeur de départ, dans un sens comme dans l'autre. Le VIX, souvent appelé « indice de la peur », ne mesure pas la volatilité passée mais celle que les investisseurs anticipent sur le S&P 500 pour les 30 prochains jours, déduite du prix des options ; son équivalent européen sur l'Euro Stoxx 50 est le VSTOXX. Mardi, avant les résultats de Nvidia, le VIX a gagné environ 11 % et l'indice européen environ 17 %, à leur plus haut depuis deux semaines, et les options laissaient attendre une variation d'environ 335 milliards de dollars de la valeur boursière de Nvidia après sa publication (Reuters). Un VIX qui monte signale que les investisseurs paient plus cher pour se protéger : ce n'est pas une prévision de baisse, mais le signe que de forts mouvements sont attendus. Notion présentée à titre éducatif, sans conseil.",
-        "references": [
-          {
-            "titre": "AMF : Volatilité des placements, ce qu'il faut savoir",
-            "url": "https://www.amf-france.org/fr/espace-epargnants/savoir-bien-investir/cadrer-son-projet/volatilite-des-placements-ce-quil-faut-savoir-0"
-          },
-          {
-            "titre": "Investopedia : CBOE Volatility Index (VIX) ⚠️",
-            "url": "https://www.investopedia.com/terms/v/vix.asp"
-          }
-        ]
-      },
-      "courtTerme": {
-        "contexte": "Le marché n'est pas porteur pour agir à court terme : le CAC 40 perd 1,62 % et l'Euro Stoxx 50 2,15 %, la volatilité attendue bondit, et les résultats de Nvidia tombent ce soir après la clôture de Paris, un événement binaire pour toute la tech. Aucune idée ne passe tous les critères Favorable et je n'ajoute pas d'idée Spéculatif : acheter la veille d'un tel chiffre serait un pari, pas un plan. Le journal compte deux idées spéculatives ouvertes (Soitec, Vusion) et aucune close : l'échantillon est beaucoup trop petit pour juger la méthode. Sur tes lignes : STMicroelectronics finit à 39,81 €, à 1,20 € (environ un demi-ATR) de ton niveau de sortie de 38,61 € ; Stellantis (3,32 €) reste sous son niveau de sortie de 3,75 €, sans vente saisie.",
-        "retro": "Bilan intermédiaire à 5 séances des avis du 10 novembre. Infineon était en Attendre avec une entrée seulement sur clôture au-dessus de 50,50 € : le titre finit ce soir à 48,69 €, contre 49,05 € le 10 novembre (-0,7 %) ; je n'ai pas pu recouper toutes les clôtures du 11 au 13 novembre, mais aucune ne figure au-dessus de 50,50 € dans les données du site. Edenred était en Attendre sur repli vers 25,00 € : le titre finit à 25,46 € contre 25,89 € (-1,7 %), sans clôture connue à l'entrée. Dans les deux cas, Attendre n'a fait rater aucun gain et a évité une petite perte.",
-        "opportunites": [
-          {
-            "nom": "TotalEnergies",
-            "isin": "FR0000120271",
-            "compte": "PEA",
-            "avis": "Attendre",
-            "horizon": "2 à 10 jours",
-            "catalyseur": "Sommet de Shenzhen du jeudi 19 novembre sur l'Iran, et tensions sur les pétroliers au Moyen-Orient",
-            "cours": "81,98 €",
-            "entree": "80,90 €, seulement sur repli",
-            "invalidation": "78,80 €",
-            "objectif": "85,90 €",
-            "ratio": "2,4",
-            "frais": "4 actions : environ 324 €, perte maximale d'environ 10,40 € frais compris, gain visé d'environ 18 € net de 2 € de frais",
-            "these": "TotalEnergies produit et raffine du pétrole et du gaz. Ce qui a changé depuis lundi : le Brent remonte de 0,8 % à 93,15 dollars (Reuters) et le titre est la seule valeur stable du CAC 40 (+0,02 % à 81,98 €), sans toucher l'entrée de 80,90 €. Il reste au-dessus de ses moyennes 20 et 50 jours (81,81 € et 79,88 €), avec un ATR de 2,03 €. Ce qui manque pour être Favorable : un catalyseur propre à la société, le sommet de jeudi pouvant jouer dans les deux sens. Le plan ne change pas.",
-            "risque": "Une détente à Shenzhen ferait baisser le pétrole et le titre sous 78,80 €."
-          },
-          {
-            "nom": "Alstom",
-            "isin": "FR0010220475",
-            "compte": "PEA",
-            "avis": "Attendre",
-            "horizon": "2 à 10 jours",
-            "catalyseur": "Résultats semestriels et plan de désendettement publiés le 17 novembre après la clôture",
-            "cours": "10,02 €",
-            "entree": "10,90 €, seulement après une clôture au-dessus de 10,80 €",
-            "invalidation": "10,10 €",
-            "objectif": "12,50 €",
-            "ratio": "2,0",
-            "frais": "28 actions : environ 305 €, perte maximale d'environ 24,40 € frais compris, gain visé d'environ 42,80 € net de 2 € de frais",
-            "these": "Alstom construit des trains et des systèmes de signalisation. Le catalyseur est tombé ce soir : perte nette de 954 millions d'euros, marge d'exploitation ajustée visée d'environ 1 %, cash-flow libre attendu à -1,5 milliard d'euros et plan de désendettement d'environ 2 milliards d'ici septembre 2027 (Boursorama). Le titre a fini à 10,02 € (+1,6 %), très loin de ses moyennes 20 et 50 jours (13,39 € et 14,69 € samedi), donc en tendance très baissière. Je n'achète pas avant de voir la réaction de demain : seule une clôture au-dessus de 10,80 € montrerait que le marché croit au plan. Alstom n'est pas dans le fichier de cours suivi, ce qui empêche aussi un avis Favorable faute d'ATR à jour. Ce qui contredit l'idée : le risque d'augmentation de capital reste entier.",
-            "risque": "Une augmentation de capital ou un plan jugé insuffisant ferait casser le plus bas de deux ans ; la perte maximale touche presque la limite de 25 €."
-          }
-        ]
-      },
-      "lecon": {
-        "titre": "Le RSI : repérer un mouvement qui s'essouffle",
-        "niveau": "Intermédiaire",
-        "texte": "Après les moyennes mobiles et les supports, troisième outil d'analyse technique : le RSI, ou indice de force relative. Il compare l'ampleur des hausses et des baisses récentes, en général sur 14 séances, et donne un chiffre entre 0 et 100. Au-dessus de 70, on parle de surachat : le titre a beaucoup monté en peu de temps ; sous 30, de survente : il a beaucoup baissé. Ce n'est pas un signal de vente ou d'achat en soi : dans une forte tendance, un titre peut rester en surachat des semaines. Il sert surtout à éviter d'acheter au pire moment, juste après une envolée, et à placer une entrée sur repli. Un signal plus intéressant est la divergence : le cours fait un nouveau plus haut mais le RSI non, ce qui montre que la hausse perd de la force. Comme les autres indicateurs, il se lit avec la tendance, les volumes et l'actualité, jamais seul.",
-        "exemple": "Lundi soir, le radar du site affichait un RSI de 87 pour Air Liquide, après un record en séance à 194,70 €. Mardi, Santander a abaissé sa recommandation à neutre (Zonebourse) et le titre a reculé de 1,2 % à 190,94 € : le surachat ne prévoyait pas la date de la baisse, mais il signalait qu'acheter à 194 € offrait peu de marge. Air France-KLM affichait un RSI de 90 vendredi, après une hausse d'environ 36 % en 20 séances.",
-        "references": [
-          {
-            "titre": "Finary : RSI, définition, fonctionnement et utilisation",
-            "url": "https://finary.com/fr/glossaire/rsi"
-          },
-          {
-            "titre": "Investopedia : Relative Strength Index (RSI) ⚠️",
-            "url": "https://www.investopedia.com/terms/r/rsi.asp"
-          }
-        ]
-      },
-      "quiz": [
-        {
-          "question": "Une action a un RSI de 85 après trois semaines de forte hausse. Que peut-on en conclure ?",
-          "choix": [
-            "Elle va forcément baisser dès le lendemain",
-            "Elle est en survente, c'est le moment d'acheter",
-            "Elle a beaucoup monté en peu de temps : acheter maintenant offre moins de marge, sans dire quand elle corrigera",
-            "Le RSI ne s'applique pas aux grandes entreprises"
-          ],
-          "bonne": 2,
-          "explication": "Un RSI au-dessus de 70 indique un surachat : la hausse a été rapide, mais elle peut durer. Il aide à éviter d'acheter juste après une envolée, il ne date pas la baisse."
-        },
-        {
-          "question": "Le VIX gagne 11 % en une séance. Qu'est-ce que cela signifie ?",
-          "choix": [
-            "Les investisseurs anticipent de plus forts mouvements du S&P 500 sur les 30 prochains jours",
-            "Le S&P 500 a gagné 11 %",
-            "La Fed a relevé ses taux",
-            "Les actions américaines vont baisser de 11 % dans le mois"
-          ],
-          "bonne": 0,
-          "explication": "Le VIX mesure la volatilité attendue, déduite du prix des options. Il monte quand les investisseurs paient plus cher pour se protéger, sans prédire le sens du mouvement."
-        },
-        {
-          "question": "Révision : un titre clôture sous sa moyenne mobile 50 jours, qui elle-même baisse. Comment lire ce signal ?",
-          "choix": [
-            "La tendance de fond est haussière",
-            "Le titre est forcément sous-évalué",
-            "Il faut renforcer pour baisser son prix de revient",
-            "La tendance de fond est baissière : un achat va à contre-courant"
-          ],
-          "bonne": 3,
-          "explication": "Un cours sous une moyenne 50 jours orientée à la baisse décrit une tendance baissière ; acheter suppose alors un catalyseur solide."
-        }
-      ],
-      "rendezvous": [
-        {
-          "date": "2026-11-17",
-          "titre": "Nvidia : résultats après la clôture de Wall Street, vers 22h20 heure de Paris"
-        },
-        {
-          "date": "2026-11-18",
-          "titre": "Soitec : résultats semestriels après la clôture ; Vusion : journée investisseurs ; zone euro : inflation d'octobre (finale) ; États-Unis : mises en chantier ; Fed : compte rendu d'octobre (20h00) ; Anthropic : fixation du prix"
-        },
-        {
-          "date": "2026-11-19",
-          "titre": "Sommet Trump, Xi, Poutine à Shenzhen ; Anthropic : première cotation prévue ; Ubisoft : résultats après la clôture"
-        },
-        {
-          "date": "2026-11-20",
-          "titre": "Vallourec : résultats du 3e trimestre ; Soitec : échéance de l'idée spéculative"
-        },
-        {
-          "date": "2026-11-25",
-          "titre": "Eramet : fin de la négociation des droits ; Vusion : échéance de l'idée spéculative"
-        },
-        {
-          "date": "2026-11-26",
-          "titre": "États-Unis : Thanksgiving, Wall Street fermée"
-        },
-        {
-          "date": "2026-12-01",
-          "titre": "Zone euro : estimation rapide de l'inflation de novembre"
-        }
-      ],
-      "sources": [
-        {
-          "titre": "BFM Bourse : le CAC 40 clôture en forte baisse, plombé par Nvidia et le luxe",
-          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-plombe-par-les-inquietudes-autour-de-nvidia-et-le-recul-du-luxe-le-cac-40-cloture-en-forte-baisse-1173960.html"
-        },
-        {
-          "titre": "Reuters via Zonebourse : l'Europe finit dans le rouge avant les résultats de Nvidia",
-          "url": "https://www.zonebourse.com/actualite-bourse/l-europe-finit-dans-le-rouge-avant-les-resultats-de-nvidia-ce785edcdd8dff23"
-        },
-        {
-          "titre": "Yahoo Finance : Wall Street accentue ses pertes avant Nvidia, ventes au détail d'octobre",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-november-17-dow-sp-500-nasdaq-nvidia-earnings-retail-sales-143848454.html"
-        },
-        {
-          "titre": "CNBC : l'or reste près de son plus bas de plus d'un an",
-          "url": "https://www.cnbc.com/2026/11/17/gold-hovers-near-over-one-year-low-as-firm-dollar-fed-hike-bets-weigh.html"
-        },
-        {
-          "titre": "Boursorama : Alstom plonge dans le rouge et prévoit un plan de désendettement",
-          "url": "https://www.boursorama.com/bourse/actualites/alstom-plonge-dans-le-rouge-et-prevoit-un-plan-de-desendettement-de-2-milliards-d-euros-9c78d9f8733ac4369a81607dbbad84c9"
-        },
-        {
-          "titre": "Boursorama : avis d'analystes, deux dégradations pour Stellantis",
-          "url": "https://www.boursorama.com/bourse/actualites/avis-d-analystes-france-deux-degradations-pour-stellantis-c82785498d2ebc72417dd8fc3500c875"
-        },
-        {
-          "titre": "Zonebourse : Stellantis, EssilorLuxottica et Air Liquide dégradés",
-          "url": "https://www.zonebourse.com/actualite-bourse/avis-d-analystes-du-jour-stellantis-essilorluxottica-et-air-liquide-se-font-degrader-ce785edfd189fe21"
-        },
-        {
-          "titre": "Option Finance : Vusion va lancer une OPA sur Pricer",
-          "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-11-17-vusion-va-lancer-une-opa-sur-pricer.html"
-        },
-        {
-          "titre": "AFP via Boursorama : l'Ukraine frappe durement le pont de Crimée",
-          "url": "https://www.boursorama.com/actualite-economique/actualites/l-ukraine-frappe-durement-le-pont-de-crimee-f0c02552409829232d0fccbefaa4330b"
-        },
-        {
-          "titre": "Reuters via Boursorama : à suivre mercredi 18 novembre",
-          "url": "https://www.boursorama.com/bourse/actualites/a-suivre-aujourd-hui-mercredi-18-novembre-b71e4de31f58ce8779445361d889d64e"
-        },
-        {
-          "titre": "Fichier de cours du site (Yahoo Finance, clôtures du 17 novembre)",
-          "url": "https://corentin190105-coder.github.io/no-risk-no-rari/data/cours.json"
-        }
-      ],
-      "idee": {
-        "nom": "TotalEnergies",
-        "isin": "FR0000120271",
-        "risque": "Modéré",
-        "prix": "≈ 82 € la part",
-        "texte": "TotalEnergies produit, raffine et vend du pétrole, du gaz et de l'électricité. Dans une séance où toute la cote a reculé, c'est la seule valeur du CAC 40 à finir stable (+0,02 % à 81,98 €), soutenue par la remontée du Brent de 0,8 % à 93,15 dollars après de nouvelles attaques contre des pétroliers au Moyen-Orient (Reuters). Elle sert de valeur refuge relative quand la tech est vendue, et reste au-dessus de ses moyennes 20 et 50 jours. Le principal risque : une détente au sommet de Shenzhen jeudi ferait baisser le pétrole et le titre."
-      }
     }
   ]
 }

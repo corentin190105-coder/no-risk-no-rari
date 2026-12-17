@@ -40,7 +40,8 @@
     "FRVIA.PA",
     "SCR.PA",
     "TFI.PA",
-    "ORA.PA"
+    "ORA.PA",
+    "OVH.PA"
   ],
   "indices": [
     "^FCHI",

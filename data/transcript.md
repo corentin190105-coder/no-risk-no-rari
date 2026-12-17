@@ -761,3 +761,13 @@ Un bon de souscription d'actions, appelé warrant en anglais, donne à son déte
 **Références**
 - [Nasdaq : What Are Stock Warrants?](https://www.nasdaq.com/articles/what-are-stock-warrants)
 - [AMF : attribution de bons de souscription d'actions (BSA), l'AMF attire l'attention des émetteurs](https://www.amf-france.org/fr/actualites-publications/actualites/attribution-de-bons-de-souscription-dactions-bsa-aux-administrateurs-lamf-attire-lattention-des)
+
+## Q: Qu'est-ce que le taux de dépôt de la BCE ?
+
+_2026-12-17 21:02 CET_
+
+Le taux de dépôt, ou taux de la facilité de dépôt, est l'intérêt que la Banque centrale européenne verse aux banques qui lui confient leurs liquidités pour une nuit. C'est l'un des trois taux directeurs de la BCE, et aujourd'hui celui qui guide le plus les taux du marché interbancaire, car les banques disposent de beaucoup de liquidités : aucune ne prête à une autre en dessous de ce qu'elle peut obtenir sans risque auprès de la BCE. Quand la BCE le relève, comme ce 17 décembre de 0,25 point à 2,75 %, le coût de l'argent augmente peu à peu dans toute l'économie : crédits immobiliers, emprunts des entreprises, rendement des livrets et des obligations. L'objectif est de freiner la demande pour ramener l'inflation vers 2 %. Pour un investisseur en actions, une hausse rend les placements sans risque plus attractifs et pèse surtout sur les valeurs de croissance, dont les bénéfices lointains valent moins quand les taux montent.
+
+**Références**
+- [BCE : qu'est-ce que le taux de la facilité de dépôt ?](https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/what-is-the-deposit-facility-rate.fr.html)
+- [Banque de France : les taux directeurs](https://banque-france.fr/fr/publications-et-statistiques/publications/les-taux-directeurs)
