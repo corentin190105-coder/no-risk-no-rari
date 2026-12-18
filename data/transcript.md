@@ -771,3 +771,13 @@ Le taux de dépôt, ou taux de la facilité de dépôt, est l'intérêt que la B
 **Références**
 - [BCE : qu'est-ce que le taux de la facilité de dépôt ?](https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/what-is-the-deposit-facility-rate.fr.html)
 - [Banque de France : les taux directeurs](https://banque-france.fr/fr/publications-et-statistiques/publications/les-taux-directeurs)
+
+## Q: Qu'est-ce que le droit préférentiel de souscription (DPS) ?
+
+_2026-12-18 21:03 CET_
+
+Le droit préférentiel de souscription (DPS) est un droit donné aux actionnaires existants quand une entreprise lève de l'argent en émettant des actions nouvelles : ils peuvent souscrire en priorité, en proportion des actions qu'ils détiennent déjà, en général à un prix inférieur au cours de bourse. Son rôle est de les protéger contre la dilution, c'est-à-dire la baisse de leur part dans le capital et dans les bénéfices futurs. Le DPS est lui-même coté en bourse pendant une période limitée : l'actionnaire peut l'exercer, le vendre, ou le laisser expirer, et dans ce dernier cas il le perd sans compensation. Ce 18 décembre, Nexans a réduit d'environ 2,1 à 1,5 milliard d'euros l'augmentation de capital avec DPS prévue pour financer le rachat de Viakable, en faisant entrer un nouvel actionnaire et en émettant du capital hybride (Boursier.com). Moins d'actions nouvelles signifie une dilution plus faible pour les actionnaires qui ne suivent pas l'opération.
+
+**Références**
+- [AMF : bien comprendre les droits préférentiels de souscription (DPS)](https://www.amf-france.org/fr/espace-epargnants/savoir-bien-investir/etre-un-actionnaire-individuel/bien-comprendre-les-droits-preferentiels-de-souscription)
+- [AMF : augmentations de capital, l'essentiel à savoir](https://www.amf-france.org/fr/espace-epargnants/savoir-bien-investir/etre-un-actionnaire-individuel/participer-une-augmentation-de-capital)

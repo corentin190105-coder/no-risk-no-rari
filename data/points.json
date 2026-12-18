@@ -1,6 +1,301 @@
 {
   "points": [
     {
+      "date": "2026-12-18",
+      "titre": "Le CAC 40 finit la semaine en hausse grâce aux logiciels, malgré la déception Micron",
+      "resume": "Paris gagne 0,99 % à 8 154,31 points et limite sa baisse hebdomadaire à 0,92 %, soutenu par Capgemini (+3,8 %) et Dassault Systèmes (+2,1 %) pendant que Micron chute de plus de 8 % à New York. La Banque du Japon relève son taux à 1,50 %, un plus haut depuis 1995. Stellantis touche un plus bas de cinq ans après une dégradation de JPMorgan, puis finit en hausse de 2,2 %.",
+      "humeur": "hausse",
+      "indices": [
+        {
+          "nom": "CAC 40",
+          "valeur": "8 154,31 pts",
+          "variation": 0.99
+        },
+        {
+          "nom": "Euro Stoxx 50",
+          "valeur": "≈ 6 121 pts",
+          "variation": 1.15
+        },
+        {
+          "nom": "S&P 500 (provisoire, vers 21h)",
+          "valeur": "≈ 7 303 pts",
+          "variation": 1.48
+        },
+        {
+          "nom": "Nasdaq Composite (provisoire, vers 21h)",
+          "valeur": "≈ 24 820 pts",
+          "variation": 1.64
+        },
+        {
+          "nom": "Nikkei 225 (clôture)",
+          "valeur": "≈ 60 482 pts",
+          "variation": 1.2
+        },
+        {
+          "nom": "Hang Seng (clôture)",
+          "valeur": "≈ 22 007 pts",
+          "variation": 0.61
+        },
+        {
+          "nom": "Brent",
+          "valeur": "≈ 87,90 $",
+          "variation": 0.22
+        },
+        {
+          "nom": "Or (provisoire)",
+          "valeur": "≈ 3 671 $",
+          "variation": -1.7
+        },
+        {
+          "nom": "Euro/dollar",
+          "valeur": "≈ 1,069 $",
+          "variation": -0.4
+        }
+      ],
+      "macro": [
+        {
+          "titre": "La Banque du Japon relève son taux à 1,50 %",
+          "texte": "La Banque du Japon monte son taux directeur de 0,25 point à 1,50 %, un niveau inédit depuis 1995, pour contenir une inflation qui accélère (Boursier.com, AFP). La décision était attendue et le Nikkei a gagné 1,2 %, repassant au-dessus de 60 000 points. Elle clôt une semaine où la BCE a relevé ses taux et où la Banque d'Angleterre a fait une pause."
+        },
+        {
+          "titre": "BCE : le marché parie sur une pause en février",
+          "texte": "Après la hausse du 17 décembre, les opérateurs anticipent une pause de la BCE en février puis une possible nouvelle hausse en mars (Boursier.com). Côté épargne, la Banque de France évoque un taux du Livret A vers 2,5 % au 1er février 2027 (AFP)."
+        },
+        {
+          "titre": "Les prix à la production restent sous pression",
+          "texte": "En Allemagne, les prix à la production montent de 0,4 % sur un mois en novembre, contre une stabilité attendue, et le moral des ménages (GfK) tombe à -31,2 (Boursier.com). En France, les prix à la production accélèrent à +2,6 % sur un an : ce sont des signaux que la BCE surveille avant de décider de la suite."
+        },
+        {
+          "titre": "Micron refroidit l'IA, l'argent passe aux logiciels",
+          "texte": "Micron a publié un chiffre d'affaires de 63,6 milliards de dollars mais prévoit 68 milliards pour le trimestre en cours, contre environ 70 attendus, et chute de plus de 8 % à New York (MoneyVox, AFP). Les investisseurs se détournent des puces vers les éditeurs de logiciels, jugés moins exposés. Le pétrole se stabilise vers 88 dollars après son bond de jeudi, et l'or recule d'environ 1,7 %."
+        }
+      ],
+      "portefeuille": {
+        "valeur": 758.3,
+        "pv": -40.98,
+        "texte": "Ton portefeuille vaut 758,30 € pour 799,28 € investis, soit -40,98 €, contre -50,73 € hier : il regagne 9,75 € dans la séance. Toutes tes lignes progressent, de l'ETF CAC 40 (+1 % à 41,67 €) à Stellantis (+2,2 % à 2,688 €), avec STMicroelectronics (+1,3 % à 43,40 €) et l'ETF Nasdaq-100 (+2 %) en soutien."
+      },
+      "valeurs": [
+        {
+          "nom": "Stellantis",
+          "texte": "JPMorgan abaisse sa recommandation à sous-pondérer (MoneyVox) ; le titre touche 2,48 €, un plus bas de cinq ans, puis remonte à 2,688 € (+2,2 %) avec environ 1,7 fois son volume habituel. Sa capitalisation passe sous celle de Renault, et ce rebond ne change rien au niveau de sortie de 3,75 €."
+        },
+        {
+          "nom": "STMicroelectronics",
+          "texte": "Le titre résiste à la chute de Micron et gagne 1,3 % à 43,40 € (AFP), toujours à près de 5 € au-dessus de ton seuil de sortie de 38,61 €."
+        },
+        {
+          "nom": "Air Liquide",
+          "texte": "Petite hausse de 0,4 % à 182,18 €, sans nouvelle propre, toujours bien au-dessus de ton niveau de sortie de 171 €."
+        },
+        {
+          "nom": "Soitec",
+          "texte": "Après son bond de 11 % jeudi, le titre se stabilise à 115,70 € (+0,4 %), sans subir l'effet Micron (AFP)."
+        }
+      ],
+      "idees": [
+        {
+          "nom": "Dassault Systèmes",
+          "isin": "FR0014003TT8",
+          "risque": "Modéré",
+          "prix": "≈ 23,40 € la part",
+          "texte": "L'éditeur français de logiciels de conception 3D et de simulation, utilisés de l'aéronautique à la santé, gagne 2,1 % à 23,43 € (AFP). Après la déception de Micron, les investisseurs quittent une partie des valeurs liées au matériel de l'IA pour se tourner vers les éditeurs de logiciels, jugés moins exposés aux doutes sur les dépenses des centres de données. La part est abordable pour ton budget et le titre reste au-dessus de sa moyenne 200 jours (environ 20,6 €, Yahoo Finance). Le principal risque : il reste juste sous sa moyenne 50 jours (environ 23,7 €), et une rotation d'une séance ne fait pas encore une tendance."
+        },
+        {
+          "nom": "Nexans",
+          "isin": "FR0000044448",
+          "risque": "Élevé",
+          "prix": "≈ 103 € la part",
+          "texte": "Numéro deux mondial des câbles, Nexans profite de l'électrification et du raccordement des réseaux et des centres de données. Ce 18 décembre, il revoit le financement du rachat du mexicain Viakable : entrée de Xignux à environ 5,5 % du capital, 650 millions d'euros de capital hybride, et une augmentation de capital avec DPS ramenée d'environ 2,1 à 1,5 milliard d'euros, donc moins de dilution (Boursier.com). Le titre gagne 1 % à 103,30 €. Le principal risque : il reste loin sous ses moyennes 50 et 200 jours (environ 120,6 € et 134,8 €, Yahoo Finance), et l'augmentation de capital à venir peut encore peser sur le cours."
+        },
+        {
+          "nom": "Vusion",
+          "isin": "FR0010282822",
+          "risque": "Très élevé",
+          "prix": "≈ 166 € la part",
+          "texte": "Vusion équipe les magasins en étiquettes électroniques et en logiciels qui relient les rayons aux données et à l'IA des distributeurs. Le titre bondit de 8,5 % à 166,50 €, meilleure hausse du SBF 120, et franchit son plus haut de 150 séances avec près de trois fois son volume habituel (Idéal Investisseur, data/cours.json). C'est une illustration concrète de cassure technique, la leçon du jour. Le principal risque : aucune annonce propre à la société n'a été identifiée ce soir, le titre a pris plus de 2 ATR dans la journée, et une part coûte environ 22 % de ton portefeuille."
+        }
+      ],
+      "idee": {
+        "nom": "Dassault Systèmes",
+        "isin": "FR0014003TT8",
+        "risque": "Modéré",
+        "prix": "≈ 23,40 € la part",
+        "texte": "L'éditeur français de logiciels de conception 3D et de simulation, utilisés de l'aéronautique à la santé, gagne 2,1 % à 23,43 € (AFP). Après la déception de Micron, les investisseurs quittent une partie des valeurs liées au matériel de l'IA pour se tourner vers les éditeurs de logiciels, jugés moins exposés aux doutes sur les dépenses des centres de données. La part est abordable pour ton budget et le titre reste au-dessus de sa moyenne 200 jours (environ 20,6 €, Yahoo Finance). Le principal risque : il reste juste sous sa moyenne 50 jours (environ 23,7 €), et une rotation d'une séance ne fait pas encore une tendance."
+      },
+      "concept": {
+        "terme": "Le droit préférentiel de souscription (DPS)",
+        "texte": "Le droit préférentiel de souscription (DPS) est un droit donné aux actionnaires existants quand une entreprise lève de l'argent en émettant des actions nouvelles : ils peuvent souscrire en priorité, en proportion des actions qu'ils détiennent déjà, en général à un prix inférieur au cours de bourse. Son rôle est de les protéger contre la dilution, c'est-à-dire la baisse de leur part dans le capital et dans les bénéfices futurs. Le DPS est lui-même coté en bourse pendant une période limitée : l'actionnaire peut l'exercer, le vendre, ou le laisser expirer, et dans ce dernier cas il le perd sans compensation. Ce 18 décembre, Nexans a réduit d'environ 2,1 à 1,5 milliard d'euros l'augmentation de capital avec DPS prévue pour financer le rachat de Viakable, en faisant entrer un nouvel actionnaire et en émettant du capital hybride (Boursier.com). Moins d'actions nouvelles signifie une dilution plus faible pour les actionnaires qui ne suivent pas l'opération.",
+        "references": [
+          {
+            "titre": "AMF : bien comprendre les droits préférentiels de souscription (DPS)",
+            "url": "https://www.amf-france.org/fr/espace-epargnants/savoir-bien-investir/etre-un-actionnaire-individuel/bien-comprendre-les-droits-preferentiels-de-souscription"
+          },
+          {
+            "titre": "AMF : augmentations de capital, l'essentiel à savoir",
+            "url": "https://www.amf-france.org/fr/espace-epargnants/savoir-bien-investir/etre-un-actionnaire-individuel/participer-une-augmentation-de-capital"
+          }
+        ]
+      },
+      "courtTerme": {
+        "contexte": "Le marché finit la semaine en hausse (CAC 40 +0,99 %, Euro Stoxx 50 +1,15 %, Wall Street environ +1,5 % en séance), mais ce rebond reste fragile pour agir à court terme : Micron a déçu avec une prévision de 68 milliards de dollars de chiffre d'affaires contre environ 70 attendus et chute de plus de 8 % à New York, les investisseurs passent des puces aux logiciels, et les séances écourtées de Noël réduisent les volumes. Ce qui a changé depuis hier : la Banque du Japon a relevé son taux à 1,50 %, et l'échéance des dérivés est passée sans à-coup. Aucune idée ne passe ce soir les critères Favorable ou Spéculatif : les plus fortes hausses (Vusion, Capgemini) n'ont pas de catalyseur daté identifié ou ne sont pas suivies dans data/suivi.json. Le journal compte 5 idées closes, toutes Spéculatif, pour une seule gagnante : sous 10 idées l'échantillon est trop petit pour juger, mais il pousse à la prudence. Sur tes lignes : Stellantis a touché un plus bas de cinq ans à 2,48 € après la dégradation de JPMorgan et reste à vendre sous 3,75 € ; STMicroelectronics (43,40 €) reste bien au-dessus de ton seuil de 38,61 €.",
+        "retro": "Bilan à 5 jours, intermédiaire (avis du 11 décembre) : Derichebourg (Spéculatif) a été invalidée le 16 décembre, -5,12 % net au journal, et finit à 7,82 € ; Air France-KLM (Attendre, entrée sur repli à 15,40 €) a touché l'entrée le 17 décembre (plus bas 15,32 €) sans toucher ni l'invalidation de 14,60 € ni l'objectif de 17 €, et finit à 15,74 €, soit environ +1,2 % net à ce stade. Bilan à 10 jours, définitif (avis du 4 décembre) : Société Générale (Spéculatif) a atteint son objectif, +5,61 % net, Derichebourg a été invalidée (-5,12 %), et Capgemini (Attendre, sans niveaux) passe de 128 € à 127,90 € : ni gain raté ni perte évitée. Bilan du vendredi sur les 3 idées du 4 décembre, depuis le cours publié : Derichebourg -5,8 % (8,30 € à 7,82 €), Capgemini -0,1 % (128 € à 127,90 €), Klépierre +0,8 % (39 € à 39,32 €), soit -1,7 % en moyenne contre -2,3 % pour le CAC 40 (8 347,40 à 8 154,31 points) : deux idées sur trois battent le marché, mais l'écart moyen est faible et ne prouve rien.",
+        "opportunites": [
+          {
+            "nom": "Vusion",
+            "isin": "FR0010282822",
+            "compte": "PEA",
+            "avis": "Attendre",
+            "horizon": "2 à 10 jours, à partir d'un repli",
+            "catalyseur": "Aucun fait propre à la société identifié ce soir : cassure technique d'un plus haut de 150 séances, sans annonce datée",
+            "cours": "166,50 €",
+            "entree": "158,50 €, seulement sur un repli vers l'ancienne résistance et après un fait nouveau",
+            "invalidation": "152,00 €",
+            "objectif": "172,00 €",
+            "ratio": "2,1",
+            "frais": "2 actions pour environ 317 € (3 actions dépasseraient le plafond de 400 €) ; perte maximale environ 15 € et gain visé environ 25 €, nets de 2 € de frais. Une seule part pèserait déjà environ 22 % de ton portefeuille",
+            "these": "Vusion vend des étiquettes électroniques et des logiciels qui connectent les rayons des magasins aux systèmes des distributeurs. Le titre bondit de 8,5 % à 166,50 € et franchit 158,50 €, son plus haut depuis 150 séances (Idéal Investisseur, 18 décembre). Le volume atteint environ 2,8 fois la moyenne de 20 jours et le cours est bien au-dessus de ses moyennes 20 et 50 jours, environ 146,7 € et 139,8 € (data/cours.json, Yahoo Finance, à recouper). La tendance est donc franchement haussière, et l'ancienne résistance de 158,50 € pourrait devenir un support. Ce qui manque : aucun catalyseur daté n'a été trouvé ce soir, le critère 3 échoue, et le titre a déjà monté d'environ 13 €, soit plus de 2 ATR (5,75 €) en une séance. Le journal rappelle aussi qu'une idée Vusion de novembre a été invalidée en deux séances. L'idée ne deviendrait jouable qu'avec un fait nouveau daté et un repli vers 158,50 €, qui risque de ne pas se produire.",
+            "risque": "Sans nouvelle de fond, une cassure en fin d'année sur des volumes de fêtes peut s'effacer très vite, et la volatilité du titre peut coûter 5 % en une séance."
+          },
+          {
+            "nom": "STMicroelectronics",
+            "isin": "NL0000226223",
+            "compte": "PEA",
+            "avis": "Attendre",
+            "horizon": "2 à 7 jours, à partir d'un repli",
+            "catalyseur": "Contrat avec Amazon Web Services (16 décembre) ; les résultats de Micron du 17 décembre sont passés sans faire baisser le titre",
+            "cours": "43,40 €",
+            "entree": "41,00 €, seulement sur un repli, pas au cours actuel",
+            "invalidation": "39,10 €",
+            "objectif": "45,00 €",
+            "ratio": "2,1",
+            "frais": "9 actions pour environ 369 € (plafond de 400 €) ; perte maximale environ 19,10 € et gain visé environ 34 €, nets de 2 € de frais. Avec tes 2 actions, la ligne pèserait environ 60 % de ton portefeuille : trop concentré",
+            "these": "STMicroelectronics fabrique des puces pour l'automobile, l'industrie et de plus en plus les centres de données. Le titre a bien résisté à la chute de Micron à New York : +1,3 % à 43,40 € (AFP), avec un plus bas du jour à 42,22 €, loin de la zone de 41 €. Le volume ressort à environ 1,3 fois la moyenne et le cours reste au-dessus de ses moyennes 20 et 50 jours, environ 38,56 € et 40,21 € (data/cours.json). Ce qui change depuis hier : le test Micron est passé, mais il n'y a plus de catalyseur daté devant le titre, et il a déjà pris environ 3 ATR (1,84 €) depuis le 15 décembre. Les prévisions prudentes de Micron sur la demande en 2027 et 2028 contredisent l'idée d'une hausse rapide du secteur. Le plan reste le même : seulement sur un repli vers 41 €, au-dessus de la moyenne 50 jours.",
+            "risque": "Un nouveau coup de froid sur les puces peut ramener le titre vers ses moyennes, et la concentration de ton portefeuille sur cette ligne augmenterait fortement."
+          },
+          {
+            "nom": "Nexans",
+            "isin": "FR0000044448",
+            "compte": "PEA",
+            "avis": "Éviter",
+            "horizon": "à définir",
+            "catalyseur": "Nouveau financement du rachat de Viakable annoncé le 18 décembre ; assemblée générale le 28 janvier 2027",
+            "cours": "103,30 €",
+            "entree": "à définir",
+            "invalidation": "à définir",
+            "objectif": "à définir",
+            "ratio": "non calculé",
+            "frais": "Pas de plan : la valeur n'est pas dans data/suivi.json, donc pas d'ATR fiable. À ajouter au suivi",
+            "these": "Nexans fabrique des câbles d'énergie et de télécommunication, au cœur de l'électrification des réseaux. Le 18 décembre, le groupe annonce l'entrée de Xignux à environ 5,5 % du capital, 650 millions d'euros de capital hybride, et réduit son augmentation de capital avec DPS d'environ 2,1 à 1,5 milliard d'euros (Boursier.com). C'est une bonne nouvelle pour la dilution, mais le titre ne gagne que 1 % à 103,30 €, loin sous ses moyennes 50 et 200 jours (environ 120,6 € et 134,8 €, Yahoo Finance) : la tendance reste baissière. Une augmentation de capital avec DPS de 1,5 milliard d'euros reste à venir, ce qui pèse souvent sur le cours jusqu'à la fin de l'opération. Sans ATR dans le suivi, la méthode interdit un avis Favorable ; c'est une valeur à ajouter au suivi et à revoir après l'opération.",
+            "risque": "La période de l'augmentation de capital peut maintenir une pression vendeuse, et une tendance baissière se retourne rarement sur une seule annonce de financement."
+          }
+        ]
+      },
+      "lecon": {
+        "titre": "Analyse technique : supports, résistances et cassures",
+        "niveau": "Intermédiaire",
+        "texte": "Un support est une zone de prix où un titre a déjà rebondi plusieurs fois, parce que les acheteurs y reviennent ; une résistance est une zone où il a calé, parce que les vendeurs y attendent. On les repère en reliant au moins deux plus bas, ou deux plus hauts, à peu près au même niveau, et un niveau testé souvent et longtemps compte davantage. Ce sont des zones, pas des lignes au centime près : un dépassement de quelques dixièmes ne veut rien dire. Quand le cours franchit nettement une résistance, on parle de cassure, et l'ancienne résistance a tendance à devenir un support si le cours revient la tester. Une cassure n'est crédible qu'avec un volume nettement supérieur à la moyenne ; sans volume, le risque de fausse cassure est élevé. En pratique, ces niveaux servent surtout à placer une invalidation logique, juste sous un support, et à juger si l'objectif est réaliste avant la prochaine résistance. Rappelle-toi enfin le test historique du site : un signal technique seul ne bat pas le hasard, il faut un catalyseur pour agir.",
+        "exemple": "Le 18 décembre 2026, Vusion franchit 158,50 €, son plus haut depuis 150 séances (Idéal Investisseur), et clôture à 166,50 € (+8,5 %) avec environ 2,8 fois son volume moyen (data/cours.json). Si le titre revient vers 158,50 €, cette ancienne résistance pourrait servir de support ; une clôture nettement en dessous, vers 152 €, signalerait une fausse cassure. Avec une entrée à 158,50 €, une invalidation à 152 € et un objectif à 172 €, on risque 6,50 € pour en viser 13,50 € par action, soit un ratio de 2,1.",
+        "references": [
+          {
+            "titre": "Banque Nationale : identifier les niveaux de support et de résistance",
+            "url": "https://www.nbc.ca/fr/courtage-direct/centre-educatif/analyser-economie-titres/analyse-technique-avancee/niveaux-support-resistance.html"
+          },
+          {
+            "titre": "Finary : support et résistance, les piliers de l'analyse technique",
+            "url": "https://finary.com/fr/glossaire/support-resistance"
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Une action casse sa résistance de 50 € avec un fort volume, puis revient vers 50 € quelques jours plus tard. Que dit l'analyse technique ?",
+          "choix": [
+            "La cassure est forcément ratée",
+            "Il faut vendre dès que le cours touche 50 €",
+            "L'ancienne résistance de 50 € peut désormais jouer le rôle de support",
+            "Le volume n'a aucune importance"
+          ],
+          "bonne": 2,
+          "explication": "Une résistance franchie avec du volume tend à devenir un support ; une clôture nettement sous 50 € signalerait en revanche une fausse cassure."
+        },
+        {
+          "question": "Tu détiens des actions d'une société qui lance une augmentation de capital avec DPS. Que se passe-t-il si tu ne fais rien de tes DPS avant la fin de la période ?",
+          "choix": [
+            "Ils sont automatiquement convertis en actions",
+            "Ils sont remboursés au prix d'émission",
+            "Ils restent valables jusqu'à la prochaine opération",
+            "Ils expirent et tu perds leur valeur"
+          ],
+          "bonne": 3,
+          "explication": "Les DPS ne vivent que pendant la période de souscription : il faut les exercer ou les vendre, sinon ils deviennent caducs."
+        },
+        {
+          "question": "Révision (leçon du 10 décembre) : une action cote 60 € pour un bénéfice par action de 4 €. Quel est son PER ?",
+          "choix": [
+            "6,7",
+            "15",
+            "24",
+            "240"
+          ],
+          "bonne": 1,
+          "explication": "PER = cours / bénéfice par action = 60 / 4 = 15 : tu paies 15 € pour 1 € de bénéfice annuel."
+        }
+      ],
+      "rendezvous": [
+        {
+          "date": "2026-12-24",
+          "titre": "Veille de Noël : séance écourtée prévue à Paris, horaires à confirmer auprès d'Euronext"
+        },
+        {
+          "date": "2026-12-25",
+          "titre": "Noël : Bourses européennes et américaines fermées"
+        },
+        {
+          "date": "2026-12-31",
+          "titre": "Saint-Sylvestre : séance écourtée prévue à Paris, horaires à confirmer auprès d'Euronext"
+        },
+        {
+          "date": "2027-01-01",
+          "titre": "Nouvel An : Bourses fermées ; entrée en vigueur annoncée par l'Iran d'une interdiction d'Ormuz pour les navires ayant fait escale en Israël"
+        }
+      ],
+      "sources": [
+        {
+          "titre": "Boursier.com : clôture Paris, le CAC 40 rebondit de 0,99 % (18/12/2026)",
+          "url": "https://www.boursier.com/indices/actualites/news/cloture-paris-le-cac-40-rebondit-de-0-99-1000663.html"
+        },
+        {
+          "titre": "AFP via TV5Monde : la Bourse de Paris termine en petite hausse (18/12/2026)",
+          "url": "https://information.tv5monde.com/economie/la-bourse-de-paris-termine-en-petite-hausse-2849672"
+        },
+        {
+          "titre": "Zonebourse (Agefi-Dow Jones) : la Bourse de Paris limite ses pertes hebdomadaires",
+          "url": "https://www.zonebourse.com/actualite-bourse/cac-40-la-bourse-de-paris-limite-ses-pertes-hebdomadaires-ce7850d2db80f021"
+        },
+        {
+          "titre": "MoneyVox avec AFP : le CAC 40 prudent après Micron, Stellantis dégradé",
+          "url": "https://www.moneyvox.fr/bourse/actualites/111794/le-cac-40-prudent-apres-micron-stellantis-degrade"
+        },
+        {
+          "titre": "Idéal Investisseur : Vusion franchit 158,5 €, son plus haut de 150 séances",
+          "url": "https://www.ideal-investisseur.fr/actions-b/laction-vusion-franchit-1585-son-plus-haut-de-150-seances-en-tete-du-sbf-120/32040.html"
+        },
+        {
+          "titre": "Investir : les recommandations des analystes du 18 décembre 2026 (Stellantis)",
+          "url": "https://investir.lesechos.fr/conseils-boursiers/recommandations-des-analystes/jp-morgan-change-lui-aussi-de-position-sur-stellantis-dautres-analystes-font-de-meme-sur-aubay-et-groupe-ldlc-tandis-que-roche-est-degrade-ailleurs-en-europe-les-recommandations-des-analystes-2268622"
+        },
+        {
+          "titre": "Yahoo Finance : cotations du Brent, de l'or, de l'euro/dollar, de Nexans, Dassault Systèmes et Klépierre (source non officielle)",
+          "url": "https://finance.yahoo.com/quote/BZ%3DF/"
+        },
+        {
+          "titre": "Cours, moyennes et ATR : data/cours.json (Yahoo Finance, source non officielle)",
+          "url": "https://corentin190105-coder.github.io/no-risk-no-rari/data/cours.json"
+        }
+      ]
+    },
+    {
       "date": "2026-12-17",
       "titre": "Le CAC 40 casse sa série de baisses malgré la hausse de taux de la BCE, porté par le rebond des puces",
       "resume": "Paris gagne 0,77 % à 8 074,45 points après cinq baisses, tiré par les semi-conducteurs (Soitec +11,3 %, STMicroelectronics +7,9 %) dans le sillage d'un Nasdaq en forte hausse. La BCE a relevé ses taux de 0,25 point comme prévu et revu en hausse sa prévision d'inflation, sans freiner le rebond. Stellantis dément toute augmentation de capital et finit en hausse de 2 % après un nouveau plus bas.",
@@ -9187,325 +9482,6 @@
         },
         {
           "titre": "Fichier de cours du site (Yahoo Finance, non officiel), cours de 17h15",
-          "url": "https://corentin190105-coder.github.io/no-risk-no-rari/data/cours.json"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-18",
-      "titre": "Paris recule encore malgré Nvidia, la Fed garde les hausses de taux en vue",
-      "resume": "Le CAC 40 a perdu 0,85 % à 8 146,83 points et l'Euro Stoxx 50 environ 0,9 %, l'élan des résultats de Nvidia s'étant limité aux semi-conducteurs, avec Soitec et STMicroelectronics en tête du CAC 40 (AFP). Pétrole, or et matières premières ont reculé, et Alstom a encore chuté de 7 % après sa perte semestrielle. Le soir, le compte rendu de la Fed a confirmé que presque tous ses responsables envisagent d'autres hausses de taux.",
-      "humeur": "baisse",
-      "indices": [
-        {
-          "nom": "CAC 40",
-          "valeur": "8 147 pts",
-          "variation": -0.85
-        },
-        {
-          "nom": "Euro Stoxx 50",
-          "valeur": "6 154 pts",
-          "variation": -0.93
-        },
-        {
-          "nom": "S&P 500 (provisoire, vers 19h40)",
-          "valeur": "≈ 7 347 pts",
-          "variation": 0.09
-        },
-        {
-          "nom": "Nasdaq 100 (provisoire, vers 19h40)",
-          "valeur": "≈ 27 079 pts",
-          "variation": 0.29
-        },
-        {
-          "nom": "Nikkei 225",
-          "valeur": "59 024 pts",
-          "variation": 0.28
-        },
-        {
-          "nom": "Hang Seng",
-          "valeur": "23 295 pts",
-          "variation": -0.91
-        },
-        {
-          "nom": "Brent",
-          "valeur": "≈ 91,40 $",
-          "variation": -1.81
-        },
-        {
-          "nom": "Or (vers 19h40)",
-          "valeur": "≈ 3 751 $",
-          "variation": -2.9
-        },
-        {
-          "nom": "Euro/dollar",
-          "valeur": "1,0961 $",
-          "variation": -0.33
-        }
-      ],
-      "macro": [
-        {
-          "titre": "Fed : d'autres hausses de taux jugées probables",
-          "texte": "Le compte rendu de la réunion d'octobre, où les taux étaient restés entre 3,75 % et 4 %, montre que presque tous les responsables jugent d'autres hausses probablement appropriées, et que quelques-uns évoquent une hausse de plus d'un quart de point en décembre (CNBC). Ils citent aussi la demande liée à l'IA comme un risque d'inflation et de fragilité financière. Une hausse d'un quart de point le 9 décembre est presque entièrement anticipée par les marchés."
-        },
-        {
-          "titre": "Zone euro : l'inflation confirmée à 4 %",
-          "texte": "Eurostat a confirmé une inflation de 4 % sur un an en octobre dans la zone euro (Boursorama). Ce niveau, deux fois supérieur à l'objectif de 2 %, met la BCE sous pression avant sa réunion du 17 décembre. Le taux allemand à 10 ans reste vers 3,37 %."
-        },
-        {
-          "titre": "Pétrole et or en repli, dollar au plus haut de 19 mois",
-          "texte": "Le Brent perd environ 1,8 % vers 91,4 dollars après une hausse plus forte que prévu des stocks de brut américains, malgré de nouvelles attaques iraniennes au Koweït et à Bahreïn (Eurasia Business News, Boursorama). L'or recule d'environ 2,9 % vers 3 751 dollars, pénalisé par un dollar au plus haut depuis 19 mois (Benzinga). L'euro baisse vers 1,096 dollar."
-        },
-        {
-          "titre": "IA : Nvidia rassure sur ses chiffres, pas sur son avenir",
-          "texte": "Nvidia a doublé son chiffre d'affaires sur un an, à 115,8 milliards de dollars, et relevé ses prévisions, mais son titre recule d'environ 2 à 3 % à Wall Street, les investisseurs s'interrogeant sur la succession de Jensen Huang (AFP, Benzinga). Anthropic fixe ce soir le prix de son introduction en Bourse, attendu entre 70 et 78 dollars, avant sa première cotation jeudi (Yahoo Finance) : un test pour l'appétit des marchés envers l'IA."
-        }
-      ],
-      "portefeuille": {
-        "valeur": 757.83,
-        "pv": -41.45,
-        "texte": "Ton portefeuille vaut 757,83 € pour 799,28 € investis, soit -41,45 €, quasiment stable sur la journée (+0,22 €) : la hausse de STMicroelectronics (+1,8 %) et de l'ETF Nasdaq-100 (+1 %) compense la baisse du Core CAC 40 (-0,8 %) et de Stellantis (-1,2 %). Stellantis reste sous ton niveau de sortie de 3,75 €, sans vente saisie dans ton journal, et STMicroelectronics s'éloigne du sien (38,61 €)."
-      },
-      "valeurs": [
-        {
-          "nom": "STMicroelectronics",
-          "texte": "Ce qui a changé : le titre prend la tête du CAC 40 avec +1,8 % à 40,53 € grâce aux résultats de Nvidia (AFP), et remonte à 1,92 € au-dessus de ton niveau de sortie de 38,61 €. La hausse s'est faite sur un volume inférieur à la moyenne, et le titre reste sous ses moyennes 20 et 50 jours."
-        },
-        {
-          "nom": "Stellantis",
-          "texte": "Neuvième séance de baisse sur dix : nouveau plus bas vers 3,18 € en séance avant une clôture à 3,28 € (-1,2 %). Les positions vendeuses atteindraient environ 9 % du capital selon la presse italienne, chiffre non recoupé (Finanza Italia) ; le titre reste sous ton niveau de sortie de 3,75 €."
-        },
-        {
-          "nom": "Soitec",
-          "texte": "Hausse de 1,7 % à 97,54 € avant ses résultats, puis publication à 18h17 : chiffre d'affaires semestriel de 317 millions d'euros (+39 %) et objectif annuel relevé à environ 40 % de croissance (ABC Bourse). L'idée spéculative reste ouverte : ni l'invalidation de 94,50 € ni l'objectif de 122 € n'ont été touchés."
-        },
-        {
-          "nom": "Vusion",
-          "texte": "L'invalidation de 147 € de l'idée spéculative a été touchée en matinée, lors d'un décrochage éclair jusque vers 138,90 € ; l'idée est close à -4,55 % net. Le titre finit vers 142,70 € (-6 %), sur un volume environ 2,6 fois supérieur à la moyenne."
-        },
-        {
-          "nom": "Alstom",
-          "texte": "Le marché a sanctionné les résultats semestriels publiés mardi soir : -7,1 % après une perte nette ajustée de 822 millions d'euros (Boursorama). La clôture au-dessus de 10,80 € fixée dans l'avis Attendre est donc loin."
-        }
-      ],
-      "idees": [
-        {
-          "nom": "Soitec",
-          "isin": "FR0013227113",
-          "risque": "Élevé",
-          "prix": "≈ 97,50 € la part",
-          "texte": "Soitec fabrique des plaquettes de silicium spéciales pour les puces, dont celles de la photonique qui font circuler les données par la lumière dans les centres de calcul de l'IA. Ce soir, le groupe a publié un chiffre d'affaires semestriel de 317 millions d'euros (+39 % à changes constants) et relevé son objectif annuel à environ 40 % de croissance, avec plus de 300 millions de dollars attendus dans la photonique (ABC Bourse). C'est le fait marquant de la soirée pour la tech européenne, après une hausse de 1,7 % du titre à 97,54 €. Le principal risque : le titre reste très volatil (environ 10 % d'amplitude moyenne par jour) et sous ses moyennes 20 et 50 jours, un écart d'ouverture trop fort demain peut vite être repris."
-        },
-        {
-          "nom": "Airbus",
-          "isin": "NL0000235190",
-          "risque": "Modéré",
-          "prix": "≈ 197 € la part",
-          "texte": "Airbus construit des avions de ligne, des hélicoptères et des satellites. L'Élysée a annoncé ce soir qu'Emmanuel Macron se rendra lundi 23 novembre à Toulouse, où des annonces sur le soutien de l'État à la filière sont prévues (AFP via Boursorama). Le dollar à un plus haut de 19 mois (Benzinga) est aussi un appui, car Airbus vend ses avions en dollars et une partie de ses coûts est en euros. Le principal risque : le titre a reculé de 1,9 % à 197,31 €, sous sa moyenne 20 jours, et les annonces peuvent viser surtout les sous-traitants plutôt qu'Airbus lui-même."
-        },
-        {
-          "nom": "Infineon Technologies",
-          "isin": "DE0006231001",
-          "risque": "Élevé",
-          "prix": "≈ 49 € la part",
-          "texte": "Infineon, groupe allemand coté en euros et éligible au PEA, est le leader européen des puces de puissance, qui gèrent l'électricité des voitures et de plus en plus des serveurs d'IA. Il a gagné 1,2 % vers 49,28 € avec les composants électroniques, seul compartiment soutenu par les résultats de Nvidia (AFP). La part reste abordable pour un petit budget et ajoute un pied dans l'électrification de l'IA, différent des fabricants de machines. Le principal risque : la tendance reste baissière (sous ses moyennes 20 et 50 jours, 50,23 € et 54,40 €) et le titre dépend aussi de l'automobile, en crise en Europe."
-        }
-      ],
-      "idee": {
-        "nom": "Soitec",
-        "isin": "FR0013227113",
-        "risque": "Élevé",
-        "prix": "≈ 97,50 € la part",
-        "texte": "Soitec fabrique des plaquettes de silicium spéciales pour les puces, dont celles de la photonique qui font circuler les données par la lumière dans les centres de calcul de l'IA. Ce soir, le groupe a publié un chiffre d'affaires semestriel de 317 millions d'euros (+39 % à changes constants) et relevé son objectif annuel à environ 40 % de croissance, avec plus de 300 millions de dollars attendus dans la photonique (ABC Bourse). C'est le fait marquant de la soirée pour la tech européenne, après une hausse de 1,7 % du titre à 97,54 €. Le principal risque : le titre reste très volatil (environ 10 % d'amplitude moyenne par jour) et sous ses moyennes 20 et 50 jours, un écart d'ouverture trop fort demain peut vite être repris."
-      },
-      "concept": {
-        "terme": "Le compte rendu (minutes) de la Fed",
-        "texte": "Le compte rendu, appelé « minutes » en anglais, est le résumé détaillé des débats d'une réunion de politique monétaire, que la Réserve fédérale américaine (Fed) publie trois semaines après chaque décision. Contrairement au communiqué du jour de la décision, il montre comment les responsables ont pesé les risques, combien penchaient pour une hausse ou une baisse des taux, et ce qui les inquiète. Mercredi, celui de la réunion d'octobre a montré que presque tous les participants jugeaient d'autres hausses de taux probablement appropriées, que quelques-uns évoquaient une hausse de plus d'un quart de point en décembre, et que l'IA est vue comme une source de risque d'inflation et d'instabilité financière (CNBC). Les investisseurs lisent ces textes pour ajuster leurs paris sur les prochaines décisions : une hausse d'un quart de point le 9 décembre est désormais presque entièrement anticipée. La BCE publie l'équivalent, le « compte rendu des réunions de politique monétaire », environ quatre semaines après chaque réunion. Notion présentée à titre éducatif, sans conseil.",
-        "references": [
-          {
-            "titre": "Réserve fédérale : calendrier des réunions du FOMC et comptes rendus",
-            "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
-          },
-          {
-            "titre": "BCE : comptes rendus des réunions de politique monétaire",
-            "url": "https://www.ecb.europa.eu/press/accounts/html/index.fr.html"
-          }
-        ]
-      },
-      "courtTerme": {
-        "contexte": "Le marché n'est pas porteur pour agir à court terme : le CAC 40 recule de 0,85 % pour sa deuxième baisse d'affilée, l'effet Nvidia est resté limité aux puces, et le compte rendu de la Fed confirme que d'autres hausses de taux sont probables, avec un dollar au plus haut de 19 mois. Aucune idée ne passe tous les critères Favorable et je n'ajoute pas d'idée Spéculatif ce soir : le seul vrai catalyseur du jour, les résultats de Soitec, concerne une valeur déjà ouverte dans le journal. Le journal compte une idée close (Vusion, -4,55 %) et une ouverte (Soitec) : l'échantillon est beaucoup trop petit pour juger la méthode. Sur tes lignes : Stellantis finit à 3,28 € après un nouveau plus bas vers 3,18 €, toujours sous ton niveau de sortie de 3,75 € ; STMicroelectronics remonte à 40,53 €, à 1,92 € au-dessus du sien (38,61 €).",
-        "retro": "Bilan définitif à 10 séances des avis du 4 novembre. Air France-KLM était en Attendre avec une entrée à 11,55 € et un objectif de 12,70 € : le titre a ensuite grimpé jusque vers 14,58 € selon le radar du site, l'objectif a donc été atteint, soit environ +9 % net sur 200 € qu'Attendre a fait rater. STMicroelectronics était en Attendre avec une entrée à 44,10 € : le plus haut de clôture depuis est de 42,34 €, l'entrée n'a jamais été touchée et le titre finit à 40,53 €, aucune perte ni gain manqué. Bilan intermédiaire à 5 séances des avis du 11 novembre : Infineon (entrée 50,50 € sur repli qui tient) est passé sous ce niveau sans tenir et finit vers 49,28 €, Attendre a évité une petite perte ; Siemens Energy (entrée 125 €) finit vers 127,50 €, je n'ai pas pu vérifier si 125 € a été touché.",
-        "opportunites": [
-          {
-            "nom": "Soitec",
-            "isin": "FR0013227113",
-            "compte": "PEA",
-            "avis": "Attendre",
-            "horizon": "2 à 10 jours",
-            "catalyseur": "Résultats semestriels et relèvement de l'objectif annuel publiés le 18 novembre après la clôture",
-            "cours": "97,54 €",
-            "entree": "106,00 €, seulement si la séance du 19 novembre clôture au-dessus de 104,00 €",
-            "invalidation": "97,50 €",
-            "objectif": "125,00 €",
-            "ratio": "2,2",
-            "frais": "2 actions : environ 212 €, perte maximale d'environ 19 € frais compris (hors écart d'ouverture), gain visé d'environ 36 € net de 2 € de frais",
-            "these": "Soitec fabrique des plaquettes de silicium spéciales pour les puces, dont la photonique utilisée dans les centres de calcul de l'IA. Le catalyseur est tombé ce soir à 18h17 : chiffre d'affaires semestriel de 317 millions d'euros (+39 % à changes constants), deuxième trimestre à 204 millions (+50 %), marge brute de 33,3 % et objectif annuel relevé à environ 40 % de croissance, avec plus de 300 millions de dollars dans la photonique contre 50 millions il y a un an au premier semestre (ABC Bourse). Ces chiffres peuvent déclencher des relèvements d'estimations d'analystes dans les prochains jours. La tendance reste baissière : 97,54 € ce soir, sous les moyennes 20 et 50 jours (109,71 € et 131,08 €), avec un volume inférieur à la moyenne. L'ATR(14) de 9,55 € dépasse 8 % du cours, ce qui rend impossible le critère d'invalidation à la fois à 1 ATR et à 8 % maximum : l'idée ne peut pas être Favorable. Je préfère voir la réaction de demain : une ouverture au-delà de 116 € (plus de 2 ATR) serait à ne pas poursuivre. L'idée spéculative du 11 novembre reste ouverte avec son plan (entrée 105 €, invalidation 94,50 €, objectif 122 €, échéance 20 novembre).",
-            "risque": "Un marché qui vend la nouvelle ou une tech encore pénalisée par la Fed ferait retomber le titre sous 97,50 € ; l'invalidation n'est qu'à environ 0,9 ATR, donc facile à toucher."
-          },
-          {
-            "nom": "TotalEnergies",
-            "isin": "FR0000120271",
-            "compte": "PEA",
-            "avis": "Attendre",
-            "horizon": "2 à 10 jours",
-            "catalyseur": "Sommet Trump, Xi, Poutine à Shenzhen le 19 novembre et tensions dans le Golfe",
-            "cours": "≈ 80,17 €",
-            "entree": "81,90 €, seulement après une clôture au-dessus de 81,80 €",
-            "invalidation": "79,20 €",
-            "objectif": "87,50 €",
-            "ratio": "2,1",
-            "frais": "4 actions : environ 328 €, perte maximale d'environ 12,80 € frais compris, gain visé d'environ 20,40 € net de 2 € de frais",
-            "these": "TotalEnergies produit, raffine et vend du pétrole, du gaz et de l'électricité. Ce qui a changé depuis hier : le titre recule d'environ 2,2 % vers 80,17 € (cours de 17h08, non officiel), passant sous l'entrée sur repli de 80,90 € fixée mardi, car le Brent perd environ 1,8 % vers 91,4 dollars après une hausse plus forte que prévu des stocks de brut américains (Boursorama, Eurasia Business News). Il repasse sous sa moyenne 20 jours (81,77 €) mais reste au-dessus de la moyenne 50 jours (79,92 €), avec un ATR de 1,96 €. Je remplace donc l'entrée sur repli par une entrée sur reprise de la moyenne 20 jours. Ce qui manque pour être Favorable : un catalyseur propre à la société ; le sommet de Shenzhen peut jouer dans les deux sens.",
-            "risque": "Une détente diplomatique jeudi ou de nouveaux stocks élevés aux États-Unis feraient baisser le pétrole et casser 79,20 €."
-          },
-          {
-            "nom": "Airbus",
-            "isin": "NL0000235190",
-            "compte": "PEA",
-            "avis": "Attendre",
-            "horizon": "2 à 10 jours",
-            "catalyseur": "Visite d'Emmanuel Macron chez Airbus à Toulouse le 23 novembre, avec des annonces de soutien à la filière",
-            "cours": "≈ 197,31 €",
-            "entree": "200,50 €, seulement après une clôture au-dessus de 199,50 €",
-            "invalidation": "194,50 €",
-            "objectif": "213,00 €",
-            "ratio": "2,1",
-            "frais": "1 action : environ 200,50 €, perte maximale d'environ 8 € frais compris, gain visé d'environ 10,50 € net de 2 € de frais",
-            "these": "Airbus construit des avions de ligne, des hélicoptères, des satellites et des équipements de défense. Le catalyseur est daté : l'Élysée a annoncé ce soir la visite du président lundi à Toulouse, avec des annonces sur le soutien de l'État à la filière (AFP via Boursorama). Le dollar au plus haut de 19 mois (Benzinga) aide aussi, car les avions sont vendus en dollars. Le titre recule de 1,9 % vers 197,31 € (cours de 17h08), entre sa moyenne 20 jours (199,06 €) et sa moyenne 50 jours (195,13 €), avec un ATR de 5,61 €. Ce qui contredit l'idée : la part dépasse 200 € à l'entrée (critère 2), une seule action donne un gain visé à peine cinq fois les frais, et les annonces peuvent profiter surtout aux sous-traitants. Je n'ai pas vérifié ce soir le consensus ni les positions courtes.",
-            "risque": "Des annonces jugées modestes lundi ou un nouvel accès de faiblesse du marché feraient casser 194,50 €."
-          }
-        ]
-      },
-      "lecon": {
-        "titre": "Les volumes : vérifier qu'un mouvement de prix est soutenu",
-        "niveau": "Intermédiaire",
-        "texte": "Après les moyennes mobiles, les supports et le RSI, quatrième outil d'analyse technique : le volume, c'est-à-dire le nombre d'actions échangées pendant une séance. Un cours ne bouge que parce que des acheteurs et des vendeurs s'accordent sur un prix : le volume dit combien d'argent a vraiment participé au mouvement. On le compare à sa moyenne, souvent sur 20 séances, ce qu'on appelle le volume relatif : 2 signifie deux fois plus d'échanges que d'habitude. Une hausse ou une cassure de résistance avec un volume relatif supérieur à 1,5 montre que de nombreux investisseurs y croient, alors qu'une hausse sur un faible volume peut s'effacer vite. À l'inverse, une forte baisse sur un volume très élevé signale souvent des ventes massives, par exemple après une mauvaise nouvelle. Le volume se lit toujours avec le reste : la tendance, l'actualité et le contexte du marché, et il est naturellement plus faible les veilles de jour férié ou en fin de séance. Il ne dit jamais seul si un cours va monter ou baisser.",
-        "exemple": "Mercredi, STMicroelectronics a gagné 1,8 % à 40,53 € (AFP), mais vers 17h environ 1,72 million de titres avaient changé de mains contre 2,54 millions en moyenne sur 20 séances, soit un volume relatif d'environ 0,7 : une hausse peu soutenue, cohérente avec un titre toujours sous ses moyennes. Le même jour, Vusion perdait environ 6 % avec près de 163 000 titres échangés contre 61 000 en moyenne, soit un volume relatif d'environ 2,6 : une baisse portée par de vrais vendeurs.",
-        "references": [
-          {
-            "titre": "Investopedia : Volume of Trade ⚠️",
-            "url": "https://www.investopedia.com/terms/v/volume.asp"
-          }
-        ]
-      },
-      "quiz": [
-        {
-          "question": "Une action gagne 3 % avec un volume relatif de 0,5. Comment lire ce mouvement ?",
-          "choix": [
-            "La hausse est forcément durable",
-            "La hausse a attiré peu d'échanges : elle est moins convaincante et peut s'effacer",
-            "Le volume relatif n'a aucun rapport avec le prix",
-            "Il faut vendre immédiatement"
-          ],
-          "bonne": 1,
-          "explication": "Un volume relatif de 0,5 signifie deux fois moins d'échanges que d'habitude : peu d'investisseurs ont participé à la hausse, qui reste donc fragile."
-        },
-        {
-          "question": "Que contient le compte rendu (minutes) de la Fed ?",
-          "choix": [
-            "Le montant des réserves d'or des États-Unis",
-            "Les résultats trimestriels des grandes banques américaines",
-            "Le texte de la loi de finances américaine",
-            "Le détail des débats de la dernière réunion de politique monétaire, publié environ trois semaines après"
-          ],
-          "bonne": 3,
-          "explication": "Les minutes montrent comment les responsables ont pesé les risques et vers quelles décisions ils penchent, ce qui aide les marchés à anticiper les prochaines."
-        },
-        {
-          "question": "Révision : tu acceptes de perdre 25 € au maximum, frais de 2 € compris. Entrée à 50 €, invalidation à 46 €. Combien d'actions entières peux-tu acheter ?",
-          "choix": [
-            "4",
-            "6",
-            "5",
-            "12"
-          ],
-          "bonne": 2,
-          "explication": "On divise la perte acceptée hors frais (25 - 2 = 23 €) par l'écart entre entrée et invalidation (4 €) : 5,75, arrondi vers le bas à 5 actions."
-        }
-      ],
-      "rendezvous": [
-        {
-          "date": "2026-11-19",
-          "titre": "Sommet Trump, Xi, Poutine à Shenzhen ; Anthropic : première cotation à New York ; Soitec : réaction aux résultats ; Ubisoft : résultats après la clôture"
-        },
-        {
-          "date": "2026-11-20",
-          "titre": "Vallourec : résultats du 3e trimestre ; Soitec : échéance de l'idée spéculative"
-        },
-        {
-          "date": "2026-11-23",
-          "titre": "Emmanuel Macron chez Airbus à Toulouse, annonces sur la filière"
-        },
-        {
-          "date": "2026-11-25",
-          "titre": "Eramet : fin de la négociation des droits préférentiels"
-        },
-        {
-          "date": "2026-11-26",
-          "titre": "États-Unis : Thanksgiving, Wall Street fermée"
-        },
-        {
-          "date": "2026-12-01",
-          "titre": "Zone euro : estimation rapide de l'inflation de novembre"
-        },
-        {
-          "date": "2026-12-02",
-          "titre": "Rappel : Fed le 9 décembre, BCE le 17 décembre"
-        }
-      ],
-      "sources": [
-        {
-          "titre": "AFP via Boursorama : la Bourse de Paris termine dans le rouge",
-          "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-dans-le-rouge-0692f2cf5b61cac9ed1d93c1f5dd71f0"
-        },
-        {
-          "titre": "Reuters via Boursorama : l'Europe efface en clôture ses gains initiaux",
-          "url": "https://www.boursorama.com/bourse/actualites/l-europe-efface-en-cloture-ses-gains-initiaux-prudence-sur-la-tech-et-les-matieres-premieres-f2e603610ccdd43219e3fdd1eac18e71"
-        },
-        {
-          "titre": "ABC Bourse : Soitec revoit ses ambitions à la hausse",
-          "url": "https://www.abcbourse.com/marches/newsContent/706332"
-        },
-        {
-          "titre": "CNBC : compte rendu de la Fed d'octobre 2026",
-          "url": "https://www.cnbc.com/2026/11/18/fed-minutes-october-2026.html"
-        },
-        {
-          "titre": "Benzinga : Wall Street, Nvidia et le dollar au plus haut de 19 mois",
-          "url": "https://www.benzinga.com/markets/equities/26/11/63404681/stock-market-today-dow-jones-nvidia-earnings-dollar-19-month-high-november-18"
-        },
-        {
-          "titre": "Eurasia Business News : marchés du 18 novembre, or et pétrole en baisse",
-          "url": "https://eurasiabusinessnews.com/2026/11/18/stock-market-today-november-18-2026-nvidia-earnings-fail-to-calm-investors-as-gold-and-oil-fall/"
-        },
-        {
-          "titre": "Boursorama : inflation de la zone euro confirmée à 4 % en octobre",
-          "url": "https://www.boursorama.com/bourse/actualites/zone-euro-l-inflation-confirmee-a-4-en-octobre-a2fa32f9d58566be24a02509c906ec95"
-        },
-        {
-          "titre": "Yahoo Finance : introduction en Bourse d'Anthropic",
-          "url": "https://finance.yahoo.com/technology/live/anthropic-ipo-live-company-set-to-price-stock-between-70-and-78-as-trading-starts-thursday-174130523.html"
-        },
-        {
-          "titre": "AFP via Boursorama : Macron chez Airbus lundi à Toulouse",
-          "url": "https://www.boursorama.com/actualite-economique/actualites/macron-chez-airbus-lundi-a-toulouse-2f38584cd169b37ac6bbe28df5a25fa0"
-        },
-        {
-          "titre": "Finanza Italia : Stellantis au 18 novembre",
-          "url": "https://finanza.economia-italia.com/azioni-stellantis-18-novembre-2026"
-        },
-        {
-          "titre": "Fichier de cours du site (Yahoo Finance, non officiel), cours de 17h08",
           "url": "https://corentin190105-coder.github.io/no-risk-no-rari/data/cours.json"
         }
       ]
