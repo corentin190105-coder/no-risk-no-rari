@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-13T08:38:52+01:00",
+ "maj": "2026-12-19T22:30:10+01:00",
  "regle": "Entrée à l'ouverture suivante, stop à 2 ATR (8 % maximum), objectif à 2 fois le risque, 10 séances maximum, 2 € de frais sur 200 €.",
  "limite": "Univers actuel seulement, donc sans les sociétés disparues : les résultats sont flattés. Performances passées, sans garantie.",
  "valeurs_exclues": [
@@ -9,94 +9,94 @@
  "resultats": {
   "Sans signal (hasard)": {
    "total": {
-    "n": 4479,
-    "gagnants_pct": 41.5,
+    "n": 4480,
+    "gagnants_pct": 41.2,
     "moyenne_nette_pct": -0.83,
-    "mediane_nette_pct": -1.19,
+    "mediane_nette_pct": -1.34,
     "moyenne_brute_pct": 0.17
    },
    "periode_ancienne": {
-    "n": 2673,
-    "gagnants_pct": 42.3,
-    "moyenne_nette_pct": -0.81,
-    "mediane_nette_pct": -1.09,
-    "moyenne_brute_pct": 0.19
+    "n": 2664,
+    "gagnants_pct": 41.4,
+    "moyenne_nette_pct": -0.91,
+    "mediane_nette_pct": -1.35,
+    "moyenne_brute_pct": 0.09
    },
    "periode_recente": {
-    "n": 1806,
-    "gagnants_pct": 40.2,
-    "moyenne_nette_pct": -0.86,
-    "mediane_nette_pct": -1.42,
-    "moyenne_brute_pct": 0.14
+    "n": 1816,
+    "gagnants_pct": 41.0,
+    "moyenne_nette_pct": -0.71,
+    "mediane_nette_pct": -1.33,
+    "moyenne_brute_pct": 0.29
    }
   },
   "Repli en tendance": {
    "total": {
-    "n": 5163,
-    "gagnants_pct": 40.4,
+    "n": 5190,
+    "gagnants_pct": 40.3,
     "moyenne_nette_pct": -0.89,
-    "mediane_nette_pct": -1.28,
+    "mediane_nette_pct": -1.29,
     "moyenne_brute_pct": 0.11
    },
    "periode_ancienne": {
-    "n": 3078,
-    "gagnants_pct": 40.2,
-    "moyenne_nette_pct": -0.98,
-    "mediane_nette_pct": -1.19,
-    "moyenne_brute_pct": 0.02
+    "n": 3083,
+    "gagnants_pct": 39.9,
+    "moyenne_nette_pct": -1.01,
+    "mediane_nette_pct": -1.23,
+    "moyenne_brute_pct": -0.01
    },
    "periode_recente": {
-    "n": 2085,
-    "gagnants_pct": 40.7,
-    "moyenne_nette_pct": -0.75,
-    "mediane_nette_pct": -1.4,
-    "moyenne_brute_pct": 0.25
+    "n": 2107,
+    "gagnants_pct": 40.8,
+    "moyenne_nette_pct": -0.71,
+    "mediane_nette_pct": -1.37,
+    "moyenne_brute_pct": 0.29
    }
   },
   "Cassure": {
    "total": {
-    "n": 850,
-    "gagnants_pct": 39.8,
-    "moyenne_nette_pct": -0.82,
-    "mediane_nette_pct": -1.49,
-    "moyenne_brute_pct": 0.18
+    "n": 848,
+    "gagnants_pct": 39.6,
+    "moyenne_nette_pct": -0.83,
+    "mediane_nette_pct": -1.51,
+    "moyenne_brute_pct": 0.17
    },
    "periode_ancienne": {
-    "n": 482,
-    "gagnants_pct": 36.9,
-    "moyenne_nette_pct": -1.33,
-    "mediane_nette_pct": -1.76,
-    "moyenne_brute_pct": -0.33
+    "n": 481,
+    "gagnants_pct": 36.4,
+    "moyenne_nette_pct": -1.4,
+    "mediane_nette_pct": -1.9,
+    "moyenne_brute_pct": -0.4
    },
    "periode_recente": {
-    "n": 368,
-    "gagnants_pct": 43.5,
-    "moyenne_nette_pct": -0.14,
-    "mediane_nette_pct": -0.9,
-    "moyenne_brute_pct": 0.86
+    "n": 367,
+    "gagnants_pct": 43.9,
+    "moyenne_nette_pct": -0.09,
+    "mediane_nette_pct": -0.82,
+    "moyenne_brute_pct": 0.91
    }
   },
   "Survente": {
    "total": {
-    "n": 2511,
-    "gagnants_pct": 41.9,
-    "moyenne_nette_pct": -0.63,
-    "mediane_nette_pct": -0.96,
-    "moyenne_brute_pct": 0.37
+    "n": 2506,
+    "gagnants_pct": 41.7,
+    "moyenne_nette_pct": -0.64,
+    "mediane_nette_pct": -0.98,
+    "moyenne_brute_pct": 0.36
    },
    "periode_ancienne": {
-    "n": 1439,
-    "gagnants_pct": 42.4,
-    "moyenne_nette_pct": -0.6,
-    "mediane_nette_pct": -0.84,
-    "moyenne_brute_pct": 0.4
+    "n": 1445,
+    "gagnants_pct": 41.6,
+    "moyenne_nette_pct": -0.69,
+    "mediane_nette_pct": -0.92,
+    "moyenne_brute_pct": 0.31
    },
    "periode_recente": {
-    "n": 1072,
-    "gagnants_pct": 41.3,
-    "moyenne_nette_pct": -0.67,
-    "mediane_nette_pct": -1.18,
-    "moyenne_brute_pct": 0.33
+    "n": 1061,
+    "gagnants_pct": 41.9,
+    "moyenne_nette_pct": -0.58,
+    "mediane_nette_pct": -1.06,
+    "moyenne_brute_pct": 0.42
    }
   }
  }
