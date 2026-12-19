@@ -1,98 +1,98 @@
 {
- "maj": "2026-12-13T08:46:15+01:00",
+ "maj": "2026-12-19T22:44:43+01:00",
  "regle": "Revue tous les 21 jours de bourse, 200 € par ligne, 1 € par ordre, hors dividendes et hors fiscalité.",
  "methodes": {
   "Panier égal de toutes les actions": {
    "total": {
     "n": 48,
-    "annuel_pct": 27.3,
-    "pire_baisse_pct": -11.7
+    "annuel_pct": 8.4,
+    "pire_baisse_pct": -15.6
    },
    "ancien": {
     "n": 24,
-    "annuel_pct": 44.2,
-    "pire_baisse_pct": -11.7
+    "annuel_pct": 3.9,
+    "pire_baisse_pct": -14.4
    },
    "recent": {
     "n": 24,
-    "annuel_pct": 12.3,
-    "pire_baisse_pct": -8.9
+    "annuel_pct": 13.1,
+    "pire_baisse_pct": -10.8
    }
   },
   "Momentum 12 mois, 5 lignes": {
    "total": {
     "n": 48,
-    "annuel_pct": -0.9,
-    "pire_baisse_pct": -43.2
+    "annuel_pct": 2.1,
+    "pire_baisse_pct": -27.8
    },
    "ancien": {
     "n": 24,
-    "annuel_pct": -6.2,
-    "pire_baisse_pct": -23.3
+    "annuel_pct": -10.4,
+    "pire_baisse_pct": -22.5
    },
    "recent": {
     "n": 24,
-    "annuel_pct": 4.6,
-    "pire_baisse_pct": -43.2
+    "annuel_pct": 16.3,
+    "pire_baisse_pct": -27.8
    }
   },
   "Momentum 6 mois au-dessus de la MM200": {
    "total": {
     "n": 48,
-    "annuel_pct": -2.4,
-    "pire_baisse_pct": -36.7
+    "annuel_pct": -1.6,
+    "pire_baisse_pct": -61.9
    },
    "ancien": {
     "n": 24,
-    "annuel_pct": -14.3,
-    "pire_baisse_pct": -33.0
+    "annuel_pct": -28.5,
+    "pire_baisse_pct": -52.1
    },
    "recent": {
     "n": 24,
-    "annuel_pct": 11.1,
-    "pire_baisse_pct": -36.7
+    "annuel_pct": 35.3,
+    "pire_baisse_pct": -20.8
    }
   },
   "5 actions les moins volatiles": {
    "total": {
     "n": 48,
-    "annuel_pct": 6.8,
-    "pire_baisse_pct": -10.5
+    "annuel_pct": 7.9,
+    "pire_baisse_pct": -13.2
    },
    "ancien": {
     "n": 24,
-    "annuel_pct": 0.7,
-    "pire_baisse_pct": -10.5
+    "annuel_pct": 3.5,
+    "pire_baisse_pct": -13.2
    },
    "recent": {
     "n": 24,
-    "annuel_pct": 13.3,
-    "pire_baisse_pct": -5.7
+    "annuel_pct": 12.5,
+    "pire_baisse_pct": -8.0
    }
   },
   "CAC 40 (hors dividendes)": {
    "total": {
     "n": 48,
-    "annuel_pct": 4.3,
-    "pire_baisse_pct": -11.7
+    "annuel_pct": 6.2,
+    "pire_baisse_pct": -12.8
    },
    "ancien": {
     "n": 24,
-    "annuel_pct": 3.8,
-    "pire_baisse_pct": -11.7
+    "annuel_pct": 6.0,
+    "pire_baisse_pct": -10.2
    },
    "recent": {
     "n": 24,
-    "annuel_pct": 4.9,
-    "pire_baisse_pct": -7.1
+    "annuel_pct": 6.3,
+    "pire_baisse_pct": -11.2
    }
   }
  },
  "evenements": {
   "Hausse de 5 % sur fort volume, 20 séances": {
-   "n": 469,
-   "moyenne_nette_pct": -0.48,
-   "gagnants_pct": 45.8
+   "n": 467,
+   "moyenne_nette_pct": -0.4,
+   "gagnants_pct": 46.0
   },
   "Idem au-dessus de la MM200": {
    "n": 288,
@@ -100,9 +100,9 @@
    "gagnants_pct": 47.2
   },
   "Entrée au hasard, 20 séances": {
-   "n": 2540,
-   "moyenne_nette_pct": -0.46,
-   "gagnants_pct": 45.4
+   "n": 2541,
+   "moyenne_nette_pct": 0.23,
+   "gagnants_pct": 49.9
   }
  }
 }
