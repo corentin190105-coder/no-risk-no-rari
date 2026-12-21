@@ -781,3 +781,13 @@ Le droit préférentiel de souscription (DPS) est un droit donné aux actionnair
 **Références**
 - [AMF : bien comprendre les droits préférentiels de souscription (DPS)](https://www.amf-france.org/fr/espace-epargnants/savoir-bien-investir/etre-un-actionnaire-individuel/bien-comprendre-les-droits-preferentiels-de-souscription)
 - [AMF : augmentations de capital, l'essentiel à savoir](https://www.amf-france.org/fr/espace-epargnants/savoir-bien-investir/etre-un-actionnaire-individuel/participer-une-augmentation-de-capital)
+
+## Q: Qu'est-ce que la révision annuelle du Nasdaq-100 (reconstitution d'un indice) ?
+
+_2026-12-21 21:09 CET_
+
+Un indice boursier n'est pas figé : chaque année en décembre, Nasdaq revoit la liste des 100 sociétés du Nasdaq-100 en les classant par capitalisation au dernier jour de bourse de novembre, et la nouvelle composition s'applique au premier jour de bourse après le troisième vendredi de décembre. Les fonds qui suivent l'indice, dont les ETF, doivent alors acheter les entrants et vendre les sortants, ce qui peut gonfler les volumes ce jour-là. Ce lundi 21 décembre, Anthropic, General Motors, Hilton, Kimberly-Clark et Medline sont entrés, tandis qu'Alnylam, CoreWeave, DexCom, Microchip et Old Dominion sont sortis (Idéal Investisseur). Pour un ETF PEA à réplication synthétique, le panier d'actions réellement détenu peut être différent, mais la performance promise est celle de l'indice révisé. Entrer dans un indice ne garantit pas la hausse d'un titre : Anthropic a reculé lors de sa première séance dans le Nasdaq-100.
+
+**Références**
+- [Nasdaq : méthodologie officielle de l'indice Nasdaq-100 (révision annuelle de décembre)](https://indexes.nasdaqomx.com/docs/methodology_NDX.pdf)
+- [AMF : ce qu'il faut savoir sur les ETF (trackers) avant d'investir](https://www.amf-france.org/fr/espace-epargnants/comprendre-les-produits-financiers/placements-collectifs/trackers-etf)

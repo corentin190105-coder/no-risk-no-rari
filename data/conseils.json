@@ -1,8 +1,8 @@
 {
-  "maj": "2026-12-18T21:05:00+01:00",
+  "maj": "2026-12-21T21:35:00+01:00",
   "verdict": {
-    "titre": "Fin de semaine en hausse : garde ton socle, vends toujours Stellantis, et laisse STMicroelectronics tranquille",
-    "texte": "Ton portefeuille vaut 758,30 €, soit -40,98 €, après un gain de 9,75 € dans la journée. Stellantis a touché un plus bas de cinq ans à 2,48 € après la dégradation de JPMorgan avant de finir à 2,688 € : le titre reste très loin sous ton niveau de sortie de 3,75 €, donc si ce n'est pas fait, vends les 13 actions avec un ordre à cours limité proche du cours. STMicroelectronics a passé le test Micron (+1,3 % à 43,40 €) : garde tes 2 actions, sans en racheter au-dessus de 41 €. Le socle ETF Monde reste le seul achat sans condition de marché."
+    "titre": "Rebond d'avant Noël : garde ton socle, profite du rebond pour vendre Stellantis, et laisse STMicroelectronics tranquille",
+    "texte": "Ton portefeuille vaut 764,07 €, soit -35,21 €, après un gain de 5,77 € dans la journée. Stellantis rebondit de 5,4 % à 2,833 € avec tout le secteur automobile, sans annonce propre : le titre reste très loin sous ton niveau de sortie de 3,75 €, donc si ce n'est pas fait, vends les 13 actions avec un ordre à cours limité proche du cours, ce rebond offre seulement une sortie un peu meilleure. STMicroelectronics (43,63 €) et Air Liquide (182,30 €) gardent leur marge au-dessus de leurs seuils. Le socle ETF Monde reste le seul achat sans condition de marché."
   },
   "lecture": "J'ai testé 5 ans d'historique sur environ 95 actions françaises. Résultat : aucun des trois signaux techniques ne bat des entrées au hasard, et tous perdent environ 0,7 à 0,9 % par opération après 2 € de frais sur 200 €. Un signal technique seul n'est donc pas une raison d'acheter. Il aide à trouver des valeurs à étudier, pas à décider. Les frais pèsent lourd sur de petits montants : mieux vaut peu d'ordres, bien choisis. J'ai aussi testé des méthodes plus longues, revues chaque mois : momentum et actions calmes font moins bien qu'un panier égal de toutes les actions. Ce panier est flatté car il exclut les sociétés disparues, mais aucune règle simple de sélection ne le bat.",
   "positions": [
@@ -11,16 +11,16 @@
       "isin": "FR001400U5Q4",
       "symbole": "DCAM.PA",
       "action": "Garder",
-      "pourquoi": "C'est ton socle. Il gagne 1,9 % à 6,309 €, au-dessus de sa moyenne 50 jours (environ 6,25 €) pour la première fois depuis plusieurs séances. Un rebond de fin d'année ne change pas un plan de long terme.",
+      "pourquoi": "C'est ton socle. Il gagne 0,35 % à 6,331 €, au-dessus de ses moyennes 20 et 50 jours (environ 6,18 € et 6,25 €). Un rebond de fin d'année ne change pas un plan de long terme.",
       "vendreSi": "pas de niveau de vente. Tu vends seulement si ton projet change ou si tu as besoin de cet argent.",
-      "renforcerSi": "tu as de l'épargne disponible : achats réguliers, sans chercher le meilleur moment. Avec 100 €, cela fait 15 parts à 6,31 €."
+      "renforcerSi": "tu as de l'épargne disponible : achats réguliers, sans chercher le meilleur moment. Avec 100 €, cela fait 15 parts à 6,33 €."
     },
     {
       "nom": "Amundi PEA Nasdaq-100",
       "isin": "FR001400ZGR7",
       "symbole": "PNAS.PA",
       "action": "Garder",
-      "pourquoi": "L'ETF gagne 2 % à 6,815 €, au-dessus de ses moyennes 20 et 50 jours (environ 6,47 € et 6,65 €), malgré la chute de Micron : la hausse de Wall Street jeudi soir est intégrée ce matin. Pour un placement de long terme, le plan ne change pas.",
+      "pourquoi": "L'ETF gagne environ 1,1 % à 6,889 €, au-dessus de ses moyennes 20 et 50 jours (environ 6,48 € et 6,65 €). Son indice a changé de composition ce lundi avec l'entrée d'Anthropic : cela ne change rien à un placement de long terme.",
       "vendreSi": "pas de vente de panique. Revois la taille de la ligne si tu ne supportes pas ses variations.",
       "renforcerSi": "seulement après le Monde : cette ligne pèse déjà lourd dans ton portefeuille."
     },
@@ -29,7 +29,7 @@
       "isin": "FR0013380607",
       "symbole": "CACC.PA",
       "action": "Garder",
-      "pourquoi": "Le CAC 40 gagne 0,99 % à 8 154,31 points et l'ETF finit à 41,67 €, juste sous sa moyenne 20 jours (environ 41,83 €) et au-dessus de sa moyenne 50 jours (environ 41,27 €). Pour une ligne de fond, rien ne change.",
+      "pourquoi": "Le CAC 40 gagne 0,82 % à 8 221,56 points et l'ETF finit à 41,99 €, au-dessus de ses moyennes 20 et 50 jours (environ 41,85 € et 41,28 €). Pour une ligne de fond, rien ne change.",
       "vendreSi": "pas de niveau de vente, c'est un placement de fond.",
       "renforcerSi": "inutile à court terme : tu détiens déjà le Monde, plus diversifié."
     },
@@ -39,7 +39,7 @@
       "symbole": "AI.PA",
       "action": "Garder",
       "sortie": 171.03,
-      "pourquoi": "Le titre gagne 0,4 % à 182,18 €, sans nouvelle propre. Il reste sous ses moyennes 20 et 50 jours (environ 189,1 € et 184,5 €) mais à plus de 11 € au-dessus de ton niveau de sortie de 171 € : la ligne est quasi à l'équilibre, environ +0,10 € frais d'achat compris.",
+      "pourquoi": "Le titre est stable à 182,30 € (+0,1 %), sans nouvelle propre. Il reste sous ses moyennes 20 et 50 jours (environ 188,8 € et 184,7 €), mais à plus de 11 € au-dessus de ton niveau de sortie de 171 € : la ligne est quasi à l'équilibre, environ +0,20 € frais d'achat compris.",
       "vendreSi": "clôture sous 171 €, ce qui casserait nettement la tendance.",
       "renforcerSi": "pas maintenant : une part vaut environ 187 €, environ le quart de ton portefeuille, et la baisse du jour n'est pas un signal."
     },
@@ -49,8 +49,8 @@
       "symbole": "STLAP.PA",
       "action": "Vendre",
       "sortie": 3.75,
-      "pourquoi": "JPMorgan abaisse sa recommandation à sous-pondérer ce 18 décembre (MoneyVox) ; le titre touche 2,48 €, un plus bas de cinq ans, puis finit à 2,688 € (+2,2 %). Il reste très loin sous ses moyennes 20 et 50 jours (environ 3,11 € et 3,52 €) et sous le niveau de sortie de 3,75 € : un rebond de fin de séance n'est pas un retournement de tendance.",
-      "vendreSi": "c'est le cas : vends les 13 actions avec un ordre à cours limité proche du cours, puis saisis la vente dans ton journal. Vers 2,69 €, la perte totale serait d'environ 19,60 €, frais d'achat et de vente compris. Ton prix d'achat ne doit pas guider la décision : seule compte la tendance.",
+      "pourquoi": "Le titre rebondit de 5,4 % à 2,833 € avec tout le secteur automobile, sans annonce propre identifiée, après un plus bas de cinq ans à 2,48 € vendredi. Il reste sous ses moyennes 20 et 50 jours (environ 3,09 € et 3,50 €) et très loin sous le niveau de sortie de 3,75 € : un rebond de fin d'année sur des volumes faibles n'est pas un retournement de tendance.",
+      "vendreSi": "c'est le cas : vends les 13 actions avec un ordre à cours limité proche du cours, puis saisis la vente dans ton journal. Vers 2,83 €, la perte totale serait d'environ 17,70 €, frais d'achat et de vente compris. Ton prix d'achat ne doit pas guider la décision : seule compte la tendance.",
       "renforcerSi": "non. Un rachat ne serait à étudier qu'après un fait nouveau et une clôture au-dessus de sa moyenne 50 jours (environ 3,52 €)."
     },
     {
@@ -59,7 +59,7 @@
       "symbole": "STMPA.PA",
       "action": "Garder",
       "sortie": 38.61,
-      "pourquoi": "Le titre résiste à la chute de Micron à New York et gagne 1,3 % à 43,40 € (AFP), au-dessus de ses moyennes 20 et 50 jours (environ 38,56 € et 40,21 €) et à près de 5 € de ton seuil de 38,61 €. Les prévisions prudentes de Micron pour 2027 et 2028 rappellent que le secteur reste volatil.",
+      "pourquoi": "Le titre gagne 0,5 % à 43,63 € après un plus haut à 44,63 €, au-dessus de ses moyennes 20 et 50 jours (environ 38,74 € et 40,17 €) et à 5 € de ton seuil de 38,61 €. Le texte américain sur les exportations de puces vers la Chine peut rendre le secteur volatil cette semaine.",
       "vendreSi": "clôture sous 38,61 €, le même seuil qu'avant : vends alors les 2 actions avec un ordre à cours limité. Le seuil n'est pas relevé ni abaissé à cause du rebond.",
       "renforcerSi": "pas au cours actuel : le titre a déjà pris environ 3 ATR depuis le 15 décembre. Seulement sur un repli vers 41 € selon le plan de l'école court terme, en sachant que la ligne pèserait alors environ 60 % de ton portefeuille."
     }
@@ -75,7 +75,7 @@
         ],
         [
           "Exemple",
-          "16 parts, environ 99,04 €"
+          "15 parts, environ 94,97 €"
         ],
         [
           "Frais",
@@ -119,7 +119,7 @@
           "environ 34 €, net de 2 € de frais"
         ]
       ],
-      "quand": "Pas au cours actuel de 43,40 € : le titre a déjà fait environ 3 ATR depuis le 15 décembre et le test Micron est passé sans repli (plus bas du jour 42,22 €). Seulement si un repli vers 41 € se produit.",
+      "quand": "Pas au cours actuel de 43,63 € : le titre a déjà fait environ 3 ATR depuis le 15 décembre et n'est jamais revenu vers 41 € (plus bas du jour 43,38 €). Seulement si un repli vers 41 € se produit.",
       "pourquoi": "Contrat pluriannuel de plusieurs milliards de dollars avec Amazon Web Services annoncé le 16 décembre ; bond de 6,2 % avec 1,6 fois le volume habituel (Idéal Investisseur, Yahoo Finance).",
       "contre": "La ligne pèserait environ 60 % de ton portefeuille, et les prévisions prudentes de Micron pour 2027 et 2028 peuvent peser sur tout le secteur. L'entrée sur repli risque de ne pas être atteinte."
     }
@@ -146,16 +146,6 @@
       "faux": "Les volumes sont faibles, la note de Jefferies intègre un rachat pas encore finalisé, et un bond de 5,6 % en une séance peut être en partie repris."
     },
     {
-      "nom": "Sword Group",
-      "isin": "FR0004180578",
-      "symbole": "SWP.PA",
-      "theme": "Les services informatiques pour les institutions européennes",
-      "risque": "Élevé",
-      "pourquoi": "Tu n'as aucune valeur de services informatiques. Sword tire environ 30 % de son chiffre d'affaires des institutions européennes et vient d'entrer au Parlement européen dans un consortium mené par NTT Data (contrat-cadre plafonné à 115 millions d'euros sur 5 ans, annoncé le 14 décembre 2026). Sa croissance organique a atteint 17,1 % au troisième trimestre 2026 (BFM Bourse).",
-      "aBorder": "À étudier pour le long terme : part réelle de Sword dans le contrat, dépendance aux institutions européennes et liquidité du titre. Une part vaut environ 38,65 €.",
-      "faux": "Les volumes sont très faibles, la part du contrat n'est pas publiée, et la dépendance à un grand client est un risque si les budgets publics se resserrent."
-    },
-    {
       "nom": "Amundi PEA Émergents",
       "isin": "FR0013412020",
       "symbole": "PAEEM.PA",
@@ -174,6 +164,16 @@
       "pourquoi": "Tu n'as aucune valeur liée aux réseaux électriques. Nexans, numéro deux mondial des câbles, a revu le 18 décembre 2026 le financement du rachat du mexicain Viakable : entrée de Xignux à environ 5,5 % du capital et augmentation de capital avec DPS ramenée d'environ 2,1 à 1,5 milliard d'euros (Boursier.com). Le titre finit à 103,30 € (+1 %, Yahoo Finance).",
       "aBorder": "À étudier après l'augmentation de capital : calendrier de l'opération, prix de souscription, dette après le rachat et objectif de levier sous 1,5 fois d'ici fin 2029. Une part vaut environ 103 €.",
       "faux": "Le titre reste loin sous ses moyennes 50 et 200 jours (environ 120,6 € et 134,8 €) : la tendance est baissière, et l'augmentation de capital peut encore peser sur le cours."
+    },
+    {
+      "nom": "ArcelorMittal",
+      "isin": "LU1598757687",
+      "symbole": "MT.AS",
+      "theme": "L'acier européen, protégé par de nouvelles barrières aux importations",
+      "risque": "Élevé",
+      "pourquoi": "Tu n'as aucune valeur de matières premières ni d'industrie lourde. ArcelorMittal, premier sidérurgiste européen et éligible au PEA, signe ce 21 décembre 2026 la meilleure hausse du CAC 40 (+5,1 %, vers 56 €) après la confirmation de la recommandation surpondérer de Morgan Stanley (Idéal Investisseur). Les protections européennes contre l'acier importé et la taxe carbone aux frontières sont au cœur du raisonnement des analystes positifs.",
+      "aBorder": "À étudier pour le long terme : évolution des prix de l'acier en Europe, effet réel des protections commerciales, niveau de dette et dividende. Une part vaut environ 56 €.",
+      "faux": "Valeur très cyclique : un ralentissement de l'automobile ou de la construction se lit vite dans ses résultats, et le titre reste loin de son plus haut de six mois (68,56 €)."
     }
   ]
 }
