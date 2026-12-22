@@ -1,8 +1,8 @@
 {
-  "maj": "2026-12-21T21:35:00+01:00",
+  "maj": "2026-12-22T21:15:00+01:00",
   "verdict": {
-    "titre": "Rebond d'avant Noël : garde ton socle, profite du rebond pour vendre Stellantis, et laisse STMicroelectronics tranquille",
-    "texte": "Ton portefeuille vaut 764,07 €, soit -35,21 €, après un gain de 5,77 € dans la journée. Stellantis rebondit de 5,4 % à 2,833 € avec tout le secteur automobile, sans annonce propre : le titre reste très loin sous ton niveau de sortie de 3,75 €, donc si ce n'est pas fait, vends les 13 actions avec un ordre à cours limité proche du cours, ce rebond offre seulement une sortie un peu meilleure. STMicroelectronics (43,63 €) et Air Liquide (182,30 €) gardent leur marge au-dessus de leurs seuils. Le socle ETF Monde reste le seul achat sans condition de marché."
+    "titre": "Les puces chutent sur la loi américaine : garde ton socle, surveille STMicroelectronics, et vends Stellantis si ce n'est pas fait",
+    "texte": "Ton portefeuille vaut 759,99 €, soit -39,29 €, après une perte d'environ 4,10 € dans la journée. STMicroelectronics recule de 3,8 % à 41,77 € après le vote au Congrès américain d'une loi qui durcit les exportations de puces vers la Chine : il reste environ 3,15 € au-dessus de ton niveau de sortie de 38,61 €, sans changement de ce seuil. Stellantis a rendu l'essentiel de sa hausse du matin et finit à 2,851 €, toujours très loin sous 3,75 € : si ce n'est pas fait, vends les 13 actions avec un ordre à cours limité. Le socle ETF Monde reste le seul achat sans condition de marché."
   },
   "lecture": "J'ai testé 5 ans d'historique sur environ 95 actions françaises. Résultat : aucun des trois signaux techniques ne bat des entrées au hasard, et tous perdent environ 0,7 à 0,9 % par opération après 2 € de frais sur 200 €. Un signal technique seul n'est donc pas une raison d'acheter. Il aide à trouver des valeurs à étudier, pas à décider. Les frais pèsent lourd sur de petits montants : mieux vaut peu d'ordres, bien choisis. J'ai aussi testé des méthodes plus longues, revues chaque mois : momentum et actions calmes font moins bien qu'un panier égal de toutes les actions. Ce panier est flatté car il exclut les sociétés disparues, mais aucune règle simple de sélection ne le bat.",
   "positions": [
@@ -11,16 +11,16 @@
       "isin": "FR001400U5Q4",
       "symbole": "DCAM.PA",
       "action": "Garder",
-      "pourquoi": "C'est ton socle. Il gagne 0,35 % à 6,331 €, au-dessus de ses moyennes 20 et 50 jours (environ 6,18 € et 6,25 €). Un rebond de fin d'année ne change pas un plan de long terme.",
+      "pourquoi": "C'est ton socle. Il finit à 6,318 € (environ -0,2 %), au-dessus de ses moyennes 20 et 50 jours (environ 6,18 € et 6,25 €). La baisse des puces américaines ne change rien à un plan de long terme.",
       "vendreSi": "pas de niveau de vente. Tu vends seulement si ton projet change ou si tu as besoin de cet argent.",
-      "renforcerSi": "tu as de l'épargne disponible : achats réguliers, sans chercher le meilleur moment. Avec 100 €, cela fait 15 parts à 6,33 €."
+      "renforcerSi": "tu as de l'épargne disponible : achats réguliers, sans chercher le meilleur moment. Avec 100 €, cela fait 15 parts à 6,32 €."
     },
     {
       "nom": "Amundi PEA Nasdaq-100",
       "isin": "FR001400ZGR7",
       "symbole": "PNAS.PA",
       "action": "Garder",
-      "pourquoi": "L'ETF gagne environ 1,1 % à 6,889 €, au-dessus de ses moyennes 20 et 50 jours (environ 6,48 € et 6,65 €). Son indice a changé de composition ce lundi avec l'entrée d'Anthropic : cela ne change rien à un placement de long terme.",
+      "pourquoi": "L'ETF recule d'environ 2,2 % à 6,739 € avec la chute des puces américaines après le vote de la loi sur les exportations vers la Chine. Il reste au-dessus de ses moyennes 20 et 50 jours (environ 6,47 € et 6,65 €) : une séance de baisse ne change rien à un placement de long terme.",
       "vendreSi": "pas de vente de panique. Revois la taille de la ligne si tu ne supportes pas ses variations.",
       "renforcerSi": "seulement après le Monde : cette ligne pèse déjà lourd dans ton portefeuille."
     },
@@ -29,7 +29,7 @@
       "isin": "FR0013380607",
       "symbole": "CACC.PA",
       "action": "Garder",
-      "pourquoi": "Le CAC 40 gagne 0,82 % à 8 221,56 points et l'ETF finit à 41,99 €, au-dessus de ses moyennes 20 et 50 jours (environ 41,85 € et 41,28 €). Pour une ligne de fond, rien ne change.",
+      "pourquoi": "Le CAC 40 gagne 0,55 % à 8 267,09 points et l'ETF finit à 42,23 €, au-dessus de ses moyennes 20 et 50 jours (environ 41,86 € et 41,28 €). Pour une ligne de fond, rien ne change.",
       "vendreSi": "pas de niveau de vente, c'est un placement de fond.",
       "renforcerSi": "inutile à court terme : tu détiens déjà le Monde, plus diversifié."
     },
@@ -39,7 +39,7 @@
       "symbole": "AI.PA",
       "action": "Garder",
       "sortie": 171.03,
-      "pourquoi": "Le titre est stable à 182,30 € (+0,1 %), sans nouvelle propre. Il reste sous ses moyennes 20 et 50 jours (environ 188,8 € et 184,7 €), mais à plus de 11 € au-dessus de ton niveau de sortie de 171 € : la ligne est quasi à l'équilibre, environ +0,20 € frais d'achat compris.",
+      "pourquoi": "Le titre gagne 1 % à 184,06 €, sans nouvelle propre. Il reste sous sa moyenne 20 jours (environ 188,6 €) mais repasse un peu au-dessus de sa moyenne 50 jours (environ 185,0 € à 0,9 € près), à plus de 13 € au-dessus de ton niveau de sortie de 171 € : la ligne est légèrement gagnante, environ +2 € frais d'achat compris.",
       "vendreSi": "clôture sous 171 €, ce qui casserait nettement la tendance.",
       "renforcerSi": "pas maintenant : une part vaut environ 187 €, environ le quart de ton portefeuille, et la baisse du jour n'est pas un signal."
     },
@@ -49,8 +49,8 @@
       "symbole": "STLAP.PA",
       "action": "Vendre",
       "sortie": 3.75,
-      "pourquoi": "Le titre rebondit de 5,4 % à 2,833 € avec tout le secteur automobile, sans annonce propre identifiée, après un plus bas de cinq ans à 2,48 € vendredi. Il reste sous ses moyennes 20 et 50 jours (environ 3,09 € et 3,50 €) et très loin sous le niveau de sortie de 3,75 € : un rebond de fin d'année sur des volumes faibles n'est pas un retournement de tendance.",
-      "vendreSi": "c'est le cas : vends les 13 actions avec un ordre à cours limité proche du cours, puis saisis la vente dans ton journal. Vers 2,83 €, la perte totale serait d'environ 17,70 €, frais d'achat et de vente compris. Ton prix d'achat ne doit pas guider la décision : seule compte la tendance.",
+      "pourquoi": "Le titre a gagné plus de 4 % le matin puis finit à 2,851 € (+0,7 %), malgré l'arrêt de l'usine de Rennes en février faute de demande et des immatriculations européennes en recul de 1,3 % en novembre (XTB). Il reste sous ses moyennes 20 et 50 jours (environ 3,08 € et 3,48 €) et très loin sous le niveau de sortie de 3,75 € : le rebond s'essouffle déjà.",
+      "vendreSi": "c'est le cas : vends les 13 actions avec un ordre à cours limité proche du cours, puis saisis la vente dans ton journal. Vers 2,85 €, la perte totale serait d'environ 17,45 €, frais d'achat et de vente compris. Ton prix d'achat ne doit pas guider la décision : seule compte la tendance.",
       "renforcerSi": "non. Un rachat ne serait à étudier qu'après un fait nouveau et une clôture au-dessus de sa moyenne 50 jours (environ 3,52 €)."
     },
     {
@@ -59,9 +59,9 @@
       "symbole": "STMPA.PA",
       "action": "Garder",
       "sortie": 38.61,
-      "pourquoi": "Le titre gagne 0,5 % à 43,63 € après un plus haut à 44,63 €, au-dessus de ses moyennes 20 et 50 jours (environ 38,74 € et 40,17 €) et à 5 € de ton seuil de 38,61 €. Le texte américain sur les exportations de puces vers la Chine peut rendre le secteur volatil cette semaine.",
+      "pourquoi": "Le titre recule de 3,8 % à 41,77 € après le vote au Congrès américain d'une loi qui durcit les exportations de puces et de machines vers la Chine (Boursorama). Il reste au-dessus de ses moyennes 20 et 50 jours (environ 39,02 € et 40,13 €) et à environ 3,15 €, soit 1,6 ATR, de ton seuil de 38,61 €. La signature du texte par Donald Trump et la réponse de Pékin peuvent encore secouer le secteur.",
       "vendreSi": "clôture sous 38,61 €, le même seuil qu'avant : vends alors les 2 actions avec un ordre à cours limité. Le seuil n'est pas relevé ni abaissé à cause du rebond.",
-      "renforcerSi": "pas au cours actuel : le titre a déjà pris environ 3 ATR depuis le 15 décembre. Seulement sur un repli vers 41 € selon le plan de l'école court terme, en sachant que la ligne pèserait alors environ 60 % de ton portefeuille."
+      "renforcerSi": "pas maintenant : le catalyseur du jour est négatif et pas terminé. Un renforcement ne se réétudie qu'après la réaction de Pékin et une clôture qui tient au-dessus de 41 €, en sachant que la ligne pèserait alors environ 60 % de ton portefeuille."
     }
   ],
   "achats": [
@@ -119,7 +119,7 @@
           "environ 34 €, net de 2 € de frais"
         ]
       ],
-      "quand": "Pas au cours actuel de 43,63 € : le titre a déjà fait environ 3 ATR depuis le 15 décembre et n'est jamais revenu vers 41 € (plus bas du jour 43,38 €). Seulement si un repli vers 41 € se produit.",
+      "quand": "Pas maintenant : le titre est revenu vers 41,77 €, mais la loi américaine sur les exportations de puces change le contexte. Le plan reste suspendu tant que la signature de Donald Trump et la réponse de Pékin ne sont pas connues.",
       "pourquoi": "Contrat pluriannuel de plusieurs milliards de dollars avec Amazon Web Services annoncé le 16 décembre ; bond de 6,2 % avec 1,6 fois le volume habituel (Idéal Investisseur, Yahoo Finance).",
       "contre": "La ligne pèserait environ 60 % de ton portefeuille, et les prévisions prudentes de Micron pour 2027 et 2028 peuvent peser sur tout le secteur. L'entrée sur repli risque de ne pas être atteinte."
     }
@@ -166,14 +166,14 @@
       "faux": "Le titre reste loin sous ses moyennes 50 et 200 jours (environ 120,6 € et 134,8 €) : la tendance est baissière, et l'augmentation de capital peut encore peser sur le cours."
     },
     {
-      "nom": "ArcelorMittal",
-      "isin": "LU1598757687",
-      "symbole": "MT.AS",
-      "theme": "L'acier européen, protégé par de nouvelles barrières aux importations",
-      "risque": "Élevé",
-      "pourquoi": "Tu n'as aucune valeur de matières premières ni d'industrie lourde. ArcelorMittal, premier sidérurgiste européen et éligible au PEA, signe ce 21 décembre 2026 la meilleure hausse du CAC 40 (+5,1 %, vers 56 €) après la confirmation de la recommandation surpondérer de Morgan Stanley (Idéal Investisseur). Les protections européennes contre l'acier importé et la taxe carbone aux frontières sont au cœur du raisonnement des analystes positifs.",
-      "aBorder": "À étudier pour le long terme : évolution des prix de l'acier en Europe, effet réel des protections commerciales, niveau de dette et dividende. Une part vaut environ 56 €.",
-      "faux": "Valeur très cyclique : un ralentissement de l'automobile ou de la construction se lit vite dans ses résultats, et le titre reste loin de son plus haut de six mois (68,56 €)."
+      "nom": "Safran",
+      "isin": "FR0000073272",
+      "symbole": "SAF.PA",
+      "theme": "L'aéronautique : moteurs et équipements d'avions civils et militaires",
+      "risque": "Modéré",
+      "pourquoi": "Tu n'as aucune valeur aéronautique. Safran coproduit le moteur LEAP, le plus vendu au monde pour les avions moyen-courriers, et fabrique trains d'atterrissage et équipements. Le 22 décembre, il a annoncé le rachat de Triumph Geared Solutions, spécialiste des transmissions de puissance pour moteurs, pour environ 570 millions (BFM Bourse, XTB) ; le titre finit à 323,60 € (+0,7 %).",
+      "aBorder": "une part coûte plus de 300 €, soit près de la moitié de ton portefeuille : à étudier plutôt quand ton capital aura grandi, ou via un ETF qui la contient.",
+      "faux": "une baisse des cadences d'Airbus, un problème industriel sur les moteurs ou une valorisation déjà élevée qui limiterait la hausse."
     }
   ]
 }

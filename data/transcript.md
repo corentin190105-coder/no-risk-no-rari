@@ -791,3 +791,14 @@ Un indice boursier n'est pas figé : chaque année en décembre, Nasdaq revoit l
 **Références**
 - [Nasdaq : méthodologie officielle de l'indice Nasdaq-100 (révision annuelle de décembre)](https://indexes.nasdaqomx.com/docs/methodology_NDX.pdf)
 - [AMF : ce qu'il faut savoir sur les ETF (trackers) avant d'investir](https://www.amf-france.org/fr/espace-epargnants/comprendre-les-produits-financiers/placements-collectifs/trackers-etf)
+
+## Q: Qu'est-ce que l'indice de confiance des consommateurs ?
+
+_2026-12-22 21:09 CET_
+
+L'indice de confiance des consommateurs mesure le moral des ménages à partir d'une enquête mensuelle : on leur demande comment ils jugent leur situation financière, l'emploi et l'économie aujourd'hui, et ce qu'ils attendent pour les mois à venir. Aux États-Unis, le plus suivi est celui du Conference Board, calculé sur une base 100 en 1985 ; en France, l'Insee publie un indicateur synthétique construit à partir des réponses d'environ 2 000 ménages, dont la moyenne de long terme vaut 100. Les marchés le regardent parce que la consommation des ménages pèse environ les deux tiers de l'économie américaine : un moral en berne annonce souvent des dépenses plus prudentes, donc moins de ventes pour les entreprises. Ce 22 décembre, l'indice du Conference Board est tombé à 92,2 contre 102,4 en novembre, alors que les économistes attendaient environ 101,6 (Boursorama) : c'est la surprise, plus que le chiffre lui-même, qui a pesé sur Wall Street. Il reste un indicateur d'opinion, parfois volatil, qui ne se traduit pas toujours par une baisse réelle des achats.
+
+**Références**
+- [Insee : note méthodologique de l'enquête mensuelle de conjoncture auprès des ménages](https://www.insee.fr/fr/metadonnees/source/fichier/Cam_m.pdf)
+- [Insee : publication mensuelle de l'indicateur synthétique de confiance des ménages (exemple de février 2024)](https://www.insee.fr/fr/statistiques/7928049)
+- [The Conference Board : US Consumer Confidence Index ⚠️](https://www.conference-board.org/topics/consumer-confidence)

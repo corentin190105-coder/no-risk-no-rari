@@ -1,6 +1,317 @@
 {
   "points": [
     {
+      "date": "2026-12-22",
+      "titre": "Le CAC 40 tient bon malgré la chute des puces après la loi américaine sur les exportations vers la Chine",
+      "resume": "Le CAC 40 gagne 0,55 % à 8 267,09 points, sa quatrième hausse d'affilée, porté par les banques et l'énergie alors que le pétrole bondit d'environ 3 %. Les semi-conducteurs plongent après l'adoption par le Congrès américain d'une loi qui durcit les exportations de puces vers la Chine : Soitec perd 8,4 % et STMicroelectronics 3,8 %. Wall Street recule, également pénalisée par une chute inattendue du moral des ménages américains.",
+      "humeur": "hausse",
+      "indices": [
+        {
+          "nom": "CAC 40",
+          "valeur": "8 267,09 pts",
+          "variation": 0.55
+        },
+        {
+          "nom": "Euro Stoxx 50",
+          "valeur": "≈ 6 173 pts",
+          "variation": 0.21
+        },
+        {
+          "nom": "S&P 500 (provisoire, vers 21h)",
+          "valeur": "≈ 7 305 pts",
+          "variation": -0.6
+        },
+        {
+          "nom": "Nasdaq Composite (provisoire, vers 21h)",
+          "valeur": "≈ 24 689 pts",
+          "variation": -1.31
+        },
+        {
+          "nom": "Nikkei 225 (clôture)",
+          "valeur": "≈ 61 014 pts",
+          "variation": -0.69
+        },
+        {
+          "nom": "Hang Seng (clôture)",
+          "valeur": "≈ 22 231 pts",
+          "variation": 0.07
+        },
+        {
+          "nom": "Brent",
+          "valeur": "≈ 93 $",
+          "variation": 3.1
+        },
+        {
+          "nom": "Or (environ)",
+          "valeur": "≈ 3 596 $",
+          "variation": -1.2
+        },
+        {
+          "nom": "Euro/dollar",
+          "valeur": "≈ 1,070 $",
+          "variation": -0.02
+        }
+      ],
+      "macro": [
+        {
+          "titre": "Washington verrouille les puces, l'Europe touchée",
+          "texte": "Après le Sénat, la Chambre des représentants a adopté par 331 voix contre 0 une loi qui durcit les exportations de puces d'IA et de machines vers la Chine ; elle attend la signature de Donald Trump et pousse les Pays-Bas et le Japon à durcir leurs propres contrôles (Quartz, XTB). Pékin promet des contre-mesures et l'Union européenne dénonce une portée extraterritoriale. L'indice américain des puces chute d'environ 5 %, ASML perd 3,2 % et Soitec 8,4 %."
+        },
+        {
+          "titre": "Le moral des ménages américains décroche",
+          "texte": "L'indice de confiance du Conference Board tombe à 92,2 en décembre contre 102,4 en novembre, très en dessous des 101,6 attendus (Boursorama). C'est un signal de prudence sur la consommation, moteur de l'économie américaine. L'indice d'inflation PCE, mesure préférée de la Fed, est publié mercredi avec le PIB du troisième trimestre."
+        },
+        {
+          "titre": "Le pétrole s'enflamme sur le Golfe",
+          "texte": "Le Brent gagne environ 3 % vers 93 dollars et le WTI environ 3,6 % vers 84,60 dollars après des attaques des Houthis contre des installations saoudiennes et des explosions sur quatre pétroliers dans le détroit d'Ormuz (Boursorama, d'après Reuters). Un baril durablement plus cher alimenterait l'inflation au moment où la BCE vient de relever ses taux. Le taux américain à 10 ans se maintient autour de 5 %."
+        },
+        {
+          "titre": "Défense et banques soutiennent Paris",
+          "texte": "Les banques européennes gagnent environ 0,8 % et la défense 0,3 % (Boursorama). Safran annonce le rachat de Triumph Geared Solutions, spécialiste des transmissions de puissance pour moteurs d'avion, pour environ 570 millions (BFM Bourse, XTB). Les immatriculations européennes de novembre progressent de 7,8 %, mais reculent de 1,3 % pour Stellantis et de 6,6 % pour Renault (XTB)."
+        }
+      ],
+      "portefeuille": {
+        "valeur": 759.99,
+        "pv": -39.29,
+        "texte": "Ton portefeuille vaut 759,99 € pour 799,28 € investis, soit -39,29 €, contre -35,21 € hier : il perd environ 4,10 € dans la séance. STMicroelectronics (-3,8 % à 41,77 €) et l'ETF Nasdaq-100 (environ -2,2 % à 6,739 €) pèsent, tandis que l'ETF CAC 40 (+0,6 %), Air Liquide (+1 % à 184,06 €) et Stellantis (+0,7 % à 2,851 €) limitent la baisse."
+      },
+      "valeurs": [
+        {
+          "nom": "STMicroelectronics",
+          "texte": "Recul de 3,8 % à 41,77 € avec tout le secteur après le vote de la loi américaine sur les exportations de puces vers la Chine (Boursorama). Le titre reste au-dessus de ses moyennes 20 et 50 jours (environ 39,02 € et 40,13 €) et à environ 1,6 ATR de ton niveau de sortie de 38,61 €."
+        },
+        {
+          "nom": "Stellantis",
+          "texte": "Le titre a gagné plus de 4 % le matin puis finit à 2,851 € (+0,7 %), malgré l'arrêt de l'usine de Rennes pendant février faute de demande pour le Citroën C5 Aircross ; ses immatriculations européennes reculent de 1,3 % en novembre (XTB)."
+        },
+        {
+          "nom": "Soitec",
+          "texte": "Chute de 8,4 % à 105,40 €, plus forte baisse du SBF 120, dans la vente des puces liée à la loi américaine (BFM Bourse)."
+        },
+        {
+          "nom": "Riber",
+          "texte": "Nouvelle hausse de 7 % à 8,96 € au lendemain de sa commande dans l'informatique quantique, sans annonce supplémentaire identifiée."
+        },
+        {
+          "nom": "Amundi PEA Nasdaq-100",
+          "texte": "L'ETF recule d'environ 2,2 % à 6,739 € avec la baisse des valeurs technologiques américaines (Nvidia -4 %, AMD -6,7 %, Boursorama) ; la variation exacte dépend du cours de référence d'hier, que les sources ne donnent pas de façon identique."
+        }
+      ],
+      "idees": [
+        {
+          "nom": "Safran",
+          "isin": "FR0000073272",
+          "risque": "Modéré",
+          "prix": "≈ 324 € la part",
+          "texte": "Le motoriste et équipementier aéronautique gagne 0,7 % à 323,60 € après l'annonce du rachat de Triumph Geared Solutions, spécialiste des boîtes de transmission de puissance pour moteurs d'avion, pour environ 570 millions (BFM Bourse, XTB). Cette acquisition renforce son activité d'équipements, portée par la hausse des cadences d'Airbus et par la défense, et le titre évolue au-dessus de ses moyennes 20 et 50 jours (environ 311 € et 304 €). Le principal risque : une part coûte plus de 300 €, près de la moitié de ton portefeuille, et le titre se paie déjà cher après une forte hausse en 2026."
+        },
+        {
+          "nom": "Vallourec",
+          "isin": "FR0013506730",
+          "risque": "Élevé",
+          "prix": "≈ 16 € la part",
+          "texte": "Le fabricant de tubes en acier pour les puits de pétrole et de gaz est une façon abordable de jouer la remontée du pétrole : le Brent bondit d'environ 3 % vers 93 dollars après des attaques contre des installations saoudiennes et des pétroliers près d'Ormuz (Boursorama). Pourtant, le titre finit stable à 16,08 €, sous sa moyenne 50 jours (environ 17,25 €), après une baisse marquée sur un mois avec les valeurs pétrolières (Idéal Investisseur) : il n'a pas encore suivi le baril. Le principal risque : la hausse du pétrole repose sur des tensions qui peuvent retomber vite, et les commandes de forage réagissent avec retard au prix du baril."
+        },
+        {
+          "nom": "Soitec",
+          "isin": "FR0013227113",
+          "risque": "Très élevé",
+          "prix": "≈ 105 € la part",
+          "texte": "Le spécialiste français des plaquettes de silicium pour les puces (téléphones, automobile, photonique) chute de 8,4 % à 105,40 €, plus forte baisse du SBF 120, après le vote au Congrès américain d'une loi qui durcit les exportations de puces et de machines vers la Chine (BFM Bourse). La réaction semble surtout émotionnelle : Soitec vend des matériaux, pas des puces d'IA ni des machines visées en priorité, et le titre retombe sur sa moyenne 20 jours (environ 104,50 €). Le principal risque est élevé : Pékin menace de contre-mesures, l'ATR dépasse 6,90 €, soit des écarts de plus de 6 % par jour, et la signature du texte par Donald Trump peut relancer la baisse."
+        }
+      ],
+      "idee": {
+        "nom": "Safran",
+        "isin": "FR0000073272",
+        "risque": "Modéré",
+        "prix": "≈ 324 € la part",
+        "texte": "Le motoriste et équipementier aéronautique gagne 0,7 % à 323,60 € après l'annonce du rachat de Triumph Geared Solutions, spécialiste des boîtes de transmission de puissance pour moteurs d'avion, pour environ 570 millions (BFM Bourse, XTB). Cette acquisition renforce son activité d'équipements, portée par la hausse des cadences d'Airbus et par la défense, et le titre évolue au-dessus de ses moyennes 20 et 50 jours (environ 311 € et 304 €). Le principal risque : une part coûte plus de 300 €, près de la moitié de ton portefeuille, et le titre se paie déjà cher après une forte hausse en 2026."
+      },
+      "concept": {
+        "terme": "L'indice de confiance des consommateurs",
+        "texte": "L'indice de confiance des consommateurs mesure le moral des ménages à partir d'une enquête mensuelle : on leur demande comment ils jugent leur situation financière, l'emploi et l'économie aujourd'hui, et ce qu'ils attendent pour les mois à venir. Aux États-Unis, le plus suivi est celui du Conference Board, calculé sur une base 100 en 1985 ; en France, l'Insee publie un indicateur synthétique construit à partir des réponses d'environ 2 000 ménages, dont la moyenne de long terme vaut 100. Les marchés le regardent parce que la consommation des ménages pèse environ les deux tiers de l'économie américaine : un moral en berne annonce souvent des dépenses plus prudentes, donc moins de ventes pour les entreprises. Ce 22 décembre, l'indice du Conference Board est tombé à 92,2 contre 102,4 en novembre, alors que les économistes attendaient environ 101,6 (Boursorama) : c'est la surprise, plus que le chiffre lui-même, qui a pesé sur Wall Street. Il reste un indicateur d'opinion, parfois volatil, qui ne se traduit pas toujours par une baisse réelle des achats.",
+        "references": [
+          {
+            "titre": "Insee : note méthodologique de l'enquête mensuelle de conjoncture auprès des ménages",
+            "url": "https://www.insee.fr/fr/metadonnees/source/fichier/Cam_m.pdf"
+          },
+          {
+            "titre": "Insee : publication mensuelle de l'indicateur synthétique de confiance des ménages (exemple de février 2024)",
+            "url": "https://www.insee.fr/fr/statistiques/7928049"
+          },
+          {
+            "titre": "The Conference Board : US Consumer Confidence Index ⚠️",
+            "url": "https://www.conference-board.org/topics/consumer-confidence"
+          }
+        ]
+      },
+      "courtTerme": {
+        "contexte": "Le marché parisien reste porteur en surface (CAC 40 +0,55 % à 8 267,09 points, quatrième hausse d'affilée), mais le contexte est peu favorable pour agir à court terme : les puces chutent après le vote de la loi américaine sur les exportations vers la Chine, Wall Street recule (Nasdaq environ -1,4 % en séance) et la confiance des ménages américains s'effondre à 92,2. Ce qui change depuis hier : le pétrole bondit d'environ 3 % vers 93 dollars sur des attaques dans le Golfe, et la semaine de Noël reste écourtée avec le PCE américain mercredi. Aucune idée ne passe ce soir les critères Favorable ou Spéculatif : Riber a dépassé 2 ATR depuis son catalyseur, TotalEnergies n'a pas repris sa moyenne 50 jours et Soitec est encore sous le coup d'un catalyseur négatif. Le journal compte 5 idées closes, toutes Spéculatif, pour une seule gagnante : sous 10 idées l'échantillon est trop petit pour conclure, mais il pousse à la prudence. Sur tes lignes : STMicroelectronics recule à 41,77 € (-3,8 %), encore environ 3,15 € au-dessus de ton niveau de sortie de 38,61 €, soit environ 1,6 ATR, à surveiller si Donald Trump signe la loi ; Stellantis a rendu l'essentiel de sa hausse du matin (2,851 €), très loin sous 3,75 € ; Air Liquide (184,06 €) garde sa marge au-dessus de 171 €.",
+        "retro": "Bilan à 5 jours, intermédiaire (avis du 15 décembre) : Derichebourg (Spéculatif) a été invalidée le 16 décembre, -5,12 % net au journal ; Soitec (Attendre, entrée à 106 € seulement si Micron était bien accueilli) n'a pas été déclenchée car Micron a déçu, et le titre passe de 101,50 € à 105,40 € (+3,8 %) après sa chute du jour : la prudence a fait rater un petit gain. Air France-KLM (Attendre, entrée sur repli à 15,40 €) passe de 16,015 € à 15,66 € ; le fichier de cours ne donne pas les plus bas, donc je ne peux pas confirmer si l'entrée a été touchée. Virbac (Éviter) passe de 386,50 € à 383 € : l'avis a évité une petite perte. Bilan à 10 jours, définitif (avis du 8 décembre) : Derichebourg a été invalidée (-5,12 %) ; Infineon (Attendre, entrée après une clôture au-dessus de 48,50 €) a rempli la condition le 21 décembre vers 49,80 € puis retombe à 48,68 € avec les puces, soit environ -3,3 % net de frais sur 200 € pour qui serait entré, sans toucher l'objectif de 54 € ni l'invalidation de 45,85 €. Wallix n'avait pas de niveaux.",
+        "opportunites": [
+          {
+            "nom": "Riber",
+            "isin": "FR0000075954",
+            "compte": "PEA",
+            "avis": "Attendre",
+            "horizon": "2 à 10 jours, à partir d'un repli",
+            "catalyseur": "Commande d'équipement d'épitaxie par un acteur européen de l'informatique quantique photonique, annoncée le 21 décembre et livrable en 2027",
+            "cours": "8,96 €",
+            "entree": "8,20 €, seulement sur un repli",
+            "invalidation": "7,65 €",
+            "objectif": "9,40 €",
+            "ratio": "2,2",
+            "frais": "41 actions pour environ 336 € ; perte maximale environ 24,55 € et gain visé environ 47,20 €, nets de 2 € de frais. Une ligne de cette taille pèserait près de la moitié de ton portefeuille",
+            "these": "Riber fabrique des machines qui déposent des couches d'atomes pour produire des lasers, des puces optiques et des composants quantiques. Le catalyseur est daté : la commande annoncée le 21 décembre par un acteur européen de l'informatique quantique photonique, livrable en 2027 (BFM Bourse). Ce mardi, le titre prolonge sa hausse de 7 % à 8,96 €, sans nouvelle annonce identifiée, très au-dessus de ses moyennes 20 et 50 jours (environ 7,21 € et 6,62 €, data/cours.json). Le volume du jour reste soutenu, environ 217 000 titres échangés. Ce qui a changé depuis hier : le cours est désormais monté d'environ 1,46 €, soit près de 2,9 ATR, depuis la clôture d'avant l'annonce (7,50 €), au-delà de la limite de 2 ATR de la méthode. Ce qui contredit l'idée : le montant de la commande n'est pas publié, la valeur est petite et nerveuse, et la précédente idée sur Riber (19 novembre) a été invalidée en un jour. J'attends donc un repli vers 8,20 € pour une entrée raisonnable, en sachant qu'il peut ne jamais venir.",
+            "risque": "Après deux séances de forte hausse, un retour rapide vers 8 € est fréquent sur une petite valeur, et sans montant de commande la hausse repose sur l'enthousiasme pour le quantique."
+          },
+          {
+            "nom": "TotalEnergies",
+            "isin": "FR0014000MR3",
+            "compte": "PEA",
+            "avis": "Attendre",
+            "horizon": "2 à 10 jours",
+            "catalyseur": "Bond du Brent d'environ 3 % vers 93 dollars le 22 décembre après des attaques contre des installations saoudiennes et des explosions sur quatre pétroliers près d'Ormuz",
+            "cours": "78,83 €",
+            "entree": "80,20 €, après une clôture au-dessus de 80 €",
+            "invalidation": "78,50 €",
+            "objectif": "83,80 €",
+            "ratio": "2,1",
+            "frais": "4 actions pour environ 321 € (plafond de 400 €) ; perte maximale environ 8,80 € et gain visé environ 12,40 €, nets de 2 € de frais",
+            "these": "TotalEnergies produit et vend du pétrole, du gaz, de l'électricité et des carburants dans le monde entier. Le fait nouveau est daté : ce 22 décembre, le Brent gagne environ 3 % vers 93 dollars après des attaques des Houthis contre des installations saoudiennes et des explosions sur quatre pétroliers dans le détroit d'Ormuz (Boursorama, d'après Reuters). Un baril plus cher améliore mécaniquement les revenus de la production, ce qui soutient souvent le titre. Pourtant l'action ne gagne que 1,1 % à 78,83 €, entre sa moyenne 20 jours (environ 78,41 €) et sa moyenne 50 jours (environ 79,97 €), qu'elle n'a pas reprise. Ce qui contredit l'idée : la hausse du pétrole vient de tensions qui peuvent retomber, l'indice d'inflation PCE tombe mercredi, et la semaine de Noël aux volumes faibles peut fausser les signaux. Elle passerait à Favorable après une clôture au-dessus de 80 €, la moyenne 50 jours, avec un Brent qui tient au-dessus de 90 dollars.",
+            "risque": "Une détente au Moyen-Orient ferait retomber le baril aussi vite qu'il est monté, et le titre resterait sous sa moyenne 50 jours."
+          },
+          {
+            "nom": "Soitec",
+            "isin": "FR0013227113",
+            "compte": "PEA",
+            "avis": "Éviter",
+            "horizon": "sans objet",
+            "catalyseur": "Loi américaine sur les exportations de puces vers la Chine adoptée par le Congrès, en attente de signature",
+            "cours": "105,40 €",
+            "entree": "aucune",
+            "invalidation": "sans objet",
+            "objectif": "sans objet",
+            "ratio": "sans objet",
+            "frais": "sans objet",
+            "these": "Soitec fabrique des plaquettes de silicium spéciales utilisées dans les puces des téléphones, des voitures et de la photonique. Le titre chute de 8,4 % à 105,40 € après le vote de la loi américaine qui durcit les exportations de puces et de machines vers la Chine (BFM Bourse, Boursorama). Le catalyseur est négatif et pas encore terminé : la signature de Donald Trump et les contre-mesures promises par Pékin restent à venir (Quartz). Le titre retombe sur sa moyenne 20 jours (environ 104,50 €) et reste sous sa moyenne 50 jours (environ 109,20 €), avec un ATR de 6,92 € : une invalidation d'au moins 1 ATR donnerait une ligne minuscule pour une perte de 25 €. Il faudrait au minimum une clôture au-dessus de 110 € et une réaction connue de Pékin pour réétudier le titre.",
+            "risque": "Acheter une chute avant la fin du feuilleton réglementaire, c'est parier contre un flux de nouvelles encore négatif."
+          }
+        ]
+      },
+      "lecon": {
+        "titre": "Psychologie de l'investisseur : le biais de confirmation, ne lire que ce qui nous donne raison",
+        "niveau": "Intermédiaire",
+        "texte": "Le biais de confirmation est la tendance à chercher, retenir et croire surtout les informations qui confirment ce que l'on pense déjà. Un investisseur convaincu par une action lit les articles enthousiastes, survole les mauvaises nouvelles et trouve toujours une raison de rester optimiste. Le danger est double : on surestime ses chances de succès et on réagit trop tard quand les faits changent. Ce biais est renforcé par les forums et les réseaux sociaux, où l'on suit surtout des personnes qui pensent comme nous. Pour s'en protéger, écris avant d'acheter ta thèse en une phrase et ce qui la rendrait fausse, avec un niveau de prix précis. Cherche ensuite volontairement l'argument contraire le plus solide : qu'est-ce que le vendeur de l'action sait ou croit ? Enfin, relis régulièrement ton journal d'idées : il montre les cas où tu avais tort, que la mémoire a tendance à effacer.",
+        "exemple": "Riber a pris environ 11,6 % le 21 décembre puis 7 % ce 22 décembre, de 7,50 € à 8,96 € (data/cours.json), après une commande dans le quantique. Un investisseur sous l'emprise du biais retiendrait seulement le mot « quantique » et oublierait que le montant de la commande n'est pas publié, que le titre est monté de près de 2,9 ATR en deux séances et que la précédente idée sur Riber, le 19 novembre, a été invalidée dès le lendemain avec -7,3 %. Écrire à l'avance « je me trompe si le cours clôture sous 7,65 € » oblige à regarder les faits plutôt que l'histoire.",
+        "references": [
+          {
+            "titre": "AMF : mieux connaître ses réactions pour mieux investir, comprendre les biais comportementaux",
+            "url": "https://www.amf-france.org/fr/espace-epargnants/actualites-mises-en-garde/mieux-connaitre-ses-reactions-pour-mieux-investir-comprendre-les-biais-comportementaux"
+          },
+          {
+            "titre": "AMF : guide en PDF sur les biais comportementaux de l'investisseur",
+            "url": "https://www.amf-france.org/sites/institutionnel/files/pdf/69505/fr/Mieux_connaitre_ses_reactions_pour_mieux_investir__comprendre_les_biais_comportementaux.pdf?1784165163"
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Tu détiens une action et tu ne lis plus que les articles positifs à son sujet. Quel réflexe limite le biais de confirmation ?",
+          "choix": [
+            "Vendre dès qu'un article négatif paraît",
+            "Suivre davantage de comptes qui partagent ton avis",
+            "Écrire à l'avance ce qui rendrait ta thèse fausse, avec un niveau de prix précis",
+            "Ne plus regarder le cours pour éviter le stress"
+          ],
+          "bonne": 2,
+          "explication": "Fixer avant l'achat la condition qui invalide l'idée oblige à confronter la thèse aux faits plutôt qu'aux opinions qui nous plaisent."
+        },
+        {
+          "question": "L'indice de confiance des consommateurs du Conference Board tombe à 92,2 alors que 101,6 était attendu. Pourquoi Wall Street y réagit-elle ?",
+          "choix": [
+            "Parce que la consommation pèse lourd dans l'économie américaine et que l'écart avec l'attente est fort",
+            "Parce que l'indice fixe directement les taux de la Fed",
+            "Parce qu'un indice sous 100 signifie que l'économie est en récession",
+            "Parce que l'indice mesure les ventes réelles des magasins"
+          ],
+          "bonne": 0,
+          "explication": "C'est une enquête d'opinion : elle compte surtout par la surprise qu'elle crée, car un moral en baisse peut annoncer des dépenses plus prudentes."
+        },
+        {
+          "question": "Révision (valorisation) : une action cote 50 € et l'entreprise gagne 5 € par action. Quel est son PER ?",
+          "choix": [
+            "0,1",
+            "5",
+            "250",
+            "10"
+          ],
+          "bonne": 3,
+          "explication": "PER = cours / bénéfice par action = 50 / 5 = 10 : tu paies 10 € pour 1 € de bénéfice annuel."
+        }
+      ],
+      "rendezvous": [
+        {
+          "date": "2026-12-23",
+          "titre": "États-Unis : indice des prix PCE, PIB du troisième trimestre, revenus et dépenses des ménages (14h30)"
+        },
+        {
+          "date": "2026-12-24",
+          "titre": "Veille de Noël : la Bourse de Paris ferme à 14h05, Wall Street à 19h"
+        },
+        {
+          "date": "2026-12-25",
+          "titre": "Noël : Bourses européennes et américaines fermées"
+        },
+        {
+          "date": "2026-12-31",
+          "titre": "Saint-Sylvestre : séance écourtée à Paris, horaires à confirmer auprès d'Euronext"
+        },
+        {
+          "date": "2027-01-01",
+          "titre": "Jour de l'an : marchés fermés ; début de l'interdiction iranienne d'Ormuz pour les navires ayant fait escale en Israël"
+        },
+        {
+          "date": "2027-01-06",
+          "titre": "Zone euro : estimation rapide de l'inflation de décembre (11h, date à confirmer auprès d'Eurostat)"
+        }
+      ],
+      "sources": [
+        {
+          "titre": "Boursorama (Reuters) : l'Europe finit dans le vert avec les banques et la défense, 22/12/2026",
+          "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-avec-les-banques-et-la-defense-029d5007cabfa1f4089c52a6285da694"
+        },
+        {
+          "titre": "BFM Bourse : le CAC 40 poursuit sa remontée vers 8 300 points malgré les semi-conducteurs",
+          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-alors-que-les-semi-conducteurs-ont-flanche-le-cac-40-poursuit-sa-remontee-vers-les-8300-points-1176161.html"
+        },
+        {
+          "titre": "XTB : CAC 40, Stellantis mène, puces en baisse (22/12)",
+          "url": "https://www.xtb.com/fr/analyses-marches/cac-40-stellantis-puces-22-12-2026"
+        },
+        {
+          "titre": "Boursorama : Wall Street plombée par les puces et le moral des ménages",
+          "url": "https://www.boursorama.com/bourse/actualites/wall-street-plombee-par-les-puces-et-le-moral-des-menages-523c34c8744f0935ce7655972554501a"
+        },
+        {
+          "titre": "Quartz : Wall Street chute après l'adoption de la loi sur les exportations de puces",
+          "url": "https://fr.qz.com/wall-street-falls-house-passes-chip-export-bill-nvidia-122226"
+        },
+        {
+          "titre": "Idéal Investisseur : actualités Vallourec",
+          "url": "https://www.ideal-investisseur.fr/en/stock-news/vallourec/FR0013506730?page=1"
+        },
+        {
+          "titre": "FXNX : calendrier des estimations d'inflation de la zone euro 2027",
+          "url": "https://fxnx.com/fr/blog/calendrier-estimations-inflation-hicp-zone-euro-2027-eurostat"
+        },
+        {
+          "titre": "data/cours.json (Yahoo Finance, non officiel) : cours de clôture, moyennes et ATR",
+          "url": "https://corentin190105-coder.github.io/no-risk-no-rari/data/cours.json"
+        }
+      ]
+    },
+    {
       "date": "2026-12-21",
       "titre": "Le CAC 40 repasse 8 200 points avec l'automobile et la défense, Vinci plombé par la fiscalité",
       "resume": "Le CAC 40 gagne 0,82 % à 8 221,56 points dans une séance calme d'avant Noël, porté par Stellantis (+5,4 %), Renault (+4,5 %), ArcelorMittal (+5,1 %), Airbus et Thales. Vinci (-3,75 %) et Eiffage (-2,2 %) reculent après avoir abaissé leurs prévisions à cause des taxes prévues par le budget 2027. Wall Street avance prudemment avant l'indice d'inflation PCE de mercredi, alors que le Sénat américain a adopté un durcissement des exportations de puces.",
@@ -9100,349 +9411,6 @@
         {
           "titre": "Données de cours : data/cours.json et data/radar.json (Yahoo Finance, source non officielle)",
           "url": "https://corentin190105-coder.github.io/no-risk-no-rari/data/radar.json"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-20",
-      "titre": "La défiance envers l'IA fait plonger les Bourses, le CAC 40 perd plus de 5 % sur la semaine",
-      "resume": "Le CAC 40 a cédé 1,89 % à 7 927,75 points, sa cinquième baisse d'affilée et sa pire semaine depuis mars (-5,27 %), et l'Euro Stoxx 50 a perdu 2,81 % (Zonebourse, Yahoo Finance). Les semi-conducteurs ont été balayés, avec STMicroelectronics (-10,8 %), Soitec (-11,85 %) et ASML (-9,3 %), alors que Sanofi, Capgemini et Danone ont résisté. À Wall Street, le Nasdaq perdait plus de 4 % vers 21h et Anthropic environ 12 %, au lendemain de son entrée en Bourse record.",
-      "humeur": "baisse",
-      "indices": [
-        {
-          "nom": "CAC 40",
-          "valeur": "7 927,75 pts",
-          "variation": -1.89
-        },
-        {
-          "nom": "Euro Stoxx 50",
-          "valeur": "5 941,95 pts",
-          "variation": -2.81
-        },
-        {
-          "nom": "S&P 500 (provisoire, vers 21h)",
-          "valeur": "≈ 6 969 pts",
-          "variation": -2.89
-        },
-        {
-          "nom": "Nasdaq Composite (provisoire, vers 21h)",
-          "valeur": "≈ 22 831 pts",
-          "variation": -4.39
-        },
-        {
-          "nom": "Nikkei 225",
-          "valeur": "56 437 pts",
-          "variation": -5.1
-        },
-        {
-          "nom": "Hang Seng (fin de séance)",
-          "valeur": "≈ 22 340 pts",
-          "variation": -2.2
-        },
-        {
-          "nom": "Brent",
-          "valeur": "≈ 91,34 $",
-          "variation": -0.7
-        },
-        {
-          "nom": "Or (par rapport à jeudi soir)",
-          "valeur": "≈ 3 558 $",
-          "variation": -3.2
-        },
-        {
-          "nom": "Euro/dollar",
-          "valeur": "≈ 1,0983 $",
-          "variation": 0.16
-        }
-      ],
-      "macro": [
-        {
-          "titre": "La vente sur l'IA s'étend à toute la planète",
-          "texte": "Les doutes sur la rentabilité des dépenses colossales dans l'IA, de plus en plus financées par l'emprunt, ont provoqué une nouvelle vague de ventes : Micron perdait près de 12 %, Broadcom environ 10 % et Nvidia plus de 6 % vers 17h50, et Anthropic reculait d'environ 10 à 12 % (AFP via Zonebourse). Les investisseurs craignent aussi un frein à la construction de centres de données aux États-Unis après la victoire des démocrates aux élections de mi-mandat. Le S&P 500 abandonne plus de 6 % sur la semaine, sa pire semaine depuis avril 2025 (Moneyvox)."
-        },
-        {
-          "titre": "Les taux reculent nettement, la Fed reste attendue",
-          "texte": "Les obligations d'État ont servi de refuge : le taux américain à 10 ans perd environ 10 points de base à 4,95 %, le Bund allemand revient à 3,30 % et l'OAT française à 4,87 % (Reuters via Zonebourse). Le marché anticipe toujours une hausse des taux de la Fed le 9 décembre, et l'inflation PCE d'octobre, publiée mardi 25 novembre à 14h30, sera le prochain test. La BCE décide le 17 décembre."
-        },
-        {
-          "titre": "Asie : la pire semaine depuis des années pour les marchés des puces",
-          "texte": "Le Nikkei a chuté de 5,1 % à 56 437 points, le Kospi coréen de 5,2 % et l'indice de Taïwan de 6,2 %, sa pire semaine depuis 1991 (24/7 Wall St.). Ces marchés dépendent fortement des fabricants de puces, premiers touchés par la défiance envers l'IA. Hong Kong a limité la casse (environ -2,2 %)."
-        },
-        {
-          "titre": "Pétrole en repli, or sous pression",
-          "texte": "Le Brent recule de 0,7 % à 91,34 dollars (Reuters) : Donald Trump a déclaré au site Axios qu'il ne se « précipiterait » pas pour frapper de nouveau l'Iran, tandis que la coalition menée par l'Arabie saoudite a visé le port yéménite de Hodeïda (Zonebourse). L'or glisse vers 3 558 dollars et signe sa pire semaine depuis mars, pénalisé par les paris sur une hausse des taux de la Fed (USAGold)."
-        }
-      ],
-      "portefeuille": {
-        "valeur": 730.65,
-        "pv": -68.63,
-        "texte": "Ton portefeuille vaut 730,65 € pour 799,28 € investis, soit -68,63 €, en recul d'environ 26,70 € sur la journée. STMicroelectronics (-10,8 %) et l'ETF Nasdaq-100 (-5,1 %) expliquent près de 60 % de la baisse, alors qu'Air Liquide (-0,8 %) et le Core CAC 40 (-1,8 %) ont mieux résisté."
-      },
-      "valeurs": [
-        {
-          "nom": "STMicroelectronics",
-          "texte": "Ce qui a changé : chute de 10,81 % à 36,72 € (ABC Bourse), plus forte baisse du CAC 40, sur un volume proche du double de la moyenne. Le titre clôture sous ton niveau de sortie de 38,61 € : la règle de vente s'applique."
-        },
-        {
-          "nom": "Amundi PEA Nasdaq-100",
-          "texte": "L'ETF perd 5,1 % à 6,189 € (ABC Bourse), à son plus bas de six mois, et pourrait encore subir lundi la fin de séance américaine (Nasdaq vers -4,4 % à 21h, provisoire)."
-        },
-        {
-          "nom": "Stellantis",
-          "texte": "Recul de 3,46 % à 3,13 € (ABC Bourse), nouveau plus bas de l'année, sans nouvelle propre à la société trouvée ce soir. Toujours sous ton niveau de sortie de 3,75 €."
-        },
-        {
-          "nom": "Soitec",
-          "texte": "Chute de 11,85 % à 96,30 € (ABC Bourse) : l'idée spéculative arrive à échéance ce soir, entrée de 105 € touchée le 12 novembre, sans objectif ni invalidation atteints, soit -9,29 % net sur 200 €."
-        },
-        {
-          "nom": "Air Liquide",
-          "texte": "Simple repli de 0,82 % vers 188 € (Zonebourse), loin de ton niveau de sortie de 171 € : la ligne la plus défensive de ton portefeuille a joué son rôle."
-        }
-      ],
-      "idees": [
-        {
-          "nom": "Siemens Energy",
-          "isin": "DE000ENER6Y0",
-          "risque": "Élevé",
-          "prix": "≈ 119 € la part",
-          "texte": "Siemens Energy fabrique des turbines à gaz, des équipements de réseau électrique et des éoliennes, très demandés pour alimenter les centres de données. Vendredi, le titre a perdu 6,33 % avec toute la chaîne de l'IA (AFP via Zonebourse), alors que le groupe mettait en avant un carnet de commandes record autour de ses résultats du 11 novembre (Admiral Markets). Une vente aussi générale peut, à terme, créer des points d'entrée sur des sociétés dont la demande d'électricité reste réelle, mais rien n'indique que la baisse soit finie. Le principal risque : un vrai ralentissement des investissements dans les centres de données, notamment si les démocrates, vainqueurs des élections de mi-mandat, durcissent la régulation, avec un titre très volatil (environ 7 € de variation moyenne par jour)."
-        },
-        {
-          "nom": "Danone",
-          "isin": "FR0000120644",
-          "risque": "Modéré",
-          "prix": "≈ 69,70 € la part",
-          "texte": "Danone vend des produits laitiers, des eaux et de la nutrition médicale, des besoins qui ne dépendent pas de l'IA. Vendredi, il fait partie des rares hausses du CAC 40 (+0,74 %, Zonebourse) pendant que la tech s'effondre : c'est la rotation vers les valeurs défensives. Ce type de titre peut amortir les baisses d'un portefeuille très exposé à la technologie, ce qui est le sujet de la leçon du jour. Le principal risque : le titre a déjà beaucoup monté (RSI supérieur à 70 jeudi soir selon le radar), et si la peur sur l'IA retombe, l'argent peut quitter les défensives aussi vite qu'il est venu."
-        },
-        {
-          "nom": "Orange",
-          "isin": "FR0000133308",
-          "risque": "Modéré",
-          "prix": "≈ 15,30 € la part",
-          "texte": "Orange est l'opérateur télécom historique français, aux revenus réguliers d'abonnements, qui verse un dividende. Vendredi, le titre gagne 0,53 % (Zonebourse) dans un marché en forte baisse, aidé par la chute des taux d'emprunt (OAT à 10 ans à 4,87 %, -6,8 points de base, Reuters), qui rend les valeurs à dividende plus attractives. Avec une part autour de 15 €, il est accessible avec un petit budget. Le principal risque : la concurrence sur les prix en France et une dette importante, et le titre a déjà buté sur une résistance vers 15,60 € (Idéal Investisseur)."
-        }
-      ],
-      "idee": {
-        "nom": "Siemens Energy",
-        "isin": "DE000ENER6Y0",
-        "risque": "Élevé",
-        "prix": "≈ 119 € la part",
-        "texte": "Siemens Energy fabrique des turbines à gaz, des équipements de réseau électrique et des éoliennes, très demandés pour alimenter les centres de données. Vendredi, le titre a perdu 6,33 % avec toute la chaîne de l'IA (AFP via Zonebourse), alors que le groupe mettait en avant un carnet de commandes record autour de ses résultats du 11 novembre (Admiral Markets). Une vente aussi générale peut, à terme, créer des points d'entrée sur des sociétés dont la demande d'électricité reste réelle, mais rien n'indique que la baisse soit finie. Le principal risque : un vrai ralentissement des investissements dans les centres de données, notamment si les démocrates, vainqueurs des élections de mi-mandat, durcissent la régulation, avec un titre très volatil (environ 7 € de variation moyenne par jour)."
-      },
-      "concept": {
-        "terme": "La bulle spéculative",
-        "texte": "Une bulle spéculative se forme quand le prix d'un actif monte bien au-delà de la valeur que justifient ses bénéfices futurs, porté surtout par l'espoir de le revendre plus cher à quelqu'un d'autre. La Banque de France la décrit en plusieurs étapes : une nouveauté qui attire les acheteurs, un emballement souvent nourri par le crédit, puis un retournement brutal quand la confiance disparaît, avec des effets possibles sur l'économie réelle. Vendredi, les doutes sur la rentabilité de l'IA ont fait perdre plus de 7 % au Nasdaq sur la semaine, et les analystes de Meilleurtaux Placement pointent les « financements circulaires », où des géants de la tech financent des entreprises qui leur achètent ensuite leurs produits (Moneyvox). Une forte baisse ne prouve pas à elle seule qu'une bulle éclate : on ne peut souvent le dire qu'après coup, et les grands groupes de l'IA restent aujourd'hui très rentables, contrairement à ceux de la bulle internet de 2000. Notion présentée à titre éducatif, sans conseil.",
-        "references": [
-          {
-            "titre": "Banque de France : bulle spéculative (ABC de l'économie)",
-            "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/bulle-speculative"
-          },
-          {
-            "titre": "Investopedia : What Is an Economic Bubble? ⚠️",
-            "url": "https://www.investopedia.com/terms/b/bubble.asp"
-          }
-        ]
-      },
-      "courtTerme": {
-        "contexte": "Le marché n'est pas porteur pour agir à court terme : le CAC 40 finit à 7 927,75 points (-1,89 %), cinquième baisse d'affilée et -5,27 % sur la semaine (Zonebourse), et le Nasdaq perd plus de 4 % (provisoire), dans une vente qui touche d'abord les puces. Aucune idée ne passe les critères Favorable, et je n'ajoute aucune idée Spéculatif ce soir : le journal compte 3 idées closes, toutes Spéculatif et toutes perdantes (Vusion -4,55 %, Riber -7,30 %, Soitec -9,29 % à l'échéance), un échantillon trop petit pour juger la méthode mais un signal clair de prudence dans ce marché. Sur tes lignes, STMicroelectronics a clôturé à 36,72 €, sous ton niveau de sortie de 38,61 € : la règle de vente s'applique, comme pour Stellantis (3,13 €, sortie à 3,75 €), alors qu'Air Liquide (environ 188 €) reste loin de 171 €.",
-        "retro": "Bilan intermédiaire à 5 séances de l'avis du 13 novembre : TotalEnergies (Attendre, entrée sur repli à 80,90 €, invalidation 78,80 €, objectif 85,90 €) est bien revenu sous 80,90 €, puis a fini vers 78,6 € vendredi (-1,2 %, Zonebourse), sous l'invalidation : environ -3,6 % net sur 200 €, une perte qu'un repli en tendance baissière ne justifiait pas. Bilan définitif à 10 séances des avis du 6 novembre : Air France-KLM (Attendre, entrée sur repli à 13,00 €) n'est jamais redescendu à ce niveau et valait environ 14,80 € jeudi soir (radar), un gain d'environ 9 % manqué par excès de prudence ; STMicroelectronics (Éviter à 37,64 €) a rebondi jusqu'à 42,71 € avant de finir à 36,72 €, soit -2,4 % : l'avis n'a finalement rien coûté. Bilan du vendredi des 3 idées du 6 novembre : Nexans passe d'environ 123 € à 120 € (-2,4 %), Euronext d'environ 170 € à 165,50 € (-2,6 %) et Riber d'environ 6 € à 5,86 € (-2,3 %), quand le CAC 40 recule de 2,6 % (8 139 à 7 928 points) : elles font jeu égal avec le marché, sans le battre de façon significative.",
-        "opportunites": [
-          {
-            "nom": "Airbus",
-            "isin": "NL0000235190",
-            "compte": "PEA",
-            "avis": "Attendre",
-            "horizon": "2 à 7 jours",
-            "catalyseur": "Visite d'Emmanuel Macron à Toulouse lundi 23 novembre, avec des annonces attendues sur le soutien de l'État à la filière (Élysée, AFP)",
-            "cours": "189,96 €",
-            "entree": "195,50 €, seulement après une clôture au-dessus",
-            "invalidation": "189,50 €",
-            "objectif": "207,50 €",
-            "ratio": "2,0",
-            "frais": "2 actions : environ 391 €, perte maximale d'environ 14 € frais compris, gain visé d'environ 22 € net de 2 € de frais",
-            "these": "Airbus construit des avions de ligne, des hélicoptères et des satellites. Le catalyseur est daté : lundi 23 novembre, Emmanuel Macron se rend chez Airbus à Toulouse et doit annoncer des mesures de soutien à la filière, ce qui peut rassurer sur les cadences et les sous-traitants. Ce qui a changé depuis jeudi : le titre a perdu 4,13 % à 189,96 € (ABC Bourse, Zonebourse), au plus bas de la séance, entraîné par la vente générale, et passe sous ses moyennes 20 et 50 jours (environ 199 € et 195 €). Le volume du jour (environ 1,4 million de titres) ne montre pas de vente panique. Pour passer à Favorable, il faudrait une clôture au-dessus de 195,50 €, au-dessus du plus haut du jour et de la moyenne 50 jours, avec un volume supérieur à la moyenne, et une annonce concrète lundi. Ce qui contredit l'idée : une visite présidentielle fait rarement bouger durablement un titre de cette taille, je n'ai vérifié ni le consensus ni les positions courtes, et la tendance de marché est très négative.",
-            "risque": "Si la vente sur les marchés continue, le titre peut casser 189,50 € dès l'ouverture lundi, avant même les annonces."
-          },
-          {
-            "nom": "Sanofi",
-            "isin": "FR0000120578",
-            "compte": "PEA",
-            "avis": "Attendre",
-            "horizon": "2 à 10 jours",
-            "catalyseur": "Aucun catalyseur daté : rumeur de rachat de l'américain Insmed (Bloomberg), non confirmée",
-            "cours": "84,92 €",
-            "entree": "aucune pour l'instant",
-            "invalidation": "non fixée",
-            "objectif": "non fixé",
-            "ratio": "non calculé",
-            "frais": "aucun achat proposé",
-            "these": "Sanofi est le premier groupe pharmaceutique français. Vendredi, il a repris 1,35 % à 84,92 € (Moneyvox), parmi les rares hausses du CAC 40, après avoir perdu 2,85 % jeudi sur la rumeur d'un rachat d'Insmed, valorisé environ 26 milliards de dollars. La santé profite de la rotation vers les valeurs défensives. Mais il n'y a pas de catalyseur daté, et Sanofi n'est pas dans le fichier de suivi : sans ATR, il ne peut pas devenir Favorable. Valeur à ajouter au suivi ; elle deviendrait étudiable avec une annonce officielle sur Insmed ou une date de résultats.",
-            "risque": "Une acquisition très chère financée par la dette ferait probablement baisser le titre."
-          },
-          {
-            "nom": "STMicroelectronics",
-            "isin": "NL0000226223",
-            "compte": "PEA",
-            "avis": "Éviter",
-            "horizon": "2 à 10 jours",
-            "catalyseur": "Aucun : vente mondiale sur les puces de l'IA",
-            "cours": "36,72 €",
-            "entree": "aucune",
-            "invalidation": "38,61 €, niveau de sortie cassé à la clôture",
-            "objectif": "aucun",
-            "ratio": "non calculé",
-            "frais": "aucun achat proposé",
-            "these": "STMicroelectronics fabrique des puces pour l'automobile, l'industrie et l'électronique. Vendredi, le titre a chuté de 10,81 % à 36,72 € (ABC Bourse, Zonebourse), plus forte baisse du CAC 40, sur un volume d'environ 4,7 millions de titres, près du double de la moyenne. Il clôture sous ton niveau de sortie de 38,61 €, loin sous ses moyennes 20 et 50 jours (41,06 € et 43,28 €), et proche de son plus bas de six mois (35,82 €). Aucun fait propre à la société n'explique la baisse : c'est la défiance envers tout le secteur. Racheter ici reviendrait à parier sur un rebond sans catalyseur, ce que le test historique ne valide pas.",
-            "risque": "Un rebond technique brutal est possible après une telle chute, mais il n'est pas prévisible."
-          },
-          {
-            "nom": "Vallourec",
-            "isin": "FR0013506730",
-            "compte": "PEA",
-            "avis": "Éviter",
-            "horizon": "2 à 10 jours",
-            "catalyseur": "Résultats du 3e trimestre publiés le 20 novembre, prévisions du 4e trimestre sous les attentes",
-            "cours": "15,48 €",
-            "entree": "aucune",
-            "invalidation": "non fixée",
-            "objectif": "aucun",
-            "ratio": "non calculé",
-            "frais": "aucun achat proposé",
-            "these": "Vallourec fabrique des tubes sans soudure pour le pétrole et le gaz. Vendredi, le titre a chuté de 14,57 % à 15,48 € (Zonebourse) : le résultat brut d'exploitation du 3e trimestre recule de 26 % à 181 millions de dollars, et la société vise 170 à 210 millions au 4e trimestre, contre environ 251 millions attendus par les analystes (Moneyvox). TP ICAP Midcap repousse l'amélioration à 2027. Le volume est environ quatre fois supérieur à la moyenne et le titre passe à son plus bas de six mois. Une déception sur les prévisions pèse souvent plusieurs semaines : aucun signal d'achat.",
-            "risque": "Un rachat de position par des investisseurs de long terme peut faire rebondir le titre, sans que cela soit prévisible."
-          }
-        ]
-      },
-      "lecon": {
-        "titre": "La corrélation : pourquoi plusieurs lignes peuvent baisser en même temps",
-        "niveau": "Intermédiaire",
-        "texte": "Diversifier, ce n'est pas seulement avoir plusieurs lignes : c'est détenir des placements qui ne réagissent pas de la même façon aux mêmes nouvelles. La corrélation mesure ce lien entre deux actifs, de -1 (ils évoluent en sens inverse) à +1 (ils montent et baissent ensemble) ; autour de 0, leurs mouvements sont indépendants. Deux actions du même secteur, comme deux fabricants de puces, sont en général très corrélées, car elles dépendent des mêmes clients et du même cycle. Deux ETF peuvent aussi se recouper : un ETF Monde contient environ 70 % d'actions américaines, dont les grandes valeurs technologiques déjà présentes dans un ETF Nasdaq-100. Les corrélations ne sont pas fixes : dans une panique, elles montent souvent et beaucoup d'actifs risqués baissent ensemble, alors que les obligations d'État ou les valeurs défensives (santé, alimentation) résistent mieux. Pour vérifier ta diversification, regroupe tes lignes par moteur (tech, consommation, industrie) plutôt que par nom, et regarde quelle part de ton portefeuille dépend d'un même moteur. L'AMF rappelle aussi qu'une bonne diversification dépend de ton horizon et de ta tolérance au risque.",
-        "exemple": "Ton portefeuille a perdu environ 26,70 € vendredi. Tes deux lignes les plus liées à la tech, l'ETF Nasdaq-100 (-5,1 %, environ -6,90 €) et STMicroelectronics (-10,8 %, environ -8,90 €), pèsent environ 27 % du portefeuille (197 € sur 731 €) mais expliquent près de 60 % de la perte du jour (15,80 €). À l'inverse, Air Liquide n'a cédé que 0,8 % (environ -1,55 €) : elle dépend de l'industrie et de la santé, pas des centres de données.",
-        "references": [
-          {
-            "titre": "AMF : Bien diversifier son épargne pour atteindre ses objectifs",
-            "url": "https://www.amf-france.org/fr/espace-epargnants/lexique-simulateurs-et-outils-pratiques/mon-zoom-epargne/bien-diversifier-son-epargne-pour-atteindre-ses-objectifs"
-          },
-          {
-            "titre": "AMF : Placements, qu'est-ce qu'une diversification adéquate ?",
-            "url": "https://www.amf-france.org/fr/espace-epargnants/actualites-mises-en-garde/placements-quest-ce-quune-diversification-adequate"
-          },
-          {
-            "titre": "Investopedia : Correlation ⚠️",
-            "url": "https://www.investopedia.com/terms/c/correlation.asp"
-          }
-        ]
-      },
-      "quiz": [
-        {
-          "question": "Vendredi, ton ETF Nasdaq-100 a perdu 5 % et STMicroelectronics 11 %, alors qu'Air Liquide ne perdait que 0,8 %. Qu'est-ce que cela illustre ?",
-          "choix": [
-            "Une corrélation négative entre l'ETF et STMicroelectronics",
-            "Une erreur de cotation sur Euronext",
-            "Une forte corrélation positive : ces deux lignes dépendent du même moteur, la tech",
-            "Une diversification parfaite du portefeuille"
-          ],
-          "bonne": 2,
-          "explication": "Les deux lignes réagissent aux mêmes nouvelles sur l'IA et les puces, donc baissent ensemble. Air Liquide dépend d'autres moteurs et a mieux résisté."
-        },
-        {
-          "question": "Qu'est-ce qui caractérise une bulle spéculative ?",
-          "choix": [
-            "Un prix qui monte bien au-delà de ce que justifient les bénéfices futurs, porté par l'espoir de revendre plus cher",
-            "Toute baisse d'un indice de plus de 10 %",
-            "Une hausse expliquée par des bénéfices records",
-            "Une société qui vient d'entrer en Bourse"
-          ],
-          "bonne": 0,
-          "explication": "La bulle se définit par l'écart entre le prix et la valeur fondamentale. Une baisse forte peut en être le signe, mais ne suffit pas à la prouver."
-        },
-        {
-          "question": "Révision : le RSI d'une action dépasse 70. Que signale-t-il en général ?",
-          "choix": [
-            "Une action en survente, prête à rebondir",
-            "Une société trop endettée",
-            "Un dividende qui va être versé",
-            "Une hausse rapide qui peut s'essouffler (zone de surachat)"
-          ],
-          "bonne": 3,
-          "explication": "Au-dessus de 70, le RSI indique un mouvement de hausse très rapide. Ce n'est pas un signal de vente automatique, mais un appel à la prudence."
-        }
-      ],
-      "rendezvous": [
-        {
-          "date": "2026-11-23",
-          "titre": "Emmanuel Macron chez Airbus à Toulouse, annonces sur la filière"
-        },
-        {
-          "date": "2026-11-25",
-          "titre": "États-Unis : inflation PCE d'octobre (14h30) ; Eramet : fin de la négociation des droits"
-        },
-        {
-          "date": "2026-11-26",
-          "titre": "États-Unis : Thanksgiving, Wall Street fermée"
-        },
-        {
-          "date": "2026-12-01",
-          "titre": "Zone euro : estimation rapide de l'inflation de novembre"
-        },
-        {
-          "date": "2026-12-04",
-          "titre": "États-Unis : rapport sur l'emploi de novembre (Fed le 9 décembre, BCE le 17)"
-        }
-      ],
-      "sources": [
-        {
-          "titre": "Zonebourse : semaine éprouvante pour le CAC 40 qui repasse sous les 8 000 points",
-          "url": "https://www.zonebourse.com/actualite-bourse/semaine-eprouvante-pour-le-cac-40-qui-repasse-sous-les-8-000-points-ce785ed3da80f020"
-        },
-        {
-          "titre": "Zonebourse (AWP/AFP) : l'IA fait de nouveau dérailler les Bourses mondiales",
-          "url": "https://www.zonebourse.com/actualite-bourse/l-ia-fait-de-nouveau-derailler-les-bourses-mondiales-ce785ed3dd88f32d"
-        },
-        {
-          "titre": "Zonebourse (Reuters) : l'Europe finit en nette baisse, l'IA secoue le Nasdaq",
-          "url": "https://www.zonebourse.com/actualite-bourse/l-europe-finit-en-nette-baisse-l-ia-secoue-le-nasdaq-ce785ed3dd88fe22"
-        },
-        {
-          "titre": "Moneyvox : le journal de la Bourse du vendredi 20 novembre 2026",
-          "url": "https://www.moneyvox.fr/bourse/actualites/111354/cac-40-en-baisse-de-pres-de-2-krach-de-ia-ubisoft-le-journal-de-la-bourse-du-vendredi-20-novembre-2026"
-        },
-        {
-          "titre": "24/7 Wall St. : Taïwan, Kospi et Nikkei chutent dans la vente des puces",
-          "url": "https://247wallst.com/investing/2026/11/20/taiwan-stock-market-falls-6-2-to-cap-its-worst-week-since-1991-as-kospi-closes-down-5-2-and-nikkei-225-drops-5-1-in-ai-chip-selloff/"
-        },
-        {
-          "titre": "USAGold : rapport du 20 novembre 2026 sur les métaux précieux",
-          "url": "https://www.usagold.com/daily-precious-metals-market-report-november-20-2026/"
-        },
-        {
-          "titre": "Yahoo Finance : historique du S&P 500",
-          "url": "https://finance.yahoo.com/quote/%5EGSPC/history/"
-        },
-        {
-          "titre": "Yahoo Finance : historique de l'Euro Stoxx 50",
-          "url": "https://finance.yahoo.com/quote/%5ESTOXX50E/history/"
-        },
-        {
-          "titre": "ABC Bourse : cours de STMicroelectronics",
-          "url": "https://www.abcbourse.com/cotation/STMPAp"
-        },
-        {
-          "titre": "ABC Bourse : cours d'Airbus",
-          "url": "https://www.abcbourse.com/cotation/AIRp"
-        },
-        {
-          "titre": "Admiral Markets : rapport PCE du 25 novembre 2026",
-          "url": "https://admiralmarkets.com/fr/analyses/actualite-marches/apercu-inflation-indice-pce-octobre-2026"
-        },
-        {
-          "titre": "Admiral Markets : action Siemens Energy avant le 11 novembre",
-          "url": "https://admiralmarkets.com/fr/formation/articles/shares/action-siemens-energy"
-        },
-        {
-          "titre": "Idéal Investisseur : l'action Orange échoue sur sa résistance des 15,62 €",
-          "url": "https://www.ideal-investisseur.fr/actions-b/laction-orange-echoue-sur-sa-resistance-des-1562-et-cede-15/29542.html"
         }
       ]
     }
