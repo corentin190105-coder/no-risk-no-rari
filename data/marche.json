@@ -1,7 +1,7 @@
 {
   "meta": {
-    "date": "2026-12-22T21:15:00+01:00",
-    "resume": "Mardi 22 décembre 2026 : le CAC 40 gagne 0,55 % à 8 267,09 points avec les banques et l'énergie, malgré la chute des puces après le vote au Congrès américain d'une loi sur les exportations vers la Chine (Soitec -8,4 %, STMicroelectronics -3,8 %). Le Brent bondit d'environ 3 % vers 93 dollars. Ton portefeuille vaut 759,99 € pour 799,28 € investis, soit -39,29 €."
+    "date": "2026-12-23T21:30:00+01:00",
+    "resume": "Mercredi 23 décembre 2026 : le CAC 40 gagne 1,07 % à 8 355,68 points, sa cinquième hausse d'affilée, après une inflation américaine PCE conforme (3,8 % sur un an, 3,4 % hors énergie et alimentation) et un pétrole en repli d'environ 3 %. Ton portefeuille vaut 765,87 € pour 799,28 € investis, soit -33,41 €."
   },
   "actifs": [
     {
@@ -175,11 +175,15 @@
         {
           "d": "2026-12-22",
           "p": 8.96
+        },
+        {
+          "d": "2026-12-23",
+          "p": 9.31
         }
       ],
-      "prix": 8.96,
-      "prixDate": "2026-12-22",
-      "variationJour": 7.05
+      "prix": 9.31,
+      "prixDate": "2026-12-23",
+      "variationJour": 3.91
     },
     {
       "activite": "Leader mondial des gaz industriels, avec environ 600 sites de production d'hydrogène. L'hydrogène est une activité parmi d'autres.",
@@ -378,15 +382,24 @@
         {
           "d": "2026-12-22",
           "p": 184.06
+        },
+        {
+          "d": "2026-12-23",
+          "p": 184.88
         }
       ],
-      "prix": 184.06,
-      "prixDate": "2026-12-22",
-      "variationJour": 0.99
+      "prix": 184.88,
+      "prixDate": "2026-12-23",
+      "variationJour": 0.45
     },
     {
       "activite": "Groupe français de défense, aéronautique, spatial et cybersécurité. Il développe aussi des capteurs quantiques et de la cryptographie post-quantique.",
       "actus": [
+        {
+          "date": "2026-12-23",
+          "titre": "Le parquet national financier et le SFO britannique classent sans suite l'enquête pour corruption sur un contrat indonésien de 2014 ; d'autres procédures restent ouvertes",
+          "url": "https://www.xtb.com/fr/analyses-marches/cac-40-banques-alstom-pce-23-12-2026"
+        },
         {
           "date": "2026-12-21",
           "titre": "Thales gagne 3,5 % après la vente de son radar Ground Master 400 Alpha à l'armée de l'air du Pérou",
@@ -411,11 +424,6 @@
           "date": "2026-11-19",
           "titre": "Thales parmi les rares hausses du CAC 40 (+0,7 %) dans une séance de repli",
           "url": "https://www.zonebourse.com/actualite-bourse/paris-recule-eclipsee-par-les-debuts-d-anthropic-ce785ed2dd80f02d"
-        },
-        {
-          "date": "2026-11-16",
-          "titre": "Thales gagne 1,1 % à 229,50 €, la défense résiste dans un marché prudent avant le sommet de Shenzhen",
-          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-avant-deux-rendez-vous-cruciaux-pour-l-intelligence-artificielle-le-cac-40-joue-la-prudence-1173850.html"
         }
       ],
       "isin": "FR0000121329",
@@ -569,11 +577,15 @@
         {
           "d": "2026-12-22",
           "p": 280.3
+        },
+        {
+          "d": "2026-12-23",
+          "p": 283.7
         }
       ],
-      "prix": 280.3,
-      "prixDate": "2026-12-22",
-      "variationJour": 0.83
+      "prix": 283.7,
+      "prixDate": "2026-12-23",
+      "variationJour": 1.21
     },
     {
       "activite": "Premier gestionnaire d'actifs européen (filiale du Crédit Agricole) et leader européen des ETF. Il touche un pourcentage des sommes qu'il gère, dont les frais de tes ETF Amundi.",
@@ -730,15 +742,24 @@
         {
           "d": "2026-12-22",
           "p": 98.8
+        },
+        {
+          "d": "2026-12-23",
+          "p": 100.1
         }
       ],
-      "prix": 98.8,
-      "prixDate": "2026-12-22",
-      "variationJour": 1.13
+      "prix": 100.1,
+      "prixDate": "2026-12-23",
+      "variationJour": 1.32
     },
     {
       "activite": "Version historique (depuis 2012) de l'ETF Nasdaq-100 éligible PEA. Même indice et mêmes frais (0,30 %) que PNAS, mais une part autour de 80 €.",
       "actus": [
+        {
+          "date": "2026-12-23",
+          "titre": "Le Nasdaq progresse d'environ 0,4 % en séance après l'inflation PCE ; Anthropic rebondit de plus de 9 % après deux séances de baisse",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+        },
         {
           "date": "2026-12-22",
           "titre": "Le Nasdaq recule d'environ 1,4 % : loi sur les exportations de puces (Nvidia -4 %, AMD -6,7 %) et confiance des ménages américains au plus bas, à 92,2",
@@ -763,11 +784,6 @@
           "date": "2026-12-09",
           "titre": "La Fed relève ses taux de 0,25 point à 4 %-4,25 % et prévoit au moins deux hausses en 2027 : le Nasdaq recule d'environ 0,5 % après l'annonce",
           "url": "https://finance.yahoo.com/news/fed-raises-rates-quarter-percentage-190348138.html"
-        },
-        {
-          "date": "2026-12-08",
-          "titre": "Nvidia recule encore de 0,8 % après plus de 16 % de baisse en quatre séances ; son rapport trimestriel est attendu d'ici mercredi soir",
-          "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-prudence-a-la-veille-de-la-fed-d249df8fa7989a523a6f611543f7858c"
         }
       ],
       "isin": "FR0011871110",
@@ -917,15 +933,24 @@
         {
           "d": "2026-12-22",
           "p": 102.7
+        },
+        {
+          "d": "2026-12-23",
+          "p": 103.32
         }
       ],
-      "prix": 102.7,
-      "prixDate": "2026-12-22",
-      "variationJour": -1.33
+      "prix": 103.32,
+      "prixDate": "2026-12-23",
+      "variationJour": 0.6
     },
     {
       "activite": "Entreprise iséroise (Bernin, environ 2 300 salariés) qui fabrique les plaques de silicium spéciales sur lesquelles d'autres gravent les puces. Elle ne fabrique pas de puces : elle vend le matériau de départ.",
       "actus": [
+        {
+          "date": "2026-12-23",
+          "titre": "Soitec reprend environ 0,9 % après sa chute de la veille ; Donald Trump dit hésiter à signer la loi américaine sur les puces",
+          "url": "https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/"
+        },
         {
           "date": "2026-12-22",
           "titre": "Soitec chute de 8,4 % à 105,40 €, plus forte baisse du SBF 120, dans la vente des puces liée à la loi américaine sur les exportations",
@@ -950,11 +975,6 @@
           "date": "2026-12-04",
           "titre": "Soitec rend 5,2 % à 105,10 € dans la vente des valeurs liées aux puces",
           "url": "https://www.boursorama.com/bourse/actualites/wall-street-recule-et-cloture-une-semaine-mouvementee-la-ou-elle-avait-commence-d6f295fc75efbb4b30627e4b98588bb7"
-        },
-        {
-          "date": "2026-12-03",
-          "titre": "Soitec gagne 5,3 % avec les fabricants de puces européens (ASML, Infineon, STMicroelectronics), en tête de l'Euro Stoxx 50",
-          "url": "https://boerse.de/nachrichten/ROUNDUP-Aktien-Europa-Schluss-EuroStoxx-etwas-hoeher-in-nervoesem-KI-Umfeld/38752660"
         }
       ],
       "isin": "FR0013227113",
@@ -1148,11 +1168,15 @@
         {
           "d": "2026-12-22",
           "p": 105.4
+        },
+        {
+          "d": "2026-12-23",
+          "p": 106.35
         }
       ],
-      "prix": 105.4,
-      "prixDate": "2026-12-22",
-      "variationJour": -8.43
+      "prix": 106.35,
+      "prixDate": "2026-12-23",
+      "variationJour": 0.9
     },
     {
       "activite": "Seul moyen d'approcher le Bitcoin depuis un PEA. Attention, ce n'est pas du Bitcoin : l'ETF détient jusqu'à 30 entreprises liées au Bitcoin (MicroStrategy, mineurs comme Cleanspark ou Marathon, plateformes comme Coinbase).",
@@ -1225,6 +1249,11 @@
       "activite": "Un seul produit qui achète environ 1 400 grandes entreprises de 23 pays développés, pondérées selon leur taille. Les États-Unis pèsent environ 70 % et la tech environ 25 %.",
       "actus": [
         {
+          "date": "2026-12-23",
+          "titre": "Inflation PCE américaine stable à 3,8 % sur un an en novembre, 3,4 % hors énergie et alimentation ; les marchés attendent une hausse de taux de la Fed fin janvier",
+          "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-nette-hausse-98b7751d84f12003e06a52b1f988d67a"
+        },
+        {
           "date": "2026-12-15",
           "titre": "Recul général des marchés mondiaux : prix à la production américains sous-jacents plus élevés que prévu (+0,4 % sur un mois) et Nvidia à son plus bas de l'année",
           "url": "https://www.nacionale.com/en/articles/why-is-the-stock-market-down-today-december-15-dow-ppi-nvidia-new-low"
@@ -1248,11 +1277,6 @@
           "date": "2026-12-04",
           "titre": "Emploi américain : 6 000 postes perdus en novembre, la Fed reste attendue en hausse le 9 décembre",
           "url": "https://www.boursorama.com/bourse/actualites/wall-street-s-effondre-alors-que-nvidia-attise-de-nouvelles-inquietudes-liees-a-l-ia-c629cce347f289829371f3913d0c936f"
-        },
-        {
-          "date": "2026-11-30",
-          "titre": "Christine Lagarde juge que la croissance de la zone euro en 2026 dépassera les prévisions de septembre de la BCE",
-          "url": "https://www.abcbourse.com/marches/christine-lagarde-annonce-une-croissance-plus-forte-que-prevu-dans-la-zone-euro_706852"
         }
       ],
       "isin": "FR001400U5Q4",
@@ -1422,15 +1446,24 @@
         {
           "d": "2026-12-22",
           "p": 6.318
+        },
+        {
+          "d": "2026-12-23",
+          "p": 6.357
         }
       ],
-      "prix": 6.318,
-      "prixDate": "2026-12-22",
-      "variationJour": -0.21
+      "prix": 6.357,
+      "prixDate": "2026-12-23",
+      "variationJour": 0.62
     },
     {
       "activite": "Les 100 plus grosses entreprises non financières du Nasdaq : Nvidia, Microsoft, Apple, Amazon, Alphabet, Meta, Broadcom. Même indice et mêmes frais que PUST, avec une part autour de 5 € pensée pour investir chaque mois.",
       "actus": [
+        {
+          "date": "2026-12-23",
+          "titre": "Le Nasdaq progresse d'environ 0,4 % en séance après l'inflation PCE ; Anthropic rebondit de plus de 9 % après deux séances de baisse",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+        },
         {
           "date": "2026-12-22",
           "titre": "Le Nasdaq recule d'environ 1,4 % : loi sur les exportations de puces (Nvidia -4 %, AMD -6,7 %) et confiance des ménages américains au plus bas, à 92,2",
@@ -1455,11 +1488,6 @@
           "date": "2026-12-11",
           "titre": "Le Nasdaq reprend plus de 1 % après une chute de 3 % jeudi ; l'Asie des puces a plongé (Kospi -5,4 %, Taïwan -5,3 %)",
           "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors"
-        },
-        {
-          "date": "2026-12-10",
-          "titre": "Le Nasdaq chute de près de 3 % : Nvidia touche son plus bas depuis novembre et la tech américaine perd plus de 1 500 milliards de dollars de valeur en une séance",
-          "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
         }
       ],
       "isin": "FR001400ZGR7",
@@ -1629,11 +1657,15 @@
         {
           "d": "2026-12-22",
           "p": 6.739
+        },
+        {
+          "d": "2026-12-23",
+          "p": 6.788
         }
       ],
-      "prix": 6.739,
-      "prixDate": "2026-12-22",
-      "variationJour": -2.18
+      "prix": 6.788,
+      "prixDate": "2026-12-23",
+      "variationJour": 0.73
     },
     {
       "activite": "Même indice que DCAM (MSCI World, environ 1 400 entreprises de 23 pays développés), géré par BlackRock. Exception à retenir : il est irlandais mais bien éligible au PEA grâce à sa réplication par swap.",
@@ -1711,6 +1743,11 @@
       "activite": "Géant franco-italien (environ 49 000 salariés) qui conçoit et fabrique ses propres puces : microcontrôleurs, capteurs, puces de puissance pour voitures électriques, et photonique sur silicium à Crolles.",
       "actus": [
         {
+          "date": "2026-12-23",
+          "titre": "STMicroelectronics se stabilise à 41,92 € (+0,4 %) : Donald Trump hésite à signer la loi sur les exportations de puces, qu'il juge capable de déclencher une guerre commerciale, et Pékin envisagerait de restreindre ses terres rares",
+          "url": "https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/"
+        },
+        {
           "date": "2026-12-22",
           "titre": "STMicroelectronics recule de 3,8 % à 41,77 € après l'adoption par le Congrès américain d'une loi qui durcit les exportations de puces et de machines vers la Chine",
           "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-vert-avec-les-banques-et-la-defense-029d5007cabfa1f4089c52a6285da694"
@@ -1734,11 +1771,6 @@
           "date": "2026-12-15",
           "titre": "Les puces européennes ne profitent pas des bons résultats d'Oracle : STMicroelectronics cède 1,5 % et Soitec 4,9 %, après la suspension de livraisons de puces Nvidia vers la Chine",
           "url": "https://www.boursorama.com/bourse/actualites/le-cac-40-aligne-quatre-baisses-la-bce-concentre-les-regards-d230fb3f996e4b588175036000cb5fa5"
-        },
-        {
-          "date": "2026-12-14",
-          "titre": "Détachement de l'acompte trimestriel d'environ 0,08 € par action ; le titre finit à 37,96 €, toujours sous le seuil de sortie de 38,61 €",
-          "url": "https://finance.yahoo.com/quote/STMPA.PA/history/"
         }
       ],
       "isin": "NL0000226223",
@@ -1940,11 +1972,15 @@
         {
           "d": "2026-12-22",
           "p": 41.765
+        },
+        {
+          "d": "2026-12-23",
+          "p": 41.92
         }
       ],
-      "prix": 41.765,
-      "prixDate": "2026-12-22",
-      "variationJour": -3.78
+      "prix": 41.92,
+      "prixDate": "2026-12-23",
+      "variationJour": 0.37
     },
     {
       "isin": "NL00150001Q9",
@@ -1960,6 +1996,11 @@
       "risques": "Moody's a maintenu la note Baa3, dernier cran de la catégorie investissement, mais avec une perspective négative le 8 décembre : une dégradation ferait basculer la dette en catégorie spéculative et renchérirait le financement du groupe. Le titre reste en tendance baissière, très loin de ses moyennes, avec une marge opérationnelle de 1,1 % sur neuf mois. Un cours bas ne suffit jamais à faire une bonne affaire.",
       "rendezvous": [],
       "actus": [
+        {
+          "date": "2026-12-23",
+          "titre": "Stellantis prolonge son rebond à 2,934 € (+2,9 %) après la vente de sa part dans McEwen Copper à Rio Tinto, malgré une dégradation à la vente par AlphaValue",
+          "url": "https://www.zonebourse.com/actualite-bourse/stellantis-poursuit-son-rebond-malgre-une-degradation-ce7959dadf80ff24"
+        },
         {
           "date": "2026-12-22",
           "titre": "Stellantis gagne plus de 4 % le matin puis finit à 2,851 € (+0,7 %), malgré l'arrêt de l'usine de Rennes en février faute de demande pour le C5 Aircross",
@@ -1984,16 +2025,11 @@
           "date": "2026-12-16",
           "titre": "Nouvelle chute de 9 % à 2,58 €, plus bas historique, après la baisse de l'objectif de HSBC à 2,70 € et les réductions de production en Amérique du Nord",
           "url": "https://www.ideal-investisseur.fr/bourse-cryptos/le-cac-40-saffaisse-en-cloture-le-luxe-et-lautomobile-plombent-la-seance-malgre-le-sursaut-de-stmicroelectronics-34270.html"
-        },
-        {
-          "date": "2026-12-15",
-          "titre": "Stellantis recule encore de 3 %, à 2,83 €, au lendemain des informations sur des arrêts de production en Amérique du Nord",
-          "url": "https://www.boursorama.com/bourse/actualites/le-cac-40-aligne-quatre-baisses-la-bce-concentre-les-regards-d230fb3f996e4b588175036000cb5fa5"
         }
       ],
-      "prix": 2.851,
-      "prixDate": "2026-12-22",
-      "variationJour": 0.65,
+      "prix": 2.934,
+      "prixDate": "2026-12-23",
+      "variationJour": 2.91,
       "historique": [
         {
           "d": "2026-11-04",
@@ -2134,6 +2170,10 @@
         {
           "d": "2026-12-22",
           "p": 2.851
+        },
+        {
+          "d": "2026-12-23",
+          "p": 2.934
         }
       ]
     },
@@ -2151,6 +2191,11 @@
       "risques": "Il dépend d'un seul pays et de quelques secteurs, avec un poids important du luxe. Il recoupe en partie l'ETF Monde pour ce qui concerne les grandes valeurs françaises.",
       "rendezvous": [],
       "actus": [
+        {
+          "date": "2026-12-23",
+          "titre": "Cinquième hausse d'affilée : le CAC 40 gagne 1,07 % à 8 355,68 points, seule Kering finit dans le rouge",
+          "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-nette-hausse-98b7751d84f12003e06a52b1f988d67a"
+        },
         {
           "date": "2026-12-16",
           "titre": "Cinquième baisse d'affilée : le CAC 40 cède 1,37 % à 8 012,95 points après des PMI de décembre décevants",
@@ -2175,16 +2220,11 @@
           "date": "2026-12-09",
           "titre": "Le CAC 40 gagne 0,79 % à 8 375,78 points avant la Fed, porté par la défense et les banques ; Nexans chute de 20,6 % après le rachat de Viakable",
           "url": "https://fr.finance.yahoo.com/actualites/bourse-paris-termine-hausse-avant-180003294.html"
-        },
-        {
-          "date": "2026-12-08",
-          "titre": "Le CAC 40 cède 0,43 % à 8 310 points, troisième baisse d'affilée à la veille de la Fed",
-          "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-prudence-a-la-veille-de-la-fed-d249df8fa7989a523a6f611543f7858c"
         }
       ],
-      "prix": 42.23,
-      "prixDate": "2026-12-22",
-      "variationJour": 0.57,
+      "prix": 42.67,
+      "prixDate": "2026-12-23",
+      "variationJour": 1.04,
       "historique": [
         {
           "d": "2026-11-04",
@@ -2325,29 +2365,15 @@
         {
           "d": "2026-12-22",
           "p": 42.23
+        },
+        {
+          "d": "2026-12-23",
+          "p": 42.67
         }
       ]
     }
   ],
   "agenda": [
-    {
-      "id": "chine-activite-2026-12-15",
-      "date": "2026-12-15",
-      "titre": "Chine : production industrielle et ventes au détail de novembre ; États-Unis : prix à la production (PPI)",
-      "detail": "Les chiffres chinois d'octobre avaient déçu ; ils comptent pour le luxe et les semi-conducteurs (Newsquawk)."
-    },
-    {
-      "id": "zew-ppi-2026-12-15",
-      "date": "2026-12-15",
-      "titre": "Allemagne : ZEW de décembre en net recul ; États-Unis : prix à la production de novembre (publiés)",
-      "detail": "Attentes ZEW à 24 contre 35,6 en novembre et 30,8 attendu. Prix à la production américains : -0,1 % sur un mois, mais +0,4 % hors énergie et alimentation, deux fois plus qu'attendu (Boursorama, BFM Bourse)."
-    },
-    {
-      "id": "trump-xi-2026-12-15",
-      "date": "2026-12-15",
-      "titre": "Dîner Trump-Xi en marge du G20, après le sommet de Miami",
-      "detail": "Dîner prévu ce soir vers 23h30 heure de Paris en Floride : rien n'est encore connu à la clôture européenne. Le marché attend une prolongation claire de la trêve commerciale au-delà du 10 janvier (The Company Chronicle) : repère pour le luxe, les puces et ton ETF Nasdaq-100."
-    },
     {
       "id": "pmi-ventes-us-2026-12-16",
       "date": "2026-12-16",
@@ -2406,18 +2432,18 @@
       "id": "puces-chambre-2026-12",
       "date": "2026-12-22",
       "titre": "États-Unis : le Congrès adopte la loi durcissant les exportations de puces vers la Chine (publié), signature de Donald Trump attendue",
-      "detail": "Vote 331 voix contre 0 à la Chambre après l'unanimité du Sénat ; le texte pousse les Pays-Bas et le Japon à durcir leurs propres contrôles, Pékin menace de contre-mesures (Quartz, XTB). La date de signature n'est pas connue."
+      "detail": "Vote 331 voix contre 0 à la Chambre après l'unanimité du Sénat. Le 22 décembre, Donald Trump a dit hésiter à signer un texte qui pourrait selon lui déclencher une guerre commerciale, et Pékin envisagerait de restreindre ses exportations de terres rares (Forbes, d'après Reuters). Aucune date de signature."
     },
     {
       "id": "us-pce-2026-12-23",
       "date": "2026-12-23",
-      "titre": "États-Unis : indice des prix PCE, revenus et dépenses des ménages, PIB du troisième trimestre (14h30)",
-      "detail": "Le PCE est la mesure d'inflation préférée de la Fed et la seule grande publication de la semaine (BFM Bourse, MoneyVox). Un chiffre élevé pèserait sur les valeurs de croissance."
+      "titre": "États-Unis : inflation PCE de novembre stable à 3,8 % sur un an, 3,4 % hors énergie et alimentation ; PIB du troisième trimestre confirmé à 4,3 % (publié)",
+      "detail": "Inflation sous-jacente au plus haut depuis trois ans, conforme aux attentes ; les dépenses des ménages progressent de 0,4 % (Boursorama, Babypips). Les marchés attendent une hausse de taux de la Fed fin janvier."
     },
     {
       "id": "euronext-2026-12-24",
       "date": "2026-12-24",
-      "titre": "Veille de Noël : la Bourse de Paris ferme à 14h05",
+      "titre": "Veille de Noël : la Bourse de Paris ferme à 14h05, Wall Street à 19h",
       "detail": "Séance écourtée et volumes faibles, qui peuvent exagérer les mouvements (BFM Bourse)."
     },
     {
@@ -2443,6 +2469,12 @@
       "date": "2027-01-06",
       "titre": "Zone euro : estimation rapide de l'inflation de décembre (11h, date à confirmer auprès d'Eurostat)",
       "detail": "Premier chiffre d'inflation après la hausse de taux de la BCE du 17 décembre : un chiffre élevé relancerait les paris sur une hausse en mars (calendrier relayé par FXNX)."
+    },
+    {
+      "id": "nfp-2027-01-08",
+      "date": "2027-01-08",
+      "titre": "États-Unis : rapport sur l'emploi de décembre (14h30)",
+      "detail": "Dernier grand chiffre avant la réunion de la Fed de fin janvier, où une hausse de taux est attendue : un marché du travail solide la rendrait plus probable (calendrier relayé par Admiral Markets)."
     },
     {
       "id": "treve-chine-2027-01-10",
@@ -2821,6 +2853,11 @@
     {
       "d": "2026-12-22",
       "valeur": 759.99,
+      "investi": 799.28
+    },
+    {
+      "d": "2026-12-23",
+      "valeur": 765.87,
       "investi": 799.28
     }
   ]

@@ -802,3 +802,13 @@ L'indice de confiance des consommateurs mesure le moral des ménages à partir d
 - [Insee : note méthodologique de l'enquête mensuelle de conjoncture auprès des ménages](https://www.insee.fr/fr/metadonnees/source/fichier/Cam_m.pdf)
 - [Insee : publication mensuelle de l'indicateur synthétique de confiance des ménages (exemple de février 2024)](https://www.insee.fr/fr/statistiques/7928049)
 - [The Conference Board : US Consumer Confidence Index ⚠️](https://www.conference-board.org/topics/consumer-confidence)
+
+## Q: Qu'est-ce que l'indice des prix PCE et l'inflation sous-jacente ?
+
+_2026-12-23 21:15 CET_
+
+L'indice des prix PCE (Personal Consumption Expenditures) mesure l'évolution des prix de tout ce que consomment les ménages américains : biens, services, mais aussi les dépenses de santé payées pour eux par les assurances ou l'État. Il est publié chaque mois par le Bureau of Economic Analysis, et c'est la mesure d'inflation que la Fed suit en priorité pour son objectif de 2 %. On regarde surtout sa version « sous-jacente », hors énergie et alimentation, deux postes très volatils : elle montre la tendance de fond des prix, comme l'inflation sous-jacente calculée par l'Insee en France. Ce 23 décembre, l'inflation PCE de novembre est restée à 3,8 % sur un an, un peu au-dessus des 3,7 % attendus, et la version sous-jacente est montée à 3,4 %, son plus haut depuis octobre 2023, conformément aux prévisions (Babypips, Boursorama). Un chiffre qui reste loin de 2 % pousse la Fed à garder des taux élevés, voire à les relever, ce qui pèse en général sur les valeurs de croissance et soutient le dollar. Le PCE diffère de l'indice CPI, publié plus tôt dans le mois, par son panier plus large et sa méthode : il est souvent un peu plus bas, et le marché réagit surtout à l'écart avec les prévisions.
+
+**Références**
+- [Bureau of Economic Analysis : l'indice des prix PCE (Personal Consumption Expenditures Price Index)](https://www.bea.gov/personal-consumption-expenditures-price-index)
+- [Insee : définition de l'inflation sous-jacente](https://www.insee.fr/fr/metadonnees/definition/c1481)

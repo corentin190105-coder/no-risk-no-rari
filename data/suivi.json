@@ -42,7 +42,8 @@
     "TFI.PA",
     "ORA.PA",
     "OVH.PA",
-    "NEX.PA"
+    "NEX.PA",
+    "ALO.PA"
   ],
   "indices": [
     "^FCHI",
