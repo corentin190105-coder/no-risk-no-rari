@@ -1,8 +1,8 @@
 {
-  "maj": "2026-12-23T21:30:00+01:00",
+  "maj": "2026-12-24T21:30:00+01:00",
   "verdict": {
-    "titre": "Cinquième hausse du CAC 40 : garde ton socle, STMicroelectronics reste au-dessus de son seuil, et vends Stellantis si ce n'est pas fait",
-    "texte": "Ton portefeuille vaut 765,87 €, soit -33,41 €, après un gain d'environ 5,90 € dans la journée. STMicroelectronics se stabilise à 41,92 €, environ 3,31 € au-dessus de ton niveau de sortie de 38,61 €, seuil inchangé ; Donald Trump hésite à signer la loi sur les puces, ce qui laisse le secteur suspendu à sa décision. Stellantis rebondit à 2,934 € mais reste très loin sous 3,75 € : si ce n'est pas fait, vends les 13 actions avec un ordre à cours limité, en profitant de ce rebond. Le socle ETF Monde reste le seul achat sans condition de marché."
+    "titre": "Sixième hausse du CAC 40 : garde ton socle, surveille STMicroelectronics lundi après l'annonce sur les puces, et vends Stellantis si ce n'est pas fait",
+    "texte": "Ton portefeuille vaut 771,32 €, soit -27,96 €, après un gain d'environ 5,45 € dans la séance écourtée. STMicroelectronics finit à 42,48 €, environ 3,87 € au-dessus de ton niveau de sortie de 38,61 €, seuil inchangé ; mais Donald Trump a annoncé après la clôture de Paris qu'il signerait la loi sur les exportations de puces, ce qui peut peser sur le titre à la reprise de lundi 28 décembre. Stellantis remonte à 2,977 € mais reste très loin sous 3,75 € : si ce n'est pas fait, vends les 13 actions avec un ordre à cours limité lundi, en profitant de ce rebond. Le socle ETF Monde reste le seul achat sans condition de marché."
   },
   "lecture": "J'ai testé 5 ans d'historique sur environ 95 actions françaises. Résultat : aucun des trois signaux techniques ne bat des entrées au hasard, et tous perdent environ 0,7 à 0,9 % par opération après 2 € de frais sur 200 €. Un signal technique seul n'est donc pas une raison d'acheter. Il aide à trouver des valeurs à étudier, pas à décider. Les frais pèsent lourd sur de petits montants : mieux vaut peu d'ordres, bien choisis. J'ai aussi testé des méthodes plus longues, revues chaque mois : momentum et actions calmes font moins bien qu'un panier égal de toutes les actions. Ce panier est flatté car il exclut les sociétés disparues, mais aucune règle simple de sélection ne le bat.",
   "positions": [
@@ -11,16 +11,16 @@
       "isin": "FR001400U5Q4",
       "symbole": "DCAM.PA",
       "action": "Garder",
-      "pourquoi": "C'est ton socle. Il cote environ 6,357 € (+0,6 %, cours de 15h48), au-dessus de ses moyennes 20 et 50 jours (environ 6,20 € et 6,25 €). L'inflation américaine tenace ne change rien à un plan de long terme.",
+      "pourquoi": "C'est ton socle. Il finit à 6,407 € (+0,7 %), au-dessus de ses moyennes 20 et 50 jours (environ 6,22 € et 6,25 €), près de son plus haut sur 6 mois. La prolongation de la trêve commerciale sino-américaine est une bonne nouvelle, mais elle ne change rien à un plan de long terme.",
       "vendreSi": "pas de niveau de vente. Tu vends seulement si ton projet change ou si tu as besoin de cet argent.",
-      "renforcerSi": "tu as de l'épargne disponible : achats réguliers, sans chercher le meilleur moment. Avec 100 €, cela fait 15 parts à environ 6,36 €."
+      "renforcerSi": "tu as de l'épargne disponible : achats réguliers, sans chercher le meilleur moment. Avec 100 €, cela fait 15 parts à environ 6,41 €."
     },
     {
       "nom": "Amundi PEA Nasdaq-100",
       "isin": "FR001400ZGR7",
       "symbole": "PNAS.PA",
       "action": "Garder",
-      "pourquoi": "L'ETF remonte d'environ 0,7 % à 6,788 € (cours de 15h48) après sa baisse de la veille. Il reste au-dessus de ses moyennes 20 et 50 jours (environ 6,51 € et 6,63 €) : rien ne change pour un placement de long terme, même si une hausse de taux de la Fed fin janvier peut peser sur les valeurs technologiques.",
+      "pourquoi": "L'ETF gagne 0,75 % à 6,874 €, au-dessus de ses moyennes 20 et 50 jours (environ 6,56 € et 6,63 €). La loi américaine sur les puces que Donald Trump dit vouloir signer peut secouer les valeurs technologiques à court terme, et une hausse de taux de la Fed reste attendue le 27 janvier : rien qui change un placement de long terme.",
       "vendreSi": "pas de vente de panique. Revois la taille de la ligne si tu ne supportes pas ses variations.",
       "renforcerSi": "seulement après le Monde : cette ligne pèse déjà lourd dans ton portefeuille."
     },
@@ -29,7 +29,7 @@
       "isin": "FR0013380607",
       "symbole": "CACC.PA",
       "action": "Garder",
-      "pourquoi": "Le CAC 40 gagne 1,07 % à 8 355,68 points, sa cinquième hausse d'affilée, et l'ETF cote environ 42,67 € (cours de 15h48), au-dessus de ses moyennes 20 et 50 jours (environ 41,99 € et 41,38 €). Pour une ligne de fond, rien ne change.",
+      "pourquoi": "Le CAC 40 signe sa sixième hausse d'affilée (+0,32 % à 8 382,20 points) mais l'ETF recule légèrement à 42,605 € (-0,16 %, cours Yahoo, à prendre avec prudence). Il reste au-dessus de ses moyennes 20 et 50 jours (environ 42,08 € et 41,43 €) : pour une ligne de fond, rien ne change.",
       "vendreSi": "pas de niveau de vente, c'est un placement de fond.",
       "renforcerSi": "inutile à court terme : tu détiens déjà le Monde, plus diversifié."
     },
@@ -39,9 +39,9 @@
       "symbole": "AI.PA",
       "action": "Garder",
       "sortie": 171.03,
-      "pourquoi": "Le titre gagne 0,45 % à 184,88 €, sans nouvelle propre. Il reste sous sa moyenne 20 jours (environ 188,4 €) mais au-dessus de sa moyenne 50 jours (environ 185,3 € à moins de 0,50 € près), à près de 14 € au-dessus de ton niveau de sortie de 171 € : la ligne est légèrement gagnante, environ +2,80 € frais d'achat compris.",
+      "pourquoi": "Le titre gagne 0,6 % à 186 €, sans nouvelle propre ; le groupe a achevé le 21 décembre une première tranche de rachat d'actions d'un milliard d'euros (Option Finance). Il est sous sa moyenne 20 jours (environ 188,2 €) mais juste au-dessus de sa moyenne 50 jours (environ 185,6 €), à 15 € au-dessus de ton niveau de sortie de 171 € : la ligne est légèrement gagnante, environ +3,90 € frais d'achat compris.",
       "vendreSi": "clôture sous 171 €, ce qui casserait nettement la tendance.",
-      "renforcerSi": "pas maintenant : une part vaut environ 187 €, environ le quart de ton portefeuille, et la baisse du jour n'est pas un signal."
+      "renforcerSi": "pas maintenant : une part vaut environ 186 €, environ le quart de ton portefeuille, et aucun signal ne le justifie."
     },
     {
       "nom": "Stellantis",
@@ -49,8 +49,8 @@
       "symbole": "STLAP.PA",
       "action": "Vendre",
       "sortie": 3.75,
-      "pourquoi": "Le titre signe une cinquième hausse à 2,934 € (+2,9 %) après la vente de sa part dans McEwen Copper et un démenti d'augmentation de capital (XTB), mais AlphaValue le dégrade à la vente en prévoyant une perte nette d'environ 600 millions d'euros en 2027 (Zonebourse). Il reste sous ses moyennes 20 et 50 jours (environ 3,06 € et 3,46 €) et très loin sous le niveau de sortie de 3,75 €.",
-      "vendreSi": "c'est le cas : vends les 13 actions avec un ordre à cours limité proche du cours, puis saisis la vente dans ton journal. Vers 2,93 €, la perte totale serait d'environ 16,40 €, frais d'achat et de vente compris. Ton prix d'achat ne doit pas guider la décision : seule compte la tendance.",
+      "pourquoi": "Le titre signe une sixième hausse à 2,977 € (+1,5 %) dans le sillage de Renault, aidé par la prolongation de la trêve commerciale sino-américaine (BFM Bourse). Il approche sa moyenne 20 jours (environ 3,03 €) mais reste sous sa moyenne 50 jours (environ 3,44 €) et très loin sous le niveau de sortie de 3,75 € ; AlphaValue le conseille toujours à la vente (Zonebourse).",
+      "vendreSi": "c'est le cas : vends les 13 actions avec un ordre à cours limité proche du cours dès lundi, puis saisis la vente dans ton journal. Vers 2,98 €, la perte totale serait d'environ 15,80 €, frais d'achat et de vente compris. Ton prix d'achat ne doit pas guider la décision : seule compte la tendance.",
       "renforcerSi": "non. Un rachat ne serait à étudier qu'après un fait nouveau et une clôture au-dessus de sa moyenne 50 jours (environ 3,52 €)."
     },
     {
@@ -59,9 +59,9 @@
       "symbole": "STMPA.PA",
       "action": "Garder",
       "sortie": 38.61,
-      "pourquoi": "Le titre se stabilise à 41,92 € (+0,4 %, ABC Bourse) après sa chute liée à la loi américaine sur les exportations de puces ; Donald Trump dit hésiter à la signer et Pékin envisagerait de restreindre ses terres rares (Forbes). Il reste au-dessus de ses moyennes 20 et 50 jours (environ 39,40 € et 40,10 €) et à environ 3,31 €, soit 1,8 ATR, de ton seuil de 38,61 €.",
+      "pourquoi": "Le titre gagne 1,3 % à 42,48 €, au-dessus de ses moyennes 20 et 50 jours (environ 39,74 € et 40,12 €), à environ 3,87 €, soit 2,3 ATR, de ton seuil de 38,61 €. Mais après la clôture de Paris, Donald Trump a dit qu'il signerait la loi sur les exportations de puces vers la Chine ; à New York, ASML a reculé d'environ 1,5 % (Investing.com), et Pékin promet des contre-mesures.",
       "vendreSi": "clôture sous 38,61 €, le même seuil qu'avant : vends alors les 2 actions avec un ordre à cours limité. Le seuil n'est pas relevé ni abaissé à cause du rebond.",
-      "renforcerSi": "pas maintenant : le catalyseur du jour est négatif et pas terminé. Un renforcement ne se réétudie qu'après la réaction de Pékin et une clôture qui tient au-dessus de 41 €, en sachant que la ligne pèserait alors environ 60 % de ton portefeuille."
+      "renforcerSi": "pas maintenant : la loi va être signée et la riposte chinoise n'est pas connue. Un renforcement ne se réétudie qu'après la réaction du marché lundi et une clôture qui tient au-dessus de 41 €, en sachant que la ligne pèserait alors environ 60 % de ton portefeuille."
     }
   ],
   "achats": [
@@ -75,7 +75,7 @@
         ],
         [
           "Exemple",
-          "15 parts, environ 95,36 €"
+          "15 parts, environ 96,11 €"
         ],
         [
           "Frais",
@@ -119,7 +119,7 @@
           "environ 34 €, net de 2 € de frais"
         ]
       ],
-      "quand": "Pas maintenant : le titre est à 41,92 €, mais la décision de Donald Trump sur la loi des puces et la réponse de Pékin ne sont pas connues, et les séances de fin d'année sont très creuses. Le plan reste suspendu.",
+      "quand": "Pas maintenant : le titre est à 42,48 €, et Donald Trump a annoncé qu'il signerait la loi sur les puces, avec une riposte chinoise encore inconnue. Le plan reste suspendu jusqu'à la réaction du marché à partir de lundi 28 décembre.",
       "pourquoi": "Contrat pluriannuel de plusieurs milliards de dollars avec Amazon Web Services annoncé le 16 décembre ; bond de 6,2 % avec 1,6 fois le volume habituel (Idéal Investisseur, Yahoo Finance).",
       "contre": "La ligne pèserait environ 60 % de ton portefeuille, et les prévisions prudentes de Micron pour 2027 et 2028 peuvent peser sur tout le secteur. L'entrée sur repli risque de ne pas être atteinte."
     }
@@ -136,14 +136,14 @@
       "faux": "Les cessions ne sont pas confirmées, les grands contrats ferroviaires ont souvent des marges faibles, et un bond de 6 % en une séance de fêtes peut être repris."
     },
     {
-      "nom": "Virbac",
-      "isin": "FR0000031577",
-      "symbole": "VIRP.PA",
-      "theme": "La santé animale : une croissance peu liée aux cycles économiques",
-      "risque": "Modéré",
-      "pourquoi": "Tu n'as aucune valeur de santé. Virbac fabrique des vaccins et médicaments pour animaux de compagnie et d'élevage. Le 15 décembre 2026, Jefferies l'a relevée à l'achat avec un objectif de 450 €, en anticipant environ 14 % de croissance annuelle de l'EBITDA de 2025 à 2028 contre 5,9 % pour les concurrents, pour une valorisation plus basse (8,2 fois l'EBITDA contre 10,1) ; le titre a gagné 5,6 % à 386,50 € (BFM Bourse, Boursorama).",
-      "aBorder": "À étudier pour le long terme : croissance des gammes pour animaux de compagnie, intégration d'Axiota attendue fin janvier, et prix d'entrée. Une part vaut environ 386 €, plus de la moitié de ton portefeuille actuel : ce n'est envisageable qu'avec un budget plus large.",
-      "faux": "Les volumes sont faibles, la note de Jefferies intègre un rachat pas encore finalisé, et un bond de 5,6 % en une séance peut être en partie repris."
+      "nom": "Abivax",
+      "isin": "FR0012333284",
+      "symbole": "ABVX.PA",
+      "theme": "La biotech : un traitement des maladies inflammatoires de l'intestin en route vers une autorisation américaine",
+      "risque": "Très élevé",
+      "pourquoi": "Tu n'as aucune valeur de santé. Abivax développe l'obefazimod contre la rectocolite hémorragique ; le 24 décembre 2026, elle a déposé sa demande d'autorisation de mise sur le marché aux États-Unis et le titre a gagné 3 % à 76,40 € (MoneyVox, EasyBourse). Elle disposait de plus d'un milliard d'euros de trésorerie fin septembre, de quoi tenir jusqu'au quatrième trimestre 2029.",
+      "aBorder": "À étudier pour le long terme et en petite taille : acceptation du dossier par la FDA, données dans la maladie de Crohn attendues mi-2027. Une part vaut environ 76 €.",
+      "faux": "La FDA peut refuser ou retarder le dossier, le titre a déjà perdu environ 36 % cette année après un parcours très volatil, et une biotech sans revenus peut chuter de moitié sur une seule nouvelle."
     },
     {
       "nom": "Amundi PEA Émergents",

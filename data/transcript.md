@@ -812,3 +812,14 @@ L'indice des prix PCE (Personal Consumption Expenditures) mesure l'évolution de
 **Références**
 - [Bureau of Economic Analysis : l'indice des prix PCE (Personal Consumption Expenditures Price Index)](https://www.bea.gov/personal-consumption-expenditures-price-index)
 - [Insee : définition de l'inflation sous-jacente](https://www.insee.fr/fr/metadonnees/definition/c1481)
+
+## Q: Qu'est-ce que le rallye du Père Noël (Santa Claus rally) ?
+
+_2026-12-24 21:04 CET_
+
+Le rallye du Père Noël (Santa Claus rally) désigne la tendance des actions américaines à monter pendant les cinq dernières séances de l'année et les deux premières de janvier, une fenêtre de sept séances. Sur longue période, cette fenêtre a rapporté en moyenne environ 1,3 % au marché américain selon CME Group, d'après le Stock Trader's Almanac qui a popularisé l'expression. On l'explique par des volumes faibles pendant les fêtes, l'optimisme de fin d'année, le placement des primes et des achats de positionnement avant janvier. Ce 24 décembre, la fenêtre s'ouvre sur une note positive : le S&P 500 gagne 0,71 % et signe sa meilleure clôture depuis le 13 novembre, et le CAC 40 aligne une sixième hausse d'affilée (MLQ, BFM Bourse). C'est une régularité statistique, pas une règle : elle ne se produit pas chaque année, et des volumes très faibles rendent les mouvements fragiles.
+
+**Références**
+- [CME Group : le rallye du Père Noël, fenêtre de sept séances et statistiques historiques](https://www.cmegroup.com/openmarkets/equity-index/2024/Will-Santa-Claus-come-to-Wall-Street.html)
+- [Nasdaq : définition du Santa Claus rally (glossaire)](https://www.nasdaq.com/glossary/s/santa-claus-rally)
+- [IG : les anomalies du marché boursier et les effets calendaires (effet janvier, effet vacances)](https://www.ig.com/fr/strategies-de-trading/qu-est-ce-qu-une-anomalie-du-marche-boursier-180828)
