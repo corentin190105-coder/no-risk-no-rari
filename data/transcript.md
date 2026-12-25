@@ -823,3 +823,13 @@ Le rallye du Père Noël (Santa Claus rally) désigne la tendance des actions am
 - [CME Group : le rallye du Père Noël, fenêtre de sept séances et statistiques historiques](https://www.cmegroup.com/openmarkets/equity-index/2024/Will-Santa-Claus-come-to-Wall-Street.html)
 - [Nasdaq : définition du Santa Claus rally (glossaire)](https://www.nasdaq.com/glossary/s/santa-claus-rally)
 - [IG : les anomalies du marché boursier et les effets calendaires (effet janvier, effet vacances)](https://www.ig.com/fr/strategies-de-trading/qu-est-ce-qu-une-anomalie-du-marche-boursier-180828)
+
+## Q: Qu'est-ce que les contrôles à l'exportation (export controls) ?
+
+_2026-12-25 21:02 CET_
+
+Un contrôle à l'exportation est une règle par laquelle un État oblige ses entreprises à obtenir une licence avant de vendre certains produits à l'étranger, ou le leur interdit pour certains pays. Il vise surtout les biens à « double usage », qui peuvent servir à la fois à des fins civiles et militaires, comme les puces avancées ou les machines qui les fabriquent ; en Europe, ces règles sont fixées par le règlement européen 2021/821. Pour une entreprise cotée, c'est un risque direct : des ventes vers un pays visé peuvent disparaître du jour au lendemain, et le pays visé peut riposter, par exemple en limitant ses propres exportations de matières premières. Ce 25 décembre, la Chine promet des contre-mesures à la loi américaine que Donald Trump va signer, qui maintient au moins 18 mois l'interdiction d'exporter vers la Chine les puces les plus puissantes de Nvidia (Al Jazeera). Pour un investisseur, la question à se poser est simple : quelle part du chiffre d'affaires de l'entreprise dépend d'un pays qui peut être visé, ou qui peut riposter ?
+
+**Références**
+- [Douane : biens et technologies à double usage (civil ou militaire)](https://www.douane.gouv.fr/fiche/biens-et-technologies-double-usage-civil-ou-militaire)
+- [Direction générale des Entreprises : le règlement européen sur les biens à double usage](https://www.entreprises.gouv.fr/fr/echanges-commerciaux-et-reglementation/service-des-biens-double-usage/reglement-europeen)

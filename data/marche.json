@@ -1,7 +1,7 @@
 {
   "meta": {
-    "date": "2026-12-24T21:30:00+01:00",
-    "resume": "Jeudi 24 décembre 2026 : séance écourtée, le CAC 40 gagne 0,32 % à 8 382,20 points, sa sixième hausse d'affilée, porté par la prolongation de six mois de la trêve commerciale entre Washington et Pékin. Après la clôture de Paris, Donald Trump a annoncé qu'il signerait la loi sur les exportations de puces. Ton portefeuille vaut 771,32 € pour 799,28 € investis, soit -27,96 €."
+    "date": "2026-12-25T21:30:00+01:00",
+    "resume": "Vendredi 25 décembre 2026 : Bourses de Paris et de New York fermées pour Noël, les cours restent ceux du 24 décembre. Pékin accuse Washington d'« armer » le commerce et promet des contre-mesures à la loi sur les puces que Donald Trump va signer. Ton portefeuille vaut toujours 771,32 € pour 799,28 € investis, soit -27,96 €."
   },
   "actifs": [
     {
@@ -772,6 +772,11 @@
       "activite": "Version historique (depuis 2012) de l'ETF Nasdaq-100 éligible PEA. Même indice et mêmes frais (0,30 %) que PNAS, mais une part autour de 80 €.",
       "actus": [
         {
+          "date": "2026-12-25",
+          "titre": "Pékin accuse Washington d'« armer » le commerce et promet des contre-mesures à la loi sur les puces que Donald Trump va signer ; le texte maintient au moins 18 mois l'interdiction des puces Blackwell de Nvidia vers la Chine",
+          "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+        },
+        {
           "date": "2026-12-24",
           "titre": "Wall Street finit en hausse la veille de Noël (Nasdaq +0,63 %) après la prolongation de six mois de la trêve commerciale avec la Chine",
           "url": "https://mlq.ai/news/sp-500-hits-highest-close-since-nov-13-as-dow-gains-09-on-christmas-eve/"
@@ -795,11 +800,6 @@
           "date": "2026-12-16",
           "titre": "Après leur dîner du 15 décembre, Donald Trump et Xi Jinping disent vouloir coopérer sur les puces, selon l'agence chinoise Xinhua et Bloomberg",
           "url": "https://brusselssignal.eu/2026/12/trump-and-xi-agree-to-cooperate-on-chips-after-g20-summit-in-florida/"
-        },
-        {
-          "date": "2026-12-11",
-          "titre": "Le Nasdaq reprend plus de 1 % après une chute de 3 % jeudi ; l'Asie des puces a plongé (Kospi -5,4 %, Taïwan -5,3 %)",
-          "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors"
         }
       ],
       "isin": "FR0011871110",
@@ -967,6 +967,11 @@
       "activite": "Entreprise iséroise (Bernin, environ 2 300 salariés) qui fabrique les plaques de silicium spéciales sur lesquelles d'autres gravent les puces. Elle ne fabrique pas de puces : elle vend le matériau de départ.",
       "actus": [
         {
+          "date": "2026-12-25",
+          "titre": "Pékin accuse Washington d'« armer » le commerce et promet des contre-mesures à la loi sur les puces que Donald Trump va signer ; le texte maintient au moins 18 mois l'interdiction des puces Blackwell de Nvidia vers la Chine",
+          "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+        },
+        {
           "date": "2026-12-24",
           "titre": "Soitec gagne 3,2 % à Paris, avant l'annonce de Donald Trump qui dit qu'il signera la loi sur les exportations de puces",
           "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-avant-la-pause-de-noel-le-cac-40-termine-en-hausse-porte-par-l-extension-de-la-treve-commerciale-entre-pekin-et-washington-1176274.html"
@@ -990,11 +995,6 @@
           "date": "2026-12-17",
           "titre": "Soitec s'envole de 11,25 % à 115,25 €, meilleure hausse du SBF 120, portée par le rebond des puces et de l'IA",
           "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-finit-en-hausse-entre-ia-et-bce-7b59269c9ee0fe7a47c1c1afa2fb6e22"
-        },
-        {
-          "date": "2026-12-15",
-          "titre": "Soitec chute de 4,9 % à 101,50 € après un plus bas à 98,08 €, sur les inquiétudes persistantes autour de l'IA",
-          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-plombe-par-le-recul-des-valeurs-du-luxe-et-de-totalenergies-le-cac-40-termine-en-repli-de-11-1175685.html"
         }
       ],
       "isin": "FR0013227113",
@@ -1488,6 +1488,11 @@
       "activite": "Les 100 plus grosses entreprises non financières du Nasdaq : Nvidia, Microsoft, Apple, Amazon, Alphabet, Meta, Broadcom. Même indice et mêmes frais que PUST, avec une part autour de 5 € pensée pour investir chaque mois.",
       "actus": [
         {
+          "date": "2026-12-25",
+          "titre": "Pékin accuse Washington d'« armer » le commerce et promet des contre-mesures à la loi sur les puces que Donald Trump va signer ; le texte maintient au moins 18 mois l'interdiction des puces Blackwell de Nvidia vers la Chine",
+          "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+        },
+        {
           "date": "2026-12-24",
           "titre": "Wall Street finit en hausse la veille de Noël (Nasdaq +0,63 %) après la prolongation de six mois de la trêve commerciale avec la Chine",
           "url": "https://mlq.ai/news/sp-500-hits-highest-close-since-nov-13-as-dow-gains-09-on-christmas-eve/"
@@ -1511,11 +1516,6 @@
           "date": "2026-12-16",
           "titre": "Après leur dîner du 15 décembre, Donald Trump et Xi Jinping disent vouloir coopérer sur les puces, selon l'agence chinoise Xinhua et Bloomberg",
           "url": "https://brusselssignal.eu/2026/12/trump-and-xi-agree-to-cooperate-on-chips-after-g20-summit-in-florida/"
-        },
-        {
-          "date": "2026-12-15",
-          "titre": "Oracle bondit d'environ 10 % après ses résultats, mais le Nasdaq reste stable : le marché doute toujours du financement des investissements dans l'IA",
-          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-plombe-par-le-recul-des-valeurs-du-luxe-et-de-totalenergies-le-cac-40-termine-en-repli-de-11-1175685.html"
         }
       ],
       "isin": "FR001400ZGR7",
@@ -1775,6 +1775,11 @@
       "activite": "Géant franco-italien (environ 49 000 salariés) qui conçoit et fabrique ses propres puces : microcontrôleurs, capteurs, puces de puissance pour voitures électriques, et photonique sur silicium à Crolles.",
       "actus": [
         {
+          "date": "2026-12-25",
+          "titre": "Pékin accuse Washington d'« armer » le commerce et promet des contre-mesures à la loi sur les puces que Donald Trump va signer ; le texte maintient au moins 18 mois l'interdiction des puces Blackwell de Nvidia vers la Chine",
+          "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+        },
+        {
           "date": "2026-12-24",
           "titre": "Donald Trump annonce qu'il signera la loi américaine durcissant les exportations de puces vers la Chine, après la clôture de Paris ; ASML recule d'environ 1,5 % à New York",
           "url": "https://www.investing.com/news/stock-market-news/sp-500-chip-stocks-slip-as-trump-says-he-will-sign-chip-export-bill-5103998"
@@ -1798,11 +1803,6 @@
           "date": "2026-12-17",
           "titre": "Deuxième séance de forte hausse (+7,9 % à 42,85 €) avec le rebond mondial des puces, avant les résultats de Micron ce soir",
           "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-finit-en-hausse-entre-ia-et-bce-7b59269c9ee0fe7a47c1c1afa2fb6e22"
-        },
-        {
-          "date": "2026-12-16",
-          "titre": "Nouvel engagement pluriannuel de plusieurs milliards de dollars avec Amazon Web Services, assorti de bons de souscription : le titre bondit de 6,2 %",
-          "url": "https://www.marketscreener.com/news/stmicroelectronics-shares-climb-after-multibillion-dollar-chip-deal-with-amazon-ce7e5adedf88f127"
         }
       ],
       "isin": "NL0000226223",
@@ -2419,36 +2419,6 @@
   ],
   "agenda": [
     {
-      "id": "bce-2026-12-17-sondage",
-      "date": "2026-12-17",
-      "titre": "BCE : hausse de 0,25 point, taux de dépôt à 2,75 %, inflation 2027 prévue à 3,1 % (publié)",
-      "detail": "Troisième hausse de l'année attendue ; 38 économistes sur 73 voient une autre hausse en mars. Dernière réunion de décembre pour Christine Lagarde, qui part en février."
-    },
-    {
-      "id": "boe-2026-12-17",
-      "date": "2026-12-17",
-      "titre": "Banque d'Angleterre : décision sur les taux, le même jour que la BCE",
-      "detail": "Les membres sont partagés entre une hausse à 4,25 % et un statu quo à 4 % (Newsquawk)."
-    },
-    {
-      "id": "micron-2026-12-17",
-      "date": "2026-12-17",
-      "titre": "Micron : résultats trimestriels après la clôture de Wall Street",
-      "detail": "Premier grand test de la demande de puces mémoire pour l'IA depuis la chute du secteur ; réaction attendue le 18 décembre sur STMicroelectronics, Soitec et ton ETF Nasdaq-100 (communiqué de Micron)."
-    },
-    {
-      "id": "nike-2026-12-17",
-      "date": "2026-12-17",
-      "titre": "Nike : résultats trimestriels après la clôture de Wall Street, le même soir que Micron",
-      "detail": "Repère pour la consommation et les droits de douane (agenda ABC Bourse)."
-    },
-    {
-      "id": "lutnick-2026-12-17",
-      "date": "2026-12-17",
-      "titre": "Howard Lutnick auditionné au Sénat américain sur les contrôles à l’exportation de puces",
-      "detail": "Nvidia est soupçonné de détournements de puces vers la Chine (Yahoo Finance) : risque de volatilité pour les semi-conducteurs, donc pour STMicroelectronics et ton ETF Nasdaq-100."
-    },
-    {
       "id": "boj-2026-12-18",
       "date": "2026-12-18",
       "titre": "Banque du Japon : taux relevé à 1,50 %, plus haut depuis 1995 ; échéance trimestrielle des dérivés (publié)",
@@ -2487,8 +2457,8 @@
     {
       "id": "noel-2026-12-25",
       "date": "2026-12-25",
-      "titre": "Noël : Bourses européennes et américaines fermées",
-      "detail": "Séance écourtée prévue la veille à Paris ; horaires à confirmer auprès d'Euronext."
+      "titre": "Noël : Bourses européennes et américaines fermées (publié)",
+      "detail": "Tokyo et Shanghai ont ouvert, en légère baisse (Nikkei -0,6 %, Shanghai -0,4 % selon AP) ; Hong Kong était fermé."
     },
     {
       "id": "reprise-2026-12-28",
@@ -2499,8 +2469,8 @@
     {
       "id": "euronext-2026-12-31",
       "date": "2026-12-31",
-      "titre": "Saint-Sylvestre : séance écourtée prévue à Paris, horaires à confirmer auprès d'Euronext",
-      "detail": "Dernière séance de l'année."
+      "titre": "Saint-Sylvestre : la Bourse de Paris fermera à 14h",
+      "detail": "Dernière séance de l'année, écourtée (ABC Bourse). Wall Street reste ouverte normalement ; toutes les places sont fermées le 1er janvier."
     },
     {
       "id": "ormuz-ban-2027-01-01",
@@ -2513,6 +2483,12 @@
       "date": "2027-01-01",
       "titre": "Loi américaine sur les puces : fin du délai de signature de dix jours (hors dimanches)",
       "detail": "Le texte a été transmis le 21 décembre ; sans action du président, il peut devenir loi sans sa signature (AI Stock Wire, d'après le registre du Congrès). Les obligations de licence s'appliquent dès l'entrée en vigueur."
+    },
+    {
+      "id": "nouvel-an-2027-01-01",
+      "date": "2027-01-01",
+      "titre": "Jour de l'an : Bourses de Paris et de New York fermées",
+      "detail": "Calendrier des fermetures (ABC Bourse)."
     },
     {
       "id": "hicp-flash-2027-01-06",
@@ -2912,6 +2888,11 @@
     },
     {
       "d": "2026-12-24",
+      "valeur": 771.32,
+      "investi": 799.28
+    },
+    {
+      "d": "2026-12-25",
       "valeur": 771.32,
       "investi": 799.28
     }

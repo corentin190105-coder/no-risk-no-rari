@@ -1,8 +1,8 @@
 {
-  "maj": "2026-12-24T21:30:00+01:00",
+  "maj": "2026-12-25T21:30:00+01:00",
   "verdict": {
-    "titre": "Sixième hausse du CAC 40 : garde ton socle, surveille STMicroelectronics lundi après l'annonce sur les puces, et vends Stellantis si ce n'est pas fait",
-    "texte": "Ton portefeuille vaut 771,32 €, soit -27,96 €, après un gain d'environ 5,45 € dans la séance écourtée. STMicroelectronics finit à 42,48 €, environ 3,87 € au-dessus de ton niveau de sortie de 38,61 €, seuil inchangé ; mais Donald Trump a annoncé après la clôture de Paris qu'il signerait la loi sur les exportations de puces, ce qui peut peser sur le titre à la reprise de lundi 28 décembre. Stellantis remonte à 2,977 € mais reste très loin sous 3,75 € : si ce n'est pas fait, vends les 13 actions avec un ordre à cours limité lundi, en profitant de ce rebond. Le socle ETF Monde reste le seul achat sans condition de marché."
+    "titre": "Bourse fermée pour Noël : rien à faire avant lundi, puis surveille STMicroelectronics et vends Stellantis si ce n'est pas fait",
+    "texte": "Ton portefeuille vaut toujours 771,32 €, soit -27,96 €, faute de séance. Pékin promet des contre-mesures à la loi américaine sur les puces (Al Jazeera) : STMicroelectronics, à 42,48 €, sera la ligne à surveiller lundi 28 décembre, avec un niveau de sortie inchangé de 38,61 € en clôture. Stellantis reste très loin sous 3,75 € : si ce n'est pas fait, vends les 13 actions avec un ordre à cours limité lundi. Le socle ETF Monde reste le seul achat sans condition de marché."
   },
   "lecture": "J'ai testé 5 ans d'historique sur environ 95 actions françaises. Résultat : aucun des trois signaux techniques ne bat des entrées au hasard, et tous perdent environ 0,7 à 0,9 % par opération après 2 € de frais sur 200 €. Un signal technique seul n'est donc pas une raison d'acheter. Il aide à trouver des valeurs à étudier, pas à décider. Les frais pèsent lourd sur de petits montants : mieux vaut peu d'ordres, bien choisis. J'ai aussi testé des méthodes plus longues, revues chaque mois : momentum et actions calmes font moins bien qu'un panier égal de toutes les actions. Ce panier est flatté car il exclut les sociétés disparues, mais aucune règle simple de sélection ne le bat.",
   "positions": [
@@ -59,7 +59,7 @@
       "symbole": "STMPA.PA",
       "action": "Garder",
       "sortie": 38.61,
-      "pourquoi": "Le titre gagne 1,3 % à 42,48 €, au-dessus de ses moyennes 20 et 50 jours (environ 39,74 € et 40,12 €), à environ 3,87 €, soit 2,3 ATR, de ton seuil de 38,61 €. Mais après la clôture de Paris, Donald Trump a dit qu'il signerait la loi sur les exportations de puces vers la Chine ; à New York, ASML a reculé d'environ 1,5 % (Investing.com), et Pékin promet des contre-mesures.",
+      "pourquoi": "Pas de séance aujourd'hui : le titre reste à 42,48 €, au-dessus de ses moyennes 20 et 50 jours (environ 39,74 € et 40,12 €), à environ 3,87 €, soit 2,3 ATR, de ton seuil de 38,61 €. Mais Pékin accuse Washington d'« armer » le commerce et promet des contre-mesures à la loi sur les puces que Donald Trump va signer (Al Jazeera, 25 décembre) : la reprise de lundi peut être agitée pour tout le secteur.",
       "vendreSi": "clôture sous 38,61 €, le même seuil qu'avant : vends alors les 2 actions avec un ordre à cours limité. Le seuil n'est pas relevé ni abaissé à cause du rebond.",
       "renforcerSi": "pas maintenant : la loi va être signée et la riposte chinoise n'est pas connue. Un renforcement ne se réétudie qu'après la réaction du marché lundi et une clôture qui tient au-dessus de 41 €, en sachant que la ligne pèserait alors environ 60 % de ton portefeuille."
     }
@@ -119,12 +119,22 @@
           "environ 34 €, net de 2 € de frais"
         ]
       ],
-      "quand": "Pas maintenant : le titre est à 42,48 €, et Donald Trump a annoncé qu'il signerait la loi sur les puces, avec une riposte chinoise encore inconnue. Le plan reste suspendu jusqu'à la réaction du marché à partir de lundi 28 décembre.",
+      "quand": "Pas maintenant : le titre est à 42,48 €, et Pékin promet des contre-mesures à la loi américaine sur les puces, encore inconnues. Le plan reste suspendu jusqu'à la réaction du marché à partir de lundi 28 décembre.",
       "pourquoi": "Contrat pluriannuel de plusieurs milliards de dollars avec Amazon Web Services annoncé le 16 décembre ; bond de 6,2 % avec 1,6 fois le volume habituel (Idéal Investisseur, Yahoo Finance).",
       "contre": "La ligne pèserait environ 60 % de ton portefeuille, et les prévisions prudentes de Micron pour 2027 et 2028 peuvent peser sur tout le secteur. L'entrée sur repli risque de ne pas être atteinte."
     }
   ],
   "decouvertes": [
+    {
+      "nom": "Imerys",
+      "isin": "FR0000120859",
+      "symbole": "NK.PA",
+      "theme": "Les minéraux industriels et le lithium européen, face à la menace chinoise sur les matières critiques",
+      "risque": "Élevé",
+      "pourquoi": "Tu n'as aucune valeur de matières premières. Imerys, spécialiste français des minéraux industriels, porte le projet de lithium Emili dans l'Allier, estimé à 1,8 milliard d'euros, avec l'État au capital depuis février 2026 et une étude de faisabilité attendue début 2027 (Idéal Investisseur, 8 décembre 2026). La Chine menace de riposter à la loi américaine sur les puces et sa pause sur certaines règles d'exportation de terres rares expire le 10 janvier, ce qui remet en avant les fournisseurs européens. Le titre finit le 24 décembre à 25,36 €.",
+      "aBorder": "À étudier pour le long terme : financement d'Emili, décision finale d'investissement, et santé de ses marchés construction et acier. Une part vaut environ 25 €, accessible avec un petit budget.",
+      "faux": "Imerys ne produit pas de terres rares, le coût d'Emili a presque doublé par rapport à l'estimation initiale, et ses débouchés industriels restent faibles."
+    },
     {
       "nom": "Alstom",
       "isin": "FR0010220475",
@@ -154,16 +164,6 @@
       "pourquoi": "Tu es exposé aux États-Unis, à l'Europe et à la France, mais presque pas à l'Inde, à la Chine ou à Taïwan. Cet ETF ajoute une vraie diversification géographique.",
       "aBorder": "Pour le long terme, par achats réguliers et en petite part du portefeuille. La baisse récente d'environ 9 % en 20 séances n'est pas en soi une raison d'acheter.",
       "faux": "La tech asiatique pèse lourd dedans : ce n'est pas une protection totale si les puces continuent de baisser. Le risque de change existe aussi."
-    },
-    {
-      "nom": "Nexans",
-      "isin": "FR0000044448",
-      "symbole": "NEX.PA",
-      "theme": "L'électrification : les câbles des réseaux électriques et des centres de données",
-      "risque": "Élevé",
-      "pourquoi": "Tu n'as aucune valeur liée aux réseaux électriques. Nexans, numéro deux mondial des câbles, a revu le 18 décembre 2026 le financement du rachat du mexicain Viakable : entrée de Xignux à environ 5,5 % du capital et augmentation de capital avec DPS ramenée d'environ 2,1 à 1,5 milliard d'euros (Boursier.com). Le titre finit à 103,30 € (+1 %, Yahoo Finance).",
-      "aBorder": "À étudier après l'augmentation de capital : calendrier de l'opération, prix de souscription, dette après le rachat et objectif de levier sous 1,5 fois d'ici fin 2029. Une part vaut environ 103 €.",
-      "faux": "Le titre reste loin sous ses moyennes 50 et 200 jours (environ 120,6 € et 134,8 €) : la tendance est baissière, et l'augmentation de capital peut encore peser sur le cours."
     },
     {
       "nom": "Safran",
