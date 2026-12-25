@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25T15:41:42+01:00",
+ "maj": "2026-12-25T21:30:42+01:00",
  "source": "Yahoo Finance, non officielle, cours parfois différés",
  "cours": {
   "DCAM.PA": {
@@ -841,13 +841,13 @@
    "cours": 60245.04,
    "veille": 60615.3906,
    "variation_pct": -0.61,
-   "plus_haut": 60722.8515625,
-   "plus_bas": 60153.62109375,
-   "volume": 0,
-   "volume_moyen_20j": 187130000,
-   "mm20": 59882.7949,
-   "mm50": 60710.0986,
-   "atr14": 1178.3608,
+   "plus_haut": null,
+   "plus_bas": null,
+   "volume": null,
+   "volume_moyen_20j": 189215000,
+   "mm20": 59806.0984,
+   "mm50": 60860.0836,
+   "atr14": 1238.3306,
    "plus_haut_6m": 72594.2188,
    "plus_bas_6m": 56436.6484,
    "heure_cours": "2026-12-25T06:45:03+00:00"
