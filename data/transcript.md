@@ -833,3 +833,13 @@ Un contrôle à l'exportation est une règle par laquelle un État oblige ses en
 **Références**
 - [Douane : biens et technologies à double usage (civil ou militaire)](https://www.douane.gouv.fr/fiche/biens-et-technologies-double-usage-civil-ou-militaire)
 - [Direction générale des Entreprises : le règlement européen sur les biens à double usage](https://www.entreprises.gouv.fr/fr/echanges-commerciaux-et-reglementation/service-des-biens-double-usage/reglement-europeen)
+
+## Q: Qu'est-ce que la liquidité d'une action (et la fourchette achat-vente) ?
+
+_2026-12-29 21:04 CET_
+
+La liquidité d'une action mesure la facilité à l'acheter ou à la vendre rapidement, à un prix proche du dernier cours affiché. Elle dépend du nombre d'acheteurs et de vendeurs présents : plus ils sont nombreux, plus l'écart entre le meilleur prix d'achat et le meilleur prix de vente, appelé fourchette, est étroit. Quand peu d'intervenants sont là, la fourchette s'élargit et un ordre au marché peut s'exécuter à un prix décevant, ou un gros ordre peut faire bouger le cours à lui seul. Ce mardi 29 décembre, la Bourse de Paris a fini pratiquement inchangée dans des volumes très faibles, faute d'intervenants pendant les fêtes (ABC Bourse) : STMicroelectronics a échangé environ 1,1 million de titres, contre plus de 2 millions en moyenne sur 20 séances. Retiens que sur un titre ou un jour peu liquide, un ordre à cours limité te protège mieux, et qu'un mouvement de prix fait sans volume est moins fiable. Notion présentée à titre éducatif, sans conseil.
+
+**Références**
+- [AMF : Placements, que savoir sur la liquidité ?](https://www.amf-france.org/fr/espace-epargnants/savoir-bien-investir/cadrer-son-projet/placements-que-savoir-sur-la-liquidite-0)
+- [AMF : Choisir et passer un ordre de bourse, ce qu'il faut savoir](https://www.amf-france.org/fr/espace-epargnants/comprendre-les-marches-financiers/les-ordres-de-bourse/choisir-et-passer-un-ordre-de-bourse-ce-quil-faut-savoir)

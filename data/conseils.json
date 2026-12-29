@@ -1,8 +1,8 @@
 {
-  "maj": "2026-12-25T21:30:00+01:00",
+  "maj": "2026-12-29T21:10:00+01:00",
   "verdict": {
-    "titre": "Bourse fermée pour Noël : rien à faire avant lundi, puis surveille STMicroelectronics et vends Stellantis si ce n'est pas fait",
-    "texte": "Ton portefeuille vaut toujours 771,32 €, soit -27,96 €, faute de séance. Pékin promet des contre-mesures à la loi américaine sur les puces (Al Jazeera) : STMicroelectronics, à 42,48 €, sera la ligne à surveiller lundi 28 décembre, avec un niveau de sortie inchangé de 38,61 € en clôture. Stellantis reste très loin sous 3,75 € : si ce n'est pas fait, vends les 13 actions avec un ordre à cours limité lundi. Le socle ETF Monde reste le seul achat sans condition de marché."
+    "titre": "Séance plate de fin d'année : garde le socle, surveille STMicroelectronics et vends Stellantis si ce n'est pas fait",
+    "texte": "Ton portefeuille vaut 771,48 €, soit -27,80 €. Le CAC 40 finit quasi stable (-0,06 %) dans des volumes très faibles, et les frappes américaines à Cuba n'ont pas fait réagir les marchés. STMicroelectronics (42,10 €) reste au-dessus de son niveau de sortie de 38,61 €, mais la loi américaine sur les puces entre en vigueur début janvier. Stellantis (2,904 €) reste très loin sous 3,75 € : la rumeur d'un accord avec Dongfeng ne change pas le plan, vends les 13 actions avec un ordre à cours limité si ce n'est pas fait, de préférence avant la séance écourtée du 31 décembre. Le socle ETF Monde reste le seul achat sans condition de marché."
   },
   "lecture": "J'ai testé 5 ans d'historique sur environ 95 actions françaises. Résultat : aucun des trois signaux techniques ne bat des entrées au hasard, et tous perdent environ 0,7 à 0,9 % par opération après 2 € de frais sur 200 €. Un signal technique seul n'est donc pas une raison d'acheter. Il aide à trouver des valeurs à étudier, pas à décider. Les frais pèsent lourd sur de petits montants : mieux vaut peu d'ordres, bien choisis. J'ai aussi testé des méthodes plus longues, revues chaque mois : momentum et actions calmes font moins bien qu'un panier égal de toutes les actions. Ce panier est flatté car il exclut les sociétés disparues, mais aucune règle simple de sélection ne le bat.",
   "positions": [
@@ -11,7 +11,7 @@
       "isin": "FR001400U5Q4",
       "symbole": "DCAM.PA",
       "action": "Garder",
-      "pourquoi": "C'est ton socle. Il finit à 6,407 € (+0,7 %), au-dessus de ses moyennes 20 et 50 jours (environ 6,22 € et 6,25 €), près de son plus haut sur 6 mois. La prolongation de la trêve commerciale sino-américaine est une bonne nouvelle, mais elle ne change rien à un plan de long terme.",
+      "pourquoi": "C'est ton socle. Il finit à 6,436 € (+0,2 %), à son plus haut sur 6 mois et au-dessus de ses moyennes 20 et 50 jours (environ 6,25 € et 6,25 €). Les frappes à Cuba et la loi sur les puces ne changent rien à un plan de long terme.",
       "vendreSi": "pas de niveau de vente. Tu vends seulement si ton projet change ou si tu as besoin de cet argent.",
       "renforcerSi": "tu as de l'épargne disponible : achats réguliers, sans chercher le meilleur moment. Avec 100 €, cela fait 15 parts à environ 6,41 €."
     },
@@ -20,7 +20,7 @@
       "isin": "FR001400ZGR7",
       "symbole": "PNAS.PA",
       "action": "Garder",
-      "pourquoi": "L'ETF gagne 0,75 % à 6,874 €, au-dessus de ses moyennes 20 et 50 jours (environ 6,56 € et 6,63 €). La loi américaine sur les puces que Donald Trump dit vouloir signer peut secouer les valeurs technologiques à court terme, et une hausse de taux de la Fed reste attendue le 27 janvier : rien qui change un placement de long terme.",
+      "pourquoi": "L'ETF finit à 6,883 € (+0,5 %), aidé par un dollar plus fort, au-dessus de ses moyennes 20 et 50 jours (environ 6,61 € et 6,62 €). Le compte rendu de la Fed mercredi soir et la loi sur les puces peuvent le secouer à court terme : rien qui change un placement de long terme.",
       "vendreSi": "pas de vente de panique. Revois la taille de la ligne si tu ne supportes pas ses variations.",
       "renforcerSi": "seulement après le Monde : cette ligne pèse déjà lourd dans ton portefeuille."
     },
@@ -29,7 +29,7 @@
       "isin": "FR0013380607",
       "symbole": "CACC.PA",
       "action": "Garder",
-      "pourquoi": "Le CAC 40 signe sa sixième hausse d'affilée (+0,32 % à 8 382,20 points) mais l'ETF recule légèrement à 42,605 € (-0,16 %, cours Yahoo, à prendre avec prudence). Il reste au-dessus de ses moyennes 20 et 50 jours (environ 42,08 € et 41,43 €) : pour une ligne de fond, rien ne change.",
+      "pourquoi": "Le CAC 40 met fin à sept hausses d'affilée (-0,06 % à 8 396,09 points) et l'ETF finit à 42,85 € (-0,05 %), au-dessus de ses moyennes 20 et 50 jours (environ 42,23 € et 41,53 €) : pour une ligne de fond, rien ne change.",
       "vendreSi": "pas de niveau de vente, c'est un placement de fond.",
       "renforcerSi": "inutile à court terme : tu détiens déjà le Monde, plus diversifié."
     },
@@ -39,7 +39,7 @@
       "symbole": "AI.PA",
       "action": "Garder",
       "sortie": 171.03,
-      "pourquoi": "Le titre gagne 0,6 % à 186 €, sans nouvelle propre ; le groupe a achevé le 21 décembre une première tranche de rachat d'actions d'un milliard d'euros (Option Finance). Il est sous sa moyenne 20 jours (environ 188,2 €) mais juste au-dessus de sa moyenne 50 jours (environ 185,6 €), à 15 € au-dessus de ton niveau de sortie de 171 € : la ligne est légèrement gagnante, environ +3,90 € frais d'achat compris.",
+      "pourquoi": "Le titre finit à 186 € (-0,3 %), sans nouvelle propre, autour de ses moyennes 20 et 50 jours (environ 187,6 € et 186,1 €) et 15 € au-dessus de ton niveau de sortie de 171 € : la ligne est légèrement gagnante, environ +3,90 € frais d'achat compris.",
       "vendreSi": "clôture sous 171 €, ce qui casserait nettement la tendance.",
       "renforcerSi": "pas maintenant : une part vaut environ 186 €, environ le quart de ton portefeuille, et aucun signal ne le justifie."
     },
@@ -49,8 +49,8 @@
       "symbole": "STLAP.PA",
       "action": "Vendre",
       "sortie": 3.75,
-      "pourquoi": "Le titre signe une sixième hausse à 2,977 € (+1,5 %) dans le sillage de Renault, aidé par la prolongation de la trêve commerciale sino-américaine (BFM Bourse). Il approche sa moyenne 20 jours (environ 3,03 €) mais reste sous sa moyenne 50 jours (environ 3,44 €) et très loin sous le niveau de sortie de 3,75 € ; AlphaValue le conseille toujours à la vente (Zonebourse).",
-      "vendreSi": "c'est le cas : vends les 13 actions avec un ordre à cours limité proche du cours dès lundi, puis saisis la vente dans ton journal. Vers 2,98 €, la perte totale serait d'environ 15,80 €, frais d'achat et de vente compris. Ton prix d'achat ne doit pas guider la décision : seule compte la tendance.",
+      "pourquoi": "Le titre finit stable à 2,904 € après -2,4 % lundi, quand Rome lui a demandé de revoir son plan pour l'Italie (réunion le 22 janvier). La Repubblica évoque un accord avec Dongfeng pour produire en France, sans confirmation (Option Finance). Il reste sous ses moyennes 20 et 50 jours (environ 2,97 € et 3,40 €) et très loin sous le niveau de sortie de 3,75 €.",
+      "vendreSi": "c'est le cas : vends les 13 actions avec un ordre à cours limité proche du cours, de préférence avant la séance écourtée du 31 décembre, puis saisis la vente dans ton journal. Vers 2,90 €, la perte totale serait d'environ 16,80 €, frais d'achat et de vente compris. Une rumeur non confirmée ne justifie pas de changer le plan.",
       "renforcerSi": "non. Un rachat ne serait à étudier qu'après un fait nouveau et une clôture au-dessus de sa moyenne 50 jours (environ 3,52 €)."
     },
     {
@@ -59,9 +59,9 @@
       "symbole": "STMPA.PA",
       "action": "Garder",
       "sortie": 38.61,
-      "pourquoi": "Pas de séance aujourd'hui : le titre reste à 42,48 €, au-dessus de ses moyennes 20 et 50 jours (environ 39,74 € et 40,12 €), à environ 3,87 €, soit 2,3 ATR, de ton seuil de 38,61 €. Mais Pékin accuse Washington d'« armer » le commerce et promet des contre-mesures à la loi sur les puces que Donald Trump va signer (Al Jazeera, 25 décembre) : la reprise de lundi peut être agitée pour tout le secteur.",
+      "pourquoi": "Le titre finit à 42,10 € (+0,3 %), au-dessus de ses moyennes 20 et 50 jours (environ 40,17 € et 40,16 €), à environ 3,49 €, soit un peu plus de 2 ATR, de ton seuil de 38,61 €. Les puces reculent à Wall Street avant l'entrée en vigueur de la loi américaine début janvier (AP), et la riposte de Pékin reste inconnue.",
       "vendreSi": "clôture sous 38,61 €, le même seuil qu'avant : vends alors les 2 actions avec un ordre à cours limité. Le seuil n'est pas relevé ni abaissé à cause du rebond.",
-      "renforcerSi": "pas maintenant : la loi va être signée et la riposte chinoise n'est pas connue. Un renforcement ne se réétudie qu'après la réaction du marché lundi et une clôture qui tient au-dessus de 41 €, en sachant que la ligne pèserait alors environ 60 % de ton portefeuille."
+      "renforcerSi": "pas maintenant : la loi entre en vigueur début janvier et la riposte chinoise n'est pas connue. Un renforcement ne se réétudie qu'après la réaction du marché et une clôture qui tient au-dessus de 41 €, en sachant que la ligne pèserait alors une trop grande part de ton portefeuille."
     }
   ],
   "achats": [
@@ -119,7 +119,7 @@
           "environ 34 €, net de 2 € de frais"
         ]
       ],
-      "quand": "Pas maintenant : le titre est à 42,48 €, et Pékin promet des contre-mesures à la loi américaine sur les puces, encore inconnues. Le plan reste suspendu jusqu'à la réaction du marché à partir de lundi 28 décembre.",
+      "quand": "Pas maintenant : le titre est à 42,10 € et la loi américaine sur les puces entre en vigueur début janvier, avec une riposte chinoise encore inconnue. Le plan reste suspendu jusqu'à la réaction du marché à cette échéance.",
       "pourquoi": "Contrat pluriannuel de plusieurs milliards de dollars avec Amazon Web Services annoncé le 16 décembre ; bond de 6,2 % avec 1,6 fois le volume habituel (Idéal Investisseur, Yahoo Finance).",
       "contre": "La ligne pèserait environ 60 % de ton portefeuille, et les prévisions prudentes de Micron pour 2027 et 2028 peuvent peser sur tout le secteur. L'entrée sur repli risque de ne pas être atteinte."
     }
@@ -166,14 +166,14 @@
       "faux": "La tech asiatique pèse lourd dedans : ce n'est pas une protection totale si les puces continuent de baisser. Le risque de change existe aussi."
     },
     {
-      "nom": "Safran",
-      "isin": "FR0000073272",
-      "symbole": "SAF.PA",
-      "theme": "L'aéronautique : moteurs et équipements d'avions civils et militaires",
-      "risque": "Modéré",
-      "pourquoi": "Tu n'as aucune valeur aéronautique. Safran coproduit le moteur LEAP, le plus vendu au monde pour les avions moyen-courriers, et fabrique trains d'atterrissage et équipements. Le 22 décembre, il a annoncé le rachat de Triumph Geared Solutions, spécialiste des transmissions de puissance pour moteurs, pour environ 570 millions (BFM Bourse, XTB) ; le titre finit à 323,60 € (+0,7 %).",
-      "aBorder": "une part coûte plus de 300 €, soit près de la moitié de ton portefeuille : à étudier plutôt quand ton capital aura grandi, ou via un ETF qui la contient.",
-      "faux": "une baisse des cadences d'Airbus, un problème industriel sur les moteurs ou une valorisation déjà élevée qui limiterait la hausse."
+      "nom": "Infineon Technologies",
+      "isin": "DE0006231004",
+      "symbole": "IFX.DE",
+      "theme": "Semi-conducteurs de puissance (voiture électrique, énergie, centres de données)",
+      "risque": "Élevé",
+      "pourquoi": "Leader européen des puces de puissance, absent de ton portefeuille où les puces passent seulement par STMicroelectronics. Le titre (environ 49,25 € le 29 décembre) se tient au-dessus de ses moyennes 20 et 50 jours, mais reste loin de son plus haut de 6 mois à 82,86 €. La loi américaine sur les puces ne vise pas directement ses produits (Der Aktionär, 22 décembre).",
+      "aBorder": "Le poids de la Chine dans ses ventes, la réaction à l'entrée en vigueur de la loi début janvier, et le chevauchement avec STMicroelectronics : ne cumule pas deux lignes très exposées au même secteur.",
+      "faux": "Plus d'un tiers de ses ventes se fait en Chine et à Hong Kong : une riposte de Pékin le toucherait directement."
     }
   ]
 }
