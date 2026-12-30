@@ -843,3 +843,13 @@ La liquidité d'une action mesure la facilité à l'acheter ou à la vendre rapi
 **Références**
 - [AMF : Placements, que savoir sur la liquidité ?](https://www.amf-france.org/fr/espace-epargnants/savoir-bien-investir/cadrer-son-projet/placements-que-savoir-sur-la-liquidite-0)
 - [AMF : Choisir et passer un ordre de bourse, ce qu'il faut savoir](https://www.amf-france.org/fr/espace-epargnants/comprendre-les-marches-financiers/les-ordres-de-bourse/choisir-et-passer-un-ordre-de-bourse-ce-quil-faut-savoir)
+
+## Q: Qu'est-ce que le compte rendu (minutes) de la Fed ?
+
+_2026-12-30 21:09 CET_
+
+Le compte rendu, ou « minutes », de la Fed est le résumé détaillé des débats de son comité de politique monétaire, le FOMC, publié trois semaines après chaque réunion. Il ne change pas les taux, mais il montre combien de responsables poussent dans tel ou tel sens, ce que la seule décision ne dit pas. Les marchés le lisent pour deviner les prochaines décisions : un ton plus dur que prévu fait souvent monter les taux obligataires et baisser les valeurs de croissance. Ce mercredi 30 décembre, celui de la réunion des 8 et 9 décembre montre que les 12 votants ont soutenu la hausse d'un quart de point, que quelques participants envisageaient un demi-point et que presque tous jugent d'autres hausses appropriées (Trend and Ticker). La BCE publie un document équivalent, son compte rendu de réunion, environ quatre semaines après chacune de ses réunions.
+
+**Références**
+- [Réserve fédérale : What are the Minutes of the Federal Open Market Committee? (FAQ)](https://www.federalreserve.gov/faqs/minutes-federal-open-market-committee-fomc.htm)
+- [BCE : comptes rendus des réunions de politique monétaire](https://ecb.europa.eu/press/accounts/html/index.fr.html)

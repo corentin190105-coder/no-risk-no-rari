@@ -1,7 +1,7 @@
 {
   "meta": {
-    "date": "2026-12-29T21:10:00+01:00",
-    "resume": "Mardi 29 décembre 2026 : le CAC 40 finit quasi stable à 8 396,09 points (-0,06 %) et met fin à sept hausses d'affilée, dans des volumes de fin d'année, les frappes américaines à Cuba n'ayant pas ébranlé les marchés. Ton portefeuille vaut 771,48 € pour 799,28 € investis, soit -27,80 €. Cours de clôture Yahoo pour tes lignes ; Riber, Thales, Amundi, Soitec et l'ETF PUST au cours de 16h28 du fichier automatique."
+    "date": "2026-12-30T21:15:00+01:00",
+    "resume": "Mercredi 30 décembre 2026 : le CAC 40 finit en hausse symbolique à 8 405,01 points (+0,11 %) après avoir touché un plus haut de trois mois, Kering cède 2,1 % et le pétrole recule de plus de 2 % ; le compte rendu de la Fed confirme que presque tous ses responsables veulent d'autres hausses de taux. Ton portefeuille vaut 771,39 € pour 799,28 € investis, soit -27,89 €. Cours de clôture Yahoo pour tes lignes ; Riber, Thales, Amundi, Soitec et l'ETF PUST au cours de 16h du fichier automatique."
   },
   "actifs": [
     {
@@ -187,11 +187,15 @@
         {
           "d": "2026-12-29",
           "p": 8.84
+        },
+        {
+          "d": "2026-12-30",
+          "p": 8.78
         }
       ],
-      "prix": 8.84,
-      "prixDate": "2026-12-29",
-      "variationJour": 2.43
+      "prix": 8.78,
+      "prixDate": "2026-12-30",
+      "variationJour": 0.69
     },
     {
       "activite": "Leader mondial des gaz industriels, avec environ 600 sites de production d'hydrogène. L'hydrogène est une activité parmi d'autres.",
@@ -406,11 +410,15 @@
         {
           "d": "2026-12-29",
           "p": 186.0
+        },
+        {
+          "d": "2026-12-30",
+          "p": 186.44
         }
       ],
-      "prix": 186.0,
-      "prixDate": "2026-12-29",
-      "variationJour": -0.29
+      "prix": 186.44,
+      "prixDate": "2026-12-30",
+      "variationJour": 0.24
     },
     {
       "activite": "Groupe français de défense, aéronautique, spatial et cybersécurité. Il développe aussi des capteurs quantiques et de la cryptographie post-quantique.",
@@ -609,11 +617,15 @@
         {
           "d": "2026-12-29",
           "p": 286.8
+        },
+        {
+          "d": "2026-12-30",
+          "p": 286.4
         }
       ],
-      "prix": 286.8,
-      "prixDate": "2026-12-29",
-      "variationJour": 0.21
+      "prix": 286.4,
+      "prixDate": "2026-12-30",
+      "variationJour": -0.17
     },
     {
       "activite": "Premier gestionnaire d'actifs européen (filiale du Crédit Agricole) et leader européen des ETF. Il touche un pourcentage des sommes qu'il gère, dont les frais de tes ETF Amundi.",
@@ -782,15 +794,24 @@
         {
           "d": "2026-12-29",
           "p": 100.8
+        },
+        {
+          "d": "2026-12-30",
+          "p": 100.9
         }
       ],
-      "prix": 100.8,
-      "prixDate": "2026-12-29",
-      "variationJour": 0.5
+      "prix": 100.9,
+      "prixDate": "2026-12-30",
+      "variationJour": -0.0
     },
     {
       "activite": "Version historique (depuis 2012) de l'ETF Nasdaq-100 éligible PEA. Même indice et mêmes frais (0,30 %) que PNAS, mais une part autour de 80 €.",
       "actus": [
+        {
+          "date": "2026-12-30",
+          "titre": "Compte rendu de la Fed : presque tous les responsables jugent d'autres hausses de taux appropriées",
+          "url": "https://trendandticker.com/news/markets/capital-markets/2026-12-30/fed-minutes-december-every-participant-backed-hike-inflation-stalled"
+        },
         {
           "date": "2026-12-25",
           "titre": "Pékin accuse Washington d'« armer » le commerce et promet des contre-mesures à la loi sur les puces que Donald Trump va signer ; le texte maintient au moins 18 mois l'interdiction des puces Blackwell de Nvidia vers la Chine",
@@ -815,11 +836,6 @@
           "date": "2026-12-21",
           "titre": "Révision annuelle du Nasdaq-100 : Anthropic, General Motors, Hilton, Kimberly-Clark et Medline entrent dans l'indice ce 21 décembre, cinq valeurs en sortent",
           "url": "https://www.ideal-investisseur.fr/bourse-cryptos/anthropic-entre-au-nasdaq-100-un-mois-apres-son-introduction-en-bourse-34305.html"
-        },
-        {
-          "date": "2026-12-16",
-          "titre": "Après leur dîner du 15 décembre, Donald Trump et Xi Jinping disent vouloir coopérer sur les puces, selon l'agence chinoise Xinhua et Bloomberg",
-          "url": "https://brusselssignal.eu/2026/12/trump-and-xi-agree-to-cooperate-on-chips-after-g20-summit-in-florida/"
         }
       ],
       "isin": "FR0011871110",
@@ -981,11 +997,15 @@
         {
           "d": "2026-12-29",
           "p": 104.98
+        },
+        {
+          "d": "2026-12-30",
+          "p": 105.24
         }
       ],
-      "prix": 104.98,
-      "prixDate": "2026-12-29",
-      "variationJour": 0.46
+      "prix": 105.24,
+      "prixDate": "2026-12-30",
+      "variationJour": 0.25
     },
     {
       "activite": "Entreprise iséroise (Bernin, environ 2 300 salariés) qui fabrique les plaques de silicium spéciales sur lesquelles d'autres gravent les puces. Elle ne fabrique pas de puces : elle vend le matériau de départ.",
@@ -1224,11 +1244,15 @@
         {
           "d": "2026-12-29",
           "p": 111.1
+        },
+        {
+          "d": "2026-12-30",
+          "p": 111.9
         }
       ],
-      "prix": 111.1,
-      "prixDate": "2026-12-29",
-      "variationJour": 0.73
+      "prix": 111.9,
+      "prixDate": "2026-12-30",
+      "variationJour": 1.36
     },
     {
       "activite": "Seul moyen d'approcher le Bitcoin depuis un PEA. Attention, ce n'est pas du Bitcoin : l'ETF détient jusqu'à 30 entreprises liées au Bitcoin (MicroStrategy, mineurs comme Cleanspark ou Marathon, plateformes comme Coinbase).",
@@ -1514,15 +1538,29 @@
         {
           "d": "2026-12-29",
           "p": 6.436
+        },
+        {
+          "d": "2026-12-30",
+          "p": 6.43
         }
       ],
-      "prix": 6.436,
-      "prixDate": "2026-12-29",
-      "variationJour": 0.25
+      "prix": 6.43,
+      "prixDate": "2026-12-30",
+      "variationJour": -0.09
     },
     {
       "activite": "Les 100 plus grosses entreprises non financières du Nasdaq : Nvidia, Microsoft, Apple, Amazon, Alphabet, Meta, Broadcom. Même indice et mêmes frais que PUST, avec une part autour de 5 € pensée pour investir chaque mois.",
       "actus": [
+        {
+          "date": "2026-12-30",
+          "titre": "Compte rendu de la Fed : presque tous les responsables jugent d'autres hausses de taux appropriées, les progrès sur l'inflation sont jugés au point mort",
+          "url": "https://trendandticker.com/news/markets/capital-markets/2026-12-30/fed-minutes-december-every-participant-backed-hike-inflation-stalled"
+        },
+        {
+          "date": "2026-12-30",
+          "titre": "Troisième baisse d'affilée à Wall Street avant le compte rendu de la Fed, le Nasdaq recule d'environ 1 % en séance (Nvidia et Meta près de -2 %)",
+          "url": "https://fxempire.com/forecasts/article/dow-jones-and-sp-500-tech-selling-deepens-ahead-of-fed-minutes-1656655"
+        },
         {
           "date": "2026-12-29",
           "titre": "Le Nasdaq recule d'environ 0,7 % en séance, freiné par les grandes valeurs technologiques et les puces (Nvidia -1,6 %, Micron -4,5 %) ; le 10 ans américain touche 5,10 %",
@@ -1542,16 +1580,6 @@
           "date": "2026-12-23",
           "titre": "Le Nasdaq progresse d'environ 0,4 % en séance après l'inflation PCE ; Anthropic rebondit de plus de 9 % après deux séances de baisse",
           "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
-        },
-        {
-          "date": "2026-12-22",
-          "titre": "Le Nasdaq recule d'environ 1,4 % : loi sur les exportations de puces (Nvidia -4 %, AMD -6,7 %) et confiance des ménages américains au plus bas, à 92,2",
-          "url": "https://www.boursorama.com/bourse/actualites/wall-street-plombee-par-les-puces-et-le-moral-des-menages-523c34c8744f0935ce7655972554501a"
-        },
-        {
-          "date": "2026-12-21",
-          "titre": "Révision annuelle du Nasdaq-100 : Anthropic, General Motors, Hilton, Kimberly-Clark et Medline entrent dans l'indice ce 21 décembre, cinq valeurs en sortent",
-          "url": "https://www.ideal-investisseur.fr/bourse-cryptos/anthropic-entre-au-nasdaq-100-un-mois-apres-son-introduction-en-bourse-34305.html"
         }
       ],
       "isin": "FR001400ZGR7",
@@ -1737,11 +1765,15 @@
         {
           "d": "2026-12-29",
           "p": 6.883
+        },
+        {
+          "d": "2026-12-30",
+          "p": 6.867
         }
       ],
-      "prix": 6.883,
-      "prixDate": "2026-12-29",
-      "variationJour": 0.54
+      "prix": 6.867,
+      "prixDate": "2026-12-30",
+      "variationJour": -0.23
     },
     {
       "activite": "Même indice que DCAM (MSCI World, environ 1 400 entreprises de 23 pays développés), géré par BlackRock. Exception à retenir : il est irlandais mais bien éligible au PEA grâce à sa réplication par swap.",
@@ -2064,11 +2096,15 @@
         {
           "d": "2026-12-29",
           "p": 42.1
+        },
+        {
+          "d": "2026-12-30",
+          "p": 42.105
         }
       ],
-      "prix": 42.1,
-      "prixDate": "2026-12-29",
-      "variationJour": 0.29
+      "prix": 42.105,
+      "prixDate": "2026-12-30",
+      "variationJour": 0.01
     },
     {
       "isin": "NL00150001Q9",
@@ -2084,6 +2120,11 @@
       "risques": "Moody's a maintenu la note Baa3, dernier cran de la catégorie investissement, mais avec une perspective négative le 8 décembre : une dégradation ferait basculer la dette en catégorie spéculative et renchérirait le financement du groupe. Le titre reste en tendance baissière, très loin de ses moyennes, avec une marge opérationnelle de 1,1 % sur neuf mois. Un cours bas ne suffit jamais à faire une bonne affaire.",
       "rendezvous": [],
       "actus": [
+        {
+          "date": "2026-12-30",
+          "titre": "Stellantis vend à Samsung SDI sa part de 49 % dans StarPlus Energy, ses usines de batteries de l'Indiana, pour 812 millions de dollars ; le titre finit à 2,89 € (-0,46 %)",
+          "url": "https://www.boursorama.com/bourse/actualites/stellantis-cede-sa-participation-dans-starplus-energy-a-samsung-sdi-451cb7e8540cc2be98d5bc8560fc66e0"
+        },
         {
           "date": "2026-12-28",
           "titre": "Le gouvernement italien demande à Stellantis de revoir son plan d'investissement en Italie, rendez-vous fixé au 22 janvier ; l'action recule de 2,4 % à Paris",
@@ -2108,16 +2149,11 @@
           "date": "2026-12-22",
           "titre": "Stellantis gagne plus de 4 % le matin puis finit à 2,851 € (+0,7 %), malgré l'arrêt de l'usine de Rennes en février faute de demande pour le C5 Aircross",
           "url": "https://www.xtb.com/fr/analyses-marches/cac-40-stellantis-puces-22-12-2026"
-        },
-        {
-          "date": "2026-12-21",
-          "titre": "Stellantis rebondit de 5,4 % avec l'automobile, sans annonce propre identifiée, après son plus bas de cinq ans de vendredi",
-          "url": "https://www.ideal-investisseur.fr/bourse-cryptos/le-cac-40-cloture-en-legere-hausse-lautomobile-et-la-defense-tirent-la-cote-parisienne-34309.html"
         }
       ],
-      "prix": 2.904,
-      "prixDate": "2026-12-29",
-      "variationJour": -0.02,
+      "prix": 2.8905,
+      "prixDate": "2026-12-30",
+      "variationJour": -0.46,
       "historique": [
         {
           "d": "2026-11-04",
@@ -2274,6 +2310,10 @@
         {
           "d": "2026-12-29",
           "p": 2.904
+        },
+        {
+          "d": "2026-12-30",
+          "p": 2.8905
         }
       ]
     },
@@ -2322,9 +2362,9 @@
           "url": "https://www.abcbourse.com/marches/newsContent/707529"
         }
       ],
-      "prix": 42.85,
-      "prixDate": "2026-12-29",
-      "variationJour": -0.05,
+      "prix": 42.875,
+      "prixDate": "2026-12-30",
+      "variationJour": 0.06,
       "historique": [
         {
           "d": "2026-11-04",
@@ -2481,23 +2521,15 @@
         {
           "d": "2026-12-29",
           "p": 42.85
+        },
+        {
+          "d": "2026-12-30",
+          "p": 42.875
         }
       ]
     }
   ],
   "agenda": [
-    {
-      "id": "us-conf-2026-12-22",
-      "date": "2026-12-22",
-      "titre": "États-Unis : confiance des ménages de décembre à 92,2 (publié)",
-      "detail": "Forte chute, contre 102,4 en novembre et environ 101,6 attendu (Boursorama). Le moral des ménages américains pèse sur Wall Street et sur ton ETF Nasdaq-100."
-    },
-    {
-      "id": "puces-chambre-2026-12",
-      "date": "2026-12-22",
-      "titre": "États-Unis : le Congrès adopte la loi durcissant les exportations de puces vers la Chine (publié), Donald Trump annonce qu'il la signera",
-      "detail": "Le 24 décembre, Donald Trump a dit à NBC News qu'il signerait le texte malgré ses réserves (Investing.com). Pékin promet des contre-mesures fermes, sans les préciser. Les machines de lithographie DUV d'ASML entreront dans la liste des outils soumis à licence."
-    },
     {
       "id": "us-pce-2026-12-23",
       "date": "2026-12-23",
@@ -2537,8 +2569,8 @@
     {
       "id": "fed-minutes-2026-12-30",
       "date": "2026-12-30",
-      "titre": "États-Unis : compte rendu de la réunion de la Fed de début décembre (20h)",
-      "detail": "La Fed avait relevé ses taux et laissé la porte ouverte à d'autres hausses en 2027 (AP via BNN Bloomberg). Un ton dur pèserait sur les valeurs technologiques et ton ETF Nasdaq-100."
+      "titre": "États-Unis : compte rendu de la réunion de la Fed de début décembre (publié)",
+      "detail": "Les 12 votants ont soutenu la hausse d'un quart de point, deux participants envisageaient même un demi-point, et presque tous jugent d'autres hausses appropriées ; la plupart estiment que la baisse de l'inflation est au point mort (Trend and Ticker). Un ton dur qui pèse sur les valeurs technologiques et ton ETF Nasdaq-100."
     },
     {
       "id": "euronext-2026-12-31",
@@ -2593,6 +2625,12 @@
       "date": "2027-01-13",
       "titre": "États-Unis : inflation de décembre (14h30)",
       "detail": "Calendrier du Bureau of Labor Statistics. Un chiffre élevé pèserait sur les valeurs de croissance et sur l'ETF Nasdaq-100."
+    },
+    {
+      "id": "fed-2027-01-27",
+      "date": "2027-01-27",
+      "titre": "États-Unis : décision de la Fed (réunion des 26 et 27 janvier, 20h)",
+      "detail": "Une hausse d'un quart de point est jouée à environ 85 % selon l'outil FedWatch du CME (AP). Une hausse de plus pèserait sur les valeurs de croissance et sur ton ETF Nasdaq-100."
     }
   ],
   "historique": [
@@ -2979,6 +3017,11 @@
     {
       "d": "2026-12-29",
       "valeur": 771.48,
+      "investi": 799.28
+    },
+    {
+      "d": "2026-12-30",
+      "valeur": 771.39,
       "investi": 799.28
     }
   ]

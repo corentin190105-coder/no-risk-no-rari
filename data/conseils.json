@@ -1,8 +1,8 @@
 {
-  "maj": "2026-12-29T21:10:00+01:00",
+  "maj": "2026-12-30T21:15:00+01:00",
   "verdict": {
-    "titre": "Séance plate de fin d'année : garde le socle, surveille STMicroelectronics et vends Stellantis si ce n'est pas fait",
-    "texte": "Ton portefeuille vaut 771,48 €, soit -27,80 €. Le CAC 40 finit quasi stable (-0,06 %) dans des volumes très faibles, et les frappes américaines à Cuba n'ont pas fait réagir les marchés. STMicroelectronics (42,10 €) reste au-dessus de son niveau de sortie de 38,61 €, mais la loi américaine sur les puces entre en vigueur début janvier. Stellantis (2,904 €) reste très loin sous 3,75 € : la rumeur d'un accord avec Dongfeng ne change pas le plan, vends les 13 actions avec un ordre à cours limité si ce n'est pas fait, de préférence avant la séance écourtée du 31 décembre. Le socle ETF Monde reste le seul achat sans condition de marché."
+    "titre": "Séance calme avant la dernière de l'année : garde le socle, surveille STMicroelectronics et vends Stellantis si ce n'est pas fait",
+    "texte": "Ton portefeuille vaut 771,39 €, soit -27,89 €. Le CAC 40 finit quasi stable (+0,11 %) après un plus haut de trois mois, et le compte rendu de la Fed confirme d'autres hausses de taux en 2027. STMicroelectronics (42,105 €) reste au-dessus de son niveau de sortie de 38,61 €, avant l'entrée en vigueur de la loi américaine sur les puces début janvier. Stellantis (2,89 €) reste très loin sous 3,75 € : la vente de sa part dans StarPlus Energy est une rentrée ponctuelle qui ne change pas le plan ; vends les 13 actions avec un ordre à cours limité si ce n'est pas fait, la séance de jeudi s'arrête à 14h. Le socle ETF Monde reste le seul achat sans condition de marché."
   },
   "lecture": "J'ai testé 5 ans d'historique sur environ 95 actions françaises. Résultat : aucun des trois signaux techniques ne bat des entrées au hasard, et tous perdent environ 0,7 à 0,9 % par opération après 2 € de frais sur 200 €. Un signal technique seul n'est donc pas une raison d'acheter. Il aide à trouver des valeurs à étudier, pas à décider. Les frais pèsent lourd sur de petits montants : mieux vaut peu d'ordres, bien choisis. J'ai aussi testé des méthodes plus longues, revues chaque mois : momentum et actions calmes font moins bien qu'un panier égal de toutes les actions. Ce panier est flatté car il exclut les sociétés disparues, mais aucune règle simple de sélection ne le bat.",
   "positions": [
@@ -11,7 +11,7 @@
       "isin": "FR001400U5Q4",
       "symbole": "DCAM.PA",
       "action": "Garder",
-      "pourquoi": "C'est ton socle. Il finit à 6,436 € (+0,2 %), à son plus haut sur 6 mois et au-dessus de ses moyennes 20 et 50 jours (environ 6,25 € et 6,25 €). Les frappes à Cuba et la loi sur les puces ne changent rien à un plan de long terme.",
+      "pourquoi": "C'est ton socle. Il finit à 6,43 € (-0,1 %), tout près de son plus haut sur 6 mois et au-dessus de ses moyennes 20 et 50 jours (environ 6,26 € et 6,25 €). Le compte rendu de la Fed et la loi sur les puces ne changent rien à un plan de long terme.",
       "vendreSi": "pas de niveau de vente. Tu vends seulement si ton projet change ou si tu as besoin de cet argent.",
       "renforcerSi": "tu as de l'épargne disponible : achats réguliers, sans chercher le meilleur moment. Avec 100 €, cela fait 15 parts à environ 6,41 €."
     },
@@ -20,7 +20,7 @@
       "isin": "FR001400ZGR7",
       "symbole": "PNAS.PA",
       "action": "Garder",
-      "pourquoi": "L'ETF finit à 6,883 € (+0,5 %), aidé par un dollar plus fort, au-dessus de ses moyennes 20 et 50 jours (environ 6,61 € et 6,62 €). Le compte rendu de la Fed mercredi soir et la loi sur les puces peuvent le secouer à court terme : rien qui change un placement de long terme.",
+      "pourquoi": "L'ETF finit à 6,867 € (-0,2 %), après une troisième baisse d'affilée des valeurs technologiques américaines, mais reste au-dessus de ses moyennes 20 et 50 jours (environ 6,63 € et 6,62 €). Le ton dur du compte rendu de la Fed peut le secouer à court terme : rien qui change un placement de long terme.",
       "vendreSi": "pas de vente de panique. Revois la taille de la ligne si tu ne supportes pas ses variations.",
       "renforcerSi": "seulement après le Monde : cette ligne pèse déjà lourd dans ton portefeuille."
     },
@@ -29,7 +29,7 @@
       "isin": "FR0013380607",
       "symbole": "CACC.PA",
       "action": "Garder",
-      "pourquoi": "Le CAC 40 met fin à sept hausses d'affilée (-0,06 % à 8 396,09 points) et l'ETF finit à 42,85 € (-0,05 %), au-dessus de ses moyennes 20 et 50 jours (environ 42,23 € et 41,53 €) : pour une ligne de fond, rien ne change.",
+      "pourquoi": "Le CAC 40 gagne 0,11 % à 8 405,01 points après un plus haut de trois mois, et l'ETF finit à 42,875 € (+0,1 %), au-dessus de ses moyennes 20 et 50 jours (environ 42,29 € et 41,59 €) : pour une ligne de fond, rien ne change.",
       "vendreSi": "pas de niveau de vente, c'est un placement de fond.",
       "renforcerSi": "inutile à court terme : tu détiens déjà le Monde, plus diversifié."
     },
@@ -39,7 +39,7 @@
       "symbole": "AI.PA",
       "action": "Garder",
       "sortie": 171.03,
-      "pourquoi": "Le titre finit à 186 € (-0,3 %), sans nouvelle propre, autour de ses moyennes 20 et 50 jours (environ 187,6 € et 186,1 €) et 15 € au-dessus de ton niveau de sortie de 171 € : la ligne est légèrement gagnante, environ +3,90 € frais d'achat compris.",
+      "pourquoi": "Le titre finit à 186,44 € (+0,2 %), sans nouvelle propre, autour de ses moyennes 20 et 50 jours (environ 187,3 € et 186,4 €) et environ 15 € au-dessus de ton niveau de sortie de 171 € : la ligne est légèrement gagnante, environ +4,40 € frais d'achat compris.",
       "vendreSi": "clôture sous 171 €, ce qui casserait nettement la tendance.",
       "renforcerSi": "pas maintenant : une part vaut environ 186 €, environ le quart de ton portefeuille, et aucun signal ne le justifie."
     },
@@ -49,8 +49,8 @@
       "symbole": "STLAP.PA",
       "action": "Vendre",
       "sortie": 3.75,
-      "pourquoi": "Le titre finit stable à 2,904 € après -2,4 % lundi, quand Rome lui a demandé de revoir son plan pour l'Italie (réunion le 22 janvier). La Repubblica évoque un accord avec Dongfeng pour produire en France, sans confirmation (Option Finance). Il reste sous ses moyennes 20 et 50 jours (environ 2,97 € et 3,40 €) et très loin sous le niveau de sortie de 3,75 €.",
-      "vendreSi": "c'est le cas : vends les 13 actions avec un ordre à cours limité proche du cours, de préférence avant la séance écourtée du 31 décembre, puis saisis la vente dans ton journal. Vers 2,90 €, la perte totale serait d'environ 16,80 €, frais d'achat et de vente compris. Une rumeur non confirmée ne justifie pas de changer le plan.",
+      "pourquoi": "Stellantis vend à Samsung SDI sa part de 49 % dans StarPlus Energy pour 812 millions de dollars (Boursorama). Le titre a touché 2,96 € en séance mais finit à 2,89 € (-0,46 %), sous ses moyennes 20 et 50 jours (environ 2,95 € et 3,38 €) et très loin sous le niveau de sortie de 3,75 €. Une rentrée d'argent ponctuelle ne corrige pas la rentabilité de l'activité.",
+      "vendreSi": "c'est le cas : vends les 13 actions avec un ordre à cours limité proche du cours, de préférence jeudi avant 14h (séance écourtée) ou à la reprise du 4 janvier, puis saisis la vente dans ton journal. Vers 2,89 €, la perte totale serait d'environ 16,95 €, frais d'achat et de vente compris. Une cession ponctuelle ne justifie pas de changer le plan.",
       "renforcerSi": "non. Un rachat ne serait à étudier qu'après un fait nouveau et une clôture au-dessus de sa moyenne 50 jours (environ 3,52 €)."
     },
     {
@@ -59,7 +59,7 @@
       "symbole": "STMPA.PA",
       "action": "Garder",
       "sortie": 38.61,
-      "pourquoi": "Le titre finit à 42,10 € (+0,3 %), au-dessus de ses moyennes 20 et 50 jours (environ 40,17 € et 40,16 €), à environ 3,49 €, soit un peu plus de 2 ATR, de ton seuil de 38,61 €. Les puces reculent à Wall Street avant l'entrée en vigueur de la loi américaine début janvier (AP), et la riposte de Pékin reste inconnue.",
+      "pourquoi": "Le titre finit stable à 42,105 €, au-dessus de ses moyennes 20 et 50 jours (environ 40,29 € et 40,18 €), à environ 3,50 €, soit un peu plus de 2 ATR, de ton seuil de 38,61 €, avec deux fois moins d'échanges que d'habitude. Il finit 2026 en tête du CAC 40 (+88 %, MoneyVox), mais les puces reculent à Wall Street avant l'entrée en vigueur de la loi américaine début janvier, et la riposte de Pékin reste inconnue.",
       "vendreSi": "clôture sous 38,61 €, le même seuil qu'avant : vends alors les 2 actions avec un ordre à cours limité. Le seuil n'est pas relevé ni abaissé à cause du rebond.",
       "renforcerSi": "pas maintenant : la loi entre en vigueur début janvier et la riposte chinoise n'est pas connue. Un renforcement ne se réétudie qu'après la réaction du marché et une clôture qui tient au-dessus de 41 €, en sachant que la ligne pèserait alors une trop grande part de ton portefeuille."
     }
@@ -71,11 +71,11 @@
       "plan": [
         [
           "Ordre",
-          "Achat au marché, en séance"
+          "Achat à cours limité, en séance"
         ],
         [
           "Exemple",
-          "15 parts, environ 96,11 €"
+          "15 parts, environ 96,45 €"
         ],
         [
           "Frais",
@@ -119,21 +119,21 @@
           "environ 34 €, net de 2 € de frais"
         ]
       ],
-      "quand": "Pas maintenant : le titre est à 42,10 € et la loi américaine sur les puces entre en vigueur début janvier, avec une riposte chinoise encore inconnue. Le plan reste suspendu jusqu'à la réaction du marché à cette échéance.",
+      "quand": "Pas maintenant : le titre est à 42,105 € et la loi américaine sur les puces entre en vigueur début janvier, avec une riposte chinoise encore inconnue. Le plan reste suspendu jusqu'à la réaction du marché à cette échéance.",
       "pourquoi": "Contrat pluriannuel de plusieurs milliards de dollars avec Amazon Web Services annoncé le 16 décembre ; bond de 6,2 % avec 1,6 fois le volume habituel (Idéal Investisseur, Yahoo Finance).",
       "contre": "La ligne pèserait environ 60 % de ton portefeuille, et les prévisions prudentes de Micron pour 2027 et 2028 peuvent peser sur tout le secteur. L'entrée sur repli risque de ne pas être atteinte."
     }
   ],
   "decouvertes": [
     {
-      "nom": "Imerys",
-      "isin": "FR0000120859",
-      "symbole": "NK.PA",
-      "theme": "Les minéraux industriels et le lithium européen, face à la menace chinoise sur les matières critiques",
-      "risque": "Élevé",
-      "pourquoi": "Tu n'as aucune valeur de matières premières. Imerys, spécialiste français des minéraux industriels, porte le projet de lithium Emili dans l'Allier, estimé à 1,8 milliard d'euros, avec l'État au capital depuis février 2026 et une étude de faisabilité attendue début 2027 (Idéal Investisseur, 8 décembre 2026). La Chine menace de riposter à la loi américaine sur les puces et sa pause sur certaines règles d'exportation de terres rares expire le 10 janvier, ce qui remet en avant les fournisseurs européens. Le titre finit le 24 décembre à 25,36 €.",
-      "aBorder": "À étudier pour le long terme : financement d'Emili, décision finale d'investissement, et santé de ses marchés construction et acier. Une part vaut environ 25 €, accessible avec un petit budget.",
-      "faux": "Imerys ne produit pas de terres rares, le coût d'Emili a presque doublé par rapport à l'estimation initiale, et ses débouchés industriels restent faibles."
+      "nom": "Entech",
+      "isin": "FR0014004362",
+      "symbole": "ALESE.PA",
+      "theme": "Le stockage d'énergie par batteries, indispensable aux renouvelables",
+      "risque": "Très élevé",
+      "pourquoi": "Tu n'as aucune valeur de transition énergétique. Entech conçoit et exploite des systèmes de stockage d'énergie et des centrales solaires ; le 28 décembre 2026, elle a élargi son partenariat avec CATL, numéro un mondial des batteries, pour utiliser ses batteries sodium-ion dans ses projets en France et en Europe (CnEVPost). Le titre a bondi de 16,26 % à 10,44 € le 30 décembre (MoneyVox). Elle est éligible au PEA (ABC Bourse).",
+      "aBorder": "À étudier pour le long terme et en petite taille : transformation du protocole d'entente en commandes fermes, carnet de projets et financement. Une part vaut environ 10 €, accessible avec un petit budget, mais attends que l'emballement retombe.",
+      "faux": "Un protocole d'entente sans volume ni calendrier n'est pas un contrat, la société est petite et peu liquide, et un bond de 16 % en une séance de fin d'année peut être repris aussi vite."
     },
     {
       "nom": "Alstom",

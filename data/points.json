@@ -1,6 +1,333 @@
 {
   "points": [
     {
+      "date": "2026-12-30",
+      "titre": "Le CAC 40 touche un plus haut de trois mois avant de finir quasi stable, la Fed confirme d'autres hausses de taux",
+      "resume": "Le CAC 40 gagne 0,11 % à 8 405,01 points après avoir touché 8 420 points en matinée, son plus haut depuis trois mois, dans des volumes de fin d'année toujours très faibles (ABC Bourse). Kering finit dernier de l'indice (-2,1 %) après des propos polémiques de son directeur général, le pétrole recule de plus de 2 % et Wall Street baisse pour la troisième séance. Le soir, le compte rendu de la Fed montre que presque tous ses responsables jugent d'autres hausses de taux appropriées.",
+      "humeur": "stable",
+      "indices": [
+        {
+          "nom": "CAC 40",
+          "valeur": "8 405,01 pts",
+          "variation": 0.11
+        },
+        {
+          "nom": "Euro Stoxx 50 (vers 16h)",
+          "valeur": "≈ 6 314 pts",
+          "variation": 0.27
+        },
+        {
+          "nom": "S&P 500 (provisoire, vers 20h15)",
+          "valeur": "≈ 7 335 pts",
+          "variation": -0.8
+        },
+        {
+          "nom": "Nasdaq Composite (provisoire, vers 20h15)",
+          "valeur": "≈ 24 690 pts",
+          "variation": -1.0
+        },
+        {
+          "nom": "Nikkei 225",
+          "valeur": "61 060 pts",
+          "variation": 0.5
+        },
+        {
+          "nom": "Hang Seng (vers 9h, clôture non recoupée)",
+          "valeur": "≈ 22 724 pts",
+          "variation": 1.01
+        },
+        {
+          "nom": "Brent",
+          "valeur": "85,14 $",
+          "variation": -2.3
+        },
+        {
+          "nom": "Or (vers 16h30)",
+          "valeur": "≈ 3 568 $",
+          "variation": 0.1
+        },
+        {
+          "nom": "Euro/dollar",
+          "valeur": "1,0607 $",
+          "variation": -0.2
+        }
+      ],
+      "macro": [
+        {
+          "titre": "Fed : le compte rendu de décembre confirme d'autres hausses en 2027",
+          "texte": "Les 12 votants ont soutenu la hausse d'un quart de point du 9 décembre, qui porte les taux à 4 % à 4,25 %, et quelques participants envisageaient même un demi-point (Trend and Ticker). Presque tous jugent d'autres hausses appropriées, et la plupart estiment que la baisse de l'inflation vers 2 % est au point mort. Une hausse fin janvier est jouée à environ 85 % (CME FedWatch, cité par AP)."
+        },
+        {
+          "titre": "Pétrole : le Brent recule de plus de 2 %",
+          "texte": "Le Brent perd 2,3 % à 85,14 dollars et le WTI 2,6 % à 76,85 dollars (BFM Bourse), après une hausse inattendue des stocks de brut américains et des prévisions d'excédent d'offre en 2027 (XTB). La discipline de l'OPEP+ est aussi affaiblie par la sortie des Émirats arabes unis. Une bonne nouvelle pour les compagnies aériennes, moins pour TotalEnergies."
+        },
+        {
+          "titre": "Taux américains au-dessus de 5 % et loi sur les puces début janvier",
+          "texte": "Le rendement du Trésor américain à 10 ans se tient vers 5,06 % après neuf hausses d'affilée, sa plus longue série depuis 2017 (AP). Wall Street recule pour la troisième séance, tirée par Nvidia et Meta (près de -2 %), avant l'entrée en vigueur attendue de la loi américaine sur les exportations de puces vers la Chine (FXEmpire). Des taux élevés pèsent sur les valeurs de croissance, donc sur ton ETF Nasdaq-100."
+        },
+        {
+          "titre": "Dernière séance de 2026 jeudi, écourtée à 14h",
+          "texte": "La Bourse de Paris fermera à 14h le 31 décembre, puis tous les marchés seront fermés le 1er janvier (MoneyVox). Sur l'année, le CAC 40 gagne environ 3,1 % hors dividendes et 6,35 % dividendes réinvestis ; STMicroelectronics finit en tête de l'indice (+88 %), Stellantis recule d'environ 70 %."
+        }
+      ],
+      "portefeuille": {
+        "valeur": 771.39,
+        "pv": -27.89,
+        "texte": "Ton portefeuille vaut 771,39 € pour 799,28 € investis, soit -27,89 €, presque comme hier (771,48 €) : la petite baisse de l'ETF Nasdaq-100 (-0,2 %) et de Stellantis (-0,5 %) est compensée par Air Liquide (+0,2 %). STMicroelectronics finit stable à 42,105 €, avec deux fois moins de titres échangés que d'habitude."
+      },
+      "valeurs": [
+        {
+          "nom": "Stellantis (ta position)",
+          "texte": "Stellantis vend à Samsung SDI sa part de 49 % dans StarPlus Energy, ses usines de batteries de l'Indiana, pour 812 millions de dollars (Boursorama, MoneyVox). Le titre a monté jusqu'à 2,96 € en séance mais finit à 2,89 € (-0,46 %) : une rentrée d'argent ponctuelle ne change pas le plan de vente, il reste très loin sous ton niveau de sortie de 3,75 €."
+        },
+        {
+          "nom": "Amundi PEA Nasdaq-100 (ta position)",
+          "texte": "L'ETF finit à 6,867 € (-0,2 %) alors que les valeurs technologiques américaines reculent pour la troisième séance avant le compte rendu de la Fed. Le ton dur de ce compte rendu peut encore peser jeudi : rien qui change un placement de long terme."
+        },
+        {
+          "nom": "Entech",
+          "texte": "La petite valeur du stockage d'énergie bondit de 16,26 % à 10,44 € après l'élargissement de son partenariat avec CATL sur les batteries sodium-ion (MoneyVox, CnEVPost)."
+        }
+      ],
+      "idees": [
+        {
+          "nom": "Air France-KLM",
+          "isin": "FR001400J770",
+          "risque": "Élevé",
+          "prix": "≈ 16 € la part",
+          "texte": "Le pétrole recule nettement ce mercredi : le Brent perd 2,3 % à 85,14 dollars après une hausse inattendue des stocks américains et des prévisions d'excédent d'offre en 2027 (BFM Bourse, XTB). Le carburant est l'un des premiers coûts d'une compagnie aérienne, et Air France-KLM gagne 2,51 % ce jour-là, vers 16,15 €, tout près de son plus haut de 6 mois (16,41 €). La part reste abordable pour un petit budget. Le principal risque : le titre a déjà progressé de plus de 60 % depuis son plus bas de 6 mois (9,90 €), et le pétrole peut repartir à la hausse avec les tensions autour d'Ormuz."
+        },
+        {
+          "nom": "Entech",
+          "isin": "FR0014004362",
+          "risque": "Très élevé",
+          "prix": "≈ 10,40 € la part",
+          "texte": "Entech, petite société française spécialisée dans le stockage d'énergie et les centrales solaires, bondit de 16,26 % à 10,44 € ce mercredi (MoneyVox) après l'élargissement de son partenariat avec le chinois CATL, numéro un mondial des batteries. Le protocole d'entente annoncé le 28 décembre prévoit d'utiliser les batteries sodium-ion de CATL dans ses projets de stockage en France et en Europe, sans volume ni calendrier précisés (CnEVPost). Le sodium-ion, moins cher que le lithium, vise surtout le stockage stationnaire de l'électricité renouvelable. Le principal risque : une petite valeur peu échangée qui prend 16 % en une séance peut rendre ce gain très vite, et un protocole d'entente n'est pas un contrat ferme."
+        },
+        {
+          "nom": "Société Générale",
+          "isin": "FR0000130809",
+          "risque": "Modéré",
+          "prix": "≈ 71 € la part",
+          "texte": "Le compte rendu de la Fed confirme que les taux américains devraient encore monter en 2027, et le rendement du Trésor américain à 10 ans dépasse 5 % (AP). Des taux durablement élevés soutiennent en général la marge d'intérêt des banques, c'est-à-dire l'écart entre ce qu'elles gagnent sur leurs prêts et ce qu'elles paient sur les dépôts. Société Générale, vers 71,30 € à 16h (+0,45 %), se tient au-dessus de ses moyennes 20 et 50 jours (environ 68,04 € et 65,41 €), mais reste sous son plus haut de 6 mois de 84,82 €. Le principal risque : des taux trop hauts finissent par freiner l'économie et augmenter les défauts de remboursement, ce qui coûte cher aux banques."
+        }
+      ],
+      "idee": {
+        "nom": "Air France-KLM",
+        "isin": "FR001400J770",
+        "risque": "Élevé",
+        "prix": "≈ 16 € la part",
+        "texte": "Le pétrole recule nettement ce mercredi : le Brent perd 2,3 % à 85,14 dollars après une hausse inattendue des stocks américains et des prévisions d'excédent d'offre en 2027 (BFM Bourse, XTB). Le carburant est l'un des premiers coûts d'une compagnie aérienne, et Air France-KLM gagne 2,51 % ce jour-là, vers 16,15 €, tout près de son plus haut de 6 mois (16,41 €). La part reste abordable pour un petit budget. Le principal risque : le titre a déjà progressé de plus de 60 % depuis son plus bas de 6 mois (9,90 €), et le pétrole peut repartir à la hausse avec les tensions autour d'Ormuz."
+      },
+      "concept": {
+        "terme": "Le compte rendu (minutes) de la Fed",
+        "texte": "Le compte rendu, ou « minutes », de la Fed est le résumé détaillé des débats de son comité de politique monétaire, le FOMC, publié trois semaines après chaque réunion. Il ne change pas les taux, mais il montre combien de responsables poussent dans tel ou tel sens, ce que la seule décision ne dit pas. Les marchés le lisent pour deviner les prochaines décisions : un ton plus dur que prévu fait souvent monter les taux obligataires et baisser les valeurs de croissance. Ce mercredi 30 décembre, celui de la réunion des 8 et 9 décembre montre que les 12 votants ont soutenu la hausse d'un quart de point, que quelques participants envisageaient un demi-point et que presque tous jugent d'autres hausses appropriées (Trend and Ticker). La BCE publie un document équivalent, son compte rendu de réunion, environ quatre semaines après chacune de ses réunions.",
+        "references": [
+          {
+            "titre": "Réserve fédérale : What are the Minutes of the Federal Open Market Committee? (FAQ)",
+            "url": "https://www.federalreserve.gov/faqs/minutes-federal-open-market-committee-fomc.htm"
+          },
+          {
+            "titre": "BCE : comptes rendus des réunions de politique monétaire",
+            "url": "https://ecb.europa.eu/press/accounts/html/index.fr.html"
+          }
+        ]
+      },
+      "courtTerme": {
+        "contexte": "Le marché reste peu porteur à court terme : le CAC 40 gagne 0,11 % à 8 405,01 points dans des volumes très faibles, Wall Street recule pour la troisième séance (S&P 500 environ -0,8 % et Nasdaq environ -1 % vers 20h15, provisoire) et le compte rendu de la Fed confirme d'autres hausses de taux. Jeudi, la séance de Paris s'arrête à 14h, puis la loi américaine sur les puces entre en vigueur début janvier : ce ne sont pas des conditions pour ouvrir une position de quelques jours, et aucune idée ne passe ce soir les critères Favorable ou Spéculatif. Le journal compte 5 idées closes, toutes Spéculatif, pour une seule gagnante (Société Générale, +5,61 %) : sous 10 idées, l'échantillon est trop petit pour conclure, mais il invite à rester sélectif. Sur tes lignes, STMicroelectronics (42,105 €) garde environ 3,50 € au-dessus de ton niveau de sortie de 38,61 €, Air Liquide (186,44 €) reste loin au-dessus de 171 €, et Stellantis (2,89 €) reste très loin sous 3,75 € : la cession de StarPlus ne change pas le plan de vente.",
+        "retro": "Bilan à 5 séances des avis du 22 décembre : Riber (8,96 €, Attendre une entrée à 8,20 € sur repli) n'a pas offert cette entrée et vaut 8,78 € à 16h (-2,0 %), la prudence a évité une petite perte ; TotalEnergies (78,83 €, entrée après une clôture au-dessus de 80 €) vaut 80,62 € à 16h (+2,3 %), sans objectif (83,80 €) ni invalidation (78,50 €) touchés d'après les données disponibles ; Soitec, jugé à éviter à 105,40 €, vaut 111,90 € (+6,2 %), un gain manqué. Bilan définitif à 10 séances des avis du 15 décembre : Derichebourg (Spéculatif) a été invalidé le 16 décembre avec -5,12 % net ; Soitec (Attendre, entrée conditionnée à des résultats de Micron bien accueillis) n'a pas été déclenché, à juste titre selon la règle, mais le titre est passé de 101,50 € à 111,90 € (+10,2 %) ; Air France-KLM (Attendre une entrée à 15,40 €) vaut environ 16,15 € (+0,8 %), sans que l'entrée soit vérifiable sur les données disponibles ; Virbac n'a pas de cours dans les fichiers. Ce mois-ci, les avis Attendre et Éviter ont surtout fait manquer des gains sur Soitec, alors que le seul Spéculatif joué a perdu.",
+        "opportunites": [
+          {
+            "nom": "STMicroelectronics (ta position)",
+            "isin": "NL0000226223",
+            "compte": "PEA",
+            "avis": "Attendre",
+            "horizon": "jusqu'à l'entrée en vigueur de la loi sur les puces, début janvier",
+            "catalyseur": "Entrée en vigueur attendue entre le 1er et le 2 janvier de la loi américaine sur les exportations de puces vers la Chine",
+            "cours": "42,105 €",
+            "entree": "aucune, pas de renforcement",
+            "invalidation": "sans objet (ton niveau de sortie reste 38,61 € en clôture)",
+            "objectif": "sans objet",
+            "ratio": "sans objet",
+            "frais": "Aucun ordre conseillé : renforcer ferait trop peser cette ligne dans ton portefeuille",
+            "these": "STMicroelectronics fabrique des puces pour l'automobile, l'industrie et les objets connectés ; tu en détiens 2 actions. Le titre finit stable à 42,105 € (Yahoo Finance), au-dessus de ses moyennes 20 et 50 jours (environ 40,29 € et 40,18 €), avec environ 1,1 million de titres échangés contre 2,2 millions en moyenne sur 20 séances. Il termine 2026 en tête du CAC 40 avec environ +88 % sur l'année (MoneyVox). Mais les puces reculent à Wall Street pour la troisième séance (Nvidia près de -2 %) avant la loi américaine qui entre en vigueur début janvier, et la riposte promise par Pékin reste inconnue. Le compte rendu de la Fed, qui confirme d'autres hausses de taux, n'aide pas les valeurs technologiques. Tant que le titre clôture au-dessus de 38,61 €, il n'y a rien à faire ; sous ce niveau, le plan prévoit de vendre.",
+            "risque": "Une riposte chinoise ciblant les fabricants européens ferait baisser le titre vite ; à l'inverse, une réaction calme du marché à la loi lèverait une incertitude."
+          },
+          {
+            "nom": "Air France-KLM",
+            "isin": "FR001400J770",
+            "compte": "PEA",
+            "avis": "Attendre",
+            "horizon": "2 à 8 jours",
+            "catalyseur": "Aucun catalyseur daté propre à la société : seulement la baisse du pétrole du 30 décembre",
+            "cours": "≈ 16,15 €",
+            "entree": "15,60 € sur repli",
+            "invalidation": "15,10 €",
+            "objectif": "16,90 €",
+            "ratio": "2,6",
+            "frais": "25 actions, environ 390 € ; perte maximale environ 14,50 €, gain visé environ 30,50 €, nets de 2 € de frais",
+            "these": "Air France-KLM est le premier groupe aérien européen par le trafic long-courrier, et le carburant est l'un de ses premiers coûts. Le 30 décembre, le Brent perd 2,3 % à 85,14 dollars (BFM Bourse) et le titre gagne 2,51 %, vers 16,15 € (cours estimé à partir de la variation publiée par BFM Bourse et du cours de la veille). Il se tient nettement au-dessus de ses moyennes 20 et 50 jours (environ 15,49 € et 13,92 €), tout près de son plus haut de 6 mois à 16,41 €, une résistance proche. L'ATR(14) est d'environ 0,44 €, l'invalidation à 15,10 € est donc à plus d'1 ATR sous l'entrée. Ce qui contredit l'idée : la baisse du pétrole est un mouvement de marché, pas un catalyseur daté, et le titre a déjà monté de plus de 60 % depuis son plus bas de 6 mois. Il passerait à Favorable avec un fait nouveau propre à la société et un repli vers 15,60 € qui tient.",
+            "risque": "Une remontée du pétrole, par exemple avec les tensions à Ormuz, effacerait vite la hausse ; l'entrée sur repli risque de ne pas être atteinte."
+          },
+          {
+            "nom": "OVH Groupe",
+            "isin": "FR0014005HJ9",
+            "compte": "PEA",
+            "avis": "Attendre",
+            "horizon": "2 à 10 jours",
+            "catalyseur": "Aucun catalyseur daté identifié : cassure technique signalée par le radar",
+            "cours": "≈ 19,09 € à 16h",
+            "entree": "18,00 € sur repli",
+            "invalidation": "17,10 €",
+            "objectif": "20,10 €",
+            "ratio": "2,3",
+            "frais": "22 actions, environ 396 € ; perte maximale environ 21,80 €, gain visé environ 44,20 €, nets de 2 € de frais",
+            "these": "OVHcloud est le premier hébergeur et fournisseur de cloud européen. Le radar du 29 décembre le classe en tête avec une cassure (+4,99 % à 18,53 €, 1,56 fois le volume habituel, RSI à 72,7), et le titre gagne encore 3 % vers 19,09 € à 16h, à son plus haut de 6 mois (fichier de cours). Il est loin au-dessus de ses moyennes 20 et 50 jours (environ 16,41 € et 14,93 €). À Wall Street, les valeurs de cybersécurité montent à contre-courant (CrowdStrike près de +6 %, FXEmpire), un contexte favorable aux spécialistes du numérique. Ce qui contredit l'idée : aucun catalyseur daté propre à OVH, un RSI en zone de surachat, et le test historique montre qu'un signal technique seul ne bat pas le hasard. Il passerait à Favorable avec un fait daté et un repli vers 18 € qui tient au-dessus de 17,10 € (plus d'1 ATR de 0,80 €).",
+            "risque": "Après +25 % en 20 séances, un simple retour vers la moyenne 20 jours ferait perdre plus de 10 %."
+          },
+          {
+            "nom": "Entech",
+            "isin": "FR0014004362",
+            "compte": "PEA",
+            "avis": "Éviter",
+            "horizon": "sans objet",
+            "catalyseur": "Protocole d'entente élargi avec CATL sur les batteries sodium-ion, annoncé le 28 décembre",
+            "cours": "10,44 €",
+            "entree": "aucune",
+            "invalidation": "sans objet",
+            "objectif": "sans objet",
+            "ratio": "sans objet",
+            "frais": "Aucun ordre conseillé",
+            "these": "Entech conçoit et exploite des systèmes de stockage d'énergie et des centrales solaires. Le titre bondit de 16,26 % à 10,44 € le 30 décembre (MoneyVox) après l'élargissement de son partenariat avec CATL, qui fournira ses batteries sodium-ion pour des projets en France et en Europe (CnEVPost). Les deux sociétés travaillent déjà ensemble depuis 2021 sur des projets de 64 et 134 MWh. Mais l'accord est un protocole d'entente, sans volume ni calendrier, et le titre a déjà fait l'essentiel du mouvement en une séance. Entech n'est pas dans le fichier de suivi : sans ATR, aucun plan chiffré n'est possible. Valeur à ajouter au suivi avant d'y revenir sur un repli.",
+            "risque": "Une petite valeur peu liquide peut rendre 16 % aussi vite qu'elle les a pris."
+          }
+        ]
+      },
+      "lecon": {
+        "titre": "Lire les comptes : séparer le récurrent du ponctuel (plus-value de cession, dépréciations)",
+        "niveau": "Intermédiaire",
+        "texte": "Le bénéfice net d'une année mélange deux choses : ce que l'entreprise gagne grâce à son activité normale, qui se répète, et des éléments ponctuels, qui ne reviendront pas. La vente d'une usine ou d'une filiale peut créer une plus-value de cession, une dépréciation d'actifs peut au contraire creuser une perte, sans rien dire de la rentabilité future. C'est pourquoi les sociétés publient souvent un résultat « ajusté » ou « courant » qui retire ces éléments, et pourquoi les analystes valorisent d'abord la partie récurrente. En France, l'AMF encadre ces indicateurs dits alternatifs : la société doit les définir et les rapprocher des comptes officiels. Méfie-toi pourtant des éléments « exceptionnels » qui reviennent chaque année, comme des restructurations sans fin : ce sont alors des coûts normaux déguisés. La bonne question est simple : sans cet élément, l'entreprise gagne-t-elle plus ou moins d'argent qu'avant ? Une cession utile se lit surtout dans la trésorerie et la dette, pas dans un bénéfice gonflé une seule année.",
+        "exemple": "Le 30 décembre, Stellantis vend sa part de StarPlus Energy pour 812 millions de dollars, soit environ 765 millions d'euros au cours de 1,06 dollar (MoneyVox). C'est une rentrée ponctuelle : elle renforce la trésorerie mais ne rendra pas les voitures plus rentables l'an prochain. À comparer avec les 22,2 milliards d'euros de charges annoncées en février 2026, présentées comme liées à un changement de stratégie (WardsAuto) : l'encaissement en représente environ 3 %. Le marché ne s'y trompe pas, le titre finit à 2,89 € (-0,46 %).",
+        "references": [
+          {
+            "titre": "AMF : position DOC-2015-12 sur les indicateurs alternatifs de performance",
+            "url": "https://www.amf-france.org/fr/reglementation/doctrine/doc-2015-12"
+          },
+          {
+            "titre": "Corporate Finance Institute : Non-Recurring Item (éléments non récurrents)",
+            "url": "https://corporatefinanceinstitute.com/resources/accounting/non-recurring-item"
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Une entreprise annonce un bénéfice net de 100 M€, dont 40 M€ de plus-value sur la vente d'une usine. Quel est son bénéfice récurrent ?",
+          "choix": [
+            "60 M€",
+            "140 M€",
+            "100 M€",
+            "40 M€"
+          ],
+          "bonne": 0,
+          "explication": "La plus-value de cession est ponctuelle : on la retire pour juger l'activité normale, soit 100 moins 40 = 60 M€."
+        },
+        {
+          "question": "Que contient le compte rendu (minutes) de la Fed publié le 30 décembre ?",
+          "choix": [
+            "Une nouvelle décision de taux prise ce jour-là",
+            "Les prévisions de bénéfices des entreprises américaines",
+            "Le détail des débats de la réunion de décembre, publié trois semaines après",
+            "Le chiffre officiel de l'inflation de novembre"
+          ],
+          "bonne": 2,
+          "explication": "Les minutes résument les discussions d'une réunion passée ; elles ne prennent aucune décision mais montrent l'équilibre des avis."
+        },
+        {
+          "question": "Révision (taille de position) : tu acceptes de perdre 23 € hors frais, avec une entrée à 18 € et une invalidation à 17,10 €. Combien de parts entières au maximum ?",
+          "choix": [
+            "26",
+            "127",
+            "12",
+            "25"
+          ],
+          "bonne": 3,
+          "explication": "Le risque par part est de 0,90 € ; 23 divisé par 0,90 donne 25,5, arrondi vers le bas à 25 parts."
+        }
+      ],
+      "rendezvous": [
+        {
+          "date": "2026-12-31",
+          "titre": "Saint-Sylvestre : Bourse de Paris fermée à 14h ; États-Unis : inscriptions au chômage (14h30)"
+        },
+        {
+          "date": "2027-01-01",
+          "titre": "Jour de l'an : marchés fermés ; entrée en vigueur attendue de la loi américaine sur les puces (1er ou 2 janvier) ; Iran : interdiction d'Ormuz pour les navires ayant fait escale en Israël"
+        },
+        {
+          "date": "2027-01-06",
+          "titre": "Zone euro : estimation rapide de l'inflation de décembre (date à confirmer auprès d'Eurostat)"
+        },
+        {
+          "date": "2027-01-08",
+          "titre": "États-Unis : rapport sur l'emploi de décembre (14h30)"
+        },
+        {
+          "date": "2027-01-10",
+          "titre": "Chine : fin de la pause sur certaines règles d'exportation de terres rares"
+        },
+        {
+          "date": "2027-01-13",
+          "titre": "États-Unis : inflation de décembre (14h30)"
+        }
+      ],
+      "sources": [
+        {
+          "titre": "ABC Bourse : la Bourse de Paris finit en hausse symbolique avant les minutes de la Fed",
+          "url": "https://www.abcbourse.com/marches/newsContent/708228"
+        },
+        {
+          "titre": "MoneyVox : journal de la bourse du mercredi 30 décembre 2026",
+          "url": "https://www.moneyvox.fr/bourse/actualites/111938/le-cac-40-en-legere-hausse-kering-et-stellantis-souffrent-le-journal-de-la-bourse-du-mercredi-30-decembre-2026"
+        },
+        {
+          "titre": "BFM Bourse : séance mouvementée pour Kering, le CAC 40 finit en légère hausse",
+          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-seance-mouvementee-pour-kering-qui-termine-en-baisse-de-2-le-cac-40-finit-en-legere-hausse-1176395.html"
+        },
+        {
+          "titre": "Trend and Ticker : le compte rendu de la Fed de décembre",
+          "url": "https://trendandticker.com/news/markets/capital-markets/2026-12-30/fed-minutes-december-every-participant-backed-hike-inflation-stalled"
+        },
+        {
+          "titre": "FXEmpire : Wall Street recule avant le compte rendu de la Fed",
+          "url": "https://fxempire.com/forecasts/article/dow-jones-and-sp-500-tech-selling-deepens-ahead-of-fed-minutes-1656655"
+        },
+        {
+          "titre": "AP (via Around Prague) : marchés américains, taux et pétrole avant le compte rendu",
+          "url": "https://aroundprague.cz/en/news/us/stock-market-today-dow-slips-87-points-s-p-500-is-flat-and-nasdaq-edges-up"
+        },
+        {
+          "titre": "XTB : le Brent à 85 dollars, la surabondance pèse",
+          "url": "https://www.xtb.com/fr/analyses-marches/cours-petrole-brent-wti-surabondance-30-12-2026"
+        },
+        {
+          "titre": "Boursorama : Stellantis cède sa participation dans StarPlus Energy à Samsung SDI",
+          "url": "https://www.boursorama.com/bourse/actualites/stellantis-cede-sa-participation-dans-starplus-energy-a-samsung-sdi-451cb7e8540cc2be98d5bc8560fc66e0"
+        },
+        {
+          "titre": "CnEVPost : CATL et Entech, partenariat sodium-ion",
+          "url": "https://cnevpost.com/2026/12/28/catl-partners-with-france-entech-sodium-ion-energy-storage/"
+        },
+        {
+          "titre": "WardsAuto : les charges de 22,2 milliards d'euros de Stellantis (février 2026)",
+          "url": "https://www.wardsauto.com/news/stellantis-takes-26b-write-down-over-evs-sells-stake-in-battery-jv-for-1/811777/?.tsrc=rss"
+        },
+        {
+          "titre": "Yahoo Finance : historique des cours (STMicroelectronics, Stellantis, Air Liquide, ETF)",
+          "url": "https://finance.yahoo.com/quote/STMPA.PA/history/"
+        }
+      ]
+    },
+    {
       "date": "2026-12-29",
       "titre": "Le CAC 40 met fin à sept hausses d'affilée en faisant du surplace, les frappes américaines à Cuba n'ébranlent pas les marchés",
       "resume": "La Bourse de Paris finit quasi stable à 8 396,09 points (-0,06 %) et casse une série de sept hausses dans des volumes très faibles de fin d'année, TotalEnergies menant les hausses (+1 %) et Danone les baisses (-1,4 %). Les frappes américaines contre un site militaire à La Havane, lundi, n'ont pas fait réagir l'Europe, tandis que Wall Street recule, freinée par les puces avant l'entrée en vigueur de la loi américaine début janvier et par un taux à 10 ans au plus haut depuis un mois.",
@@ -8941,349 +9268,6 @@
         {
           "titre": "data/cours.json : cours, moyennes et ATR (Yahoo Finance, non officiel, 18h41)",
           "url": "https://github.com/corentin190105-coder/no-risk-no-rari/blob/main/data/cours.json"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-25",
-      "titre": "Inflation américaine et droits de douane : la tech plonge, Paris repasse sous 8 000 points",
-      "resume": "L'inflation PCE d'octobre, à 3,3 % hors énergie et alimentation, et un projet de nouveaux droits de douane américains contre 14 partenaires, dont l'Union européenne, ont relancé la vente des valeurs liées à l'IA. Le CAC 40 efface une hausse de plus de 1 % en matinée et finit à 7 980,57 points (-0,75 %), plombé par STMicroelectronics et Schneider, alors que l'automobile et Rémy Cointreau résistent. À Wall Street, le Nasdaq a chuté jusqu'à 4,6 % avant de réduire fortement ses pertes (chiffres provisoires).",
-      "humeur": "baisse",
-      "indices": [
-        {
-          "nom": "CAC 40",
-          "valeur": "7 980,57 pts",
-          "variation": -0.75
-        },
-        {
-          "nom": "Euro Stoxx 50",
-          "valeur": "5 894,46 pts",
-          "variation": -1.82
-        },
-        {
-          "nom": "S&P 500 (provisoire, 20h21)",
-          "valeur": "7 191,19 pts",
-          "variation": -0.14
-        },
-        {
-          "nom": "Nasdaq Composite (provisoire, 20h21)",
-          "valeur": "23 600,64 pts",
-          "variation": -0.56
-        },
-        {
-          "nom": "Nikkei 225",
-          "valeur": "57 011,62 pts",
-          "variation": -2.78
-        },
-        {
-          "nom": "Hang Seng",
-          "valeur": "21 966,01 pts",
-          "variation": -1.14
-        },
-        {
-          "nom": "Brent (fin d'après-midi)",
-          "valeur": "≈ 93,7 $",
-          "variation": 3.02
-        },
-        {
-          "nom": "Or (provisoire)",
-          "valeur": "≈ 3 446 $",
-          "variation": -3.0
-        },
-        {
-          "nom": "Euro/dollar",
-          "valeur": "≈ 1,0946 $",
-          "variation": -0.16
-        }
-      ],
-      "macro": [
-        {
-          "titre": "Inflation PCE : la Fed a de quoi monter ses taux",
-          "texte": "L'indice des prix PCE d'octobre progresse de 3,8 % sur un an, comme prévu, mais l'inflation hors énergie et alimentation atteint 3,3 %, au-dessus des 3,2 % attendus (Schaeffer's, Investing). Avant le chiffre, les contrats à terme donnaient déjà environ 97 % de chances à une hausse de 0,25 point le 9 décembre selon CME FedWatch. C'est le dernier grand chiffre d'inflation avant cette réunion."
-        },
-        {
-          "titre": "Washington propose de nouveaux droits de douane",
-          "texte": "Le représentant américain au commerce propose des droits de douane au titre de la section 301 contre 14 partenaires, dont l'Union européenne et la Chine, avec 20 % supplémentaires sur une partie des produits chinois (Investing, ABC Bourse). Ils remplaceraient des droits annulés par la Cour suprême. Il s'agit d'un projet : les taux visant l'Europe et le calendrier restent à préciser."
-        },
-        {
-          "titre": "Le pétrole rebondit sur une alerte en Arabie saoudite",
-          "texte": "Le Brent gagne environ 3 % vers 93,7 dollars en fin d'après-midi (Boursorama), après l'interception par l'Arabie saoudite de quatre drones au-dessus du site pétrolier de Ras Tanura (MLQ). Le matin, il retombait encore sous 88 dollars sur la perspective d'une offre excédentaire (Prix du baril). L'OPEP+ se réunit dimanche 29 novembre."
-        },
-        {
-          "titre": "L'Europe plafonne les voitures hybrides importées",
-          "texte": "La Commission européenne limitera dès le 1er décembre les importations de voitures hybrides de tous les pays, avec un quota d'environ 191 780 véhicules pour la Chine (MLQ, Les Echos). Volkswagen a gagné 4,6 %, Stellantis 3,75 % et Renault 2,28 %. Le Maroc, où Renault et Stellantis assemblent des voitures, est aussi plafonné (Ilboursa)."
-        }
-      ],
-      "portefeuille": {
-        "valeur": 724.75,
-        "pv": -74.53,
-        "texte": "Ton portefeuille vaut 724,75 € pour 799,28 € investis, soit -74,53 €, en baisse d'environ 10 € sur la journée, surtout à cause de l'ETF Nasdaq-100 (-3,65 %), de STMicroelectronics (-4,69 %) et de l'ETF Monde (-1,88 %). Stellantis (+3,75 %) et Air Liquide (+0,18 %) limitent la baisse, mais les deux niveaux de sortie de ST et Stellantis restent cassés."
-      },
-      "valeurs": [
-        {
-          "nom": "STMicroelectronics",
-          "texte": "Ce qui a changé depuis hier : le titre perd encore 4,69 % à 34,24 €, nouveau plus bas de six mois, avec les autres fabricants de puces européens (Infineon -6,5 %, ASML -5,8 %), sans nouvelle propre (Zonebourse, MLQ). Il cède environ 15,5 % en cinq séances et reste nettement sous ton niveau de sortie de 38,61 €."
-        },
-        {
-          "nom": "Stellantis",
-          "texte": "Le titre rebondit de 3,75 % à 3,24 € grâce aux quotas européens sur les hybrides importés, mais le groupe produit aussi au Maroc, également plafonné. Il reste sous ses moyennes 20 et 50 jours (3,67 € et 3,85 €) et loin sous ton niveau de sortie de 3,75 €."
-        },
-        {
-          "nom": "Air Liquide",
-          "texte": "Le titre termine à l'équilibre (+0,18 % à 188,46 €), à environ 3 % de son record du 12 novembre (Idéal Investisseur), et reste loin au-dessus de ton niveau de sortie de 171 €. C'est ta ligne la plus calme dans cette séance agitée."
-        },
-        {
-          "nom": "Amundi PEA Nasdaq-100",
-          "texte": "L'ETF perd 3,65 % à 6,023 €, son plus bas de six mois, environ 18 % sous son sommet de 7,365 €, car la clôture de Paris a eu lieu près du plus bas de Wall Street. Le rebond américain de l'après-midi pourrait limiter la casse à l'ouverture de jeudi."
-        },
-        {
-          "nom": "Rémy Cointreau",
-          "texte": "Le titre s'envole de 13,13 % à 58,15 € après avoir relevé ses objectifs annuels et présenté ses ambitions jusqu'en 2032 (Les Echos Investir, MLQ)."
-        },
-        {
-          "nom": "Bureau Veritas",
-          "texte": "Le titre gagne 6,6 % à 31,80 €, meilleure performance du CAC 40, sur des informations de presse évoquant un projet de rachat par le fonds Advent, non confirmé (ABC Bourse, Les Echos)."
-        }
-      ],
-      "idees": [
-        {
-          "nom": "Bureau Veritas",
-          "isin": "FR0006174348",
-          "risque": "Élevé",
-          "prix": "≈ 31,80 € la part",
-          "texte": "Bureau Veritas inspecte et certifie des bâtiments, des navires, des usines et des produits partout dans le monde, une activité peu dépendante de la conjoncture. Mercredi, le titre a pris 6,6 % à 31,80 € (Zonebourse), en tête du CAC 40 dans un marché en baisse, après des informations de presse selon lesquelles le fonds américain Advent étudierait un rachat ; Wendel détient 21,4 % du capital et jouerait un rôle clé (ABC Bourse). La société affichait déjà 10,1 % de croissance au 3e trimestre. Le principal risque : rien n'est confirmé, aucun prix n'est connu, et le cours peut rendre toute sa hausse si le projet est démenti ou abandonné."
-        },
-        {
-          "nom": "Dassault Systèmes",
-          "isin": "FR0014003TT8",
-          "risque": "Élevé",
-          "prix": "≈ 22 € la part",
-          "texte": "Dassault Systèmes édite des logiciels de conception 3D et de simulation utilisés par l'aéronautique, l'automobile et la santé, un métier que l'IA peut renforcer ou bousculer. Le titre a cédé 0,94 % mercredi (Zonebourse) et a enfoncé son support de 22,14 €, après environ 8,5 % de baisse en une semaine (Idéal Investisseur), car le plan à 2029 présenté le 17 novembre abaisse l'objectif de rentabilité (Les Echos Investir). La part est abordable et le titre très survendu (RSI vers 29 au radar de mardi), mais une valeur qui casse ses supports peut continuer à baisser. Le principal risque : la vente générale sur la tech et un doute durable sur la place des éditeurs de logiciels face à l'IA."
-        },
-        {
-          "nom": "TotalEnergies",
-          "isin": "FR0000120271",
-          "risque": "Modéré",
-          "prix": "≈ 77 € la part",
-          "texte": "TotalEnergies produit du pétrole, du gaz et de l'électricité, et ses profits suivent en partie le prix du baril. Le Brent a rebondi d'environ 3 % vers 93,7 dollars mercredi (Boursorama), après l'interception par l'Arabie saoudite de drones visant le site pétrolier de Ras Tanura (MLQ), alors que l'action n'a pas suivi : elle finit en baisse de 0,51 % à 77,28 €, sous ses moyennes 20 et 50 jours (80,55 € et 79,77 €). Cet écart peut se refermer si la tension se confirme. Le principal risque : la réunion de l'OPEP+ dimanche 29 novembre et les prévisions d'offre excédentaire peuvent faire retomber le pétrole aussi vite qu'il est monté."
-        }
-      ],
-      "idee": {
-        "nom": "Bureau Veritas",
-        "isin": "FR0006174348",
-        "risque": "Élevé",
-        "prix": "≈ 31,80 € la part",
-        "texte": "Bureau Veritas inspecte et certifie des bâtiments, des navires, des usines et des produits partout dans le monde, une activité peu dépendante de la conjoncture. Mercredi, le titre a pris 6,6 % à 31,80 € (Zonebourse), en tête du CAC 40 dans un marché en baisse, après des informations de presse selon lesquelles le fonds américain Advent étudierait un rachat ; Wendel détient 21,4 % du capital et jouerait un rôle clé (ABC Bourse). La société affichait déjà 10,1 % de croissance au 3e trimestre. Le principal risque : rien n'est confirmé, aucun prix n'est connu, et le cours peut rendre toute sa hausse si le projet est démenti ou abandonné."
-      },
-      "concept": {
-        "terme": "Le marché baissier (bear market)",
-        "texte": "Un marché baissier, ou bear market, désigne une baisse prolongée d'au moins 20 % d'un indice ou d'un actif par rapport à son dernier plus haut, dans un climat de pessimisme général. Ce seuil de 20 % est une convention de place, pas une règle officielle : entre 10 et 20 % de baisse, on parle plutôt de correction. Mercredi, le Nasdaq-100 a été tout près de franchir ce seuil en séance avant de réduire ses pertes (Yahoo Finance relayé par MLQ), et l'ETF Nasdaq-100 éligible au PEA a fini à 6,023 €, au plus bas de six mois et environ 18 % sous son sommet de 7,365 €. Un marché baissier peut durer de quelques mois à plusieurs années, et il est souvent coupé de rebonds rapides qui ne marquent pas forcément la fin de la baisse. Notion présentée à titre éducatif, sans conseil.",
-        "references": [
-          {
-            "titre": "Pictet Asset Management (Terre d'épargne) : qu'est-ce qu'un Bear Market ?",
-            "url": "https://am.pictet.com/terredepargne/actualite-des-marches/2024/marches-financiers-qu-est-ce-qu-un-bear-market"
-          },
-          {
-            "titre": "Investopedia : Bear Market ⚠️",
-            "url": "https://www.investopedia.com/terms/b/bearmarket.asp"
-          }
-        ]
-      },
-      "courtTerme": {
-        "contexte": "Le marché n'est pas porteur pour agir à court terme : l'inflation PCE hors énergie (3,3 %, un peu au-dessus des attentes) rend une hausse des taux de la Fed le 9 décembre presque certaine, Washington propose de nouveaux droits de douane contre l'Union européenne, et le Nasdaq a frôlé le seuil du marché baissier en séance avant de se reprendre (chiffres américains provisoires). Jeudi, Wall Street est fermée pour Thanksgiving : les volumes seront faibles et les écarts de cours plus brutaux. Aucune idée ne passe les critères Favorable et je n'ajoute pas d'idée Spéculatif ; le journal compte 3 idées closes, toutes Spéculatif et perdantes : l'échantillon est trop petit pour juger la méthode, mais il justifie de rester exigeant. Sur tes lignes : STMicroelectronics (34,24 €) et Stellantis (3,24 €) restent sous leurs niveaux de sortie (38,61 € et 3,75 €), les deux ventes prévues sont toujours actives ; le rebond de Stellantis sur les quotas européens ne change pas ce plan. Si tu vends, saisis l'opération dans ton journal.",
-        "retro": "Bilan à 5 jours (idées du 18 novembre) : Soitec (Attendre, 97,54 €) a bien clôturé au-dessus de 104 € le 19 novembre (109,25 €), ce qui ouvrait l'entrée à 106 € le 20 ; le titre a fini ce jour-là à 96,30 €, sous l'invalidation de 97,50 €, soit environ -9 % net de frais si l'ordre avait été servi (je n'ai pas le plus haut du 20 pour le confirmer). TotalEnergies (Attendre, 80,17 €) et Airbus (Attendre, 197,31 €) n'ont jamais clôturé au-dessus de leurs seuils (81,80 € et 199,50 €) : les avis ont évité environ -3,6 % et -3,7 % (77,28 € et 190,00 € ce soir). Bilan définitif à 10 jours (idées du 11 novembre) : l'idée Spéculatif sur Soitec est close à -9,29 % ; Infineon (Attendre) a touché l'entrée de 50,50 € puis l'invalidation de 47,40 € au plus tard le 20 novembre, soit environ -7,1 % net, et finit à 40,90 € ; Siemens Energy (Attendre) finit à 112,46 €, sous l'invalidation de 115 €, soit environ -9 % net si l'entrée de 125 € a été touchée, ce que je n'ai pas vérifié séance par séance. Leçon honnête : attendre une cassure confirmée a protégé, mais une seule clôture de confirmation (Soitec) et les achats sur repli ont échoué dans un marché qui continuait de baisser.",
-        "opportunites": [
-          {
-            "nom": "Renault",
-            "isin": "FR0000131906",
-            "compte": "PEA",
-            "avis": "Attendre",
-            "horizon": "2 à 10 jours",
-            "catalyseur": "Entrée en vigueur des quotas européens sur les voitures hybrides importées le mardi 1er décembre (Commission européenne)",
-            "cours": "27,37 €",
-            "entree": "28,00 €, seulement après une clôture au-dessus de 28,00 €",
-            "invalidation": "27,00 €",
-            "objectif": "30,00 €",
-            "ratio": "2,0",
-            "frais": "14 actions : environ 392 €, perte maximale d'environ 16 € frais compris, gain visé d'environ 26 € net de 2 € de frais",
-            "these": "Renault fabrique des voitures sous les marques Renault, Dacia et Alpine, et vend surtout en Europe. Le catalyseur est daté : à partir du 1er décembre, Bruxelles plafonne les importations de voitures hybrides, avec un quota d'environ 191 780 véhicules pour la Chine, alors que les marques chinoises ont importé 472 000 hybrides en Europe en huit mois (MLQ, Auto Infos). Cela peut protéger les parts de marché des constructeurs européens. Le titre gagne 2,28 % à 27,37 € avec un volume 1,7 fois supérieur à sa moyenne 20 jours, entre sa moyenne 50 jours (27,10 €) et sa moyenne 20 jours (27,94 €) qui sert de résistance (data/cours.json). L'entrée n'a de sens qu'au-dessus de cette résistance, avec une invalidation à 27,00 €, soit 1,1 ATR et 3,6 % sous l'entrée. Ce qui contredit l'idée : l'Union européenne plafonne aussi les hybrides exportés depuis le Maroc, où Renault produit des Dacia (Ilboursa), l'impact exact pour le groupe n'est pas chiffré, et le projet américain de droits de douane vise l'Europe. Je n'ai vérifié ce soir ni le consensus, ni les dirigeants, ni les positions courtes : l'idée reste Attendre.",
-            "risque": "Un plafonnement des usines marocaines plus pénalisant que prévu, ou une nouvelle vague de ventes sur les marchés, peut faire retomber le titre sous 27 € avant toute entrée."
-          },
-          {
-            "nom": "Air France-KLM",
-            "isin": "FR001400J770",
-            "compte": "PEA",
-            "avis": "Attendre",
-            "horizon": "2 à 10 jours",
-            "catalyseur": "Prix du carburant et réunion de l'OPEP+ du dimanche 29 novembre",
-            "cours": "14,27 €",
-            "entree": "14,00 €, sur un repli qui tient en clôture, et seulement si le Brent repasse sous 90 dollars",
-            "invalidation": "13,30 €",
-            "objectif": "15,60 €",
-            "ratio": "2,3",
-            "frais": "28 actions : environ 392 €, perte maximale d'environ 21,60 € frais compris, gain visé d'environ 42,80 € net de 2 € de frais",
-            "these": "Air France-KLM transporte passagers et fret, et le carburant est l'un de ses premiers coûts. Ce qui a changé depuis hier : le titre recule de 1,76 % à 14,27 €, toujours au-dessus de ses moyennes 20 et 50 jours (13,41 € et 11,96 €), mais le Brent a rebondi d'environ 3 % vers 93,7 dollars après l'attaque de drones visant Ras Tanura (Boursorama, MLQ), ce qui affaiblit l'argument du pétrole bon marché. J'ajoute donc une condition : un Brent revenu sous 90 dollars. Les niveaux ne bougent pas : invalidation à 13,30 €, 1,3 ATR et 5 % sous l'entrée. Ce qui contredit l'idée : un titre encore très monté en novembre, un catalyseur surtout macroéconomique, et l'OPEP+ dimanche.",
-            "risque": "Une remontée durable du pétrole ou une prise de bénéfices sur un titre en forte hausse depuis un mois peut le faire chuter de plus de 5 % en deux séances."
-          },
-          {
-            "nom": "Rémy Cointreau",
-            "isin": "FR0000130395",
-            "compte": "PEA",
-            "avis": "Éviter",
-            "horizon": "2 à 7 jours",
-            "catalyseur": "Résultats semestriels et objectifs relevés publiés le mercredi 25 novembre",
-            "cours": "58,15 €",
-            "entree": "aucune",
-            "invalidation": "sans objet",
-            "objectif": "sans objet",
-            "ratio": "sans objet",
-            "frais": "aucun ordre",
-            "these": "Rémy Cointreau vend du cognac et des liqueurs haut de gamme. Les résultats ont dépassé les attentes : le groupe relève ses objectifs annuels et fixe des ambitions jusqu'en 2032 (Les Echos Investir), et le titre bondit de 13,13 % à 58,15 € avec un volume près de 5 fois supérieur à sa moyenne (data/cours.json). Mais il a déjà dépassé l'objectif de 57,50 € de l'idée Attendre d'hier, et il se situe à plus de 4 ATR au-dessus du seuil d'entrée de 52,50 € : la règle interdit d'acheter un titre déjà monté de plus de 2 ATR depuis son catalyseur. Leçon honnête : le titre a ouvert directement vers 56,60 €, au-dessus de l'entrée prévue, donc le signal Attendre a fait rater ce gain. Une entrée ne serait à étudier qu'après une consolidation qui tient au-dessus de 55 €, avec de nouveaux niveaux.",
-            "risque": "Après une telle hausse, une prise de bénéfices de plusieurs pour cent est fréquente, et les droits de douane américains proposés peuvent toucher le cognac."
-          }
-        ]
-      },
-      "lecon": {
-        "titre": "Gestion du risque : le bêta, ou pourquoi certaines lignes amplifient le marché",
-        "niveau": "Intermédiaire",
-        "texte": "Le bêta mesure la sensibilité d'une action ou d'un fonds aux mouvements de son marché de référence. Un bêta de 1 signifie qu'en moyenne le titre bouge comme l'indice ; un bêta de 1,5 qu'il amplifie les mouvements d'environ 50 %, à la hausse comme à la baisse ; un bêta de 0,6 qu'il les amortit. On le calcule sur plusieurs mois ou années de variations, jamais sur une seule séance : c'est une moyenne statistique, pas une promesse pour demain. Les valeurs de croissance et les semi-conducteurs ont souvent un bêta élevé, alors que les sociétés aux revenus réguliers, comme les gaz industriels ou les services aux collectivités, ont plutôt un bêta faible. Le bêta d'un portefeuille est la moyenne des bêtas de ses lignes, pondérée par leur poids : deux lignes à bêta élevé peuvent donc dominer le comportement de l'ensemble. En pratique, le bêta aide à dimensionner une position : plus une ligne est nerveuse, plus elle doit être petite pour une même perte acceptable. Il a deux limites : il ne mesure que le risque lié au marché, pas une mauvaise nouvelle propre à l'entreprise, et il change avec le temps.",
-        "exemple": "Mercredi, l'ETF CAC 40 de ton portefeuille a perdu 0,76 %, l'ETF Nasdaq-100 3,65 % et STMicroelectronics 4,69 %, alors qu'Air Liquide gagnait 0,18 % (data/cours.json). Sur cette seule séance, ST a donc baissé environ six fois plus que le CAC 40 : ce n'est pas son bêta, mais c'est le comportement typique d'un titre à bêta élevé dans une journée de ventes. Tes deux lignes tech (ETF Nasdaq-100 et ST) pèsent environ 189 € sur 725 €, soit 26 % du portefeuille, mais elles expliquent l'essentiel de sa baisse du jour.",
-        "references": [
-          {
-            "titre": "Nalo, lexique : Coefficient bêta, définition et rôle",
-            "url": "https://blog.nalo.fr/lexique/coefficient-beta/"
-          },
-          {
-            "titre": "Easybourse, pédagogie : le bêta pour constituer son portefeuille d'actions",
-            "url": "https://www.easybourse.com/pedagogie/fiche/le-beta-176"
-          }
-        ]
-      },
-      "quiz": [
-        {
-          "question": "Une action a un bêta de 1,5. Si son indice de référence baisse de 2 % sur une période, quelle baisse peut-on attendre en moyenne pour l'action ?",
-          "choix": [
-            "Environ 1,5 %",
-            "Environ 3 %",
-            "Exactement 2 %",
-            "Aucune, le bêta ne concerne que les hausses"
-          ],
-          "bonne": 1,
-          "explication": "Le bêta multiplie le mouvement moyen du marché : 2 % × 1,5 = 3 %. C'est une moyenne statistique, valable à la hausse comme à la baisse, pas une garantie séance par séance."
-        },
-        {
-          "question": "Un indice perd 14 % depuis son dernier plus haut. Comment qualifie-t-on habituellement cette baisse ?",
-          "choix": [
-            "Un krach",
-            "Un marché baissier (bear market)",
-            "Un rebond du chat mort",
-            "Une correction"
-          ],
-          "bonne": 3,
-          "explication": "Par convention, une baisse de 10 à 20 % est une correction ; on parle de marché baissier à partir d'environ 20 % sous le dernier sommet."
-        },
-        {
-          "question": "Révision : un titre monte de 5 % avec un volume égal à 30 % de sa moyenne sur 20 jours. Que faut-il en conclure ?",
-          "choix": [
-            "Le mouvement est peu soutenu et mérite prudence",
-            "La hausse est confirmée par un fort intérêt des acheteurs",
-            "Le volume n'a aucun rapport avec la solidité d'un mouvement",
-            "Le titre va forcément rebaisser le lendemain"
-          ],
-          "bonne": 0,
-          "explication": "Un mouvement fait avec peu d'échanges reflète peu d'acheteurs ; il est plus fragile qu'une hausse portée par un volume supérieur à la moyenne."
-        }
-      ],
-      "rendezvous": [
-        {
-          "date": "2026-11-26",
-          "titre": "États-Unis : Thanksgiving, Wall Street fermée ; BCE : compte rendu de la réunion d'octobre (13h30)"
-        },
-        {
-          "date": "2026-11-27",
-          "titre": "France : inflation préliminaire de novembre et PIB du 3e trimestre (8h45) ; séance courte à Wall Street"
-        },
-        {
-          "date": "2026-11-29",
-          "titre": "OPEP+ : réunion ministérielle sur la production 2027"
-        },
-        {
-          "date": "2026-12-01",
-          "titre": "Zone euro : inflation de novembre (estimation rapide) ; quotas européens sur les hybrides importés ; audition de Jensen Huang au Congrès"
-        },
-        {
-          "date": "2026-12-04",
-          "titre": "États-Unis : rapport sur l'emploi de novembre ; date limite des comptes trimestriels de Nvidia"
-        },
-        {
-          "date": "2026-12-09",
-          "titre": "Fed : décision sur les taux (20h00)"
-        }
-      ],
-      "sources": [
-        {
-          "titre": "Zonebourse (Agefi-Dow Jones) : la Bourse de Paris retombe sous les 8 000 points",
-          "url": "https://www.zonebourse.com/actualite-bourse/cac-40-la-bourse-de-paris-retombe-sous-les-8-000-points-les-technologiques-sous-pression-ce7851d8db80f522"
-        },
-        {
-          "titre": "MLQ : clôture européenne, puces en baisse, automobile soutenue par les quotas",
-          "url": "https://mlq.ai/news/european-stocks-close-down-1-as-chipmakers-slide-with-a-4-nasdaq-drop-carmakers-hold-gains-on-eu-hybrid-caps/"
-        },
-        {
-          "titre": "MLQ : le Dow repasse dans le vert, le Nasdaq réduit sa chute (provisoire)",
-          "url": "https://mlq.ai/news/dow-turns-positive-and-nasdaq-pares-a-46-drop-to-06-by-afternoon/"
-        },
-        {
-          "titre": "Schaeffer's : inflation PCE d'octobre et contrats à terme",
-          "url": "https://www.schaeffersresearch.com/content/ezines/2026/11/25/stock-futures-sink-as-inflation-data-compounds-tech-woes"
-        },
-        {
-          "titre": "Investing : tech et droits de douane, FedWatch",
-          "url": "https://in.investing.com/news/stock-market-news/wall-st-futures-fall-after-sp-500-nasdaq-end-lower-inflation-data-eyed-5724641"
-        },
-        {
-          "titre": "ABC Bourse : nouveaux droits de douane américains",
-          "url": "https://www.abcbourse.com/marches/donald-trump-prepare-de-nouveaux-droits-de-douane-contre-16-partenaires-commerci_706650"
-        },
-        {
-          "titre": "Boursorama (Reuters) : l'Europe finit dans le rouge, euro et Brent",
-          "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-entrainee-par-les-pertes-de-wall-street-80b70fb4043b73b810fe9bef1e06c250"
-        },
-        {
-          "titre": "Prix du baril : le Brent le matin du 25 novembre",
-          "url": "https://prixdubaril.com/news-petrole/75248-le-brent-retombe-sous-88-dollars-apres-son-rebond-de-mardi.html"
-        },
-        {
-          "titre": "Les Echos : quotas européens sur les voitures hybrides",
-          "url": "https://www.lesechos.fr/industrie-services/automobile/automobile-comment-les-quotas-sur-les-voitures-hybrides-vont-rebattre-les-cartes-en-europe-et-penaliser-certains-geants-chinois-2264668"
-        },
-        {
-          "titre": "Ilboursa : l'UE plafonne les hybrides exportés du Maroc",
-          "url": "https://www.ilboursa.com/marches/lunion-europeenne-plafonne-les-exportations-marocaines-de-voitures-hybrides_65930"
-        },
-        {
-          "titre": "Les Echos Investir : Rémy Cointreau relève ses objectifs",
-          "url": "https://investir.lesechos.fr/actu-des-valeurs/la-vie-des-actions/remy-cointreau-releve-ses-objectifs-annuels-et-presente-ses-ambitions-a-horizon-2032-2264465"
-        },
-        {
-          "titre": "ABC Bourse : Advent étudie le rachat de Bureau Veritas",
-          "url": "https://www.abcbourse.com/marches/le-fonds-americain-advent-international-etudie-le-rachat-de-bureau-veritas_706638"
-        },
-        {
-          "titre": "Les Echos : le scénario d'un rachat de Bureau Veritas par Advent",
-          "url": "https://www.lesechos.fr/industrie-services/services-conseils/la-bourse-seduite-par-le-scenario-surprise-dun-rachat-de-bureau-veritas-par-advent-2264607"
-        },
-        {
-          "titre": "Idéal Investisseur : Dassault Systèmes enfonce son support",
-          "url": "https://www.ideal-investisseur.fr/actions-b/laction-dassault-systemes-enfonce-son-support-des-2214-et-cede-85-en-une-semaine/30192.html"
-        },
-        {
-          "titre": "Les Echos Investir : le plan stratégique de Dassault Systèmes",
-          "url": "https://investir.lesechos.fr/conseils-boursiers/conseils-actions/le-nouveau-plan-strategique-de-dassault-systemes-a-ete-fraichement-accueilli-par-les-marches-qui-retiennent-labaissement-de-lobjectif-de-rentabilite-a-lhorizon-2029-2263588"
-        },
-        {
-          "titre": "Idéal Investisseur : Air Liquide à 3 % de son record",
-          "url": "https://www.ideal-investisseur.fr/actions-b/laction-air-liquide-grappille-02-a-3-de-son-record-du-12-novembre/30193.html"
         }
       ]
     }
