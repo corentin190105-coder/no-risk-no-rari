@@ -1,8 +1,8 @@
 {
-  "maj": "2026-12-30T21:15:00+01:00",
+  "maj": "2026-12-31T21:30:00+01:00",
   "verdict": {
-    "titre": "Séance calme avant la dernière de l'année : garde le socle, surveille STMicroelectronics et vends Stellantis si ce n'est pas fait",
-    "texte": "Ton portefeuille vaut 771,39 €, soit -27,89 €. Le CAC 40 finit quasi stable (+0,11 %) après un plus haut de trois mois, et le compte rendu de la Fed confirme d'autres hausses de taux en 2027. STMicroelectronics (42,105 €) reste au-dessus de son niveau de sortie de 38,61 €, avant l'entrée en vigueur de la loi américaine sur les puces début janvier. Stellantis (2,89 €) reste très loin sous 3,75 € : la vente de sa part dans StarPlus Energy est une rentrée ponctuelle qui ne change pas le plan ; vends les 13 actions avec un ordre à cours limité si ce n'est pas fait, la séance de jeudi s'arrête à 14h. Le socle ETF Monde reste le seul achat sans condition de marché."
+    "titre": "Dernière séance de 2026 en léger recul, le pétrole s'envole après la clôture : garde le socle, surveille STMicroelectronics lundi et vends Stellantis si ce n'est pas fait",
+    "texte": "Ton portefeuille vaut 767,64 €, soit -31,64 €. Le CAC 40 finit l'année à 8 377,92 points (-0,32 % sur la séance, +2,80 % sur 2026), puis le Brent bondit d'environ 6 % sur un projet de frappes américaines contre l'Iran et Wall Street recule de plus de 1 %. La Bourse rouvre lundi 4 janvier, après l'entrée en vigueur de la loi américaine sur les puces : STMicroelectronics (41,82 €) garde environ 3,20 € de marge au-dessus de son niveau de sortie de 38,61 €. Stellantis (2,886 €) reste très loin sous 3,75 € : vends les 13 actions avec un ordre à cours limité à la reprise si ce n'est pas fait. Le socle ETF Monde reste le seul achat sans condition de marché."
   },
   "lecture": "J'ai testé 5 ans d'historique sur environ 95 actions françaises. Résultat : aucun des trois signaux techniques ne bat des entrées au hasard, et tous perdent environ 0,7 à 0,9 % par opération après 2 € de frais sur 200 €. Un signal technique seul n'est donc pas une raison d'acheter. Il aide à trouver des valeurs à étudier, pas à décider. Les frais pèsent lourd sur de petits montants : mieux vaut peu d'ordres, bien choisis. J'ai aussi testé des méthodes plus longues, revues chaque mois : momentum et actions calmes font moins bien qu'un panier égal de toutes les actions. Ce panier est flatté car il exclut les sociétés disparues, mais aucune règle simple de sélection ne le bat.",
   "positions": [
@@ -11,16 +11,16 @@
       "isin": "FR001400U5Q4",
       "symbole": "DCAM.PA",
       "action": "Garder",
-      "pourquoi": "C'est ton socle. Il finit à 6,43 € (-0,1 %), tout près de son plus haut sur 6 mois et au-dessus de ses moyennes 20 et 50 jours (environ 6,26 € et 6,25 €). Le compte rendu de la Fed et la loi sur les puces ne changent rien à un plan de long terme.",
+      "pourquoi": "C'est ton socle. Il finit l'année à 6,394 € (-0,6 %), toujours au-dessus de ses moyennes 20 et 50 jours (environ 6,27 € et 6,25 €). Le recul de Wall Street et le bond du pétrole de ce jeudi ne changent rien à un plan de long terme.",
       "vendreSi": "pas de niveau de vente. Tu vends seulement si ton projet change ou si tu as besoin de cet argent.",
-      "renforcerSi": "tu as de l'épargne disponible : achats réguliers, sans chercher le meilleur moment. Avec 100 €, cela fait 15 parts à environ 6,41 €."
+      "renforcerSi": "tu as de l'épargne disponible : achats réguliers, sans chercher le meilleur moment. Avec 100 €, cela fait 15 parts à environ 6,39 €."
     },
     {
       "nom": "Amundi PEA Nasdaq-100",
       "isin": "FR001400ZGR7",
       "symbole": "PNAS.PA",
       "action": "Garder",
-      "pourquoi": "L'ETF finit à 6,867 € (-0,2 %), après une troisième baisse d'affilée des valeurs technologiques américaines, mais reste au-dessus de ses moyennes 20 et 50 jours (environ 6,63 € et 6,62 €). Le ton dur du compte rendu de la Fed peut le secouer à court terme : rien qui change un placement de long terme.",
+      "pourquoi": "L'ETF finit à 6,81 € (-0,8 %), au-dessus de ses moyennes 20 et 50 jours (environ 6,64 € et 6,62 €). Le Nasdaq recule d'environ 1,4 % ce jeudi soir avec le taux américain à 10 ans vers 5,2 % : la séance de lundi peut être chahutée, mais rien ne change pour un placement de long terme.",
       "vendreSi": "pas de vente de panique. Revois la taille de la ligne si tu ne supportes pas ses variations.",
       "renforcerSi": "seulement après le Monde : cette ligne pèse déjà lourd dans ton portefeuille."
     },
@@ -29,7 +29,7 @@
       "isin": "FR0013380607",
       "symbole": "CACC.PA",
       "action": "Garder",
-      "pourquoi": "Le CAC 40 gagne 0,11 % à 8 405,01 points après un plus haut de trois mois, et l'ETF finit à 42,875 € (+0,1 %), au-dessus de ses moyennes 20 et 50 jours (environ 42,29 € et 41,59 €) : pour une ligne de fond, rien ne change.",
+      "pourquoi": "Le CAC 40 termine 2026 à 8 377,92 points (-0,32 % sur la séance, +2,80 % sur l'année hors dividendes), et l'ETF finit à 42,75 € (-0,3 %), au-dessus de ses moyennes 20 et 50 jours (environ 42,33 € et 41,65 €) : pour une ligne de fond, rien ne change.",
       "vendreSi": "pas de niveau de vente, c'est un placement de fond.",
       "renforcerSi": "inutile à court terme : tu détiens déjà le Monde, plus diversifié."
     },
@@ -39,7 +39,7 @@
       "symbole": "AI.PA",
       "action": "Garder",
       "sortie": 171.03,
-      "pourquoi": "Le titre finit à 186,44 € (+0,2 %), sans nouvelle propre, autour de ses moyennes 20 et 50 jours (environ 187,3 € et 186,4 €) et environ 15 € au-dessus de ton niveau de sortie de 171 € : la ligne est légèrement gagnante, environ +4,40 € frais d'achat compris.",
+      "pourquoi": "Le titre finit à 185,84 € (-0,3 %), sans nouvelle propre, juste sous ses moyennes 20 et 50 jours (environ 186,9 € et 186,6 €) et environ 15 € au-dessus de ton niveau de sortie de 171 € ; il termine 2026 avec environ +27,6 % (Idéal Investisseur). La ligne est légèrement gagnante, environ +3,80 € frais d'achat compris.",
       "vendreSi": "clôture sous 171 €, ce qui casserait nettement la tendance.",
       "renforcerSi": "pas maintenant : une part vaut environ 186 €, environ le quart de ton portefeuille, et aucun signal ne le justifie."
     },
@@ -49,8 +49,8 @@
       "symbole": "STLAP.PA",
       "action": "Vendre",
       "sortie": 3.75,
-      "pourquoi": "Stellantis vend à Samsung SDI sa part de 49 % dans StarPlus Energy pour 812 millions de dollars (Boursorama). Le titre a touché 2,96 € en séance mais finit à 2,89 € (-0,46 %), sous ses moyennes 20 et 50 jours (environ 2,95 € et 3,38 €) et très loin sous le niveau de sortie de 3,75 €. Une rentrée d'argent ponctuelle ne corrige pas la rentabilité de l'activité.",
-      "vendreSi": "c'est le cas : vends les 13 actions avec un ordre à cours limité proche du cours, de préférence jeudi avant 14h (séance écourtée) ou à la reprise du 4 janvier, puis saisis la vente dans ton journal. Vers 2,89 €, la perte totale serait d'environ 16,95 €, frais d'achat et de vente compris. Une cession ponctuelle ne justifie pas de changer le plan.",
+      "pourquoi": "Stellantis finit à 2,886 € (-0,2 %) et termine 2026 dernière du CAC 40 avec -69 %, après une perte nette 2025 de 22,3 milliards d'euros et la suspension du dividende 2026 (Idéal Investisseur). Le titre reste sous ses moyennes 20 et 50 jours (environ 2,92 € et 3,36 €) et très loin sous le niveau de sortie de 3,75 €.",
+      "vendreSi": "c'est le cas : vends les 13 actions avec un ordre à cours limité proche du cours à la reprise du lundi 4 janvier, puis saisis la vente dans ton journal. Vers 2,89 €, la perte totale serait d'environ 16,95 €, frais d'achat et de vente compris.",
       "renforcerSi": "non. Un rachat ne serait à étudier qu'après un fait nouveau et une clôture au-dessus de sa moyenne 50 jours (environ 3,52 €)."
     },
     {
@@ -59,7 +59,7 @@
       "symbole": "STMPA.PA",
       "action": "Garder",
       "sortie": 38.61,
-      "pourquoi": "Le titre finit stable à 42,105 €, au-dessus de ses moyennes 20 et 50 jours (environ 40,29 € et 40,18 €), à environ 3,50 €, soit un peu plus de 2 ATR, de ton seuil de 38,61 €, avec deux fois moins d'échanges que d'habitude. Il finit 2026 en tête du CAC 40 (+88 %, MoneyVox), mais les puces reculent à Wall Street avant l'entrée en vigueur de la loi américaine début janvier, et la riposte de Pékin reste inconnue.",
+      "pourquoi": "Le titre finit l'année à 41,82 € (-0,7 %), au-dessus de ses moyennes 20 et 50 jours (environ 40,42 € et 40,18 €), à environ 3,20 €, soit un peu plus de 2 ATR, de ton seuil de 38,61 €, avec moitié moins d'échanges que d'habitude. Il finit 2026 en tête du CAC 40 (+86 %), mais la loi américaine sur les puces entre en vigueur le 1er ou le 2 janvier et Pékin promet des contre-mesures : la réaction se jouera lundi.",
       "vendreSi": "clôture sous 38,61 €, le même seuil qu'avant : vends alors les 2 actions avec un ordre à cours limité. Le seuil n'est pas relevé ni abaissé à cause du rebond.",
       "renforcerSi": "pas maintenant : la loi entre en vigueur début janvier et la riposte chinoise n'est pas connue. Un renforcement ne se réétudie qu'après la réaction du marché et une clôture qui tient au-dessus de 41 €, en sachant que la ligne pèserait alors une trop grande part de ton portefeuille."
     }
@@ -75,7 +75,7 @@
         ],
         [
           "Exemple",
-          "15 parts, environ 96,45 €"
+          "15 parts, environ 95,90 €"
         ],
         [
           "Frais",
@@ -119,7 +119,7 @@
           "environ 34 €, net de 2 € de frais"
         ]
       ],
-      "quand": "Pas maintenant : le titre est à 42,105 € et la loi américaine sur les puces entre en vigueur début janvier, avec une riposte chinoise encore inconnue. Le plan reste suspendu jusqu'à la réaction du marché à cette échéance.",
+      "quand": "Pas maintenant : le titre est à 41,82 €, la loi américaine sur les puces entre en vigueur le 1er ou le 2 janvier et la riposte chinoise reste inconnue. Le plan reste suspendu jusqu'à la réaction du marché, au plus tôt lundi 4 janvier.",
       "pourquoi": "Contrat pluriannuel de plusieurs milliards de dollars avec Amazon Web Services annoncé le 16 décembre ; bond de 6,2 % avec 1,6 fois le volume habituel (Idéal Investisseur, Yahoo Finance).",
       "contre": "La ligne pèserait environ 60 % de ton portefeuille, et les prévisions prudentes de Micron pour 2027 et 2028 peuvent peser sur tout le secteur. L'entrée sur repli risque de ne pas être atteinte."
     }
@@ -166,14 +166,14 @@
       "faux": "La tech asiatique pèse lourd dedans : ce n'est pas une protection totale si les puces continuent de baisser. Le risque de change existe aussi."
     },
     {
-      "nom": "Infineon Technologies",
-      "isin": "DE0006231004",
-      "symbole": "IFX.DE",
-      "theme": "Semi-conducteurs de puissance (voiture électrique, énergie, centres de données)",
+      "nom": "Maurel & Prom",
+      "isin": "FR0000051070",
+      "symbole": "MAU.PA",
+      "theme": "Le pétrole : un producteur dont les bénéfices suivent le prix du baril",
       "risque": "Élevé",
-      "pourquoi": "Leader européen des puces de puissance, absent de ton portefeuille où les puces passent seulement par STMicroelectronics. Le titre (environ 49,25 € le 29 décembre) se tient au-dessus de ses moyennes 20 et 50 jours, mais reste loin de son plus haut de 6 mois à 82,86 €. La loi américaine sur les puces ne vise pas directement ses produits (Der Aktionär, 22 décembre).",
-      "aBorder": "Le poids de la Chine dans ses ventes, la réaction à l'entrée en vigueur de la loi début janvier, et le chevauchement avec STMicroelectronics : ne cumule pas deux lignes très exposées au même secteur.",
-      "faux": "Plus d'un tiers de ses ventes se fait en Chine et à Hong Kong : une riposte de Pékin le toucherait directement."
+      "pourquoi": "Tu n'as aucune valeur pétrolière, alors que l'énergie est le meilleur secteur européen de 2026 (+40,8 %, Reuters). Maurel & Prom produit du pétrole au Gabon et vient de finaliser le rachat d'actifs de Gran Tierra en Colombie et en Équateur ; le 31 décembre 2026, le titre gagne 2,14 % à 6,69 € avec le bond du Brent, se paie environ 4,8 fois ses bénéfices attendus et affichait une trésorerie nette de 40 millions de dollars fin septembre (Idéal Investisseur). La part est très abordable.",
+      "aBorder": "À étudier pour le long terme et en petite taille : production après l'intégration des actifs colombiens, politique de dividende et sensibilité au prix du baril. Le court terme dépend d'une tension sur l'Iran non confirmée : attends que la poussière retombe.",
+      "faux": "Le titre suit le pétrole dans les deux sens : un apaisement au Moyen-Orient ou un excédent d'offre en 2027 le ferait baisser, et la production au Gabon comporte un risque pays."
     }
   ]
 }

@@ -853,3 +853,13 @@ Le compte rendu, ou « minutes », de la Fed est le résumé détaillé des déb
 **Références**
 - [Réserve fédérale : What are the Minutes of the Federal Open Market Committee? (FAQ)](https://www.federalreserve.gov/faqs/minutes-federal-open-market-committee-fomc.htm)
 - [BCE : comptes rendus des réunions de politique monétaire](https://ecb.europa.eu/press/accounts/html/index.fr.html)
+
+## Q: Qu'est-ce que le droit de douane ?
+
+_2026-12-31 21:08 CET_
+
+Un droit de douane est un impôt prélevé sur une marchandise quand elle entre sur un territoire, ou plus rarement quand elle en sort (douane.gouv.fr). Il est le plus souvent ad valorem, c'est-à-dire un pourcentage de la valeur du produit, ou spécifique, c'est-à-dire un montant par tonne ou par unité. C'est l'importateur qui le verse, mais il répercute souvent une partie du coût sur ses clients, si bien que ce sont fréquemment les entreprises et les consommateurs du pays qui l'impose qui paient. En bourse, un droit de douane favorise en général les producteurs locaux protégés et pénalise les entreprises qui achètent le produit taxé ou qui exportent vers ce pays. Ce jeudi 31 décembre, Donald Trump impose un droit de 15 % sur le cuivre raffiné importé à partir du 1er janvier, porté à 30 % en 2028, et le cuivre bondit d'environ 10 % à New York (Benzinga).
+
+**Références**
+- [Douane française : lexique, Droit(s) de douane](https://www.douane.gouv.fr/lexique/droits-de-douane)
+- [Tax Foundation : Tariff (qui paie un droit de douane)](https://taxfoundation.org/tax-basics/tariffs/)
