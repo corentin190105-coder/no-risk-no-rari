@@ -863,3 +863,14 @@ Un droit de douane est un impôt prélevé sur une marchandise quand elle entre 
 **Références**
 - [Douane française : lexique, Droit(s) de douane](https://www.douane.gouv.fr/lexique/droits-de-douane)
 - [Tax Foundation : Tariff (qui paie un droit de douane)](https://taxfoundation.org/tax-basics/tariffs/)
+
+## Q: Qu'est-ce que l'effet janvier ?
+
+_2027-01-01 21:05 CET_
+
+L'effet janvier est l'idée que les actions ont tendance à monter davantage en janvier que les autres mois, surtout les petites capitalisations ; il a été décrit dès 1943 par Sidney Wachtel (IG). L'explication la plus citée est fiscale : en décembre, des investisseurs vendent leurs titres en perte pour réduire leurs impôts, ce qui pèse sur les cours, puis ils rachètent en janvier, aidés par l'argent frais des primes de fin d'année (Banque Nationale). C'est une anomalie statistique, pas une règle : depuis qu'elle est connue, elle s'est beaucoup atténuée, et plusieurs études la jugent presque disparue en Europe. Ce 1er janvier, Euronews rappelle que le S&P 500 n'a gagné en moyenne que 0,5 % en janvier sur vingt ans, avec une hausse dans 55 % des cas seulement, alors que l'or a monté en janvier dans 70 % des années.
+
+**Références**
+- [Banque Nationale Courtage direct : Qu'est-ce que l'effet janvier ?](https://www.nbc.ca/fr/courtage-direct/centre-educatif/analyser-economie-titres/surveiller-controler-reagir/effet-janvier.html)
+- [IG : What is the January effect? Is it real?](https://www.ig.com/en-ch/trading-strategies/what-is-the-january-effect-and-is-it-real--181221)
+- [Euronews : l'effet janvier, l'or et le cuivre en 2027](https://fr.euronews.com/2027/01/01/leffet-janvier-lor-et-le-cuivre-pourraient-ils-porter-les-marches-en-2027)

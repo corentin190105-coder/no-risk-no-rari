@@ -1,179 +1,179 @@
 {
-  "maj": "2026-12-31T21:30:00+01:00",
-  "verdict": {
-    "titre": "Dernière séance de 2026 en léger recul, le pétrole s'envole après la clôture : garde le socle, surveille STMicroelectronics lundi et vends Stellantis si ce n'est pas fait",
-    "texte": "Ton portefeuille vaut 767,64 €, soit -31,64 €. Le CAC 40 finit l'année à 8 377,92 points (-0,32 % sur la séance, +2,80 % sur 2026), puis le Brent bondit d'environ 6 % sur un projet de frappes américaines contre l'Iran et Wall Street recule de plus de 1 %. La Bourse rouvre lundi 4 janvier, après l'entrée en vigueur de la loi américaine sur les puces : STMicroelectronics (41,82 €) garde environ 3,20 € de marge au-dessus de son niveau de sortie de 38,61 €. Stellantis (2,886 €) reste très loin sous 3,75 € : vends les 13 actions avec un ordre à cours limité à la reprise si ce n'est pas fait. Le socle ETF Monde reste le seul achat sans condition de marché."
+ "maj": "2027-01-01T21:05:00+01:00",
+ "verdict": {
+  "titre": "Jour de l'an, Bourses fermées : rien à faire avant lundi, garde le socle, surveille STMicroelectronics à la reprise et vends Stellantis si ce n'est pas fait",
+  "texte": "Ton portefeuille vaut toujours 767,64 €, soit -31,64 €, faute de séance. Lundi 4 janvier, la reprise devra digérer la baisse de Wall Street de jeudi soir, l'interdiction iranienne d'Ormuz pour les navires passés par Israël et l'entrée en vigueur de la loi américaine sur les puces. STMicroelectronics (41,82 €) garde environ 3,20 € de marge au-dessus de son niveau de sortie de 38,61 €. Stellantis (2,886 €) reste très loin sous 3,75 € : vends les 13 actions avec un ordre à cours limité à la reprise si ce n'est pas fait. Le socle ETF Monde reste le seul achat sans condition de marché."
+ },
+ "lecture": "J'ai testé 5 ans d'historique sur environ 95 actions françaises. Résultat : aucun des trois signaux techniques ne bat des entrées au hasard, et tous perdent environ 0,7 à 0,9 % par opération après 2 € de frais sur 200 €. Un signal technique seul n'est donc pas une raison d'acheter. Il aide à trouver des valeurs à étudier, pas à décider. Les frais pèsent lourd sur de petits montants : mieux vaut peu d'ordres, bien choisis. J'ai aussi testé des méthodes plus longues, revues chaque mois : momentum et actions calmes font moins bien qu'un panier égal de toutes les actions. Ce panier est flatté car il exclut les sociétés disparues, mais aucune règle simple de sélection ne le bat.",
+ "positions": [
+  {
+   "nom": "Amundi PEA Monde (MSCI World)",
+   "isin": "FR001400U5Q4",
+   "symbole": "DCAM.PA",
+   "action": "Garder",
+   "pourquoi": "C'est ton socle. Il finit l'année à 6,394 € (-0,6 %), toujours au-dessus de ses moyennes 20 et 50 jours (environ 6,27 € et 6,25 €). Le recul de Wall Street et le bond du pétrole de ce jeudi ne changent rien à un plan de long terme.",
+   "vendreSi": "pas de niveau de vente. Tu vends seulement si ton projet change ou si tu as besoin de cet argent.",
+   "renforcerSi": "tu as de l'épargne disponible : achats réguliers, sans chercher le meilleur moment. Avec 100 €, cela fait 15 parts à environ 6,39 €."
   },
-  "lecture": "J'ai testé 5 ans d'historique sur environ 95 actions françaises. Résultat : aucun des trois signaux techniques ne bat des entrées au hasard, et tous perdent environ 0,7 à 0,9 % par opération après 2 € de frais sur 200 €. Un signal technique seul n'est donc pas une raison d'acheter. Il aide à trouver des valeurs à étudier, pas à décider. Les frais pèsent lourd sur de petits montants : mieux vaut peu d'ordres, bien choisis. J'ai aussi testé des méthodes plus longues, revues chaque mois : momentum et actions calmes font moins bien qu'un panier égal de toutes les actions. Ce panier est flatté car il exclut les sociétés disparues, mais aucune règle simple de sélection ne le bat.",
-  "positions": [
-    {
-      "nom": "Amundi PEA Monde (MSCI World)",
-      "isin": "FR001400U5Q4",
-      "symbole": "DCAM.PA",
-      "action": "Garder",
-      "pourquoi": "C'est ton socle. Il finit l'année à 6,394 € (-0,6 %), toujours au-dessus de ses moyennes 20 et 50 jours (environ 6,27 € et 6,25 €). Le recul de Wall Street et le bond du pétrole de ce jeudi ne changent rien à un plan de long terme.",
-      "vendreSi": "pas de niveau de vente. Tu vends seulement si ton projet change ou si tu as besoin de cet argent.",
-      "renforcerSi": "tu as de l'épargne disponible : achats réguliers, sans chercher le meilleur moment. Avec 100 €, cela fait 15 parts à environ 6,39 €."
-    },
-    {
-      "nom": "Amundi PEA Nasdaq-100",
-      "isin": "FR001400ZGR7",
-      "symbole": "PNAS.PA",
-      "action": "Garder",
-      "pourquoi": "L'ETF finit à 6,81 € (-0,8 %), au-dessus de ses moyennes 20 et 50 jours (environ 6,64 € et 6,62 €). Le Nasdaq recule d'environ 1,4 % ce jeudi soir avec le taux américain à 10 ans vers 5,2 % : la séance de lundi peut être chahutée, mais rien ne change pour un placement de long terme.",
-      "vendreSi": "pas de vente de panique. Revois la taille de la ligne si tu ne supportes pas ses variations.",
-      "renforcerSi": "seulement après le Monde : cette ligne pèse déjà lourd dans ton portefeuille."
-    },
-    {
-      "nom": "Core CAC 40",
-      "isin": "FR0013380607",
-      "symbole": "CACC.PA",
-      "action": "Garder",
-      "pourquoi": "Le CAC 40 termine 2026 à 8 377,92 points (-0,32 % sur la séance, +2,80 % sur l'année hors dividendes), et l'ETF finit à 42,75 € (-0,3 %), au-dessus de ses moyennes 20 et 50 jours (environ 42,33 € et 41,65 €) : pour une ligne de fond, rien ne change.",
-      "vendreSi": "pas de niveau de vente, c'est un placement de fond.",
-      "renforcerSi": "inutile à court terme : tu détiens déjà le Monde, plus diversifié."
-    },
-    {
-      "nom": "Air Liquide",
-      "isin": "FR0000120073",
-      "symbole": "AI.PA",
-      "action": "Garder",
-      "sortie": 171.03,
-      "pourquoi": "Le titre finit à 185,84 € (-0,3 %), sans nouvelle propre, juste sous ses moyennes 20 et 50 jours (environ 186,9 € et 186,6 €) et environ 15 € au-dessus de ton niveau de sortie de 171 € ; il termine 2026 avec environ +27,6 % (Idéal Investisseur). La ligne est légèrement gagnante, environ +3,80 € frais d'achat compris.",
-      "vendreSi": "clôture sous 171 €, ce qui casserait nettement la tendance.",
-      "renforcerSi": "pas maintenant : une part vaut environ 186 €, environ le quart de ton portefeuille, et aucun signal ne le justifie."
-    },
-    {
-      "nom": "Stellantis",
-      "isin": "NL00150001Q9",
-      "symbole": "STLAP.PA",
-      "action": "Vendre",
-      "sortie": 3.75,
-      "pourquoi": "Stellantis finit à 2,886 € (-0,2 %) et termine 2026 dernière du CAC 40 avec -69 %, après une perte nette 2025 de 22,3 milliards d'euros et la suspension du dividende 2026 (Idéal Investisseur). Le titre reste sous ses moyennes 20 et 50 jours (environ 2,92 € et 3,36 €) et très loin sous le niveau de sortie de 3,75 €.",
-      "vendreSi": "c'est le cas : vends les 13 actions avec un ordre à cours limité proche du cours à la reprise du lundi 4 janvier, puis saisis la vente dans ton journal. Vers 2,89 €, la perte totale serait d'environ 16,95 €, frais d'achat et de vente compris.",
-      "renforcerSi": "non. Un rachat ne serait à étudier qu'après un fait nouveau et une clôture au-dessus de sa moyenne 50 jours (environ 3,52 €)."
-    },
-    {
-      "nom": "STMicroelectronics",
-      "isin": "NL0000226223",
-      "symbole": "STMPA.PA",
-      "action": "Garder",
-      "sortie": 38.61,
-      "pourquoi": "Le titre finit l'année à 41,82 € (-0,7 %), au-dessus de ses moyennes 20 et 50 jours (environ 40,42 € et 40,18 €), à environ 3,20 €, soit un peu plus de 2 ATR, de ton seuil de 38,61 €, avec moitié moins d'échanges que d'habitude. Il finit 2026 en tête du CAC 40 (+86 %), mais la loi américaine sur les puces entre en vigueur le 1er ou le 2 janvier et Pékin promet des contre-mesures : la réaction se jouera lundi.",
-      "vendreSi": "clôture sous 38,61 €, le même seuil qu'avant : vends alors les 2 actions avec un ordre à cours limité. Le seuil n'est pas relevé ni abaissé à cause du rebond.",
-      "renforcerSi": "pas maintenant : la loi entre en vigueur début janvier et la riposte chinoise n'est pas connue. Un renforcement ne se réétudie qu'après la réaction du marché et une clôture qui tient au-dessus de 41 €, en sachant que la ligne pèserait alors une trop grande part de ton portefeuille."
-    }
-  ],
-  "achats": [
-    {
-      "nom": "Socle : Amundi PEA Monde",
-      "statut": "Prêt",
-      "plan": [
-        [
-          "Ordre",
-          "Achat à cours limité, en séance"
-        ],
-        [
-          "Exemple",
-          "15 parts, environ 95,90 €"
-        ],
-        [
-          "Frais",
-          "1 €, soit environ 1 %"
-        ]
-      ],
-      "quand": "Quand tu as de l'épargne disponible, sans attendre un signal. Un seul ordre par mois limite les frais.",
-      "pourquoi": "C'est le seul achat que je peux te conseiller sans condition de marché : il vise le long terme. Garde d'abord une épargne de précaution hors bourse.",
-      "contre": "Les marchés peuvent baisser plusieurs années de suite. Cet achat n'a de sens que si tu peux laisser l'argent investi au moins 5 ans."
-    },
-    {
-      "nom": "STMicroelectronics",
-      "statut": "Attendre",
-      "plan": [
-        [
-          "Déclencheur",
-          "Repli vers 41 €, sans clôture sous 39,10 €"
-        ],
-        [
-          "Entrée",
-          "41,00 €"
-        ],
-        [
-          "Sortie",
-          "39,10 € en clôture"
-        ],
-        [
-          "Objectif",
-          "45,00 €"
-        ],
-        [
-          "Exemple",
-          "9 actions, environ 369 €"
-        ],
-        [
-          "Perte max",
-          "environ 19,10 €, frais compris"
-        ],
-        [
-          "Gain visé",
-          "environ 34 €, net de 2 € de frais"
-        ]
-      ],
-      "quand": "Pas maintenant : le titre est à 41,82 €, la loi américaine sur les puces entre en vigueur le 1er ou le 2 janvier et la riposte chinoise reste inconnue. Le plan reste suspendu jusqu'à la réaction du marché, au plus tôt lundi 4 janvier.",
-      "pourquoi": "Contrat pluriannuel de plusieurs milliards de dollars avec Amazon Web Services annoncé le 16 décembre ; bond de 6,2 % avec 1,6 fois le volume habituel (Idéal Investisseur, Yahoo Finance).",
-      "contre": "La ligne pèserait environ 60 % de ton portefeuille, et les prévisions prudentes de Micron pour 2027 et 2028 peuvent peser sur tout le secteur. L'entrée sur repli risque de ne pas être atteinte."
-    }
-  ],
-  "decouvertes": [
-    {
-      "nom": "Entech",
-      "isin": "FR0014004362",
-      "symbole": "ALESE.PA",
-      "theme": "Le stockage d'énergie par batteries, indispensable aux renouvelables",
-      "risque": "Très élevé",
-      "pourquoi": "Tu n'as aucune valeur de transition énergétique. Entech conçoit et exploite des systèmes de stockage d'énergie et des centrales solaires ; le 28 décembre 2026, elle a élargi son partenariat avec CATL, numéro un mondial des batteries, pour utiliser ses batteries sodium-ion dans ses projets en France et en Europe (CnEVPost). Le titre a bondi de 16,26 % à 10,44 € le 30 décembre (MoneyVox). Elle est éligible au PEA (ABC Bourse).",
-      "aBorder": "À étudier pour le long terme et en petite taille : transformation du protocole d'entente en commandes fermes, carnet de projets et financement. Une part vaut environ 10 €, accessible avec un petit budget, mais attends que l'emballement retombe.",
-      "faux": "Un protocole d'entente sans volume ni calendrier n'est pas un contrat, la société est petite et peu liquide, et un bond de 16 % en une séance de fin d'année peut être repris aussi vite."
-    },
-    {
-      "nom": "Alstom",
-      "isin": "FR0010220475",
-      "symbole": "ALO.PA",
-      "theme": "Le ferroviaire : trains, métros et signalisation, portés par les investissements publics",
-      "risque": "Élevé",
-      "pourquoi": "Tu n'as aucune valeur de transport. Alstom construit trains, métros et systèmes de signalisation dans le monde entier. Le 23 décembre 2026, le titre a bondi de 6,28 % à 9,17 € après un contrat de 107 millions d'euros pour le métro de Salvador au Brésil, et la presse évoque des cessions d'actifs pour réduire sa dette (Boursorama, ABC Bourse d'après La Lettre).",
-      "aBorder": "À étudier pour le long terme : dette, marge des grands contrats et confirmation des cessions. Une part vaut environ 9 €, accessible avec un petit budget.",
-      "faux": "Les cessions ne sont pas confirmées, les grands contrats ferroviaires ont souvent des marges faibles, et un bond de 6 % en une séance de fêtes peut être repris."
-    },
-    {
-      "nom": "Abivax",
-      "isin": "FR0012333284",
-      "symbole": "ABVX.PA",
-      "theme": "La biotech : un traitement des maladies inflammatoires de l'intestin en route vers une autorisation américaine",
-      "risque": "Très élevé",
-      "pourquoi": "Tu n'as aucune valeur de santé. Abivax développe l'obefazimod contre la rectocolite hémorragique ; le 24 décembre 2026, elle a déposé sa demande d'autorisation de mise sur le marché aux États-Unis et le titre a gagné 3 % à 76,40 € (MoneyVox, EasyBourse). Elle disposait de plus d'un milliard d'euros de trésorerie fin septembre, de quoi tenir jusqu'au quatrième trimestre 2029.",
-      "aBorder": "À étudier pour le long terme et en petite taille : acceptation du dossier par la FDA, données dans la maladie de Crohn attendues mi-2027. Une part vaut environ 76 €.",
-      "faux": "La FDA peut refuser ou retarder le dossier, le titre a déjà perdu environ 36 % cette année après un parcours très volatil, et une biotech sans revenus peut chuter de moitié sur une seule nouvelle."
-    },
-    {
-      "nom": "Amundi PEA Émergents",
-      "isin": "FR0013412020",
-      "symbole": "PAEEM.PA",
-      "theme": "Ce qui manque à ton portefeuille",
-      "risque": "Modéré",
-      "pourquoi": "Tu es exposé aux États-Unis, à l'Europe et à la France, mais presque pas à l'Inde, à la Chine ou à Taïwan. Cet ETF ajoute une vraie diversification géographique.",
-      "aBorder": "Pour le long terme, par achats réguliers et en petite part du portefeuille. La baisse récente d'environ 9 % en 20 séances n'est pas en soi une raison d'acheter.",
-      "faux": "La tech asiatique pèse lourd dedans : ce n'est pas une protection totale si les puces continuent de baisser. Le risque de change existe aussi."
-    },
-    {
-      "nom": "Maurel & Prom",
-      "isin": "FR0000051070",
-      "symbole": "MAU.PA",
-      "theme": "Le pétrole : un producteur dont les bénéfices suivent le prix du baril",
-      "risque": "Élevé",
-      "pourquoi": "Tu n'as aucune valeur pétrolière, alors que l'énergie est le meilleur secteur européen de 2026 (+40,8 %, Reuters). Maurel & Prom produit du pétrole au Gabon et vient de finaliser le rachat d'actifs de Gran Tierra en Colombie et en Équateur ; le 31 décembre 2026, le titre gagne 2,14 % à 6,69 € avec le bond du Brent, se paie environ 4,8 fois ses bénéfices attendus et affichait une trésorerie nette de 40 millions de dollars fin septembre (Idéal Investisseur). La part est très abordable.",
-      "aBorder": "À étudier pour le long terme et en petite taille : production après l'intégration des actifs colombiens, politique de dividende et sensibilité au prix du baril. Le court terme dépend d'une tension sur l'Iran non confirmée : attends que la poussière retombe.",
-      "faux": "Le titre suit le pétrole dans les deux sens : un apaisement au Moyen-Orient ou un excédent d'offre en 2027 le ferait baisser, et la production au Gabon comporte un risque pays."
-    }
-  ]
+  {
+   "nom": "Amundi PEA Nasdaq-100",
+   "isin": "FR001400ZGR7",
+   "symbole": "PNAS.PA",
+   "action": "Garder",
+   "pourquoi": "L'ETF finit à 6,81 € (-0,8 %), au-dessus de ses moyennes 20 et 50 jours (environ 6,64 € et 6,62 €). Le Nasdaq recule d'environ 1,4 % ce jeudi soir avec le taux américain à 10 ans vers 5,2 % : la séance de lundi peut être chahutée, mais rien ne change pour un placement de long terme.",
+   "vendreSi": "pas de vente de panique. Revois la taille de la ligne si tu ne supportes pas ses variations.",
+   "renforcerSi": "seulement après le Monde : cette ligne pèse déjà lourd dans ton portefeuille."
+  },
+  {
+   "nom": "Core CAC 40",
+   "isin": "FR0013380607",
+   "symbole": "CACC.PA",
+   "action": "Garder",
+   "pourquoi": "Le CAC 40 termine 2026 à 8 377,92 points (-0,32 % sur la séance, +2,80 % sur l'année hors dividendes), et l'ETF finit à 42,75 € (-0,3 %), au-dessus de ses moyennes 20 et 50 jours (environ 42,33 € et 41,65 €) : pour une ligne de fond, rien ne change.",
+   "vendreSi": "pas de niveau de vente, c'est un placement de fond.",
+   "renforcerSi": "inutile à court terme : tu détiens déjà le Monde, plus diversifié."
+  },
+  {
+   "nom": "Air Liquide",
+   "isin": "FR0000120073",
+   "symbole": "AI.PA",
+   "action": "Garder",
+   "sortie": 171.03,
+   "pourquoi": "Le titre finit à 185,84 € (-0,3 %), sans nouvelle propre, juste sous ses moyennes 20 et 50 jours (environ 186,9 € et 186,6 €) et environ 15 € au-dessus de ton niveau de sortie de 171 € ; il termine 2026 avec environ +27,6 % (Idéal Investisseur). La ligne est légèrement gagnante, environ +3,80 € frais d'achat compris.",
+   "vendreSi": "clôture sous 171 €, ce qui casserait nettement la tendance.",
+   "renforcerSi": "pas maintenant : une part vaut environ 186 €, environ le quart de ton portefeuille, et aucun signal ne le justifie."
+  },
+  {
+   "nom": "Stellantis",
+   "isin": "NL00150001Q9",
+   "symbole": "STLAP.PA",
+   "action": "Vendre",
+   "sortie": 3.75,
+   "pourquoi": "Stellantis finit à 2,886 € (-0,2 %) et termine 2026 dernière du CAC 40 avec -69 %, après une perte nette 2025 de 22,3 milliards d'euros et la suspension du dividende 2026 (Idéal Investisseur). Le titre reste sous ses moyennes 20 et 50 jours (environ 2,92 € et 3,36 €) et très loin sous le niveau de sortie de 3,75 €.",
+   "vendreSi": "c'est le cas : vends les 13 actions avec un ordre à cours limité proche du cours à la reprise du lundi 4 janvier, puis saisis la vente dans ton journal. Vers 2,89 €, la perte totale serait d'environ 16,95 €, frais d'achat et de vente compris.",
+   "renforcerSi": "non. Un rachat ne serait à étudier qu'après un fait nouveau et une clôture au-dessus de sa moyenne 50 jours (environ 3,52 €)."
+  },
+  {
+   "nom": "STMicroelectronics",
+   "isin": "NL0000226223",
+   "symbole": "STMPA.PA",
+   "action": "Garder",
+   "sortie": 38.61,
+   "pourquoi": "Le titre finit l'année à 41,82 € (-0,7 %), au-dessus de ses moyennes 20 et 50 jours (environ 40,42 € et 40,18 €), à environ 3,20 €, soit un peu plus de 2 ATR, de ton seuil de 38,61 €, avec moitié moins d'échanges que d'habitude. Il finit 2026 en tête du CAC 40 (+86 %), mais la loi américaine sur les puces entre en vigueur le 1er ou le 2 janvier et Pékin promet des contre-mesures : la réaction se jouera lundi.",
+   "vendreSi": "clôture sous 38,61 €, le même seuil qu'avant : vends alors les 2 actions avec un ordre à cours limité. Le seuil n'est pas relevé ni abaissé à cause du rebond.",
+   "renforcerSi": "pas maintenant : la loi entre en vigueur début janvier et la riposte chinoise n'est pas connue. Un renforcement ne se réétudie qu'après la réaction du marché et une clôture qui tient au-dessus de 41 €, en sachant que la ligne pèserait alors une trop grande part de ton portefeuille."
+  }
+ ],
+ "achats": [
+  {
+   "nom": "Socle : Amundi PEA Monde",
+   "statut": "Prêt",
+   "plan": [
+    [
+     "Ordre",
+     "Achat à cours limité, en séance"
+    ],
+    [
+     "Exemple",
+     "15 parts, environ 95,90 €"
+    ],
+    [
+     "Frais",
+     "1 €, soit environ 1 %"
+    ]
+   ],
+   "quand": "Quand tu as de l'épargne disponible, sans attendre un signal. Un seul ordre par mois limite les frais.",
+   "pourquoi": "C'est le seul achat que je peux te conseiller sans condition de marché : il vise le long terme. Garde d'abord une épargne de précaution hors bourse.",
+   "contre": "Les marchés peuvent baisser plusieurs années de suite. Cet achat n'a de sens que si tu peux laisser l'argent investi au moins 5 ans."
+  },
+  {
+   "nom": "STMicroelectronics",
+   "statut": "Attendre",
+   "plan": [
+    [
+     "Déclencheur",
+     "Repli vers 41 €, sans clôture sous 39,10 €"
+    ],
+    [
+     "Entrée",
+     "41,00 €"
+    ],
+    [
+     "Sortie",
+     "39,10 € en clôture"
+    ],
+    [
+     "Objectif",
+     "45,00 €"
+    ],
+    [
+     "Exemple",
+     "9 actions, environ 369 €"
+    ],
+    [
+     "Perte max",
+     "environ 19,10 €, frais compris"
+    ],
+    [
+     "Gain visé",
+     "environ 34 €, net de 2 € de frais"
+    ]
+   ],
+   "quand": "Pas maintenant : le titre est à 41,82 €, la loi américaine sur les puces entre en vigueur le 1er ou le 2 janvier et la riposte chinoise reste inconnue. Le plan reste suspendu jusqu'à la réaction du marché, au plus tôt lundi 4 janvier.",
+   "pourquoi": "Contrat pluriannuel de plusieurs milliards de dollars avec Amazon Web Services annoncé le 16 décembre ; bond de 6,2 % avec 1,6 fois le volume habituel (Idéal Investisseur, Yahoo Finance).",
+   "contre": "La ligne pèserait environ 60 % de ton portefeuille, et les prévisions prudentes de Micron pour 2027 et 2028 peuvent peser sur tout le secteur. L'entrée sur repli risque de ne pas être atteinte."
+  }
+ ],
+ "decouvertes": [
+  {
+   "nom": "Entech",
+   "isin": "FR0014004362",
+   "symbole": "ALESE.PA",
+   "theme": "Le stockage d'énergie par batteries, indispensable aux renouvelables",
+   "risque": "Très élevé",
+   "pourquoi": "Tu n'as aucune valeur de transition énergétique. Entech conçoit et exploite des systèmes de stockage d'énergie et des centrales solaires ; le 28 décembre 2026, elle a élargi son partenariat avec CATL, numéro un mondial des batteries, pour utiliser ses batteries sodium-ion dans ses projets en France et en Europe (CnEVPost). Le titre a bondi de 16,26 % à 10,44 € le 30 décembre (MoneyVox). Elle est éligible au PEA (ABC Bourse).",
+   "aBorder": "À étudier pour le long terme et en petite taille : transformation du protocole d'entente en commandes fermes, carnet de projets et financement. Une part vaut environ 10 €, accessible avec un petit budget, mais attends que l'emballement retombe.",
+   "faux": "Un protocole d'entente sans volume ni calendrier n'est pas un contrat, la société est petite et peu liquide, et un bond de 16 % en une séance de fin d'année peut être repris aussi vite."
+  },
+  {
+   "nom": "Abivax",
+   "isin": "FR0012333284",
+   "symbole": "ABVX.PA",
+   "theme": "La biotech : un traitement des maladies inflammatoires de l'intestin en route vers une autorisation américaine",
+   "risque": "Très élevé",
+   "pourquoi": "Tu n'as aucune valeur de santé. Abivax développe l'obefazimod contre la rectocolite hémorragique ; le 24 décembre 2026, elle a déposé sa demande d'autorisation de mise sur le marché aux États-Unis et le titre a gagné 3 % à 76,40 € (MoneyVox, EasyBourse). Elle disposait de plus d'un milliard d'euros de trésorerie fin septembre, de quoi tenir jusqu'au quatrième trimestre 2029.",
+   "aBorder": "À étudier pour le long terme et en petite taille : acceptation du dossier par la FDA, données dans la maladie de Crohn attendues mi-2027. Une part vaut environ 76 €.",
+   "faux": "La FDA peut refuser ou retarder le dossier, le titre a déjà perdu environ 36 % cette année après un parcours très volatil, et une biotech sans revenus peut chuter de moitié sur une seule nouvelle."
+  },
+  {
+   "nom": "Amundi PEA Émergents",
+   "isin": "FR0013412020",
+   "symbole": "PAEEM.PA",
+   "theme": "Ce qui manque à ton portefeuille",
+   "risque": "Modéré",
+   "pourquoi": "Tu es exposé aux États-Unis, à l'Europe et à la France, mais presque pas à l'Inde, à la Chine ou à Taïwan. Cet ETF ajoute une vraie diversification géographique.",
+   "aBorder": "Pour le long terme, par achats réguliers et en petite part du portefeuille. La baisse récente d'environ 9 % en 20 séances n'est pas en soi une raison d'acheter.",
+   "faux": "La tech asiatique pèse lourd dedans : ce n'est pas une protection totale si les puces continuent de baisser. Le risque de change existe aussi."
+  },
+  {
+   "nom": "Maurel & Prom",
+   "isin": "FR0000051070",
+   "symbole": "MAU.PA",
+   "theme": "Le pétrole : un producteur dont les bénéfices suivent le prix du baril",
+   "risque": "Élevé",
+   "pourquoi": "Tu n'as aucune valeur pétrolière, alors que l'énergie est le meilleur secteur européen de 2026 (+40,8 %, Reuters). Maurel & Prom produit du pétrole au Gabon et vient de finaliser le rachat d'actifs de Gran Tierra en Colombie et en Équateur ; le 31 décembre 2026, le titre gagne 2,14 % à 6,69 € avec le bond du Brent, se paie environ 4,8 fois ses bénéfices attendus et affichait une trésorerie nette de 40 millions de dollars fin septembre (Idéal Investisseur). La part est très abordable.",
+   "aBorder": "À étudier pour le long terme et en petite taille : production après l'intégration des actifs colombiens, politique de dividende et sensibilité au prix du baril. Le court terme dépend d'une tension sur l'Iran non confirmée : attends que la poussière retombe.",
+   "faux": "Le titre suit le pétrole dans les deux sens : un apaisement au Moyen-Orient ou un excédent d'offre en 2027 le ferait baisser, et la production au Gabon comporte un risque pays."
+  },
+  {
+   "nom": "Rexel",
+   "isin": "FR0010451203",
+   "symbole": "RXL.PA",
+   "theme": "La distribution de matériel électrique, portée par l'électrification et le prix du cuivre",
+   "risque": "Modéré",
+   "pourquoi": "Tu n'as aucune valeur liée aux équipements électriques. Rexel distribue câbles, tableaux et matériel électrique aux installateurs, surtout en Europe et aux États-Unis ; ses ventes du troisième trimestre 2026 ont progressé à deux chiffres et il a relevé deux fois ses objectifs 2026 (Boursorama, 22 octobre). Le droit américain de 15 % sur le cuivre, en vigueur depuis le 1er janvier 2027, renchérit les câbles qu'il vend, ce qui gonfle mécaniquement son chiffre d'affaires.",
+   "aBorder": "Regarde ses ventes annuelles, publiées en février, et l'effet prix du cuivre qu'il détaille à part ; à 34,31 € le 31 décembre, une part reste abordable.",
+   "faux": "Si les installateurs ralentissent face à des prix plus élevés et à des taux qui montent, l'effet prix ne compensera pas la baisse des volumes."
+  }
+ ]
 }
